@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 28 Nov 2026
-**70 companies** hiring interns · 120 open roles · 4 new in 24h · 3 closed in 24h
+# Job Radar daily report - 29 Nov 2026
+**70 companies** hiring interns · 120 open roles · 1 new in 24h · 1 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 1 open
@@ -34,14 +34,8 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [SDE Intern - Frontend   ](https://job-boards.greenhouse.io/cloudsek/jobs/6200261004) - Cloudsek · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 last updated 27 Nov 2026, 03:07 PM IST · detected 27 Nov 2026, 05:18 PM IST · 🔔 alert sent 27 Nov 2026, 05:18 PM IST
-- [Backend Intern](https://www.linkedin.com/jobs/view/4495096028/) · [listing](https://interndoor.com/jobs/convin-backend-intern-4495096028) - Convin · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 27 Nov 2026, 01:58 PM IST · detected 27 Nov 2026, 02:30 PM IST · 🔔 alert sent 27 Nov 2026, 02:30 PM IST
-- [Security Consultant Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) - Cloudsek · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 last updated 27 Nov 2026, 04:52 PM IST · detected 27 Nov 2026, 05:18 PM IST
-- [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4493869612/) · [listing](https://interndoor.com/jobs/deloitte-intern-4493869612) - Deloitte · Mumbai, Maharashtra, India · **5/10**
-  - 🕒 posted 27 Nov 2026, 11:49 AM IST · detected 27 Nov 2026, 11:59 AM IST
+- [Software Engineer Intern](https://careers.bankofamerica.com/en-us/job-detail/26043634/software-engineer-apprentice-multiple-locations?ref=interndoor) · [listing](https://interndoor.com/jobs/bank-of-america-software-engineer-apprentice-4485390148) - Bank of America · Hyderabad, Telangana, India · **6/10**
+  - 🕒 posted 28 Nov 2026, 11:18 PM IST · detected 29 Nov 2026, 07:10 AM IST · 🔔 alert sent 29 Nov 2026, 07:10 AM IST
 
 ## 🏢 Companies hiring interns right now (70)
 
@@ -380,6 +374,13 @@
 
 </details>
 
+<details><summary><b>Bank of America</b> (1)</summary>
+
+- [Software Engineer Intern](https://careers.bankofamerica.com/en-us/job-detail/26043634/software-engineer-apprentice-multiple-locations?ref=interndoor) · [listing](https://interndoor.com/jobs/bank-of-america-software-engineer-apprentice-4485390148) - Bank of America · Hyderabad, Telangana, India · **6/10**
+  - 🕒 posted 28 Nov 2026, 11:18 PM IST · detected 29 Nov 2026, 07:10 AM IST · 🔔 alert sent 29 Nov 2026, 07:10 AM IST
+
+</details>
+
 <details><summary><b>Blue Machines AI</b> (1)</summary>
 
 - [Forward Deployed Engineer Intern](https://www.linkedin.com/jobs/view/4495256881/) · [listing](https://interndoor.com/jobs/blue-machines-ai-forward-deployed-engineer-intern-4495256881) - Blue Machines AI · Bengaluru, Karnataka, India · **5/10**
@@ -512,13 +513,6 @@
 
 - [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) - PayPal · 2 Locations, Bangalore Karnataka India · **7/10**
   - 🕒 posted 10 Nov 2026 · detected 14 Nov 2026, 08:45 AM IST · 🔔 alert sent 14 Nov 2026, 08:45 AM IST
-
-</details>
-
-<details><summary><b>Paytm</b> (1)</summary>
-
-- [Backend Intern](https://jobs.lever.co/paytm/0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8?ref=interndoor) · [listing](https://interndoor.com/jobs/paytm-backend-intern-sea-and-europe-ats-lever-paytm-0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8) - Paytm · Noida, Uttar Pradesh · **8/10**
-  - 🕒 posted 19 Nov 2026, 02:21 PM IST · detected 19 Nov 2026, 03:58 PM IST · 🔔 alert sent 19 Nov 2026, 03:58 PM IST
 
 </details>
 
@@ -690,7 +684,12 @@ _10 more programs open later in the year; see the full list._
 
 <details><summary><b>🎯 Programs being watched (32)</b></summary>
 
-- **Google Girl Hackathon** - [latest news](https://news.google.com/search?q=%22Girl+Hackathon%22+Google+India&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://goo.gle/GirlHackathon) - news check failing: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?
-- **Flipkart GRiD** - [
+- **Google Girl Hackathon** - [latest news](https://news.google.com/search?q=%22Girl+Hackathon%22+Google+India&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://goo.gle/GirlHackathon)
+- **Flipkart GRiD** - [latest news](https://news.google.com/search?q=%22Flipkart+GRiD%22&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://flipkartearlycareers.hirepro.in/)
+- **Flipkart Girls Wanna Code** - [latest news](https://news.google.com/search?q=%22Girls+Wanna+Code%22+Flipkart&hl=en-IN&gl=IN&ceid=IN%3Aen)
+- **Uber HackTag** - [latest news](https://news.google.com/search?q=%22Uber+HackTag%22&hl=en-IN&gl=IN&ceid=IN%3Aen)
+- **Walmart CodeHers** - [latest news](https://news.google.com/search?q=%22CodeHers%22+Walmart&hl=en-IN&gl=IN&ceid=IN%3Aen)
+- **Salesforce AI Challenge** - [latest news](https://news.google.com/search?q=Salesforce+%28hackathon+OR+challenge%29+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen)
+- **Goldman 
 
 _(shortened for GitHub; full report in reports/latest.md)_

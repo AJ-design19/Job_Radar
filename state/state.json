@@ -668,48 +668,44 @@
  },
  "failures": {
   "wd:adobe/external_experienced": {
-   "count": 12,
+   "count": 15,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 17,
+   "count": 20,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 1865,
+   "count": 1868,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 7,
+   "count": 10,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 7,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 16,
+   "count": 19,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 220,
+   "count": 223,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 7,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:salesforce/External_Career_Site": {
-   "count": 12,
+   "count": 15,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/sale"
   },
   "wd:visa/Visa": {
-   "count": 12,
+   "count": 15,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
-  },
-  "wd:visa/Visa_Talent_Portal": {
-   "count": 12,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
  "fix_interndoor_closed": true,
@@ -725,7 +721,7 @@
    "elite": false,
    "first_seen": "2026-11-18T08:37:08+00:00",
    "id": "ab:oaknorth:9bb335d1-9f05-4034-aee9-e62a9b3dcf97",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Gurugram",
    "posted": "2026-11-18T07:46:43.311+00:00",
    "posted_kind": "posted",
@@ -748,7 +744,7 @@
    "elite": true,
    "first_seen": "2026-11-24T05:04:27+00:00",
    "id": "am:10443572",
-   "last_seen": "2026-11-29T10:36:24+00:00",
+   "last_seen": "2026-11-29T10:58:24+00:00",
    "location": "Chennai, Tamil Nadu, IND",
    "posted": "2026-11-24",
    "posted_kind": "posted",
@@ -770,7 +766,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -793,7 +789,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6200261004",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T04:37:56-05:00",
    "posted_kind": "updated",
@@ -1175,7 +1171,7 @@
    "first_seen": "2026-11-29T01:40:09+00:00",
    "id": "id:https://interndoor.com/jobs/bank-of-america-software-engineer-apprentice-4485390148",
    "last_checked": "2026-11-29T02:30:10+00:00",
-   "last_seen": "2026-11-29T10:36:24+00:00",
+   "last_seen": "2026-11-29T10:58:24+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-11-28T17:48:13+00:00",
    "posted_kind": "listed",
@@ -3859,7 +3855,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -3878,7 +3874,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393557043380",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-23",
    "reason": "",
@@ -3899,7 +3895,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -3920,7 +3916,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -3939,7 +3935,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -3978,7 +3974,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -4017,7 +4013,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/155175",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Bangalore, India",
    "posted": "2026-08-06",
    "reason": "",
@@ -4036,7 +4032,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/164757",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Bangalore, India",
    "posted": "2026-10-08",
    "reason": "",
@@ -4055,7 +4051,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -4094,7 +4090,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-15",
    "reason": "",
@@ -4113,7 +4109,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-30",
    "reason": "",
@@ -4135,7 +4131,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -4180,7 +4176,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-11-29T10:30:24+00:00",
+   "last_seen": "2026-11-29T10:54:24+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -5214,7 +5210,8 @@
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcFE3dHN2V0xnSG82SGVzTHFGOEJjbTdKdlQxT0VHY3lEMGFzLUwzT05OOWdZUk56aUNqQUpySC10Z0RRRTNqT3VKWEdUeUY0QUpkc2ZWUUNrUFNRTUJwekhoWFJXd3RFY3hhVk44bnZrWTZNNlV5XzFjNE1yS1BXLXFFSGNlbHlnSmZkalUwZWZkME82TkllTVRMcUdRWHhRREJTZEZDVXVSM05IQnpVX0liRXJlR0hOdWlmNjNfNkRpODkxOTM5VVlzUDk0TFF0M0sxdlJvTnZtbGhFREVwZXEtdGxSaGdJYXVyY9IB7AFBVV95cUxOcFE3dHN2V0xnSG82SGVzTHFGOEJjbTdKdlQxT0VHY3lEMGFzLUwzT05OOWdZUk56aUNqQUpySC10Z0RRRTNqT3VKWEdUeUY0QUpkc2ZWUUNrUFNRTUJwekhoWFJXd3RFY3hhVk44bnZrWTZNNlV5XzFjNE1yS1BXLXFFSGNlbHlnSmZkalUwZWZkME82TkllTVRMcUdRWHhRREJTZEZDVXVSM05IQnpVX0liRXJlR0hOdWlmNjNfNkRpODkxOTM5VVlzUDk0TFF0M0sxdlJvTnZtbGhFREVwZXEtdGxSaGdJYXVyYw?oc=5",
     "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVGNoa1cyWlV6Vm9VeU1ITGhvUVRZNEtQY2JuSzJvdHlmaWM0ZkJoQ2YyT3NiaFRnV043THVBYXNTb3ZEeUtYcHdqX2ZsZTZWTVBqWG1pQkExblIzVURJYkJWMmZGYk83LU9jTjFrNzRnY1VSV05LVTMxalg5ekdpamhBT0luMVhEVEFyYUFvWHJvR0tsbTVmV2R5eXg3UE5OOXljUHI0MFNvS0l5bEtXOXdRZkoyOU9OQ3plY3A1cENmMUVmQ2Q0bWdRX3NqR0ROTVI2TGQyRkFzY1VSSHRFbnN5N19sckNhTlY2Njg3OTdwSkc4YnZ2OHVuaC1NRFVGZjNmMFdpaGZUN1VMdXlHSFJB0gGXAkFVX3lxTE9IdFhkN3JBSUdBMHkwdE85QVhOd0JSdDZEbWRDOHRRcFlqZjNERzdSSnhNOGNEQWlYQkFEcTNxeXh2cDZrTGl2WEVnNV9WaUxHZS1VQWhIYjNsZVpvbGlDWnRCN0Y3WkZfeWRpMG5yaXZNalotbE1WMGtaaEYzOHE0SXFiSEtadnV2VUpYUzl3d09OTEd3cjY0b2dzUHZCN0c4dzNBQngwbDczcHlZQ294b0NzdVRHTXUyWFJEaGh5T0tYOWstd0JlcWh1YmkzaS14UEZhUE5vVE5xMFg0ZWladkdHdlRLNzlINlkxZHhPU05WTkg0YTgyLS1GQnpNTmxLY2VWWEU0Ukx5QkRjMGh2RmZDTUFvZw?oc=5",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmJBTkJEV0Z4T0MyOTRrQTc4ZUlsMXhUbm85NFA3TmZTM0VEcEhmOV83UzVwRVBadmh4R2hOMC1EbkppdmVKYzZfTWY0cHJVVVNFMUFYdHlBbVF6bVVzZVByRmdWNzZhYm1Vb1BWUENBQzU5OHU5YkhUNnVyV0JMLUJjbEg5Q2VqbGJUWkRpbnF4MTQ5dnBKWVNFY0tyVzhZOS1ZTjZJWW9oaUVSVEZ6MXZ0d1Z3SWt1RlQ5VVhDNlpGdXdCRk00?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tdTBHb0pMekFjU3FuRl9HQnI1cVpMcnFuT0xrYklPS2F3XzBITTlNQmJHOXhXc1EzV01SdGh5SXUwaVJsLXY1bDdxbXV2VHpDcVptcWhmdDZHcFphVlpEZ0FvQ3BJclhkYkJCUTR6bFRPTlZOS1ZB?oc=5"
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tdTBHb0pMekFjU3FuRl9HQnI1cVpMcnFuT0xrYklPS2F3XzBITTlNQmJHOXhXc1EzV01SdGh5SXUwaVJsLXY1bDdxbXV2VHpDcVptcWhmdDZHcFphVlpEZ0FvQ3BJclhkYkJCUTR6bFRPTlZOS1ZB?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxONW5vSTk3UlFvVFNqcW1zY1I4MXNxQlNCOV8zMDBKcTZlZ1R3WUhKUTJyOEdqYnhwNmE3RUpsdkVhaHpVSEdMNm4wQVUzZjI1WWFEMkpOM3dWSWVrbWd5RGhwMlpsdXo0cExvX3V5WUtTVWFRWHllenU2a0o4MkF5NFFGZEEtMnBZeWgtWlZsZzBOQXBtaFhWZkhYd09rR1F2cEpvQjBTUllPeDJLNjBLUUFDOA?oc=5"
    ],
    "pages": {}
   },
@@ -5382,17 +5379,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-11-28T23:59:58+00:00",
-  "2026-11-29T00:01:58+00:00",
-  "2026-11-29T00:03:58+00:00",
-  "2026-11-29T00:05:58+00:00",
-  "2026-11-29T00:07:58+00:00",
-  "2026-11-29T00:09:58+00:00",
-  "2026-11-29T00:11:58+00:00",
-  "2026-11-29T00:13:58+00:00",
-  "2026-11-29T00:15:58+00:00",
-  "2026-11-29T00:17:58+00:00",
-  "2026-11-29T00:19:58+00:00",
   "2026-11-29T00:21:58+00:00",
   "2026-11-29T00:42:09+00:00",
   "2026-11-29T00:44:09+00:00",
@@ -5681,7 +5667,18 @@
   "2026-11-29T10:30:24+00:00",
   "2026-11-29T10:32:24+00:00",
   "2026-11-29T10:34:24+00:00",
-  "2026-11-29T10:36:24+00:00"
+  "2026-11-29T10:36:24+00:00",
+  "2026-11-29T10:38:24+00:00",
+  "2026-11-29T10:40:24+00:00",
+  "2026-11-29T10:42:24+00:00",
+  "2026-11-29T10:44:24+00:00",
+  "2026-11-29T10:46:24+00:00",
+  "2026-11-29T10:48:24+00:00",
+  "2026-11-29T10:50:24+00:00",
+  "2026-11-29T10:52:24+00:00",
+  "2026-11-29T10:54:24+00:00",
+  "2026-11-29T10:56:24+00:00",
+  "2026-11-29T10:58:24+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -5908,6 +5905,11 @@
    "capped": false,
    "fetched": 38,
    "note": ""
+  },
+  "wd:visa/Visa_Talent_Portal": {
+   "capped": false,
+   "fetched": 2,
+   "note": "searches: 'intern india' 2, 'intern bangalore' 0"
   }
  },
  "sources_seen": [

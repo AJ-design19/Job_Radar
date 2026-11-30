@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 29 Nov 2026
-**70 companies** hiring interns · 120 open roles · 1 new in 24h · 1 closed in 24h
+# Job Radar daily report - 30 Nov 2026
+**72 companies** hiring interns · 122 open roles · 2 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 1 open
@@ -34,10 +34,12 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Software Engineer Intern](https://careers.bankofamerica.com/en-us/job-detail/26043634/software-engineer-apprentice-multiple-locations?ref=interndoor) · [listing](https://interndoor.com/jobs/bank-of-america-software-engineer-apprentice-4485390148) - Bank of America · Hyderabad, Telangana, India · **6/10**
-  - 🕒 posted 28 Nov 2026, 11:18 PM IST · detected 29 Nov 2026, 07:10 AM IST · 🔔 alert sent 29 Nov 2026, 07:10 AM IST
+- [Backend Developer Internship](https://www.linkedin.com/jobs/view/4495611544/) · [listing](https://interndoor.com/jobs/credflow-ai-backend-developer-node-js-internship-4495611544) - Credflow AI · Gurugram, Haryana, India · **6/10**
+  - 🕒 posted 29 Nov 2026, 10:48 PM IST · detected 29 Nov 2026, 11:36 PM IST · 🔔 alert sent 29 Nov 2026, 11:36 PM IST
+- [Index Design Intern](https://careers.spglobal.com/jobs/332682?lang=en-us&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/s-and-p-global-index-design-intern-4495648428) - S&P Global · Mumbai, Maharashtra, India · **4/10**
+  - 🕒 posted 30 Nov 2026, 04:30 AM IST · detected 30 Nov 2026, 04:53 AM IST
 
-## 🏢 Companies hiring interns right now (70)
+## 🏢 Companies hiring interns right now (72)
 
 <details><summary><b>GE Vernova</b> (7)</summary>
 
@@ -423,6 +425,13 @@
 
 </details>
 
+<details><summary><b>Credflow AI</b> (1)</summary>
+
+- [Backend Developer Internship](https://www.linkedin.com/jobs/view/4495611544/) · [listing](https://interndoor.com/jobs/credflow-ai-backend-developer-node-js-internship-4495611544) - Credflow AI · Gurugram, Haryana, India · **6/10**
+  - 🕒 posted 29 Nov 2026, 10:48 PM IST · detected 29 Nov 2026, 11:36 PM IST · 🔔 alert sent 29 Nov 2026, 11:36 PM IST
+
+</details>
+
 <details><summary><b>Deloitte</b> (1)</summary>
 
 - [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4493869612/) · [listing](https://interndoor.com/jobs/deloitte-intern-4493869612) - Deloitte · Mumbai, Maharashtra, India · **5/10**
@@ -559,6 +568,13 @@
 
 </details>
 
+<details><summary><b>S&amp;P Global</b> (1)</summary>
+
+- [Index Design Intern](https://careers.spglobal.com/jobs/332682?lang=en-us&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/s-and-p-global-index-design-intern-4495648428) - S&P Global · Mumbai, Maharashtra, India · **4/10**
+  - 🕒 posted 30 Nov 2026, 04:30 AM IST · detected 30 Nov 2026, 04:53 AM IST
+
+</details>
+
 <details><summary><b>Sigmoid</b> (1)</summary>
 
 - [DE Intern + SDE Trainee](https://interndoor.com/jobs/sigmoid-de-intern-sde-trainee-off-campus-hiring-2026-ats-greenhouse-sigmoid-8927991002) - Sigmoid · Bengaluru · **6/10**
@@ -680,16 +696,6 @@ _10 more programs open later in the year; see the full list._
 - **Amazon WoW** [Women] women engineering students - mentorship and networking with Amazon leaders and recruiters, with internship pathways _(reported)_ · where: Amazon
 - **Uber She++ / UberSTAR** [Women] check edition - mentorship and learning programme for women and underrepresented students _(reported)_ · where: Uber
 - **Walmart CodeHers** [Women] check edition - dates not found; radar watches news _(typical)_ · where: Unstop
-- **Microsoft Engage and Codess** [Women] Engage targets 2nd-year students · usually Feb, Mar, Apr - top Engage performers are interviewed for Codess or internships _(reported)_ · where: Microsoft
-
-<details><summary><b>🎯 Programs being watched (32)</b></summary>
-
-- **Google Girl Hackathon** - [latest news](https://news.google.com/search?q=%22Girl+Hackathon%22+Google+India&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://goo.gle/GirlHackathon)
-- **Flipkart GRiD** - [latest news](https://news.google.com/search?q=%22Flipkart+GRiD%22&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://flipkartearlycareers.hirepro.in/)
-- **Flipkart Girls Wanna Code** - [latest news](https://news.google.com/search?q=%22Girls+Wanna+Code%22+Flipkart&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Uber HackTag** - [latest news](https://news.google.com/search?q=%22Uber+HackTag%22&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Walmart CodeHers** - [latest news](https://news.google.com/search?q=%22CodeHers%22+Walmart&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Salesforce AI Challenge** - [latest news](https://news.google.com/search?q=Salesforce+%28hackathon+OR+challenge%29+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Goldman 
+- **Microsoft Engage and Codess** [Women] Engage targets 2nd-year students · usually Feb, Mar, Apr - top Engage perfo
 
 _(shortened for GitHub; full report in reports/latest.md)_

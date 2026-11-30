@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 29 Nov 2026
-**70 companies** hiring interns · 120 open roles · 1 new in 24h · 1 closed in 24h
+# Job Radar daily report - 30 Nov 2026
+**72 companies** hiring interns · 122 open roles · 2 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 1 open
@@ -34,10 +34,12 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Software Engineer Intern](https://careers.bankofamerica.com/en-us/job-detail/26043634/software-engineer-apprentice-multiple-locations?ref=interndoor) · [listing](https://interndoor.com/jobs/bank-of-america-software-engineer-apprentice-4485390148) - Bank of America · Hyderabad, Telangana, India · **6/10**
-  - 🕒 posted 28 Nov 2026, 11:18 PM IST · detected 29 Nov 2026, 07:10 AM IST · 🔔 alert sent 29 Nov 2026, 07:10 AM IST
+- [Backend Developer Internship](https://www.linkedin.com/jobs/view/4495611544/) · [listing](https://interndoor.com/jobs/credflow-ai-backend-developer-node-js-internship-4495611544) - Credflow AI · Gurugram, Haryana, India · **6/10**
+  - 🕒 posted 29 Nov 2026, 10:48 PM IST · detected 29 Nov 2026, 11:36 PM IST · 🔔 alert sent 29 Nov 2026, 11:36 PM IST
+- [Index Design Intern](https://careers.spglobal.com/jobs/332682?lang=en-us&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/s-and-p-global-index-design-intern-4495648428) - S&P Global · Mumbai, Maharashtra, India · **4/10**
+  - 🕒 posted 30 Nov 2026, 04:30 AM IST · detected 30 Nov 2026, 04:53 AM IST
 
-## 🏢 Companies hiring interns right now (70)
+## 🏢 Companies hiring interns right now (72)
 
 <details><summary><b>GE Vernova</b> (7)</summary>
 
@@ -423,6 +425,13 @@
 
 </details>
 
+<details><summary><b>Credflow AI</b> (1)</summary>
+
+- [Backend Developer Internship](https://www.linkedin.com/jobs/view/4495611544/) · [listing](https://interndoor.com/jobs/credflow-ai-backend-developer-node-js-internship-4495611544) - Credflow AI · Gurugram, Haryana, India · **6/10**
+  - 🕒 posted 29 Nov 2026, 10:48 PM IST · detected 29 Nov 2026, 11:36 PM IST · 🔔 alert sent 29 Nov 2026, 11:36 PM IST
+
+</details>
+
 <details><summary><b>Deloitte</b> (1)</summary>
 
 - [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4493869612/) · [listing](https://interndoor.com/jobs/deloitte-intern-4493869612) - Deloitte · Mumbai, Maharashtra, India · **5/10**
@@ -556,6 +565,13 @@
 - [🔥 UI Software Engineer Intern](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157&ref=interndoor) · [listing](https://interndoor.com/jobs/rubrik-software-engineer-ui-winter-intern-ats-greenhouse-rubrik-8413157) - Rubrik · Bangalore · **10/10**
   - 🕒 posted 26 Nov 2026, 02:23 PM IST · detected 26 Nov 2026, 03:22 PM IST · 🔔 alert sent 26 Nov 2026, 03:22 PM IST
   - 🤝 [your connections at Rubrik](https://www.linkedin.com/search/results/people/?keywords=Rubrik&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Rubrik&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
+
+</details>
+
+<details><summary><b>S&amp;P Global</b> (1)</summary>
+
+- [Index Design Intern](https://careers.spglobal.com/jobs/332682?lang=en-us&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/s-and-p-global-index-design-intern-4495648428) - S&P Global · Mumbai, Maharashtra, India · **4/10**
+  - 🕒 posted 30 Nov 2026, 04:30 AM IST · detected 30 Nov 2026, 04:53 AM IST
 
 </details>
 
@@ -719,32 +735,26 @@ _10 more programs open later in the year; see the full list._
 
 </details>
 
-## Closed since yesterday
-- [Backend Intern](https://jobs.lever.co/paytm/0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8?ref=interndoor) · [listing](https://interndoor.com/jobs/paytm-backend-intern-sea-and-europe-ats-lever-paytm-0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8) - Paytm · Noida, Uttar Pradesh · **8/10**
-  - 🕒 posted 19 Nov 2026, 02:21 PM IST · detected 19 Nov 2026, 03:58 PM IST · 🔔 alert sent 19 Nov 2026, 03:58 PM IST
-
 <details><summary><b>📡 What the radar read this run</b></summary>
 
 - `amazon`: 3 postings read, 1 match you (query form 1 worked)
 - `atlassian`: 218 postings read, 0 match you
-- `interndoor`: 50 postings read, 98 match you
+- `interndoor`: 50 postings read, 100 match you
 - `internscan`: 22 postings read, 12 match you
 - `company boards (Greenhouse / Lever / Ashby)`: 41 read fine, 3 match you
-- `scan timing`: 300 scans in the last 24h, longest gap 0h 20m (the radar loop aims for one every 5 minutes)
-- `alert speed`: 1 alerts in 24h: median 471 min after posting, slowest 471 min (target: under 15)
+- `scan timing`: 300 scans in the last 24h, longest gap 0h 22m (the radar loop aims for one every 5 minutes)
+- `alert speed`: 1 alerts in 24h: median 48 min after posting, slowest 48 min (target: under 15)
 - `learned boards`: 4 company boards found from InternDoor apply links and now read directly: oaknorth, cloudsek, paytm, zeta
 
 </details>
 
 ## Source problems (check slug / network)
-- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x62)
-- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x62)
-- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x1807)
-- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x47)
-- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x5)
-- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x64)
-- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x162)
-- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x68)
-- `wd:salesforce/External_Career_Site`: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/sale (x25)
-- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x62)
-- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x16)
+- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x124)
+- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x28)
+- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x1977)
+- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x3)
+- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x332)
+- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x5)
+- `wd:salesforce/External_Career_Site`: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/sale (x26)
+- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x28)
+- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x28)

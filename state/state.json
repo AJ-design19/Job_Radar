@@ -833,7 +833,7 @@
    "elite": true,
    "first_seen": "2026-11-24T05:04:27+00:00",
    "id": "am:10443572",
-   "last_seen": "2026-11-30T21:23:46+00:00",
+   "last_seen": "2026-11-30T21:45:27+00:00",
    "location": "Chennai, Tamil Nadu, IND",
    "posted": "2026-11-24",
    "posted_kind": "posted",
@@ -5697,7 +5697,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -5752,10 +5752,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-11-30T09:05:33+00:00",
-  "2026-11-30T09:07:33+00:00",
-  "2026-11-30T09:09:33+00:00",
-  "2026-11-30T09:11:33+00:00",
   "2026-11-30T09:13:33+00:00",
   "2026-11-30T09:15:33+00:00",
   "2026-11-30T09:17:33+00:00",
@@ -6051,7 +6047,11 @@
   "2026-11-30T21:07:32+00:00",
   "2026-11-30T21:12:53+00:00",
   "2026-11-30T21:18:13+00:00",
-  "2026-11-30T21:23:46+00:00"
+  "2026-11-30T21:23:46+00:00",
+  "2026-11-30T21:29:19+00:00",
+  "2026-11-30T21:34:25+00:00",
+  "2026-11-30T21:39:44+00:00",
+  "2026-11-30T21:45:27+00:00"
  ],
  "source_stats": {
   "ab:linear": {

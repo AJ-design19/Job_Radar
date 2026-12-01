@@ -1,4 +1,4 @@
-# Internship opportunity tracker - 30 Nov 2026
+# Internship opportunity tracker - 01 Dec 2026
 Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical' = usual pattern, check the official page.
 
 ## Check / apply now
@@ -27,9 +27,11 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
   - 🔗 [System Software Engineering Intern - Spring 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineering-Intern---Spring-2027_JR2030374-1) · India, Bengaluru
   - 🔗 [Interim Engineering Intern_2027_HW](https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com) · Bangalore, India, Hyderabad, Telangāna, India
 - **Product startups: Razorpay, CRED, Meesho, Swiggy, Zomato, Groww, PhonePe** [B] check posting · usually Sep, Oct, Nov, Dec - CRED and Meesho are read directly _(typical)_ · where: each careers page
+- **Goldman Sachs India Hackathon** [Program] 2027 or 2028 graduates · usually Mar, Apr, May - 12-hour contest; winners get a pre-placement interview _(reported)_ · where: Unstop
 - **The Big Code (Google)** [Program] check edition · usually Feb, Mar - 2026 deadline was 12 Mar; Rs 6 lakh prize pool _(reported)_ · where: Unstop
 - **Uber HackTag** [Program] check edition · usually Feb, Mar - past editions ran Feb to Mar; radar watches news _(typical)_ · where: Unstop
 - **Microsoft Engage** [Program] check edition · usually Feb, Mar, Apr - mentorship programme that feeds internships _(typical)_ · where: Microsoft
+- **[Google Summer of Code 2027](https://summerofcode.withgoogle.com/)** [Program] any student · usually Mar, Apr - stipend varies by project size; a strong signal on a resume _(typical)_ · where: official page
 
 ## Later in the year
 - **Amazon SDE Intern (India)** [A] current round: 2027 graduates, NOT your batch · usually Aug, Sep, Oct - 6-month internship; radar reads amazon.jobs and flags a 2028-batch round _(confirmed)_ · where: amazon.jobs
@@ -41,11 +43,9 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 - **Walmart Global Tech summer intern** [A] check posting · usually Aug, Sep, Oct - InternScan covers Walmart Global Tech _(typical)_ · where: Walmart careers
   - 🔗 [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) · IN KA BANGALORE Home Office Building 10
 - **[Flipkart GRiD](https://flipkartearlycareers.hirepro.in/)** [Program] 8.0 accepted 2027 to 2030 batches · usually Jun, Jul - 8.0 registration ran about 19 Jun to 12 Jul 2026, so the next one is around Jun 2027 _(confirmed)_ · where: Flipkart Early Careers
-- **Goldman Sachs India Hackathon** [Program] 2027 or 2028 graduates · usually Mar, Apr, May - 12-hour contest; winners get a pre-placement interview _(reported)_ · where: Unstop
 - **Amazon Propel Program (APP)** [Program] pre-final year students - online challenge and learning modules, with a chance at an Amazon internship _(reported)_ · where: Amazon
 - **Walmart Sparkathon** [Program] check edition · usually Aug, Sep, Oct - radar watches news _(typical)_ · where: Unstop
 - **Amazon ML Challenge and HackOn** [Program] check edition · usually Aug, Sep, Oct - contest-based route to Amazon interviews _(typical)_ · where: Unstop
-- **[Google Summer of Code 2027](https://summerofcode.withgoogle.com/)** [Program] any student · usually Mar, Apr - stipend varies by project size; a strong signal on a resume _(typical)_ · where: official page
 - **Salesforce AI Challenge** [Program] unknown - exact program not identified; radar watches news _(typical)_ · where: official program page
 
 ## Programs for women

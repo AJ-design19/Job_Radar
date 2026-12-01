@@ -653,7 +653,8 @@
    "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzMzh4LUllOGUyanB0Q21ldnN1YzFXOHZLZjB5dGcwS1BYRWc4VGlETlUyd1lKcnhyT1FpWVJ6bnhKb2ZPV3VVX0RiWmFOMVhLZUh0Q1VQYnBkYWMtOVZCV0xBVThGdlZQNDhFeF9rRkk1VHQ5WGx1NksyMnFldGM?oc=5",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWtXbEd0X0xySzlKNmp6SkRiZ0lSWFJ4WUoxbTRoYmZmc0ZwQUxkVjdCbUVHeGxRYU9lakQwOHVnZm05T2RtUU5HNmloNHNMVW90Wkt5NEVtdnV2MENHdm1XMFpvYzYyQUx3TDlZUTNTYU5tQXhObXVJbTRiTVczVzNPaUFyV0xTRU9faUdWaEk1Q0wwZTFQbElhZ2dCTjVNZXV1YnE4eVI1RkZj?oc=5",
    "https://news.google.com/rss/articles/CBMickFVX3lxTE5NNmRnNWRjTXpncExRUk9hdGdfeGR3NHJsT2dWNjNBeWRON2tnZDhjZ0gtV0J3b3NCNHFQbTkwLU44WF96VFloR0lyOFZRcXlrVUNCaGk2bkNCSWdfMUdNbVhSXzFVbTlFZEg0cElGME1RZw?oc=5",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE51SnRfdTlQUGZQUXNmamc3ZHRtUEExMTYzbXZzNktQeGI3aEN3Z3F4Z1dIZzlUQ1ZyNVNDcmJZRnJ1MHF3NWVZMTk1Q2puaUFoZEdsNlBhRW9yaEtvYlE2OHVBRnIwamhSQ2tj?oc=5"
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE51SnRfdTlQUGZQUXNmamc3ZHRtUEExMTYzbXZzNktQeGI3aEN3Z3F4Z1dIZzlUQ1ZyNVNDcmJZRnJ1MHF3NWVZMTk1Q2puaUFoZEdsNlBhRW9yaEtvYlE2OHVBRnIwamhSQ2tj?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE5faTd2cHppeGVsQmI1ZkVfZDc5eGtud3U3TTFuZnZMUVkzSFY0YUtreHpfOGloSktKZUJlRmppTk9zZTdLbG1MTkp0cG9fZkxVdldnN1k3WmNhMmR6enVuaWJnMldRd0wwbUVfcTN5bV8?oc=5"
   ],
   "titles": [
    {
@@ -781,51 +782,51 @@
  },
  "failures": {
   "wd:adobe/external_experienced": {
-   "count": 17,
+   "count": 18,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 12,
+   "count": 13,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 2156,
+   "count": 2157,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 48,
+   "count": 49,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 32,
+   "count": 33,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 26,
+   "count": 27,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 511,
+   "count": 512,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 68,
+   "count": 69,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:philips/jobs-and-careers": {
-   "count": 5,
+   "count": 6,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/"
   },
   "wd:salesforce/External_Career_Site": {
-   "count": 23,
+   "count": 24,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/sale"
   },
   "wd:visa/Visa": {
-   "count": 21,
+   "count": 22,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
   },
   "wd:visa/Visa_Talent_Portal": {
-   "count": 21,
+   "count": 22,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
@@ -842,7 +843,7 @@
    "elite": false,
    "first_seen": "2026-11-18T08:37:08+00:00",
    "id": "ab:oaknorth:9bb335d1-9f05-4034-aee9-e62a9b3dcf97",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Gurugram",
    "posted": "2026-11-18T07:46:43.311+00:00",
    "posted_kind": "posted",
@@ -865,7 +866,7 @@
    "elite": true,
    "first_seen": "2026-11-24T05:04:27+00:00",
    "id": "am:10443572",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:17:25+00:00",
    "location": "Chennai, Tamil Nadu, IND",
    "posted": "2026-11-24",
    "posted_kind": "posted",
@@ -887,7 +888,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -910,7 +911,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6200261004",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T04:37:56-05:00",
    "posted_kind": "updated",
@@ -1292,7 +1293,7 @@
    "first_seen": "2026-11-29T01:40:09+00:00",
    "id": "id:https://interndoor.com/jobs/bank-of-america-software-engineer-apprentice-4485390148",
    "last_checked": "2026-11-29T02:30:10+00:00",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:17:25+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-11-28T17:48:13+00:00",
    "posted_kind": "listed",
@@ -2443,7 +2444,7 @@
    "elite": false,
    "first_seen": "2026-12-01T15:14:23+00:00",
    "id": "id:https://interndoor.com/jobs/greedygame-full-stack-developer-intern-4496298915",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:17:25+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-01T13:03:40+00:00",
    "posted_kind": "listed",
@@ -3113,7 +3114,7 @@
    "elite": false,
    "first_seen": "2026-12-01T18:32:57+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:17:25+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-01T17:31:22+00:00",
    "posted_kind": "listed",
@@ -3639,7 +3640,7 @@
    "elite": false,
    "first_seen": "2026-12-01T19:16:07+00:00",
    "id": "id:https://interndoor.com/jobs/philips-ai-engineer-intern-4496639870",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:17:25+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-01T18:26:37+00:00",
    "posted_kind": "listed",
@@ -3821,7 +3822,7 @@
    "elite": false,
    "first_seen": "2026-12-01T15:14:23+00:00",
    "id": "id:https://interndoor.com/jobs/rolls-royce-intern-computational-methodology-project-4496606580",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:17:25+00:00",
    "location": "Pune District, Maharashtra, India",
    "posted": "2026-12-01T12:56:13+00:00",
    "posted_kind": "listed",
@@ -4459,7 +4460,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -4478,7 +4479,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393557043380",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-23",
    "reason": "",
@@ -4499,7 +4500,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -4520,7 +4521,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -4539,7 +4540,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -4578,7 +4579,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -4617,7 +4618,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/155175",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Bangalore, India",
    "posted": "2026-08-06",
    "reason": "",
@@ -4636,7 +4637,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/164757",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Bangalore, India",
    "posted": "2026-10-08",
    "reason": "",
@@ -4655,7 +4656,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -4694,7 +4695,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-15",
    "reason": "",
@@ -4713,7 +4714,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-30",
    "reason": "",
@@ -4735,7 +4736,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -4780,7 +4781,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-01T20:52:22+00:00",
+   "last_seen": "2026-12-01T21:11:53+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -6043,10 +6044,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-11-30T20:38:20+00:00",
-  "2026-11-30T20:40:20+00:00",
-  "2026-11-30T20:42:20+00:00",
-  "2026-11-30T20:44:20+00:00",
   "2026-11-30T20:46:20+00:00",
   "2026-11-30T20:51:45+00:00",
   "2026-11-30T20:57:13+00:00",
@@ -6340,9 +6337,13 @@
   "2026-12-01T20:25:16+00:00",
   "2026-12-01T20:30:41+00:00",
   "2026-12-01T20:36:13+00:00",
-  "2026-12-01T20:41:33+00:00",
-  "2026-12-01T20:46:53+00:00",
-  "2026-12-01T20:52:22+00:00"
+  "2026-12-01T20:58:11+00:00",
+  "2026-12-01T21:00:11+00:00",
+  "2026-12-01T21:02:11+00:00",
+  "2026-12-01T21:04:11+00:00",
+  "2026-12-01T21:06:11+00:00",
+  "2026-12-01T21:11:53+00:00",
+  "2026-12-01T21:17:25+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -6422,7 +6423,7 @@
   },
   "gh:coinbase": {
    "capped": false,
-   "fetched": 250,
+   "fetched": 252,
    "note": ""
   },
   "gh:databricks": {
@@ -6502,7 +6503,7 @@
   },
   "gh:samsara": {
    "capped": false,
-   "fetched": 301,
+   "fetched": 300,
    "note": ""
   },
   "gh:scaleai": {
@@ -6517,7 +6518,7 @@
   },
   "gh:twilio": {
    "capped": false,
-   "fetched": 111,
+   "fetched": 114,
    "note": ""
   },
   "gh:vercel": {

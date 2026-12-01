@@ -36,6 +36,7 @@
   "delhivery|datascienceintern": "2026-11-12T19:23:38+00:00",
   "delhivery|softwareengineerintern": "2026-11-12T08:31:51+00:00",
   "deloitte|fullstackdeveloperintern": "2026-11-27T06:29:52+00:00",
+  "electronicartsea|datascienceintern": "2026-12-01T12:55:33+00:00",
   "electronicartsea|softwareengineeringintern": "2026-11-23T11:35:44+00:00",
   "f5|technicalintern": "2026-11-30T06:33:33+00:00",
   "fam|backendengineeringintern": "2026-11-26T09:26:51+00:00",
@@ -766,52 +767,44 @@
  },
  "failures": {
   "wd:adobe/external_experienced": {
-   "count": 11,
+   "count": 12,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 22,
+   "count": 23,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 2134,
+   "count": 2135,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 26,
+   "count": 27,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 10,
+   "count": 11,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 4,
+   "count": 5,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 489,
+   "count": 490,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 46,
+   "count": 47,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:rollsroyce/Intern_Graduate": {
-   "count": 8,
+   "count": 9,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rolls"
   },
   "wd:salesforce/External_Career_Site": {
-   "count": 1,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/sale"
-  },
-  "wd:visa/Visa": {
-   "count": 11,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
-  },
-  "wd:visa/Visa_Talent_Portal": {
-   "count": 5,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
  "fix_interndoor_closed": true,
@@ -827,7 +820,7 @@
    "elite": false,
    "first_seen": "2026-11-18T08:37:08+00:00",
    "id": "ab:oaknorth:9bb335d1-9f05-4034-aee9-e62a9b3dcf97",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Gurugram",
    "posted": "2026-11-18T07:46:43.311+00:00",
    "posted_kind": "posted",
@@ -850,7 +843,7 @@
    "elite": true,
    "first_seen": "2026-11-24T05:04:27+00:00",
    "id": "am:10443572",
-   "last_seen": "2026-12-01T12:44:59+00:00",
+   "last_seen": "2026-12-01T13:05:55+00:00",
    "location": "Chennai, Tamil Nadu, IND",
    "posted": "2026-11-24",
    "posted_kind": "posted",
@@ -872,7 +865,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -895,7 +888,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6200261004",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T04:37:56-05:00",
    "posted_kind": "updated",
@@ -1791,6 +1784,31 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/electronic-arts-ea-data-science-intern-4479404245": {
+   "alerted_at": "2026-12-01T12:55:33+00:00",
+   "apply_url": "https://jobs.ea.com/en_US/careers/JobDetail/Data-Science-Intern/215937?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Electronic Arts (EA)",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-01T12:55:33+00:00",
+   "id": "id:https://interndoor.com/jobs/electronic-arts-ea-data-science-intern-4479404245",
+   "last_seen": "2026-12-01T13:05:55+00:00",
+   "location": "Hyderabad, Telangana, India",
+   "posted": "2026-12-01T10:59:09+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 6,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Data Science Intern",
+   "url": "https://interndoor.com/jobs/electronic-arts-ea-data-science-intern-4479404245",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/electronic-arts-ea-software-engineering-intern-4492386861": {
    "alerted_at": "2026-11-23T11:35:44+00:00",
    "apply_url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineering-Intern/216554?source=interndoor&ref=interndoor",
@@ -1881,7 +1899,7 @@
    "elite": false,
    "first_seen": "2026-12-01T11:34:40+00:00",
    "id": "id:https://interndoor.com/jobs/fox-corporation-intern-ai-ml-engineer-4496706440",
-   "last_seen": "2026-12-01T12:44:59+00:00",
+   "last_seen": "2026-12-01T12:50:02+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-01T10:18:02+00:00",
    "posted_kind": "listed",
@@ -2650,6 +2668,54 @@
    "stipend_inr_month": null,
    "title": "Intern Bachelors Field Svc Eng",
    "url": "https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4495284014",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635": {
+   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163198/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Honeywell Technologies",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-01T12:55:33+00:00",
+   "id": "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635",
+   "last_seen": "2026-12-01T13:05:55+00:00",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-12-01T10:43:43+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Intern Bachelors Field Svc Eng",
+   "url": "https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093": {
+   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163197/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Honeywell Technologies",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-01T12:55:33+00:00",
+   "id": "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093",
+   "last_seen": "2026-12-01T13:05:55+00:00",
+   "location": "Hyderabad, Telangana, India",
+   "posted": "2026-12-01T10:43:17+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Intern Bachelors Field Svc Eng",
+   "url": "https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093",
    "verifiable": false,
    "watch": ""
   },
@@ -3555,7 +3621,7 @@
    "elite": false,
    "first_seen": "2026-12-01T05:42:04+00:00",
    "id": "id:https://interndoor.com/jobs/planys-technologies-c-intern-4481649999",
-   "last_seen": "2026-12-01T12:44:59+00:00",
+   "last_seen": "2026-12-01T13:05:55+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-01T05:03:39+00:00",
    "posted_kind": "listed",
@@ -4274,7 +4340,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -4293,7 +4359,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393557043380",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-23",
    "reason": "",
@@ -4314,7 +4380,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -4335,7 +4401,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -4354,7 +4420,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -4393,7 +4459,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -4432,7 +4498,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/155175",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Bangalore, India",
    "posted": "2026-08-06",
    "reason": "",
@@ -4451,7 +4517,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/164757",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Bangalore, India",
    "posted": "2026-10-08",
    "reason": "",
@@ -4470,7 +4536,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -4509,7 +4575,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-15",
    "reason": "",
@@ -4528,7 +4594,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-30",
    "reason": "",
@@ -4550,7 +4616,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -4595,7 +4661,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-01T12:34:36+00:00",
+   "last_seen": "2026-12-01T13:00:57+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -5479,7 +5545,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -5563,7 +5629,7 @@
    }
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXkydTF1LTFqUjQ3Mm5fRGpvN0RxNXR1ZUl0UkMxUUhBWHJYV3pXSENQT08tWlR6dndjOS13cHNGM0ZsRkZlRFBMZml1bHVEZVBRQllyR2hpaVpFUFBlLVh6MTgwU2NERkwzSWEwNDU4aDhyNGJhNnJTb0RYTzNxVWJicXFHSGVNYzhZb09WZzBBNXRqZWdwNTFkWkQyMXBFWG1yQw?oc=5",
@@ -5813,7 +5879,7 @@
    "pages": {}
   },
   "Walmart CodeHers": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -5853,10 +5919,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-11-30T15:33:49+00:00",
-  "2026-11-30T15:35:49+00:00",
-  "2026-11-30T15:37:49+00:00",
-  "2026-11-30T15:39:49+00:00",
   "2026-11-30T15:41:49+00:00",
   "2026-11-30T15:43:49+00:00",
   "2026-11-30T15:45:49+00:00",
@@ -6152,7 +6214,11 @@
   "2026-12-01T12:28:59+00:00",
   "2026-12-01T12:34:36+00:00",
   "2026-12-01T12:40:02+00:00",
-  "2026-12-01T12:44:59+00:00"
+  "2026-12-01T12:44:59+00:00",
+  "2026-12-01T12:50:02+00:00",
+  "2026-12-01T12:55:33+00:00",
+  "2026-12-01T13:00:57+00:00",
+  "2026-12-01T13:05:55+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -6232,7 +6298,7 @@
   },
   "gh:coinbase": {
    "capped": false,
-   "fetched": 252,
+   "fetched": 251,
    "note": ""
   },
   "gh:databricks": {
@@ -6287,7 +6353,7 @@
   },
   "gh:okta": {
    "capped": false,
-   "fetched": 359,
+   "fetched": 360,
    "note": ""
   },
   "gh:pinterest": {
@@ -6312,7 +6378,7 @@
   },
   "gh:samsara": {
    "capped": false,
-   "fetched": 307,
+   "fetched": 306,
    "note": ""
   },
   "gh:scaleai": {
@@ -6357,7 +6423,7 @@
   },
   "lv:meesho": {
    "capped": false,
-   "fetched": 66,
+   "fetched": 65,
    "note": ""
   },
   "lv:palantir": {
@@ -6367,7 +6433,7 @@
   },
   "lv:paytm": {
    "capped": false,
-   "fetched": 190,
+   "fetched": 191,
    "note": ""
   },
   "lv:spotify": {
@@ -6379,6 +6445,16 @@
    "capped": false,
    "fetched": 37,
    "note": ""
+  },
+  "wd:visa/Visa": {
+   "capped": false,
+   "fetched": 33,
+   "note": "searches: 'intern india' 33, 'intern bangalore' 0"
+  },
+  "wd:visa/Visa_Talent_Portal": {
+   "capped": false,
+   "fetched": 0,
+   "note": "searches: 'intern india' 0, 'intern bangalore' 0"
   }
  },
  "sources_seen": [

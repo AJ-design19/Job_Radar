@@ -837,7 +837,7 @@
    "elite": true,
    "first_seen": "2026-11-24T05:04:27+00:00",
    "id": "am:10443572",
-   "last_seen": "2026-12-01T04:29:44+00:00",
+   "last_seen": "2026-12-01T04:52:00+00:00",
    "location": "Chennai, Tamil Nadu, IND",
    "posted": "2026-11-24",
    "posted_kind": "posted",
@@ -5617,7 +5617,7 @@
    "pages": {}
   },
   "Meta internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QjZnX2VzaGMzMWR6T19jOFp6dkhaRHd5eTZHdndDWElKSVE3djVYYkRlaTZwRWhRSXQxMktfZmF6UmZHeVJsN3llejNFVHN6NVRHTGhvUFI4c2lCOHdsRUVvV3lEeDVvdFQ0?oc=5",
@@ -5774,10 +5774,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-11-30T12:11:49+00:00",
-  "2026-11-30T12:13:49+00:00",
-  "2026-11-30T12:15:49+00:00",
-  "2026-11-30T12:17:49+00:00",
   "2026-11-30T12:19:49+00:00",
   "2026-11-30T12:21:49+00:00",
   "2026-11-30T12:23:49+00:00",
@@ -6073,7 +6069,11 @@
   "2026-12-01T04:12:44+00:00",
   "2026-12-01T04:18:40+00:00",
   "2026-12-01T04:24:03+00:00",
-  "2026-12-01T04:29:44+00:00"
+  "2026-12-01T04:29:44+00:00",
+  "2026-12-01T04:35:10+00:00",
+  "2026-12-01T04:40:39+00:00",
+  "2026-12-01T04:46:34+00:00",
+  "2026-12-01T04:52:00+00:00"
  ],
  "source_stats": {
   "ab:linear": {

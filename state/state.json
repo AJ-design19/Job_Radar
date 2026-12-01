@@ -841,7 +841,7 @@
    "elite": true,
    "first_seen": "2026-11-24T05:04:27+00:00",
    "id": "am:10443572",
-   "last_seen": "2026-12-01T06:40:12+00:00",
+   "last_seen": "2026-12-01T07:01:52+00:00",
    "location": "Chennai, Tamil Nadu, IND",
    "posted": "2026-11-24",
    "posted_kind": "posted",
@@ -3521,7 +3521,7 @@
    "elite": false,
    "first_seen": "2026-12-01T05:42:04+00:00",
    "id": "id:https://interndoor.com/jobs/planys-technologies-c-intern-4481649999",
-   "last_seen": "2026-12-01T06:40:12+00:00",
+   "last_seen": "2026-12-01T07:01:52+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-01T05:03:39+00:00",
    "posted_kind": "listed",
@@ -5373,7 +5373,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -5439,7 +5439,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -5759,7 +5759,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -5802,10 +5802,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-11-30T13:11:49+00:00",
-  "2026-11-30T13:13:49+00:00",
-  "2026-11-30T13:15:49+00:00",
-  "2026-11-30T13:17:49+00:00",
   "2026-11-30T13:19:49+00:00",
   "2026-11-30T13:21:49+00:00",
   "2026-11-30T13:23:49+00:00",
@@ -6101,7 +6097,11 @@
   "2026-12-01T06:24:47+00:00",
   "2026-12-01T06:30:01+00:00",
   "2026-12-01T06:35:04+00:00",
-  "2026-12-01T06:40:12+00:00"
+  "2026-12-01T06:40:12+00:00",
+  "2026-12-01T06:45:34+00:00",
+  "2026-12-01T06:50:56+00:00",
+  "2026-12-01T06:56:17+00:00",
+  "2026-12-01T07:01:52+00:00"
  ],
  "source_stats": {
   "ab:linear": {

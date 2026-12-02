@@ -1284,7 +1284,7 @@
    "elite": false,
    "first_seen": "2026-12-02T06:31:33+00:00",
    "id": "id:https://interndoor.com/jobs/avendus-technology-intern-4497296077",
-   "last_seen": "2026-12-02T13:27:57+00:00",
+   "last_seen": "2026-12-02T13:50:51+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-02T05:06:20+00:00",
    "posted_kind": "listed",
@@ -3406,7 +3406,7 @@
    "elite": true,
    "first_seen": "2026-12-02T11:11:27+00:00",
    "id": "id:https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637",
-   "last_seen": "2026-12-02T13:27:57+00:00",
+   "last_seen": "2026-12-02T13:50:51+00:00",
    "location": "Bangalore, Karnataka, India",
    "posted": "2026-12-02T10:00:43+00:00",
    "posted_kind": "listed",
@@ -3693,7 +3693,7 @@
    "elite": false,
    "first_seen": "2026-12-02T13:11:19+00:00",
    "id": "id:https://interndoor.com/jobs/pfizer-intern-4497638098",
-   "last_seen": "2026-12-02T13:27:57+00:00",
+   "last_seen": "2026-12-02T13:50:51+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-02T11:42:25+00:00",
    "posted_kind": "listed",
@@ -6186,7 +6186,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -6246,10 +6246,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-12-01T12:40:02+00:00",
-  "2026-12-01T12:44:59+00:00",
-  "2026-12-01T12:50:02+00:00",
-  "2026-12-01T12:55:33+00:00",
   "2026-12-01T13:00:57+00:00",
   "2026-12-01T13:05:55+00:00",
   "2026-12-01T13:11:18+00:00",
@@ -6545,7 +6541,11 @@
   "2026-12-02T13:11:19+00:00",
   "2026-12-02T13:16:43+00:00",
   "2026-12-02T13:22:07+00:00",
-  "2026-12-02T13:27:57+00:00"
+  "2026-12-02T13:27:57+00:00",
+  "2026-12-02T13:33:39+00:00",
+  "2026-12-02T13:39:05+00:00",
+  "2026-12-02T13:44:54+00:00",
+  "2026-12-02T13:50:51+00:00"
  ],
  "source_stats": {
   "ab:linear": {

@@ -1304,7 +1304,7 @@
    "elite": false,
    "first_seen": "2026-12-02T06:31:33+00:00",
    "id": "id:https://interndoor.com/jobs/avendus-technology-intern-4497296077",
-   "last_seen": "2026-12-02T16:38:18+00:00",
+   "last_seen": "2026-12-02T17:00:10+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-02T05:06:20+00:00",
    "posted_kind": "listed",
@@ -3426,7 +3426,7 @@
    "elite": true,
    "first_seen": "2026-12-02T11:11:27+00:00",
    "id": "id:https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637",
-   "last_seen": "2026-12-02T16:38:18+00:00",
+   "last_seen": "2026-12-02T17:00:10+00:00",
    "location": "Bangalore, Karnataka, India",
    "posted": "2026-12-02T10:00:43+00:00",
    "posted_kind": "listed",
@@ -3713,7 +3713,7 @@
    "elite": false,
    "first_seen": "2026-12-02T13:11:19+00:00",
    "id": "id:https://interndoor.com/jobs/pfizer-intern-4497638098",
-   "last_seen": "2026-12-02T16:38:18+00:00",
+   "last_seen": "2026-12-02T17:00:10+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-02T11:42:25+00:00",
    "posted_kind": "listed",
@@ -5826,7 +5826,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -5845,7 +5845,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -6123,7 +6123,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -6281,10 +6281,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-12-01T15:26:23+00:00",
-  "2026-12-01T15:28:23+00:00",
-  "2026-12-01T15:30:23+00:00",
-  "2026-12-01T15:32:23+00:00",
   "2026-12-01T15:34:23+00:00",
   "2026-12-01T15:36:23+00:00",
   "2026-12-01T15:38:23+00:00",
@@ -6580,7 +6576,11 @@
   "2026-12-02T16:22:01+00:00",
   "2026-12-02T16:27:25+00:00",
   "2026-12-02T16:32:59+00:00",
-  "2026-12-02T16:38:18+00:00"
+  "2026-12-02T16:38:18+00:00",
+  "2026-12-02T16:43:57+00:00",
+  "2026-12-02T16:49:34+00:00",
+  "2026-12-02T16:54:47+00:00",
+  "2026-12-02T17:00:10+00:00"
  ],
  "source_stats": {
   "ab:linear": {

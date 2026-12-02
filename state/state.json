@@ -13,6 +13,7 @@
   "appinventiv|softwareintern": "2026-11-12T10:16:51+00:00",
   "aptiv|engineeringintern": "2026-11-25T17:36:14+00:00",
   "arthrexindia|dataengineerintern": "2026-11-26T13:33:06+00:00",
+  "avendus|technologyintern": "2026-12-02T06:31:33+00:00",
   "bankofamerica|apprentice": "2026-11-05T17:37:01+00:00",
   "bankofamerica|softwareengineerintern": "2026-11-29T01:40:09+00:00",
   "bluemachinesai|forwarddeployedengineerintern": "2026-11-26T07:58:51+00:00",
@@ -1229,6 +1230,30 @@
    "stipend_inr_month": null,
    "title": "Data Engineer Intern",
    "url": "https://interndoor.com/jobs/arthrex-india-data-engineer-intern-4495014878",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/avendus-technology-intern-4497296077": {
+   "apply_url": "https://avendus.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b0fa4531400f?job_portal_name=a65c9f1d570c0d&ref=interndoor",
+   "baseline": false,
+   "company": "Avendus",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-02T06:31:33+00:00",
+   "id": "id:https://interndoor.com/jobs/avendus-technology-intern-4497296077",
+   "last_seen": "2026-12-02T06:42:50+00:00",
+   "location": "Mumbai Metropolitan Region",
+   "posted": "2026-12-02T05:06:20+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Technology Intern",
+   "url": "https://interndoor.com/jobs/avendus-technology-intern-4497296077",
    "verifiable": false,
    "watch": ""
   },
@@ -3102,7 +3127,7 @@
    "first_seen": "2026-12-01T18:32:57+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
    "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-02T06:20:25+00:00",
+   "last_seen": "2026-12-02T06:42:50+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-01T17:31:22+00:00",
    "posted_kind": "listed",
@@ -3630,7 +3655,7 @@
    "first_seen": "2026-12-01T19:16:07+00:00",
    "id": "id:https://interndoor.com/jobs/philips-ai-engineer-intern-4496639870",
    "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-02T06:20:25+00:00",
+   "last_seen": "2026-12-02T06:42:50+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-01T18:26:37+00:00",
    "posted_kind": "listed",
@@ -5605,7 +5630,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -5941,7 +5966,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -6058,10 +6083,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-12-01T05:47:50+00:00",
-  "2026-12-01T05:53:15+00:00",
-  "2026-12-01T05:59:06+00:00",
-  "2026-12-01T06:01:06+00:00",
   "2026-12-01T06:03:06+00:00",
   "2026-12-01T06:05:06+00:00",
   "2026-12-01T06:07:06+00:00",
@@ -6357,7 +6378,11 @@
   "2026-12-02T06:04:05+00:00",
   "2026-12-02T06:09:32+00:00",
   "2026-12-02T06:14:59+00:00",
-  "2026-12-02T06:20:25+00:00"
+  "2026-12-02T06:20:25+00:00",
+  "2026-12-02T06:25:58+00:00",
+  "2026-12-02T06:31:33+00:00",
+  "2026-12-02T06:37:03+00:00",
+  "2026-12-02T06:42:50+00:00"
  ],
  "source_stats": {
   "ab:linear": {

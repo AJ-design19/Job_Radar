@@ -842,16 +842,16 @@ _8 more programs open later in the year; see the full list._
 - `atlassian`: 226 postings read, 0 match you
 - `interndoor`: 50 postings read, 117 match you
 - `internscan`: 22 postings read, 12 match you
+- `wd:adobe/external_experienced`: 24 postings read, 0 match you (searches: 'intern india' 24, 'intern bangalore' 0)
 - `wd:mastercard/Campus`: 0 postings read, 0 match you (searches: 'intern india' 0, 'intern bangalore' 0)
 - `company boards (Greenhouse / Lever / Ashby)`: 41 read fine, 3 match you
-- `scan timing`: 294 scans in the last 24h, longest gap 0h 39m (the radar loop aims for one every 5 minutes)
+- `scan timing`: 288 scans in the last 24h, longest gap 0h 39m (the radar loop aims for one every 5 minutes)
 - `alert speed`: 3 alerts in 24h: median 76 min after posting, slowest 116 min (target: under 15)
 - `learned boards`: 4 company boards found from InternDoor apply links and now read directly: oaknorth, cloudsek, paytm, zeta
 
 </details>
 
 ## Source problems (check slug / network)
-- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x30)
 - `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x25)
 - `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x2169)
 - `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x61)

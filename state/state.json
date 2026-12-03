@@ -945,6 +945,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "lv:palantir": {
    "count": 1,
    "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)"
@@ -1567,7 +1571,7 @@
    "elite": false,
    "first_seen": "2026-12-03T12:55:28+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-4498151226",
-   "last_seen": "2026-12-03T16:43:34+00:00",
+   "last_seen": "2026-12-03T17:09:44+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-03T11:12:01+00:00",
    "posted_kind": "listed",
@@ -2064,7 +2068,7 @@
    "elite": false,
    "first_seen": "2026-12-03T11:27:54+00:00",
    "id": "id:https://interndoor.com/jobs/dow-is-campus-internship-2027-4495474567",
-   "last_seen": "2026-12-03T16:43:34+00:00",
+   "last_seen": "2026-12-03T17:09:44+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-03T10:27:56+00:00",
    "posted_kind": "listed",
@@ -2821,7 +2825,7 @@
    "elite": false,
    "first_seen": "2026-12-03T13:32:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-system-test-and-validation-4485079650",
-   "last_seen": "2026-12-03T16:43:34+00:00",
+   "last_seen": "2026-12-03T17:09:44+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-03T11:59:03+00:00",
    "posted_kind": "listed",
@@ -4681,7 +4685,7 @@
    "elite": false,
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
-   "last_seen": "2026-12-03T16:43:34+00:00",
+   "last_seen": "2026-12-03T17:09:44+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -5715,7 +5719,7 @@
    "elite": false,
    "first_seen": "2026-12-03T16:23:38+00:00",
    "id": "li:4497194923",
-   "last_seen": "2026-12-03T16:36:43+00:00",
+   "last_seen": "2026-12-03T16:56:54+00:00",
    "location": "India",
    "posted": "2026-12-03T16:15:42+00:00",
    "posted_kind": "posted",
@@ -5826,7 +5830,7 @@
    "elite": false,
    "first_seen": "2026-12-03T16:43:34+00:00",
    "id": "li:4497302867",
-   "last_seen": "2026-12-03T16:43:34+00:00",
+   "last_seen": "2026-12-03T16:56:54+00:00",
    "location": "Indore, Madhya Pradesh, India",
    "posted": "2026-12-03T16:38:35+00:00",
    "posted_kind": "posted",
@@ -5916,7 +5920,7 @@
    "elite": false,
    "first_seen": "2026-12-03T16:23:38+00:00",
    "id": "li:4497308301",
-   "last_seen": "2026-12-03T16:36:43+00:00",
+   "last_seen": "2026-12-03T16:56:54+00:00",
    "location": "India",
    "posted": "2026-12-03T16:05:42+00:00",
    "posted_kind": "posted",
@@ -5938,7 +5942,7 @@
    "elite": false,
    "first_seen": "2026-12-03T16:17:00+00:00",
    "id": "li:4497310269",
-   "last_seen": "2026-12-03T16:36:43+00:00",
+   "last_seen": "2026-12-03T16:56:54+00:00",
    "location": "India",
    "posted": "2026-12-03T16:06:01+00:00",
    "posted_kind": "posted",
@@ -5960,7 +5964,7 @@
    "elite": false,
    "first_seen": "2026-12-03T16:03:57+00:00",
    "id": "li:4497311226",
-   "last_seen": "2026-12-03T16:30:10+00:00",
+   "last_seen": "2026-12-03T16:50:17+00:00",
    "location": "India",
    "posted": "2026-12-03T16:00:58+00:00",
    "posted_kind": "posted",
@@ -7253,18 +7257,17 @@
   "li:4497304170": "2026-12-03T15:22:23+00:00",
   "li:4497305325": "2026-12-03T16:03:57+00:00",
   "li:4497306668": "2026-12-03T16:43:34+00:00",
+  "li:4497312396": "2026-12-03T16:56:54+00:00",
   "li:4497313190": "2026-12-03T16:17:00+00:00",
   "li:4497313217": "2026-12-03T16:17:00+00:00",
   "li:4497314044": "2026-12-03T16:03:57+00:00",
   "li:4497314126": "2026-12-03T16:17:00+00:00",
   "li:4497318180": "2026-12-03T16:43:34+00:00",
-  "li:4497323055": "2026-12-03T16:43:34+00:00"
+  "li:4497323055": "2026-12-03T16:43:34+00:00",
+  "li:4498192685": "2026-12-03T16:56:54+00:00",
+  "li:4498195608": "2026-12-03T16:56:54+00:00"
  },
  "scan_log": [
-  "2026-12-02T18:26:34+00:00",
-  "2026-12-02T18:32:09+00:00",
-  "2026-12-02T18:37:24+00:00",
-  "2026-12-02T18:43:16+00:00",
   "2026-12-02T18:48:27+00:00",
   "2026-12-02T18:54:13+00:00",
   "2026-12-02T18:59:55+00:00",
@@ -7560,7 +7563,11 @@
   "2026-12-03T16:23:38+00:00",
   "2026-12-03T16:30:10+00:00",
   "2026-12-03T16:36:43+00:00",
-  "2026-12-03T16:43:34+00:00"
+  "2026-12-03T16:43:34+00:00",
+  "2026-12-03T16:50:17+00:00",
+  "2026-12-03T16:56:54+00:00",
+  "2026-12-03T17:03:16+00:00",
+  "2026-12-03T17:09:44+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -7760,7 +7767,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 33,
    "note": ""
   },
   "lv:cred": {

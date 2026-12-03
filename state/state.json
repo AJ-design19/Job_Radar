@@ -1895,7 +1895,7 @@
    "elite": false,
    "first_seen": "2026-12-03T07:20:54+00:00",
    "id": "id:https://interndoor.com/jobs/diebold-nixdorf-technology-solutions-intern-apprentice-ats-oraclecloud-eeug-fa-us6-oraclecloud-com-20449",
-   "last_seen": "2026-12-03T10:27:17+00:00",
+   "last_seen": "2026-12-03T10:49:38+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3255,7 +3255,7 @@
    "first_seen": "2026-12-01T18:32:57+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
    "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-03T10:27:17+00:00",
+   "last_seen": "2026-12-03T10:49:38+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-01T17:31:22+00:00",
    "posted_kind": "listed",
@@ -4020,7 +4020,7 @@
    "elite": false,
    "first_seen": "2026-12-03T02:57:43+00:00",
    "id": "id:https://interndoor.com/jobs/rchilli-inc-data-engineer-data-validation-intern-4495433987",
-   "last_seen": "2026-12-03T10:27:17+00:00",
+   "last_seen": "2026-12-03T10:49:38+00:00",
    "location": "Sahibzada Ajit Singh Nagar, Punjab, India",
    "posted": "2026-12-03T01:05:59+00:00",
    "posted_kind": "listed",
@@ -4206,7 +4206,7 @@
    "first_seen": "2026-12-03T00:00:40+00:00",
    "id": "id:https://interndoor.com/jobs/silicon-labs-intern-sqa-4495441259",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-03T10:27:17+00:00",
+   "last_seen": "2026-12-03T10:49:38+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-02T23:16:53+00:00",
    "posted_kind": "listed",
@@ -6278,7 +6278,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -6489,10 +6489,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-12-02T08:36:25+00:00",
-  "2026-12-02T08:41:52+00:00",
-  "2026-12-02T08:47:05+00:00",
-  "2026-12-02T08:52:24+00:00",
   "2026-12-02T08:57:44+00:00",
   "2026-12-02T09:02:44+00:00",
   "2026-12-02T09:08:40+00:00",
@@ -6788,7 +6784,11 @@
   "2026-12-03T10:10:54+00:00",
   "2026-12-03T10:16:26+00:00",
   "2026-12-03T10:21:59+00:00",
-  "2026-12-03T10:27:17+00:00"
+  "2026-12-03T10:27:17+00:00",
+  "2026-12-03T10:33:09+00:00",
+  "2026-12-03T10:38:38+00:00",
+  "2026-12-03T10:44:00+00:00",
+  "2026-12-03T10:49:38+00:00"
  ],
  "source_stats": {
   "ab:linear": {

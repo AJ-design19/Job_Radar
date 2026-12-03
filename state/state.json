@@ -1544,7 +1544,7 @@
    "elite": false,
    "first_seen": "2026-12-03T12:55:28+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-4498151226",
-   "last_seen": "2026-12-03T18:01:18+00:00",
+   "last_seen": "2026-12-03T18:25:58+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-03T11:12:01+00:00",
    "posted_kind": "listed",
@@ -2798,7 +2798,7 @@
    "elite": false,
    "first_seen": "2026-12-03T13:32:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-system-test-and-validation-4485079650",
-   "last_seen": "2026-12-03T18:01:18+00:00",
+   "last_seen": "2026-12-03T18:25:58+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-03T11:59:03+00:00",
    "posted_kind": "listed",
@@ -4658,7 +4658,7 @@
    "elite": false,
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
-   "last_seen": "2026-12-03T18:01:18+00:00",
+   "last_seen": "2026-12-03T18:25:58+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -5472,7 +5472,7 @@
    "elite": false,
    "first_seen": "2026-12-03T17:22:52+00:00",
    "id": "li:4487740189",
-   "last_seen": "2026-12-03T18:01:18+00:00",
+   "last_seen": "2026-12-03T18:19:31+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-03T17:15:53+00:00",
    "posted_kind": "posted",
@@ -5582,7 +5582,7 @@
    "elite": false,
    "first_seen": "2026-12-03T17:22:52+00:00",
    "id": "li:4495710427",
-   "last_seen": "2026-12-03T17:57:27+00:00",
+   "last_seen": "2026-12-03T18:13:10+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-03T17:05:53+00:00",
    "posted_kind": "posted",
@@ -6004,7 +6004,7 @@
    "elite": false,
    "first_seen": "2026-12-03T17:22:52+00:00",
    "id": "li:4497317260",
-   "last_seen": "2026-12-03T17:57:27+00:00",
+   "last_seen": "2026-12-03T18:13:10+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-03T16:59:53+00:00",
    "posted_kind": "posted",
@@ -6027,7 +6027,7 @@
    "elite": false,
    "first_seen": "2026-12-03T17:57:27+00:00",
    "id": "li:4498222478",
-   "last_seen": "2026-12-03T18:01:18+00:00",
+   "last_seen": "2026-12-03T18:25:58+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:29+00:00",
    "posted_kind": "posted",
@@ -6790,7 +6790,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -6816,7 +6816,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -6901,7 +6901,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -6918,7 +6918,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -6968,7 +6968,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -7086,7 +7086,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -7186,7 +7186,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -7250,19 +7250,19 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Walmart CodeHers": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -7332,10 +7332,6 @@
   "li:4498200492": "2026-12-03T17:22:52+00:00"
  },
  "scan_log": [
-  "2026-12-02T20:12:59+00:00",
-  "2026-12-02T20:18:18+00:00",
-  "2026-12-02T20:24:02+00:00",
-  "2026-12-02T20:29:39+00:00",
   "2026-12-02T20:34:27+00:00",
   "2026-12-02T20:40:08+00:00",
   "2026-12-02T20:45:38+00:00",
@@ -7631,7 +7627,11 @@
   "2026-12-03T17:56:27+00:00",
   "2026-12-03T17:57:27+00:00",
   "2026-12-03T17:58:27+00:00",
-  "2026-12-03T18:01:18+00:00"
+  "2026-12-03T18:01:18+00:00",
+  "2026-12-03T18:06:27+00:00",
+  "2026-12-03T18:13:10+00:00",
+  "2026-12-03T18:19:31+00:00",
+  "2026-12-03T18:25:58+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -7831,7 +7831,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 12,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

@@ -954,7 +954,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 2,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -1571,7 +1571,7 @@
    "elite": false,
    "first_seen": "2026-12-03T12:55:28+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-4498151226",
-   "last_seen": "2026-12-03T19:44:04+00:00",
+   "last_seen": "2026-12-03T20:09:07+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-03T11:12:01+00:00",
    "posted_kind": "listed",
@@ -2825,7 +2825,7 @@
    "elite": false,
    "first_seen": "2026-12-03T13:32:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-system-test-and-validation-4485079650",
-   "last_seen": "2026-12-03T19:44:04+00:00",
+   "last_seen": "2026-12-03T20:09:07+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-03T11:59:03+00:00",
    "posted_kind": "listed",
@@ -4136,7 +4136,7 @@
    "elite": false,
    "first_seen": "2026-12-03T18:38:50+00:00",
    "id": "id:https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
-   "last_seen": "2026-12-03T19:44:04+00:00",
+   "last_seen": "2026-12-03T20:09:07+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:55+00:00",
    "posted_kind": "listed",
@@ -4709,7 +4709,7 @@
    "elite": false,
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
-   "last_seen": "2026-12-03T19:44:04+00:00",
+   "last_seen": "2026-12-03T20:09:07+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -6078,7 +6078,7 @@
    "elite": false,
    "first_seen": "2026-12-03T17:57:27+00:00",
    "id": "li:4498222478",
-   "last_seen": "2026-12-03T19:24:50+00:00",
+   "last_seen": "2026-12-03T19:57:14+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:29+00:00",
    "posted_kind": "posted",
@@ -7323,7 +7323,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -7388,10 +7388,6 @@
   "li:4498200492": "2026-12-03T17:22:52+00:00"
  },
  "scan_log": [
-  "2026-12-02T21:30:20+00:00",
-  "2026-12-02T21:35:59+00:00",
-  "2026-12-02T21:41:10+00:00",
-  "2026-12-02T21:46:46+00:00",
   "2026-12-02T21:52:28+00:00",
   "2026-12-02T21:58:01+00:00",
   "2026-12-02T22:00:21+00:00",
@@ -7687,7 +7683,11 @@
   "2026-12-03T19:24:50+00:00",
   "2026-12-03T19:31:21+00:00",
   "2026-12-03T19:37:52+00:00",
-  "2026-12-03T19:44:04+00:00"
+  "2026-12-03T19:44:04+00:00",
+  "2026-12-03T19:50:37+00:00",
+  "2026-12-03T19:57:14+00:00",
+  "2026-12-03T20:03:13+00:00",
+  "2026-12-03T20:09:07+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -7887,7 +7887,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 3,
+   "fetched": 4,
    "note": ""
   },
   "lv:cred": {

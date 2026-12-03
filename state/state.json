@@ -2813,7 +2813,7 @@
    "elite": false,
    "first_seen": "2026-12-03T13:32:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-system-test-and-validation-4485079650",
-   "last_seen": "2026-12-03T21:22:18+00:00",
+   "last_seen": "2026-12-03T21:47:21+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-03T11:59:03+00:00",
    "posted_kind": "listed",
@@ -4124,7 +4124,7 @@
    "elite": false,
    "first_seen": "2026-12-03T18:38:50+00:00",
    "id": "id:https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
-   "last_seen": "2026-12-03T21:22:18+00:00",
+   "last_seen": "2026-12-03T21:47:21+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:55+00:00",
    "posted_kind": "listed",
@@ -4697,7 +4697,7 @@
    "elite": false,
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
-   "last_seen": "2026-12-03T21:22:18+00:00",
+   "last_seen": "2026-12-03T21:47:21+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -7399,10 +7399,6 @@
   "li:4498200492": "2026-12-03T17:22:52+00:00"
  },
  "scan_log": [
-  "2026-12-02T23:11:48+00:00",
-  "2026-12-02T23:17:17+00:00",
-  "2026-12-02T23:22:37+00:00",
-  "2026-12-02T23:28:16+00:00",
   "2026-12-02T23:33:25+00:00",
   "2026-12-02T23:39:04+00:00",
   "2026-12-02T23:44:22+00:00",
@@ -7698,7 +7694,11 @@
   "2026-12-03T21:02:53+00:00",
   "2026-12-03T21:09:19+00:00",
   "2026-12-03T21:15:54+00:00",
-  "2026-12-03T21:22:18+00:00"
+  "2026-12-03T21:22:18+00:00",
+  "2026-12-03T21:28:41+00:00",
+  "2026-12-03T21:34:49+00:00",
+  "2026-12-03T21:41:02+00:00",
+  "2026-12-03T21:47:21+00:00"
  ],
  "source_stats": {
   "ab:linear": {

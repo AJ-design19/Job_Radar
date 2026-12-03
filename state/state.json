@@ -1947,7 +1947,7 @@
    "elite": false,
    "first_seen": "2026-12-03T07:20:54+00:00",
    "id": "id:https://interndoor.com/jobs/diebold-nixdorf-technology-solutions-intern-apprentice-ats-oraclecloud-eeug-fa-us6-oraclecloud-com-20449",
-   "last_seen": "2026-12-03T11:55:06+00:00",
+   "last_seen": "2026-12-03T12:17:20+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T00:00:00+00:00",
    "posted_kind": "listed",
@@ -1971,7 +1971,7 @@
    "elite": false,
    "first_seen": "2026-12-03T11:27:54+00:00",
    "id": "id:https://interndoor.com/jobs/dow-is-campus-internship-2027-4495474567",
-   "last_seen": "2026-12-03T11:55:06+00:00",
+   "last_seen": "2026-12-03T12:17:20+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-03T10:27:56+00:00",
    "posted_kind": "listed",
@@ -3331,7 +3331,7 @@
    "first_seen": "2026-12-01T18:32:57+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
    "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-03T11:55:06+00:00",
+   "last_seen": "2026-12-03T12:17:20+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-01T17:31:22+00:00",
    "posted_kind": "listed",
@@ -4096,7 +4096,7 @@
    "elite": false,
    "first_seen": "2026-12-03T02:57:43+00:00",
    "id": "id:https://interndoor.com/jobs/rchilli-inc-data-engineer-data-validation-intern-4495433987",
-   "last_seen": "2026-12-03T11:55:06+00:00",
+   "last_seen": "2026-12-03T12:17:20+00:00",
    "location": "Sahibzada Ajit Singh Nagar, Punjab, India",
    "posted": "2026-12-03T01:05:59+00:00",
    "posted_kind": "listed",
@@ -4282,7 +4282,7 @@
    "first_seen": "2026-12-03T00:00:40+00:00",
    "id": "id:https://interndoor.com/jobs/silicon-labs-intern-sqa-4495441259",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-03T11:55:06+00:00",
+   "last_seen": "2026-12-03T12:17:20+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-02T23:16:53+00:00",
    "posted_kind": "listed",
@@ -6251,7 +6251,7 @@
    "pages": {}
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -6373,7 +6373,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -6573,10 +6573,6 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00"
  },
  "scan_log": [
-  "2026-12-02T10:26:35+00:00",
-  "2026-12-02T10:31:46+00:00",
-  "2026-12-02T10:33:46+00:00",
-  "2026-12-02T10:35:46+00:00",
   "2026-12-02T10:37:46+00:00",
   "2026-12-02T10:39:46+00:00",
   "2026-12-02T10:41:46+00:00",
@@ -6872,7 +6868,11 @@
   "2026-12-03T11:41:48+00:00",
   "2026-12-03T11:43:48+00:00",
   "2026-12-03T11:49:30+00:00",
-  "2026-12-03T11:55:06+00:00"
+  "2026-12-03T11:55:06+00:00",
+  "2026-12-03T12:00:54+00:00",
+  "2026-12-03T12:06:14+00:00",
+  "2026-12-03T12:11:44+00:00",
+  "2026-12-03T12:17:20+00:00"
  ],
  "source_stats": {
   "ab:linear": {

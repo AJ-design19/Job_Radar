@@ -41,7 +41,10 @@ python agent.py digest
 - Watch URLs: you get an alert whenever the status flips open ↔ closed.
 
 ## Limits
-- Latency is about 10-15 minutes, not seconds (GitHub cron granularity and delays).
+- LinkedIn is polled directly every ~90 s (fast lane), so new LinkedIn postings reach you in about 2-5 minutes.
+  LinkedIn often blocks GitHub's datacenter IPs. If `linkedin` appears under "Source problems", add a `LINKEDIN_PROXY`
+  secret (residential/home proxy URL) or run `python agent.py loop` on your own PC or a small VPS.
+- Other sources: company boards and Workday are scanned every ~9 minutes (full scan), not in seconds.
 - Google, Microsoft and Amazon use custom portals with no public API. Use `watch_urls` and the
   career site's own email alerts for those.
 - Wrong company slugs are harmless and are listed under "Source problems" in the digest.

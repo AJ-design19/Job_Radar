@@ -14,7 +14,7 @@ import yaml
 
 import collectors as _collectors
 from programs import check_programs, discover
-from collectors import (check_url, collect_all, greenhouse_detail, interndoor_detail, learn_source, parse_pay,
+from collectors import (check_url, collect_all, greenhouse_detail, interndoor_detail, learn_source, linkedin_detail, parse_pay,
                         workday_key)
 from notify import (alert_email, digest_email, digest_push_text, push, send_email, send_telegram,
                     send_whatsapp, telegram_job_text, alert_markdown, digest_markdown, program_email,
@@ -170,6 +170,9 @@ def scan(cfg, state, news=True, light=False):
             spec = learn_source(j.get("apply_url"), j.get("company") or "")
             if spec:
                 learn(state, spec)  # from now on this company's own board is read directly (much faster than InternDoor)
+        elif j["src"] == "linkedin" and detail_calls < MAX_DETAIL_CALLS:
+            detail_calls += 1
+            j.update(linkedin_detail(j["url"]))  # description, so the 2028-batch check can work
         if j.get("stipend_inr_month") is None:
             j["stipend_inr_month"] = parse_pay(j.get("desc", ""))
         score = heuristic_score(j, profile)
@@ -485,7 +488,7 @@ def dispatch_next():
         subprocess.run(["gh", "workflow", "run", "radar.yml"], check=False, cwd=ROOT, capture_output=True)
 
 
-def loop(cfg, minutes=340, every=120, news_every=5, full_every=4, digest_hour=8, sync_every=1200):
+def loop(cfg, minutes=340, every=90, news_every=5, full_every=6, digest_hour=8, sync_every=1200):
     """Two speeds. FAST lane every `every` seconds: the feeds that list new roles within minutes (InternDoor, Amazon).
     FULL scan every `full_every`th round: all sources (Workday, company boards, InternScan...). News searches every
     `news_every`th round. The daily report once after `digest_hour` India time. Hands over to the next run by itself."""

@@ -385,6 +385,103 @@ def interndoor(cfg):
     return out
 
 
+# ---------------- LinkedIn (public "guest" job search: no login, newest first) ----------------
+LI_SEARCH = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+LI_DETAIL = "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{}"
+LI_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept-Language": "en-IN,en;q=0.9",
+    "Accept": "text/html,application/xhtml+xml",
+}
+_REL = re.compile(r"(\d+)\s*(second|minute|hour|day|week|month)s?\s+ago", re.I)
+_REL_SECS = {"second": 1, "minute": 60, "hour": 3600, "day": 86400, "week": 604800, "month": 2592000}
+
+
+def _li_get(url, params=None):
+    """GET with LinkedIn-friendly headers. LINKEDIN_PROXY (optional) routes it through a residential/home proxy,
+    because LinkedIn often blocks datacenter IPs such as GitHub's runners."""
+    proxy = os.getenv("LINKEDIN_PROXY")
+    r = requests.get(url, params=params, headers=LI_HEADERS, timeout=TIMEOUT,
+                     proxies={"http": proxy, "https": proxy} if proxy else None)
+    if r.status_code in (403, 429, 999):
+        raise ValueError(f"LinkedIn blocked this IP (HTTP {r.status_code}); set LINKEDIN_PROXY or run the radar from home / a VPS")
+    r.raise_for_status()
+    return r
+
+
+def _li_text(chunk, cls):
+    m = re.search(r'class="[^"]*' + cls + r'[^"]*"[^>]*>(.*?)</(?:h3|h4|span|a|time)>', chunk, re.S)
+    return html.unescape(re.sub(r"<[^>]+>", " ", m.group(1))).strip() if m else ""
+
+
+def parse_linkedin_cards(markup, now=None):
+    """Turn the guest-search HTML into job dicts. The posting time comes from the relative text ('7 minutes ago')."""
+    now = now or datetime.now(timezone.utc)
+    out = []
+    for chunk in re.split(r"<li[\s>]", markup)[1:]:
+        m = re.search(r"jobPosting:(\d+)", chunk) or re.search(r"/jobs/view/[^\"?]*?(\d{6,})", chunk)
+        if not m:
+            continue
+        jid = m.group(1)
+        title = _li_text(chunk, "base-search-card__title") or _li_text(chunk, "sr-only")
+        company = re.sub(r"\s+", " ", _li_text(chunk, "base-search-card__subtitle"))
+        loc = re.sub(r"\s+", " ", _li_text(chunk, "job-search-card__location"))
+        posted = ""
+        t = re.search(r"<time[^>]*datetime=\"([^\"]+)\"[^>]*>(.*?)</time>", chunk, re.S)
+        if t:
+            rel = _REL.search(t.group(2))
+            if rel:  # accurate to the minute for fresh posts, which is what the radar cares about
+                posted = (now - timedelta(seconds=int(rel.group(1)) * _REL_SECS[rel.group(2).lower()])).isoformat(timespec="seconds")
+            else:
+                posted = t.group(1)
+        if not title:
+            continue
+        out.append(_job(f"li:{jid}", title, company, loc, f"https://www.linkedin.com/jobs/view/{jid}", posted, kind="posted"))
+    return out
+
+
+def linkedin(cfg):
+    """Newest LinkedIn postings for each configured search (sorted by date, only the last `max_age_seconds`)."""
+    import time as _time
+    age = int(cfg.get("max_age_seconds", 1800))
+    out, seen, errors = [], set(), []
+    for q in cfg.get("queries") or []:
+        params = {"keywords": q["keywords"], "location": q.get("location", "India"), "f_TPR": f"r{age}",
+                  "sortBy": "DD", "start": 0}
+        if q.get("company_id"):
+            params["f_C"] = q["company_id"]
+        if q.get("internship_only", True):
+            params["f_E"] = 1  # experience level: Internship
+        try:
+            for j in parse_linkedin_cards(_li_get(LI_SEARCH, params).text):
+                if j["id"] not in seen:
+                    seen.add(j["id"])
+                    out.append(j)
+        except Exception as e:
+            errors.append(str(e)[:120])
+            if "blocked" in str(e):
+                break  # same IP, same answer: stop hammering
+        _time.sleep(float(cfg.get("pause_seconds", 1)))
+    if not out and errors:
+        raise ValueError(errors[0])
+    return out
+
+
+def linkedin_detail(url):
+    """Description text of one LinkedIn posting (used to check the graduation batch)."""
+    m = re.search(r"(\d{6,})", url or "")
+    if not m:
+        return {}
+    try:
+        page = _li_get(LI_DETAIL.format(m.group(1))).text
+    except Exception:
+        return {}
+    d = re.search(r'show-more-less-html__markup[^>]*>(.*?)</div>', page, re.S)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", d.group(1))) if d else ""
+    return {"desc": re.sub(r"\s+", " ", text).strip()[:3000]}
+
+
+
 LAST_STATS = {}  # source -> {fetched, capped} for the latest collect_all (shown in the daily report)
 
 
@@ -446,11 +543,11 @@ def collect_all(cfg, light=False, extra=None):
                 jobs.append(j)
 
     for name, fn in (("internscan", internscan), ("amazon", amazon), ("interndoor", interndoor), ("adzuna", adzuna),
-                     ("themuse", themuse), ("atlassian", atlassian)):
+                     ("themuse", themuse), ("atlassian", atlassian), ("linkedin", linkedin)):
         conf = cfg.get(name)
         if not conf or conf.get("enabled") is False:
             continue
-        if light and name not in ("interndoor", "amazon"):
+        if light and name not in ("interndoor", "amazon", "linkedin"):
             continue  # fast lane: only the feeds that list new roles within minutes
         try:
             res = fn(conf)
@@ -467,7 +564,7 @@ def collect_all(cfg, light=False, extra=None):
     # the same posting can come from several places: keep the most direct copy (company board > InternScan > InternDoor)
     def key(j):
         return re.sub(r"[^a-z0-9]", "", (j["company"] or "").lower()), re.sub(r"[^a-z0-9]", "", (j["title"] or "").lower())
-    second = ("internscan", "interndoor")
+    second = ("internscan", "interndoor", "linkedin")
     direct = {key(j) for j in jobs if j["src"] not in second}
     jobs = [j for j in jobs if j["src"] not in second or key(j) not in direct]
     scanned = {key(j) for j in jobs if j["src"] == "internscan"}

@@ -86,6 +86,22 @@ interndoor:
   enabled: true
   url: https://interndoor.com/feed.xml
 
+# LinkedIn (public guest search, newest first). Polled in the FAST lane every round (~2 min), so a new posting is
+# seen within minutes of going live instead of waiting for Google News. Only the last `max_age_seconds` are requested.
+# LinkedIn often blocks datacenter IPs (GitHub's runners): if "linkedin" shows under Source problems, add a
+# LINKEDIN_PROXY secret (a residential/home proxy URL) or run `python agent.py loop` from your own PC / a VPS.
+linkedin:
+  enabled: true
+  max_age_seconds: 1800
+  pause_seconds: 1
+  queries:
+    - {keywords: "software engineer intern", location: "India"}
+    - {keywords: "software development engineer intern", location: "India"}
+    - {keywords: "machine learning intern", location: "India"}
+    - {keywords: "summer intern 2027", location: "India"}
+    - {keywords: "intern", company_id: 1337, location: "India", internship_only: false}   # LinkedIn's own openings
+    - {keywords: "software engineering intern", location: "India", internship_only: false}
+
 # Amazon: reads amazon.jobs directly (their qualifications text is used to check the batch, e.g. "graduating in 2027").
 amazon:
   enabled: true
@@ -368,4 +384,4 @@ discovery:
 # (InternScan, InternDoor, Amazon, news) every `every` seconds and runs the full scan every `full_every`th round.
 # ---------------------------------------------------------------
 burst:
-  - {name: "LinkedIn software engineering internship window", start: "2026-12-01", end: "2026-12-31", every: 120, full_every: 5}
+  - {name: "LinkedIn software engineering internship window", start: "2026-12-01", end: "2026-12-31", every: 60, full_every: 10}

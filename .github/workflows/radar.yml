@@ -1,9 +1,9 @@
 name: radar
-# One long-running job that scans every 5 minutes. GitHub starts a new one every 30 minutes (when it remembers to);
+# One long-running job that scans every ~90 seconds. GitHub starts a new one every 15 minutes (when it remembers to);
 # a queued run waits for the current one to finish, so coverage is continuous.
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 concurrency:
   group: job-radar
@@ -39,6 +39,7 @@ jobs:
           TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LINKEDIN_PROXY: ${{ secrets.LINKEDIN_PROXY }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
         run: python agent.py loop

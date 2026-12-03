@@ -957,7 +957,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 5,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -2832,7 +2832,7 @@
    "elite": false,
    "first_seen": "2026-12-03T13:32:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-system-test-and-validation-4485079650",
-   "last_seen": "2026-12-03T23:01:09+00:00",
+   "last_seen": "2026-12-03T23:20:35+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-03T11:59:03+00:00",
    "posted_kind": "listed",
@@ -4143,7 +4143,7 @@
    "elite": false,
    "first_seen": "2026-12-03T18:38:50+00:00",
    "id": "id:https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
-   "last_seen": "2026-12-03T23:01:09+00:00",
+   "last_seen": "2026-12-03T23:26:55+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:55+00:00",
    "posted_kind": "listed",
@@ -4716,7 +4716,7 @@
    "elite": false,
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
-   "last_seen": "2026-12-03T23:01:09+00:00",
+   "last_seen": "2026-12-03T23:26:55+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -7182,7 +7182,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -7418,10 +7418,6 @@
   "li:4498200492": "2026-12-03T17:22:52+00:00"
  },
  "scan_log": [
-  "2026-12-03T00:37:06+00:00",
-  "2026-12-03T00:42:41+00:00",
-  "2026-12-03T00:48:09+00:00",
-  "2026-12-03T00:53:45+00:00",
   "2026-12-03T00:59:18+00:00",
   "2026-12-03T01:04:51+00:00",
   "2026-12-03T01:10:36+00:00",
@@ -7717,7 +7713,11 @@
   "2026-12-03T22:52:36+00:00",
   "2026-12-03T22:53:36+00:00",
   "2026-12-03T22:54:36+00:00",
-  "2026-12-03T23:01:09+00:00"
+  "2026-12-03T23:01:09+00:00",
+  "2026-12-03T23:07:49+00:00",
+  "2026-12-03T23:14:07+00:00",
+  "2026-12-03T23:20:35+00:00",
+  "2026-12-03T23:26:55+00:00"
  ],
  "source_stats": {
   "ab:linear": {

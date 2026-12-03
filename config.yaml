@@ -5,7 +5,7 @@
 
 profile:
   # Title must contain one of these (internship / entry-level signal)
-  include_keywords: [intern, interns, internship, "summer analyst", "summer associate"]   # internships only (not graduate programs)
+  include_keywords: [intern, interns, internship, "summer analyst", "summer associate", fellowship, trainee, apprentice, "pre-final", "pre final"]   # internships only (not graduate programs)
   # ...and one of these (tech role signal)
   role_keywords: [software, engineer, engineering, developer, sde, swe, "machine learning", ml, ai, "data scientist", "data science", technology, technical, "information technology", backend, "back end", frontend, "full stack", fullstack, research, cloud, devops, security, python, java, "c++"]
   # Titles containing these are dropped
@@ -101,6 +101,10 @@ linkedin:
     - {keywords: "summer intern 2027", location: "India"}
     - {keywords: "intern", company_id: 1337, location: "India", internship_only: false}   # LinkedIn's own openings
     - {keywords: "software engineering intern", location: "India", internship_only: false}
+    - {keywords: "women in tech intern", location: "India", internship_only: false}      # women-specific hiring
+    - {keywords: "women engineers internship", location: "India", internship_only: false}
+    - {keywords: "2028 batch intern", location: "India", internship_only: false}          # 3rd-year / 2028 batch
+    - {keywords: "pre-final year intern", location: "India", internship_only: false}
 
 # Amazon: reads amazon.jobs directly (their qualifications text is used to check the batch, e.g. "graduating in 2027").
 amazon:
@@ -376,6 +380,10 @@ discovery:
     - 'coding challenge internship opportunity India students open now'
     - 'women in tech internship India 2027 apply engineering students'
     - 'hackathon for women engineers India 2028 batch registrations'
+    - 'pre-final year students hiring India 2027 internship apply'
+    - 'third year engineering students internship India 2027 apply open'
+    - 'girls hiring programme India engineering students apply'
+    - 'women only hiring challenge India 2028 batch'
     - 'scholarship internship programme women computer science students India 2027'
   exclude: [certificate, scam, fake, course, webinar, "free internship", "work from home", "paid course", fee]
 

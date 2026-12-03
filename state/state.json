@@ -906,6 +906,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 7,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1520,7 +1524,7 @@
    "elite": false,
    "first_seen": "2026-12-03T12:55:28+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-4498151226",
-   "last_seen": "2026-12-03T13:38:40+00:00",
+   "last_seen": "2026-12-03T14:03:57+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-03T11:12:01+00:00",
    "posted_kind": "listed",
@@ -2017,7 +2021,7 @@
    "elite": false,
    "first_seen": "2026-12-03T11:27:54+00:00",
    "id": "id:https://interndoor.com/jobs/dow-is-campus-internship-2027-4495474567",
-   "last_seen": "2026-12-03T13:38:40+00:00",
+   "last_seen": "2026-12-03T14:03:57+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-03T10:27:56+00:00",
    "posted_kind": "listed",
@@ -2774,7 +2778,7 @@
    "elite": false,
    "first_seen": "2026-12-03T13:32:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-system-test-and-validation-4485079650",
-   "last_seen": "2026-12-03T13:38:40+00:00",
+   "last_seen": "2026-12-03T14:03:57+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-03T11:59:03+00:00",
    "posted_kind": "listed",
@@ -3401,7 +3405,7 @@
    "first_seen": "2026-12-01T18:32:57+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
    "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-03T13:38:40+00:00",
+   "last_seen": "2026-12-03T14:03:57+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-01T17:31:22+00:00",
    "posted_kind": "listed",
@@ -5423,7 +5427,7 @@
    "elite": false,
    "first_seen": "2026-12-03T12:56:28+00:00",
    "id": "li:4497159724",
-   "last_seen": "2026-12-03T13:38:40+00:00",
+   "last_seen": "2026-12-03T13:51:39+00:00",
    "location": "India",
    "posted": "2026-12-03T12:33:29+00:00",
    "posted_kind": "posted",
@@ -5446,7 +5450,7 @@
    "elite": false,
    "first_seen": "2026-12-03T12:56:28+00:00",
    "id": "li:4497162931",
-   "last_seen": "2026-12-03T13:38:40+00:00",
+   "last_seen": "2026-12-03T13:51:39+00:00",
    "location": "India",
    "posted": "2026-12-03T12:40:29+00:00",
    "posted_kind": "posted",
@@ -5468,7 +5472,7 @@
    "elite": false,
    "first_seen": "2026-12-03T12:56:28+00:00",
    "id": "li:4497173570",
-   "last_seen": "2026-12-03T13:38:40+00:00",
+   "last_seen": "2026-12-03T13:51:39+00:00",
    "location": "India",
    "posted": "2026-12-03T12:40:29+00:00",
    "posted_kind": "posted",
@@ -5490,7 +5494,7 @@
    "elite": false,
    "first_seen": "2026-12-03T12:56:28+00:00",
    "id": "li:4497179298",
-   "last_seen": "2026-12-03T13:38:40+00:00",
+   "last_seen": "2026-12-03T13:51:39+00:00",
    "location": "India",
    "posted": "2026-12-03T12:40:29+00:00",
    "posted_kind": "posted",
@@ -5512,7 +5516,7 @@
    "elite": false,
    "first_seen": "2026-12-03T12:56:28+00:00",
    "id": "li:4497182150",
-   "last_seen": "2026-12-03T13:38:40+00:00",
+   "last_seen": "2026-12-03T13:51:39+00:00",
    "location": "India",
    "posted": "2026-12-03T12:40:29+00:00",
    "posted_kind": "posted",
@@ -6789,10 +6793,6 @@
   "li:4497176450": "2026-12-03T12:56:28+00:00"
  },
  "scan_log": [
-  "2026-12-02T11:54:54+00:00",
-  "2026-12-02T12:00:40+00:00",
-  "2026-12-02T12:05:55+00:00",
-  "2026-12-02T12:11:07+00:00",
   "2026-12-02T12:16:50+00:00",
   "2026-12-02T12:22:27+00:00",
   "2026-12-02T12:28:31+00:00",
@@ -7088,7 +7088,11 @@
   "2026-12-03T13:19:12+00:00",
   "2026-12-03T13:25:32+00:00",
   "2026-12-03T13:32:01+00:00",
-  "2026-12-03T13:38:40+00:00"
+  "2026-12-03T13:38:40+00:00",
+  "2026-12-03T13:45:06+00:00",
+  "2026-12-03T13:51:39+00:00",
+  "2026-12-03T13:58:16+00:00",
+  "2026-12-03T14:03:57+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -7288,7 +7292,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 9,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

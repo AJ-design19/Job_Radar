@@ -4144,7 +4144,7 @@
    "elite": false,
    "first_seen": "2026-12-03T18:38:50+00:00",
    "id": "id:https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
-   "last_seen": "2026-12-04T01:29:09+00:00",
+   "last_seen": "2026-12-04T01:54:18+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:55+00:00",
    "posted_kind": "listed",
@@ -4483,7 +4483,7 @@
    "elite": false,
    "first_seen": "2026-12-04T01:29:09+00:00",
    "id": "id:https://interndoor.com/jobs/subspace-software-development-internship-in-bangalore-4495749527",
-   "last_seen": "2026-12-04T01:29:09+00:00",
+   "last_seen": "2026-12-04T01:54:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T00:13:00+00:00",
    "posted_kind": "listed",
@@ -4741,7 +4741,7 @@
    "elite": false,
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
-   "last_seen": "2026-12-04T01:29:09+00:00",
+   "last_seen": "2026-12-04T01:54:18+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -7007,7 +7007,7 @@
  },
  "programs": {
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -7033,7 +7033,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -7211,7 +7211,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -7577,10 +7577,6 @@
   "li:4498200492": "2026-12-03T17:22:52+00:00"
  },
  "scan_log": [
-  "2026-12-03T02:46:21+00:00",
-  "2026-12-03T02:52:00+00:00",
-  "2026-12-03T02:57:43+00:00",
-  "2026-12-03T03:03:10+00:00",
   "2026-12-03T03:08:35+00:00",
   "2026-12-03T03:14:14+00:00",
   "2026-12-03T03:19:20+00:00",
@@ -7876,7 +7872,11 @@
   "2026-12-04T01:10:01+00:00",
   "2026-12-04T01:16:37+00:00",
   "2026-12-04T01:22:43+00:00",
-  "2026-12-04T01:29:09+00:00"
+  "2026-12-04T01:29:09+00:00",
+  "2026-12-04T01:35:30+00:00",
+  "2026-12-04T01:41:33+00:00",
+  "2026-12-04T01:47:48+00:00",
+  "2026-12-04T01:54:18+00:00"
  ],
  "source_stats": {
   "ab:linear": {

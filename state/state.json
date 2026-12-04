@@ -43,6 +43,7 @@
   "delhivery|datascienceintern": "2026-11-12T19:23:38+00:00",
   "delhivery|softwareengineerintern": "2026-11-12T08:31:51+00:00",
   "deloitte|fullstackdeveloperintern": "2026-11-27T06:29:52+00:00",
+  "designpods|fullstackdeveloperintern": "2026-12-04T05:44:39+00:00",
   "dieboldnixdorf|technologysolutionsinternapprentice": "2026-12-03T07:20:54+00:00",
   "dow|iscampusinternship2027": "2026-12-03T11:27:54+00:00",
   "electronicartsea|datascienceintern": "2026-12-01T12:55:33+00:00",
@@ -113,6 +114,7 @@
   "medinexworkforce|computerscienceengineeringintern": "2026-12-03T14:55:30+00:00",
   "medinexworkforce|machinelearningintern": "2026-12-03T15:15:23+00:00",
   "medinexworkforce|webapplicationdeveloperintern": "2026-12-03T15:22:23+00:00",
+  "medtoureasymumbai|aidataanalysttrainee": "2026-12-04T05:44:39+00:00",
   "menstrupedia|laraveldeveloperintern": "2026-11-23T09:21:44+00:00",
   "menstrupedia|phplaraveldeveloperintern": "2026-11-25T07:17:42+00:00",
   "microntechnology|intern": "2026-11-25T02:07:26+00:00",
@@ -172,6 +174,7 @@
   "thinknovaapvtltd|machinelearningintern": "2026-12-03T12:56:28+00:00",
   "thinknovaa|cybersecurityintern": "2026-12-04T04:02:14+00:00",
   "tracelink|softwareengineerintern": "2026-12-04T05:37:36+00:00",
+  "tracelink|sofwareengineerintern": "2026-12-04T05:44:39+00:00",
   "unimonks|artificialintelligenceaiinternshipindelhigurgaondelhi": "2026-12-04T00:23:43+00:00",
   "uniphore|fullstackaiengineerintern": "2026-11-25T10:17:42+00:00",
   "unmannd|uavsystemsengineeringintern": "2026-11-30T08:55:33+00:00",
@@ -969,6 +972,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 3,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 10,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4162,7 +4169,7 @@
    "first_seen": "2026-12-03T18:38:50+00:00",
    "id": "id:https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T05:37:36+00:00",
+   "last_seen": "2026-12-04T06:03:00+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:55+00:00",
    "posted_kind": "listed",
@@ -4505,7 +4512,7 @@
    "first_seen": "2026-12-04T01:29:09+00:00",
    "id": "id:https://interndoor.com/jobs/subspace-software-development-internship-in-bangalore-4495749527",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T05:37:36+00:00",
+   "last_seen": "2026-12-04T06:03:00+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T00:13:00+00:00",
    "posted_kind": "listed",
@@ -4659,7 +4666,7 @@
    "elite": false,
    "first_seen": "2026-12-04T05:37:36+00:00",
    "id": "id:https://interndoor.com/jobs/tracelink-sofware-engineer-intern-4495783308",
-   "last_seen": "2026-12-04T05:37:36+00:00",
+   "last_seen": "2026-12-04T06:03:00+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-04T05:28:19+00:00",
    "posted_kind": "listed",
@@ -5897,6 +5904,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4495783308": {
+   "baseline": false,
+   "company": "TraceLink",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T05:44:39+00:00",
+   "id": "li:4495783308",
+   "last_seen": "2026-12-04T05:44:39+00:00",
+   "location": "Pune/Pimpri-Chinchwad Area",
+   "posted": "2026-12-04T05:39:41+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Sofware Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4495783308",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497159724": {
    "baseline": false,
    "company": "Infineo",
@@ -6360,6 +6389,50 @@
    "stipend_inr_month": null,
    "title": "cyber security intern",
    "url": "https://www.linkedin.com/jobs/view/4497371908",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497392150": {
+   "baseline": false,
+   "company": "Design-Pods",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T05:44:39+00:00",
+   "id": "li:4497392150",
+   "last_seen": "2026-12-04T05:44:39+00:00",
+   "location": "Kochi, Kerala, India",
+   "posted": "2026-12-04T05:25:41+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497392150",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497399182": {
+   "baseline": false,
+   "company": "MedTourEasy Mumbai",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T05:44:39+00:00",
+   "id": "li:4497399182",
+   "last_seen": "2026-12-04T05:44:39+00:00",
+   "location": "India",
+   "posted": "2026-12-04T05:33:42+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Data Analyst Trainee",
+   "url": "https://www.linkedin.com/jobs/view/4497399182",
    "verifiable": false,
    "watch": ""
   },
@@ -7186,7 +7259,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -7731,10 +7804,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T06:31:46+00:00",
-  "2026-12-03T06:37:17+00:00",
-  "2026-12-03T06:42:31+00:00",
-  "2026-12-03T06:47:44+00:00",
   "2026-12-03T06:53:12+00:00",
   "2026-12-03T07:14:54+00:00",
   "2026-12-03T07:16:54+00:00",
@@ -8030,7 +8099,11 @@
   "2026-12-04T05:19:04+00:00",
   "2026-12-04T05:25:28+00:00",
   "2026-12-04T05:31:36+00:00",
-  "2026-12-04T05:37:36+00:00"
+  "2026-12-04T05:37:36+00:00",
+  "2026-12-04T05:44:39+00:00",
+  "2026-12-04T05:51:08+00:00",
+  "2026-12-04T05:57:40+00:00",
+  "2026-12-04T06:03:00+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -8230,7 +8303,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 8,
    "note": ""
   },
   "lv:cred": {

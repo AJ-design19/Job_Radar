@@ -1,5 +1,6 @@
 {
  "alerted": {
+  "aamdhane|fullstackproductengineeringintern": "2026-12-04T07:51:12+00:00",
   "adobe|adobeinternfy27": "2026-11-11T18:58:29+00:00",
   "aftershoot|machinelearningintern": "2026-11-16T17:38:38+00:00",
   "airbusindia|maintenanceengineeringintern": "2026-11-16T23:19:01+00:00",
@@ -982,6 +983,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 13,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4163,7 +4168,7 @@
    "first_seen": "2026-12-03T18:38:50+00:00",
    "id": "id:https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T07:44:01+00:00",
+   "last_seen": "2026-12-04T08:10:30+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:55+00:00",
    "posted_kind": "listed",
@@ -4506,7 +4511,7 @@
    "first_seen": "2026-12-04T01:29:09+00:00",
    "id": "id:https://interndoor.com/jobs/subspace-software-development-internship-in-bangalore-4495749527",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T07:44:01+00:00",
+   "last_seen": "2026-12-04T08:10:30+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T00:13:00+00:00",
    "posted_kind": "listed",
@@ -5917,6 +5922,28 @@
    "stipend_inr_month": null,
    "title": "Artificial Intelligence (AI) Internship in Delhi, Gurgaon, Delhi",
    "url": "https://www.linkedin.com/jobs/view/4495755267",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4495776755": {
+   "baseline": false,
+   "company": "AamDhanE",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T07:51:12+00:00",
+   "id": "li:4495776755",
+   "last_seen": "2026-12-04T07:57:25+00:00",
+   "location": "Hyderabad, Telangana, India",
+   "posted": "2026-12-04T07:50:13+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full-Stack Product Engineering Intern",
+   "url": "https://www.linkedin.com/jobs/view/4495776755",
    "verifiable": false,
    "watch": ""
   },
@@ -7675,7 +7702,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -7891,10 +7918,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T08:33:29+00:00",
-  "2026-12-03T08:38:57+00:00",
-  "2026-12-03T08:44:27+00:00",
-  "2026-12-03T08:49:58+00:00",
   "2026-12-03T08:56:13+00:00",
   "2026-12-03T09:01:34+00:00",
   "2026-12-03T09:06:43+00:00",
@@ -8190,7 +8213,11 @@
   "2026-12-04T07:24:57+00:00",
   "2026-12-04T07:31:13+00:00",
   "2026-12-04T07:37:37+00:00",
-  "2026-12-04T07:44:01+00:00"
+  "2026-12-04T07:44:01+00:00",
+  "2026-12-04T07:51:12+00:00",
+  "2026-12-04T07:57:25+00:00",
+  "2026-12-04T08:03:54+00:00",
+  "2026-12-04T08:10:30+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -8390,7 +8417,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

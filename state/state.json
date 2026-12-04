@@ -1011,6 +1011,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 17,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3302,7 +3306,7 @@
    "first_seen": "2026-11-11T12:47:50+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-developer-intern-4476673482",
    "last_checked": "2026-11-29T02:30:10+00:00",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:45:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-11T11:04:56+00:00",
    "posted_kind": "listed",
@@ -3352,7 +3356,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:08:02+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-developer-intern-4495787804",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:45:14+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-04T10:36:42+00:00",
    "posted_kind": "listed",
@@ -4563,7 +4567,7 @@
    "first_seen": "2026-12-04T01:29:09+00:00",
    "id": "id:https://interndoor.com/jobs/subspace-software-development-internship-in-bangalore-4495749527",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:45:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T00:13:00+00:00",
    "posted_kind": "listed",
@@ -5661,7 +5665,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:14:15+00:00",
    "id": "li:4436817869",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:32:23+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-04T11:11:15+00:00",
    "posted_kind": "posted",
@@ -5684,7 +5688,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:14:15+00:00",
    "id": "li:4472937621",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:32:23+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T11:13:15+00:00",
    "posted_kind": "posted",
@@ -6163,7 +6167,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:01:24+00:00",
    "id": "li:4495794677",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:32:23+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T10:57:26+00:00",
    "posted_kind": "posted",
@@ -6251,7 +6255,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:01:24+00:00",
    "id": "li:4495799381",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:32:23+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T10:57:26+00:00",
    "posted_kind": "posted",
@@ -6295,7 +6299,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:01:24+00:00",
    "id": "li:4496104195",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:32:23+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T10:57:26+00:00",
    "posted_kind": "posted",
@@ -7117,7 +7121,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:14:15+00:00",
    "id": "li:4497516386",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:32:23+00:00",
    "location": "Gurgaon, Haryana, India",
    "posted": "2026-12-04T11:11:15+00:00",
    "posted_kind": "posted",
@@ -7228,7 +7232,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:14:15+00:00",
    "id": "li:4498509810",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:32:23+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-04T11:06:15+00:00",
    "posted_kind": "posted",
@@ -7250,7 +7254,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:14:15+00:00",
    "id": "li:4498515660",
-   "last_seen": "2026-12-04T11:26:17+00:00",
+   "last_seen": "2026-12-04T11:32:23+00:00",
    "location": "Bangalore Rural, Karnataka, India",
    "posted": "2026-12-04T11:06:15+00:00",
    "posted_kind": "posted",
@@ -8346,7 +8350,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -8614,9 +8618,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T12:00:54+00:00",
-  "2026-12-03T12:06:14+00:00",
-  "2026-12-03T12:11:44+00:00",
   "2026-12-03T12:17:20+00:00",
   "2026-12-03T12:22:50+00:00",
   "2026-12-03T12:28:42+00:00",
@@ -8913,7 +8914,10 @@
   "2026-12-04T11:08:02+00:00",
   "2026-12-04T11:14:15+00:00",
   "2026-12-04T11:20:28+00:00",
-  "2026-12-04T11:26:17+00:00"
+  "2026-12-04T11:26:17+00:00",
+  "2026-12-04T11:32:23+00:00",
+  "2026-12-04T11:38:51+00:00",
+  "2026-12-04T11:45:14+00:00"
  ],
  "source_stats": {
   "ab:linear": {

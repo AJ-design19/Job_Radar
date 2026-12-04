@@ -982,6 +982,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 4,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 12,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4171,7 +4175,7 @@
    "first_seen": "2026-12-03T18:38:50+00:00",
    "id": "id:https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T06:53:54+00:00",
+   "last_seen": "2026-12-04T07:18:55+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:55+00:00",
    "posted_kind": "listed",
@@ -4514,7 +4518,7 @@
    "first_seen": "2026-12-04T01:29:09+00:00",
    "id": "id:https://interndoor.com/jobs/subspace-software-development-internship-in-bangalore-4495749527",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T06:53:54+00:00",
+   "last_seen": "2026-12-04T07:18:55+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T00:13:00+00:00",
    "posted_kind": "listed",
@@ -4668,7 +4672,7 @@
    "elite": false,
    "first_seen": "2026-12-04T05:37:36+00:00",
    "id": "id:https://interndoor.com/jobs/tracelink-sofware-engineer-intern-4495783308",
-   "last_seen": "2026-12-04T06:53:54+00:00",
+   "last_seen": "2026-12-04T07:12:24+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-04T05:28:19+00:00",
    "posted_kind": "listed",
@@ -7331,7 +7335,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -7473,7 +7477,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -7653,7 +7657,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -7899,10 +7903,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T07:49:32+00:00",
-  "2026-12-03T07:54:59+00:00",
-  "2026-12-03T08:00:39+00:00",
-  "2026-12-03T08:05:46+00:00",
   "2026-12-03T08:10:59+00:00",
   "2026-12-03T08:16:34+00:00",
   "2026-12-03T08:22:07+00:00",
@@ -8198,7 +8198,11 @@
   "2026-12-04T06:35:09+00:00",
   "2026-12-04T06:41:15+00:00",
   "2026-12-04T06:47:24+00:00",
-  "2026-12-04T06:53:54+00:00"
+  "2026-12-04T06:53:54+00:00",
+  "2026-12-04T06:59:52+00:00",
+  "2026-12-04T07:05:50+00:00",
+  "2026-12-04T07:12:24+00:00",
+  "2026-12-04T07:18:55+00:00"
  ],
  "source_stats": {
   "ab:linear": {

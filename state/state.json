@@ -171,6 +171,7 @@
   "thinknovaapvtltd|fullstackdeveloperintern": "2026-12-03T12:56:28+00:00",
   "thinknovaapvtltd|machinelearningintern": "2026-12-03T12:56:28+00:00",
   "thinknovaa|cybersecurityintern": "2026-12-04T04:02:14+00:00",
+  "tracelink|softwareengineerintern": "2026-12-04T05:37:36+00:00",
   "unimonks|artificialintelligenceaiinternshipindelhigurgaondelhi": "2026-12-04T00:23:43+00:00",
   "uniphore|fullstackaiengineerintern": "2026-11-25T10:17:42+00:00",
   "unmannd|uavsystemsengineeringintern": "2026-11-30T08:55:33+00:00",
@@ -968,60 +969,56 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
-   "count": 9,
+   "count": 10,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 9,
+   "count": 10,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:elevancehealth/carelonglobal_in": {
-   "count": 11,
+   "count": 12,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/e"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 2275,
+   "count": 2276,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 13,
+   "count": 14,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 13,
+   "count": 14,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 13,
+   "count": 14,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 630,
+   "count": 631,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 13,
+   "count": 14,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:proofpoint/ProofpointCareers": {
-   "count": 5,
+   "count": 6,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proofpoint.wd5.myworkdayjobs.com/wday/cxs/proof"
   },
   "wd:salesforce/External_Career_Site": {
-   "count": 29,
+   "count": 30,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/sale"
   },
   "wd:visa/Visa": {
-   "count": 9,
+   "count": 10,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
   },
   "wd:visa/Visa_Talent_Portal": {
-   "count": 14,
+   "count": 15,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
@@ -1038,7 +1035,7 @@
    "elite": false,
    "first_seen": "2026-11-18T08:37:08+00:00",
    "id": "ab:oaknorth:9bb335d1-9f05-4034-aee9-e62a9b3dcf97",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Gurugram",
    "posted": "2026-11-18T07:46:43.311+00:00",
    "posted_kind": "posted",
@@ -1084,7 +1081,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -1107,7 +1104,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6200261004",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T04:37:56-05:00",
    "posted_kind": "updated",
@@ -4165,7 +4162,7 @@
    "first_seen": "2026-12-03T18:38:50+00:00",
    "id": "id:https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T05:12:56+00:00",
+   "last_seen": "2026-12-04T05:37:36+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:55+00:00",
    "posted_kind": "listed",
@@ -4508,7 +4505,7 @@
    "first_seen": "2026-12-04T01:29:09+00:00",
    "id": "id:https://interndoor.com/jobs/subspace-software-development-internship-in-bangalore-4495749527",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T05:12:56+00:00",
+   "last_seen": "2026-12-04T05:37:36+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T00:13:00+00:00",
    "posted_kind": "listed",
@@ -4649,6 +4646,31 @@
    "stipend_inr_month": null,
    "title": "IT Intern",
    "url": "https://interndoor.com/jobs/thermo-fisher-scientific-it-intern-4491381108",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/tracelink-sofware-engineer-intern-4495783308": {
+   "alerted_at": "2026-12-04T05:37:36+00:00",
+   "apply_url": "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5311117007&ref=interndoor",
+   "baseline": false,
+   "company": "TraceLink",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T05:37:36+00:00",
+   "id": "id:https://interndoor.com/jobs/tracelink-sofware-engineer-intern-4495783308",
+   "last_seen": "2026-12-04T05:37:36+00:00",
+   "location": "Pune/Pimpri-Chinchwad Area",
+   "posted": "2026-12-04T05:28:19+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 6,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer Intern",
+   "url": "https://interndoor.com/jobs/tracelink-sofware-engineer-intern-4495783308",
    "verifiable": false,
    "watch": ""
   },
@@ -5120,7 +5142,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -5139,7 +5161,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393557043380",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-23",
    "reason": "",
@@ -5160,7 +5182,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -5181,7 +5203,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -5200,7 +5222,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -5239,7 +5261,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -5278,7 +5300,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/155175",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Bangalore, India",
    "posted": "2026-08-06",
    "reason": "",
@@ -5297,7 +5319,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/164757",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Bangalore, India",
    "posted": "2026-10-08",
    "reason": "",
@@ -5316,7 +5338,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -5355,7 +5377,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-15",
    "reason": "",
@@ -5374,7 +5396,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-30",
    "reason": "",
@@ -5396,7 +5418,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -5441,7 +5463,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-04T04:40:19+00:00",
+   "last_seen": "2026-12-04T05:31:36+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -7125,10 +7147,6 @@
   ],
   "workday": [
    {
-    "name": "Carelon Global Solutions India",
-    "url": "https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in"
-   },
-   {
     "name": "Proofpoint",
     "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers"
    }
@@ -7499,7 +7517,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -7713,10 +7731,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T06:09:32+00:00",
-  "2026-12-03T06:15:24+00:00",
-  "2026-12-03T06:20:59+00:00",
-  "2026-12-03T06:26:43+00:00",
   "2026-12-03T06:31:46+00:00",
   "2026-12-03T06:37:17+00:00",
   "2026-12-03T06:42:31+00:00",
@@ -8012,7 +8026,11 @@
   "2026-12-04T04:54:30+00:00",
   "2026-12-04T05:00:49+00:00",
   "2026-12-04T05:06:42+00:00",
-  "2026-12-04T05:12:56+00:00"
+  "2026-12-04T05:12:56+00:00",
+  "2026-12-04T05:19:04+00:00",
+  "2026-12-04T05:25:28+00:00",
+  "2026-12-04T05:31:36+00:00",
+  "2026-12-04T05:37:36+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -8057,7 +8075,7 @@
   },
   "atlassian": {
    "capped": false,
-   "fetched": 215,
+   "fetched": 214,
    "note": ""
   },
   "gh:airbnb": {
@@ -8067,7 +8085,7 @@
   },
   "gh:anthropic": {
    "capped": false,
-   "fetched": 648,
+   "fetched": 647,
    "note": ""
   },
   "gh:asana": {
@@ -8167,7 +8185,7 @@
   },
   "gh:rubrik": {
    "capped": false,
-   "fetched": 227,
+   "fetched": 228,
    "note": ""
   },
   "gh:samsara": {
@@ -8212,7 +8230,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 11,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

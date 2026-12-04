@@ -968,6 +968,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 9,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4161,7 +4165,7 @@
    "first_seen": "2026-12-03T18:38:50+00:00",
    "id": "id:https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T04:48:13+00:00",
+   "last_seen": "2026-12-04T05:12:56+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-03T17:56:55+00:00",
    "posted_kind": "listed",
@@ -4504,7 +4508,7 @@
    "first_seen": "2026-12-04T01:29:09+00:00",
    "id": "id:https://interndoor.com/jobs/subspace-software-development-internship-in-bangalore-4495749527",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T04:48:13+00:00",
+   "last_seen": "2026-12-04T05:12:56+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T00:13:00+00:00",
    "posted_kind": "listed",
@@ -4764,7 +4768,7 @@
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T04:48:13+00:00",
+   "last_seen": "2026-12-04T05:12:56+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -5602,7 +5606,7 @@
    "elite": false,
    "first_seen": "2026-12-04T04:39:19+00:00",
    "id": "li:4490438747",
-   "last_seen": "2026-12-04T04:39:19+00:00",
+   "last_seen": "2026-12-04T05:00:49+00:00",
    "location": "Kolkata, West Bengal, India",
    "posted": "2026-12-04T04:18:23+00:00",
    "posted_kind": "posted",
@@ -6368,7 +6372,7 @@
    "elite": false,
    "first_seen": "2026-12-04T04:27:25+00:00",
    "id": "li:4498279416",
-   "last_seen": "2026-12-04T04:48:13+00:00",
+   "last_seen": "2026-12-04T05:00:49+00:00",
    "location": "India",
    "posted": "2026-12-04T04:10:25+00:00",
    "posted_kind": "posted",
@@ -7495,7 +7499,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -7709,10 +7713,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T05:55:45+00:00",
-  "2026-12-03T05:57:45+00:00",
-  "2026-12-03T05:59:45+00:00",
-  "2026-12-03T06:04:02+00:00",
   "2026-12-03T06:09:32+00:00",
   "2026-12-03T06:15:24+00:00",
   "2026-12-03T06:20:59+00:00",
@@ -8008,7 +8008,11 @@
   "2026-12-04T04:40:19+00:00",
   "2026-12-04T04:41:19+00:00",
   "2026-12-04T04:42:19+00:00",
-  "2026-12-04T04:48:13+00:00"
+  "2026-12-04T04:48:13+00:00",
+  "2026-12-04T04:54:30+00:00",
+  "2026-12-04T05:00:49+00:00",
+  "2026-12-04T05:06:42+00:00",
+  "2026-12-04T05:12:56+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -8208,7 +8212,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 7,
+   "fetched": 11,
    "note": ""
   },
   "lv:cred": {

@@ -55,6 +55,7 @@
   "digitalyoushopai|aimlengineeringintern": "2026-12-04T09:19:09+00:00",
   "disbug|djangoaideveloperintern01yearofexperience": "2026-12-04T06:41:15+00:00",
   "dow|iscampusinternship2027": "2026-12-03T11:27:54+00:00",
+  "dunbradstreetindia|dataintern": "2026-12-04T12:16:21+00:00",
   "electronicartsea|datascienceintern": "2026-12-01T12:55:33+00:00",
   "electronicartsea|softwareengineeringintern": "2026-11-23T11:35:44+00:00",
   "energyalternativesindia|bioinformaticsforclimateresearchinternshipinchennai": "2026-12-04T00:23:43+00:00",
@@ -106,7 +107,9 @@
   "honeywelltechnologies|internbachelorsuserexpdsgn": "2026-11-30T04:33:16+00:00",
   "honeywelltechnologies|softwareengineeringintern": "2026-11-15T22:19:06+00:00",
   "hpe|phdresearchinternairesearchlab": "2026-11-12T05:54:23+00:00",
+  "hybridstudio|aiinternshipfilmcreativeindustry": "2026-12-04T12:22:50+00:00",
   "ibm|softwaredeveloperintern": "2026-11-11T11:32:50+00:00",
+  "iceilstretchceilings|zohodeveloperinternchennai": "2026-12-04T12:35:41+00:00",
   "iitbombay|wordpresswebsitedeveloperinterniitbombay": "2026-12-04T09:19:09+00:00",
   "infineo|gamedeveloperintern": "2026-12-03T12:56:28+00:00",
   "iqvia|intern": "2026-11-24T13:08:56+00:00",
@@ -1018,53 +1021,49 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
-   "count": 18,
+   "count": 19,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 5,
+   "count": 6,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
+  "wd:haier/GE_Appliances": {
+   "count": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://haier.wd3.myworkdayjobs.com/wday/cxs/haier/GE_A"
+  },
   "wd:hpe/Jobsathpe": {
-   "count": 2284,
+   "count": 2285,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 22,
+   "count": 23,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
-  "wd:mastercard/Campus": {
-   "count": 22,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
-  },
   "wd:mastercard/CorporateCareers": {
-   "count": 22,
+   "count": 23,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 639,
+   "count": 640,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 22,
+   "count": 23,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
+  "wd:q2ebanking/Q2": {
+   "count": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://q2ebanking.wd5.myworkdayjobs.com/wday/cxs/q2eba"
+  },
   "wd:salesforce/External_Career_Site": {
-   "count": 38,
+   "count": 39,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/sale"
   },
   "wd:visa/Visa": {
-   "count": 18,
+   "count": 19,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
-  },
-  "wd:visa/Visa_Talent_Portal": {
-   "count": 5,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
  "fix_interndoor_closed": true,
@@ -1080,7 +1079,7 @@
    "elite": false,
    "first_seen": "2026-11-18T08:37:08+00:00",
    "id": "ab:oaknorth:9bb335d1-9f05-4034-aee9-e62a9b3dcf97",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Gurugram",
    "posted": "2026-11-18T07:46:43.311+00:00",
    "posted_kind": "posted",
@@ -1126,7 +1125,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -1149,7 +1148,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6200261004",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T04:37:56-05:00",
    "posted_kind": "updated",
@@ -1701,6 +1700,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/cast-full-stack-intern-4498523641": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4498523641/",
+   "baseline": false,
+   "company": "CAST",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:16:21+00:00",
+   "id": "id:https://interndoor.com/jobs/cast-full-stack-intern-4498523641",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "Greater Bengaluru Area",
+   "posted": "2026-12-04T11:56:53+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Intern",
+   "url": "https://interndoor.com/jobs/cast-full-stack-intern-4498523641",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/cgi-graduate-trainee-ai-and-ml-technologies-4494162671": {
    "alerted_at": "2026-11-25T02:07:26+00:00",
    "apply_url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?clid=21001&page=jobdetails&jobid=J1126-2044&BRID=1351788&SBDID=943&lang=1&ref=interndoor",
@@ -2150,6 +2173,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/dun-and-bradstreet-india-data-intern-ms-access-4496111035": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4496111035/",
+   "baseline": false,
+   "company": "Dun & Bradstreet India",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:16:21+00:00",
+   "id": "id:https://interndoor.com/jobs/dun-and-bradstreet-india-data-intern-ms-access-4496111035",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "Hyderabad, Telangana, India",
+   "posted": "2026-12-04T11:48:04+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Data Intern",
+   "url": "https://interndoor.com/jobs/dun-and-bradstreet-india-data-intern-ms-access-4496111035",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/electronic-arts-ea-data-science-intern-4479404245": {
    "alerted_at": "2026-12-01T12:55:33+00:00",
    "apply_url": "https://jobs.ea.com/en_US/careers/JobDetail/Data-Science-Intern/215937?source=interndoor&ref=interndoor",
@@ -2466,6 +2513,54 @@
    "stipend_inr_month": null,
    "title": "Data Science Intern",
    "url": "https://interndoor.com/jobs/ge-aerospace-data-science-intern-4487291461",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498509810": {
+   "apply_url": "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/Hyderabad-SAL-IN/Technology-Intern_REQ-27475?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "GE Appliances, a Haier company",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:16:21+00:00",
+   "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498509810",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "Greater Hyderabad Area",
+   "posted": "2026-12-04T11:07:24+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Technology Intern",
+   "url": "https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498509810",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498515660": {
+   "apply_url": "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/Hyderabad-SAL-IN/Technology-Intern_REQ-27475?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "GE Appliances, a Haier company",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:16:21+00:00",
+   "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498515660",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "Bangalore Rural, Karnataka, India",
+   "posted": "2026-12-04T11:06:35+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Technology Intern",
+   "url": "https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498515660",
    "verifiable": false,
    "watch": ""
   },
@@ -3313,7 +3408,7 @@
    "first_seen": "2026-11-11T12:47:50+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-developer-intern-4476673482",
    "last_checked": "2026-11-29T02:30:10+00:00",
-   "last_seen": "2026-12-04T12:09:37+00:00",
+   "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-11T11:04:56+00:00",
    "posted_kind": "listed",
@@ -3363,7 +3458,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:08:02+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-developer-intern-4495787804",
-   "last_seen": "2026-12-04T12:09:37+00:00",
+   "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-04T10:36:42+00:00",
    "posted_kind": "listed",
@@ -4034,6 +4129,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/paypal-software-engineer-intern-ats-eightfold-paypal-eightfold-ai-274923210258": {
+   "apply_url": "https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor",
+   "baseline": false,
+   "company": "PayPal",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:16:21+00:00",
+   "id": "id:https://interndoor.com/jobs/paypal-software-engineer-intern-ats-eightfold-paypal-eightfold-ai-274923210258",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "Bangalore, Karnataka, India",
+   "posted": "2026-12-04T00:00:00+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 7,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer Intern",
+   "url": "https://interndoor.com/jobs/paypal-software-engineer-intern-ats-eightfold-paypal-eightfold-ai-274923210258",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/paytm-backend-intern-sea-and-europe-ats-lever-paytm-0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T10:28:32+00:00",
    "apply_url": "https://jobs.lever.co/paytm/0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8?ref=interndoor",
@@ -4243,6 +4362,30 @@
    "stipend_inr_month": null,
    "title": "AI Research Intern",
    "url": "https://interndoor.com/jobs/proofpoint-ai-research-intern-4498222478",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/q2-software-engineer-intern-4496104195": {
+   "apply_url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Bangalore-India/Software-Engineer---Intern_REQ-12889?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Q2",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:16:21+00:00",
+   "id": "id:https://interndoor.com/jobs/q2-software-engineer-intern-4496104195",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-04T11:09:52+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer Intern",
+   "url": "https://interndoor.com/jobs/q2-software-engineer-intern-4496104195",
    "verifiable": false,
    "watch": ""
   },
@@ -4574,7 +4717,7 @@
    "first_seen": "2026-12-04T01:29:09+00:00",
    "id": "id:https://interndoor.com/jobs/subspace-software-development-internship-in-bangalore-4495749527",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-04T12:09:37+00:00",
+   "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T00:13:00+00:00",
    "posted_kind": "listed",
@@ -5211,7 +5354,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -5230,7 +5373,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393557043380",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-23",
    "reason": "",
@@ -5251,7 +5394,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -5272,7 +5415,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -5291,7 +5434,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -5330,7 +5473,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -5369,7 +5512,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/155175",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Bangalore, India",
    "posted": "2026-08-06",
    "reason": "",
@@ -5388,7 +5531,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/164757",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Bangalore, India",
    "posted": "2026-10-08",
    "reason": "",
@@ -5407,7 +5550,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -5446,7 +5589,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-15",
    "reason": "",
@@ -5465,7 +5608,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-30",
    "reason": "",
@@ -5487,7 +5630,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -5532,7 +5675,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-04T11:52:05+00:00",
+   "last_seen": "2026-12-04T12:29:19+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -6174,7 +6317,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:53:05+00:00",
    "id": "li:4495790918",
-   "last_seen": "2026-12-04T12:09:37+00:00",
+   "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-04T11:41:05+00:00",
    "posted_kind": "posted",
@@ -6350,7 +6493,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:03:12+00:00",
    "id": "li:4496104438",
-   "last_seen": "2026-12-04T12:03:12+00:00",
+   "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "India",
    "posted": "2026-12-04T11:58:14+00:00",
    "posted_kind": "posted",
@@ -6926,7 +7069,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:53:05+00:00",
    "id": "li:4497396716",
-   "last_seen": "2026-12-04T12:09:37+00:00",
+   "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "India",
    "posted": "2026-12-04T11:37:05+00:00",
    "posted_kind": "posted",
@@ -7118,6 +7261,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497508923": {
+   "baseline": false,
+   "company": "Iceil Stretch Ceilings",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:35:41+00:00",
+   "id": "li:4497508923",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted": "2026-12-04T12:26:43+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Zoho Developer Intern - Chennai",
+   "url": "https://www.linkedin.com/jobs/view/4497508923",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497510209": {
    "baseline": false,
    "company": "JobSPhere",
@@ -7160,6 +7325,29 @@
    "stipend_inr_month": null,
    "title": "AI/ML Engineering Intern",
    "url": "https://www.linkedin.com/jobs/view/4497511314",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497511990": {
+   "alerted_at": "2026-12-04T12:22:50+00:00",
+   "baseline": false,
+   "company": "HYBRID STUDIO",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:22:50+00:00",
+   "id": "li:4497511990",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted": "2026-12-04T12:20:53+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Internship - Film & Creative  industry.",
+   "url": "https://www.linkedin.com/jobs/view/4497511990",
    "verifiable": false,
    "watch": ""
   },
@@ -7238,7 +7426,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:03:12+00:00",
    "id": "li:4497522360",
-   "last_seen": "2026-12-04T12:03:12+00:00",
+   "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "Gautam Buddha Nagar, Uttar Pradesh, India",
    "posted": "2026-12-04T12:02:14+00:00",
    "posted_kind": "posted",
@@ -7249,6 +7437,28 @@
    "stipend_inr_month": null,
    "title": "( Unpaid ) SDE Intern - Founding Tech Team",
    "url": "https://www.linkedin.com/jobs/view/4497522360",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497529294": {
+   "baseline": false,
+   "company": "JobSPhere",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:35:41+00:00",
+   "id": "li:4497529294",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "India",
+   "posted": "2026-12-04T12:16:43+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "MERN Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497529294",
    "verifiable": false,
    "watch": ""
   },
@@ -7349,7 +7559,7 @@
    "elite": false,
    "first_seen": "2026-12-04T11:53:05+00:00",
    "id": "li:4498514932",
-   "last_seen": "2026-12-04T12:09:37+00:00",
+   "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "India",
    "posted": "2026-12-04T11:44:05+00:00",
    "posted_kind": "posted",
@@ -7416,7 +7626,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:03:12+00:00",
    "id": "li:4498523641",
-   "last_seen": "2026-12-04T12:03:12+00:00",
+   "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-04T11:56:14+00:00",
    "posted_kind": "posted",
@@ -7427,6 +7637,28 @@
    "stipend_inr_month": null,
    "title": "Full Stack Intern",
    "url": "https://www.linkedin.com/jobs/view/4498523641",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4498528370": {
+   "baseline": false,
+   "company": "TalentConnect",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T12:35:41+00:00",
+   "id": "li:4498528370",
+   "last_seen": "2026-12-04T12:35:41+00:00",
+   "location": "India",
+   "posted": "2026-12-04T12:27:43+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "FULLSTACK WEB DEVELOPMENT INTERN",
+   "url": "https://www.linkedin.com/jobs/view/4498528370",
    "verifiable": false,
    "watch": ""
   },
@@ -8167,7 +8399,16 @@
    "paytm",
    "zeta"
   ],
-  "workday": []
+  "workday": [
+   {
+    "name": "Q2",
+    "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2"
+   },
+   {
+    "name": "GE Appliances, a Haier company",
+    "url": "https://haier.wd3.myworkdayjobs.com/GE_Appliances"
+   }
+  ]
  },
  "programs": {
   "Adobe Codiva (women)": {
@@ -8490,7 +8731,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -8590,7 +8831,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -8708,9 +8949,11 @@
   "id:https://interndoor.com/jobs/rolls-royce-intern-software-testing-and-diagnostic-2027-4496270750": "2026-12-01T09:31:58+00:00",
   "id:https://interndoor.com/jobs/siemens-qa-intern-4492179801": "2026-11-19T18:20:45+00:00",
   "id:https://interndoor.com/jobs/spiralogics-inc-software-quality-assurance-intern-4494314418": "2026-11-24T09:56:40+00:00",
+  "id:https://interndoor.com/jobs/times-internet-software-quality-assurance-intern-4496100334": "2026-12-04T12:16:21+00:00",
   "id:https://interndoor.com/jobs/tracelink-qa-intern-4495455509": "2026-12-03T07:14:54+00:00",
   "id:https://interndoor.com/jobs/volody-software-tester-intern-4490435985": "2026-11-17T12:51:27+00:00",
   "id:https://interndoor.com/jobs/volody-software-tester-intern-mumbai-based-only-4493728984": "2026-11-23T09:45:44+00:00",
+  "id:https://interndoor.com/jobs/wex-software-development-trainee-4498514932": "2026-12-04T12:16:21+00:00",
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00",
   "li:4495467944": "2026-12-04T06:09:48+00:00",
   "li:4495779554": "2026-12-04T06:35:09+00:00",
@@ -8751,17 +8994,17 @@
   "li:4497382416": "2026-12-04T04:02:14+00:00",
   "li:4497391023": "2026-12-04T04:02:14+00:00",
   "li:4497500546": "2026-12-04T08:18:51+00:00",
+  "li:4497512708": "2026-12-04T12:16:21+00:00",
   "li:4497513041": "2026-12-04T08:40:16+00:00",
+  "li:4497514758": "2026-12-04T12:16:21+00:00",
+  "li:4497528332": "2026-12-04T12:35:41+00:00",
+  "li:4497528337": "2026-12-04T12:35:41+00:00",
   "li:4498192685": "2026-12-03T16:56:54+00:00",
   "li:4498195608": "2026-12-03T16:56:54+00:00",
   "li:4498200492": "2026-12-03T17:22:52+00:00",
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T12:55:28+00:00",
-  "2026-12-03T12:56:28+00:00",
-  "2026-12-03T12:57:28+00:00",
-  "2026-12-03T12:58:28+00:00",
   "2026-12-03T12:59:28+00:00",
   "2026-12-03T13:00:28+00:00",
   "2026-12-03T13:06:25+00:00",
@@ -9057,7 +9300,11 @@
   "2026-12-04T11:56:05+00:00",
   "2026-12-04T11:57:05+00:00",
   "2026-12-04T12:03:12+00:00",
-  "2026-12-04T12:09:37+00:00"
+  "2026-12-04T12:09:37+00:00",
+  "2026-12-04T12:16:21+00:00",
+  "2026-12-04T12:22:50+00:00",
+  "2026-12-04T12:29:19+00:00",
+  "2026-12-04T12:35:41+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -9067,7 +9314,7 @@
   },
   "ab:notion": {
    "capped": false,
-   "fetched": 177,
+   "fetched": 176,
    "note": ""
   },
   "ab:oaknorth": {
@@ -9167,7 +9414,7 @@
   },
   "gh:elastic": {
    "capped": false,
-   "fetched": 373,
+   "fetched": 372,
    "note": ""
   },
   "gh:figma": {
@@ -9187,7 +9434,7 @@
   },
   "gh:mongodb": {
    "capped": false,
-   "fetched": 428,
+   "fetched": 427,
    "note": ""
   },
   "gh:okta": {
@@ -9212,12 +9459,12 @@
   },
   "gh:rubrik": {
    "capped": false,
-   "fetched": 228,
+   "fetched": 227,
    "note": ""
   },
   "gh:samsara": {
    "capped": false,
-   "fetched": 298,
+   "fetched": 299,
    "note": ""
   },
   "gh:scaleai": {
@@ -9257,7 +9504,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 7,
+   "fetched": 30,
    "note": ""
   },
   "lv:cred": {
@@ -9289,6 +9536,16 @@
    "capped": false,
    "fetched": 37,
    "note": ""
+  },
+  "wd:mastercard/Campus": {
+   "capped": false,
+   "fetched": 0,
+   "note": "searches: 'intern india' 0, 'intern bangalore' 0"
+  },
+  "wd:visa/Visa_Talent_Portal": {
+   "capped": false,
+   "fetched": 0,
+   "note": "searches: 'intern india' 0, 'intern bangalore' 0"
   }
  },
  "sources_seen": [

@@ -71,6 +71,7 @@
   "fruitbowldigital|shopifydeveloperintern": "2026-12-04T13:07:57+00:00",
   "fusecake|remotefullstackdeveloperinternunpaid3months4hoursday": "2026-12-04T09:19:09+00:00",
   "futureinterns|promptengineeringintern": "2026-12-03T15:15:23+00:00",
+  "futureinterns|webdeveloperintern": "2026-12-04T15:04:41+00:00",
   "fyntunesolutionprivatelimited|javadevelopmentinternship": "2026-11-12T01:19:23+00:00",
   "fyntunesolutionprivatelimited|qualityanalystinternship": "2026-11-13T04:34:05+00:00",
   "geaerospace|datascienceintern": "2026-11-12T11:51:51+00:00",
@@ -1716,7 +1717,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/cast-full-stack-intern-4498523641",
-   "last_seen": "2026-12-04T14:39:08+00:00",
+   "last_seen": "2026-12-04T15:04:41+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-04T11:56:53+00:00",
    "posted_kind": "listed",
@@ -2189,7 +2190,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/dun-and-bradstreet-india-data-intern-ms-access-4496111035",
-   "last_seen": "2026-12-04T14:39:08+00:00",
+   "last_seen": "2026-12-04T15:04:41+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-04T11:48:04+00:00",
    "posted_kind": "listed",
@@ -2532,7 +2533,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498509810",
-   "last_seen": "2026-12-04T14:39:08+00:00",
+   "last_seen": "2026-12-04T15:04:41+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-04T11:07:24+00:00",
    "posted_kind": "listed",
@@ -2556,7 +2557,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498515660",
-   "last_seen": "2026-12-04T14:39:08+00:00",
+   "last_seen": "2026-12-04T15:04:41+00:00",
    "location": "Bangalore Rural, Karnataka, India",
    "posted": "2026-12-04T11:06:35+00:00",
    "posted_kind": "listed",
@@ -4381,7 +4382,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/q2-software-engineer-intern-4496104195",
-   "last_seen": "2026-12-04T14:32:55+00:00",
+   "last_seen": "2026-12-04T15:04:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T11:09:52+00:00",
    "posted_kind": "listed",
@@ -6582,6 +6583,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4496114555": {
+   "baseline": false,
+   "company": "Future Interns",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T15:04:41+00:00",
+   "id": "li:4496114555",
+   "last_seen": "2026-12-04T15:04:41+00:00",
+   "location": "India",
+   "posted": "2026-12-04T15:01:43+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Web Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4496114555",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497147050": {
    "baseline": false,
    "company": "FuseCake",
@@ -7633,7 +7656,7 @@
    "elite": false,
    "first_seen": "2026-12-04T13:45:44+00:00",
    "id": "li:4497534236",
-   "last_seen": "2026-12-04T14:07:02+00:00",
+   "last_seen": "2026-12-04T14:45:41+00:00",
    "location": "India",
    "posted": "2026-12-04T13:40:46+00:00",
    "posted_kind": "posted",
@@ -7655,7 +7678,7 @@
    "elite": false,
    "first_seen": "2026-12-04T13:39:16+00:00",
    "id": "li:4497535161",
-   "last_seen": "2026-12-04T14:39:08+00:00",
+   "last_seen": "2026-12-04T14:45:41+00:00",
    "location": "India",
    "posted": "2026-12-04T13:32:17+00:00",
    "posted_kind": "posted",
@@ -7899,7 +7922,7 @@
    "elite": false,
    "first_seen": "2026-12-04T13:39:16+00:00",
    "id": "li:4498534647",
-   "last_seen": "2026-12-04T14:39:08+00:00",
+   "last_seen": "2026-12-04T14:45:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T13:17:17+00:00",
    "posted_kind": "posted",
@@ -8770,7 +8793,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -9129,7 +9152,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -9305,10 +9328,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T15:09:23+00:00",
-  "2026-12-03T15:10:23+00:00",
-  "2026-12-03T15:11:23+00:00",
-  "2026-12-03T15:12:23+00:00",
   "2026-12-03T15:13:23+00:00",
   "2026-12-03T15:14:23+00:00",
   "2026-12-03T15:15:23+00:00",
@@ -9604,7 +9623,11 @@
   "2026-12-04T14:20:31+00:00",
   "2026-12-04T14:26:44+00:00",
   "2026-12-04T14:32:55+00:00",
-  "2026-12-04T14:39:08+00:00"
+  "2026-12-04T14:39:08+00:00",
+  "2026-12-04T14:45:41+00:00",
+  "2026-12-04T14:51:51+00:00",
+  "2026-12-04T14:58:15+00:00",
+  "2026-12-04T15:04:41+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -9804,7 +9827,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 7,
+   "fetched": 6,
    "note": ""
   },
   "lv:cred": {

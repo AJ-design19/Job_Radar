@@ -1048,7 +1048,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 8,
+   "count": 1,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "lv:paytm": {
@@ -1751,7 +1751,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/cast-full-stack-intern-4498523641",
-   "last_seen": "2026-12-04T19:52:55+00:00",
+   "last_seen": "2026-12-04T20:18:00+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-04T11:56:53+00:00",
    "posted_kind": "listed",
@@ -2224,7 +2224,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/dun-and-bradstreet-india-data-intern-ms-access-4496111035",
-   "last_seen": "2026-12-04T19:52:55+00:00",
+   "last_seen": "2026-12-04T20:18:00+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-04T11:48:04+00:00",
    "posted_kind": "listed",
@@ -2567,7 +2567,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498509810",
-   "last_seen": "2026-12-04T19:52:55+00:00",
+   "last_seen": "2026-12-04T20:18:00+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-04T11:07:24+00:00",
    "posted_kind": "listed",
@@ -2591,7 +2591,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498515660",
-   "last_seen": "2026-12-04T19:52:55+00:00",
+   "last_seen": "2026-12-04T20:18:00+00:00",
    "location": "Bangalore Rural, Karnataka, India",
    "posted": "2026-12-04T11:06:35+00:00",
    "posted_kind": "listed",
@@ -4127,7 +4127,7 @@
    "elite": false,
    "first_seen": "2026-12-04T15:11:26+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-intern-4497519886",
-   "last_seen": "2026-12-04T19:52:55+00:00",
+   "last_seen": "2026-12-04T20:18:00+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-04T13:36:07+00:00",
    "posted_kind": "listed",
@@ -4440,7 +4440,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/q2-software-engineer-intern-4496104195",
-   "last_seen": "2026-12-04T19:52:55+00:00",
+   "last_seen": "2026-12-04T20:18:00+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T11:09:52+00:00",
    "posted_kind": "listed",
@@ -4678,7 +4678,7 @@
    "elite": false,
    "first_seen": "2026-12-04T17:33:37+00:00",
    "id": "id:https://interndoor.com/jobs/sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004",
-   "last_seen": "2026-12-04T19:52:55+00:00",
+   "last_seen": "2026-12-04T20:18:00+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T16:35:30+00:00",
    "posted_kind": "listed",
@@ -9689,7 +9689,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -9928,10 +9928,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T18:40:50+00:00",
-  "2026-12-03T18:41:50+00:00",
-  "2026-12-03T18:46:48+00:00",
-  "2026-12-03T18:52:52+00:00",
   "2026-12-03T18:59:06+00:00",
   "2026-12-03T19:05:32+00:00",
   "2026-12-03T19:11:55+00:00",
@@ -10227,7 +10223,11 @@
   "2026-12-04T19:44:17+00:00",
   "2026-12-04T19:45:17+00:00",
   "2026-12-04T19:46:17+00:00",
-  "2026-12-04T19:52:55+00:00"
+  "2026-12-04T19:52:55+00:00",
+  "2026-12-04T19:59:44+00:00",
+  "2026-12-04T20:05:34+00:00",
+  "2026-12-04T20:11:43+00:00",
+  "2026-12-04T20:18:00+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -10423,6 +10423,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

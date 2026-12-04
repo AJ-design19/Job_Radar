@@ -1,4 +1,4 @@
-# Internship opportunity tracker - 03 Dec 2026
+# Internship opportunity tracker - 04 Dec 2026
 Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical' = usual pattern, check the official page.
 
 ## Check / apply now
@@ -58,4 +58,7 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 - **Amazon WoW** [Women] women engineering students - mentorship and networking with Amazon leaders and recruiters, with internship pathways _(reported)_ · where: Amazon
 - **Uber She++ / UberSTAR** [Women] check edition - mentorship and learning programme for women and underrepresented students _(reported)_ · where: Uber
 - **Walmart CodeHers** [Women] check edition - dates not found; radar watches news _(typical)_ · where: Unstop
+- **Grace Hopper Celebration India (AnitaB.org India)** [Women] women STEM students; Advancing Inclusion scholarships · usually Jun, Jul, Aug, Sep, Oct - GHCI 2027 is 20 to 22 Jan 2027 in Bengaluru; scholarship applications for it were reported open in June. Check the AnitaB.org India page for the current status _(reported)_ · where: AnitaB.org India
+- **Google WE Program (TalentSprint)** [Women] women engineering students; 2-year programme - supported by Google; Cohort 7 applications were listed as open. Check the page for the current deadline and eligible years _(reported)_ · where: we.talentsprint.com
+- **Google India Women in STEM Scholarship** [Women] check edition · usually Sep, Oct, Nov - the 2026 edition was listed with a 6 Nov 2026 deadline on a third-party site (not confirmed on a Google page); the radar watches news for the next one _(reported)_ · where: Google India
 - **Microsoft Engage and Codess** [Women] Engage targets 2nd-year students · usually Feb, Mar, Apr - top Engage performers are interviewed for Codess or internships _(reported)_ · where: Microsoft

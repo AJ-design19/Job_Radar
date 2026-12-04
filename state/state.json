@@ -1048,7 +1048,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 5,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -1743,7 +1743,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/cast-full-stack-intern-4498523641",
-   "last_seen": "2026-12-04T21:55:41+00:00",
+   "last_seen": "2026-12-04T22:20:39+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-04T11:56:53+00:00",
    "posted_kind": "listed",
@@ -2216,7 +2216,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/dun-and-bradstreet-india-data-intern-ms-access-4496111035",
-   "last_seen": "2026-12-04T21:55:41+00:00",
+   "last_seen": "2026-12-04T22:20:39+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-04T11:48:04+00:00",
    "posted_kind": "listed",
@@ -2559,7 +2559,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498509810",
-   "last_seen": "2026-12-04T21:55:41+00:00",
+   "last_seen": "2026-12-04T22:20:39+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-04T11:07:24+00:00",
    "posted_kind": "listed",
@@ -2583,7 +2583,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498515660",
-   "last_seen": "2026-12-04T21:55:41+00:00",
+   "last_seen": "2026-12-04T22:20:39+00:00",
    "location": "Bangalore Rural, Karnataka, India",
    "posted": "2026-12-04T11:06:35+00:00",
    "posted_kind": "listed",
@@ -4119,7 +4119,7 @@
    "elite": false,
    "first_seen": "2026-12-04T15:11:26+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-intern-4497519886",
-   "last_seen": "2026-12-04T21:55:41+00:00",
+   "last_seen": "2026-12-04T22:20:39+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-04T13:36:07+00:00",
    "posted_kind": "listed",
@@ -4432,7 +4432,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/q2-software-engineer-intern-4496104195",
-   "last_seen": "2026-12-04T21:55:41+00:00",
+   "last_seen": "2026-12-04T22:20:39+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T11:09:52+00:00",
    "posted_kind": "listed",
@@ -4670,7 +4670,7 @@
    "elite": false,
    "first_seen": "2026-12-04T17:33:37+00:00",
    "id": "id:https://interndoor.com/jobs/sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004",
-   "last_seen": "2026-12-04T21:55:41+00:00",
+   "last_seen": "2026-12-04T22:20:39+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T16:35:30+00:00",
    "posted_kind": "listed",
@@ -5136,7 +5136,7 @@
    "first_seen": "2026-11-26T00:44:36+00:00",
    "id": "id:https://interndoor.com/jobs/wayfair-machine-learning-intern-4495209952",
    "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-12-04T21:55:41+00:00",
+   "last_seen": "2026-12-04T22:20:39+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-25T23:40:07+00:00",
    "posted_kind": "listed",
@@ -9944,10 +9944,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T20:45:55+00:00",
-  "2026-12-03T20:46:55+00:00",
-  "2026-12-03T20:47:55+00:00",
-  "2026-12-03T20:48:55+00:00",
   "2026-12-03T20:49:55+00:00",
   "2026-12-03T20:56:17+00:00",
   "2026-12-03T21:02:53+00:00",
@@ -10243,7 +10239,11 @@
   "2026-12-04T21:51:28+00:00",
   "2026-12-04T21:52:28+00:00",
   "2026-12-04T21:53:28+00:00",
-  "2026-12-04T21:55:41+00:00"
+  "2026-12-04T21:55:41+00:00",
+  "2026-12-04T22:01:46+00:00",
+  "2026-12-04T22:07:56+00:00",
+  "2026-12-04T22:14:14+00:00",
+  "2026-12-04T22:20:39+00:00"
  ],
  "source_stats": {
   "ab:linear": {

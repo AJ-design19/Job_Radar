@@ -132,6 +132,8 @@
   "kaushalsaathi|mobileappdeveloperintern": "2026-12-03T14:42:27+00:00",
   "kloudkradlepvtltd|softwaredeveloperintern": "2026-12-03T15:14:23+00:00",
   "kookfresh|mobileappdeveloperintern": "2026-12-04T11:53:05+00:00",
+  "labcorp|dataanalystintern": "2026-12-04T23:05:30+00:00",
+  "labcorp|rpaintern": "2026-12-04T23:05:30+00:00",
   "laneway|cybersecurityintern": "2026-12-03T17:22:52+00:00",
   "lexsilabs|aiagentengineerintern": "2026-11-13T16:30:32+00:00",
   "lexsilabs|airesearchinternship": "2026-11-13T15:54:32+00:00",
@@ -165,6 +167,7 @@
   "nextneuralai|aideveloperintern": "2026-12-04T15:11:26+00:00",
   "nextpower|internsystemsengineering": "2026-12-04T11:14:15+00:00",
   "nmvsoft|softwaredevelopmentintern": "2026-12-04T15:36:35+00:00",
+  "northerntrust|technologyapprentice": "2026-12-04T23:05:30+00:00",
   "nvidia|systemsoftwareengineeringinternspring2027": "2026-11-24T14:56:56+00:00",
   "o2intel|securityintern": "2026-12-04T15:11:26+00:00",
   "oaknorth|aiintern": "2026-11-18T08:29:08+00:00",
@@ -1047,10 +1050,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 3,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 33,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1743,7 +1742,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/cast-full-stack-intern-4498523641",
-   "last_seen": "2026-12-04T22:46:40+00:00",
+   "last_seen": "2026-12-04T23:12:34+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-04T11:56:53+00:00",
    "posted_kind": "listed",
@@ -2216,7 +2215,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/dun-and-bradstreet-india-data-intern-ms-access-4496111035",
-   "last_seen": "2026-12-04T22:46:40+00:00",
+   "last_seen": "2026-12-04T23:12:34+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-04T11:48:04+00:00",
    "posted_kind": "listed",
@@ -2559,7 +2558,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498509810",
-   "last_seen": "2026-12-04T22:46:40+00:00",
+   "last_seen": "2026-12-04T23:12:34+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-04T11:07:24+00:00",
    "posted_kind": "listed",
@@ -2583,7 +2582,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498515660",
-   "last_seen": "2026-12-04T22:46:40+00:00",
+   "last_seen": "2026-12-04T23:12:34+00:00",
    "location": "Bangalore Rural, Karnataka, India",
    "posted": "2026-12-04T11:06:35+00:00",
    "posted_kind": "listed",
@@ -3689,6 +3688,55 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514": {
+   "apply_url": "https://careers.labcorp.com/intern-associate-data-analyst/job/2638244?source=interndoor&utm_source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Labcorp",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T23:05:30+00:00",
+   "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
+   "last_seen": "2026-12-04T23:12:34+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-04T22:47:20+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Data Analyst Intern",
+   "url": "https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814": {
+   "alerted_at": "2026-12-04T23:05:30+00:00",
+   "apply_url": "https://careers.labcorp.com/intern-rpa/job/2637199?source=interndoor&utm_source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Labcorp",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T23:05:30+00:00",
+   "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
+   "last_seen": "2026-12-04T23:12:34+00:00",
+   "location": "Mumbai Metropolitan Region",
+   "posted": "2026-12-04T22:47:52+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 6,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "RPA Intern",
+   "url": "https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067": {
    "alerted_at": "2026-11-13T16:30:32+00:00",
    "apply_url": "https://easyapply.jobs/r/dHXuGGd27CkpTdtK0mL?ref=interndoor",
@@ -4110,6 +4158,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799": {
+   "apply_url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057?src=sns-102&source=APPLICANT_SOURCE-6-210&ref=interndoor",
+   "baseline": false,
+   "company": "Northern Trust",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-04T23:05:30+00:00",
+   "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
+   "last_seen": "2026-12-04T23:12:34+00:00",
+   "location": "Pune Division, Maharashtra, India",
+   "posted": "2026-12-04T22:42:49+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Technology Apprentice",
+   "url": "https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/o2-intel-security-intern-4497519886": {
    "apply_url": "https://www.linkedin.com/jobs/view/4497519886/",
    "baseline": false,
@@ -4119,7 +4191,7 @@
    "elite": false,
    "first_seen": "2026-12-04T15:11:26+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-intern-4497519886",
-   "last_seen": "2026-12-04T22:46:40+00:00",
+   "last_seen": "2026-12-04T23:12:34+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-04T13:36:07+00:00",
    "posted_kind": "listed",
@@ -4432,7 +4504,7 @@
    "elite": false,
    "first_seen": "2026-12-04T12:16:21+00:00",
    "id": "id:https://interndoor.com/jobs/q2-software-engineer-intern-4496104195",
-   "last_seen": "2026-12-04T22:46:40+00:00",
+   "last_seen": "2026-12-04T23:12:34+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T11:09:52+00:00",
    "posted_kind": "listed",
@@ -4670,7 +4742,7 @@
    "elite": false,
    "first_seen": "2026-12-04T17:33:37+00:00",
    "id": "id:https://interndoor.com/jobs/sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004",
-   "last_seen": "2026-12-04T22:46:40+00:00",
+   "last_seen": "2026-12-04T23:12:34+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T16:35:30+00:00",
    "posted_kind": "listed",
@@ -5136,7 +5208,7 @@
    "first_seen": "2026-11-26T00:44:36+00:00",
    "id": "id:https://interndoor.com/jobs/wayfair-machine-learning-intern-4495209952",
    "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-12-04T22:46:40+00:00",
+   "last_seen": "2026-12-04T23:12:34+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-25T23:40:07+00:00",
    "posted_kind": "listed",
@@ -9330,6 +9402,10 @@
    {
     "name": "Q2",
     "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2"
+   },
+   {
+    "name": "Northern Trust",
+    "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust"
    }
   ]
  },
@@ -9527,7 +9603,7 @@
    "pages": {}
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -9886,6 +9962,7 @@
   "li:4495467944": "2026-12-04T06:09:48+00:00",
   "li:4495779554": "2026-12-04T06:35:09+00:00",
   "li:4496100334": "2026-12-04T11:14:15+00:00",
+  "li:4496136799": "2026-12-04T22:53:10+00:00",
   "li:4497175476": "2026-12-03T12:56:28+00:00",
   "li:4497176450": "2026-12-03T12:56:28+00:00",
   "li:4497182989": "2026-12-03T15:10:23+00:00",
@@ -9944,10 +10021,6 @@
   "li:4498280305": "2026-12-04T04:27:25+00:00"
  },
  "scan_log": [
-  "2026-12-03T21:15:54+00:00",
-  "2026-12-03T21:22:18+00:00",
-  "2026-12-03T21:28:41+00:00",
-  "2026-12-03T21:34:49+00:00",
   "2026-12-03T21:41:02+00:00",
   "2026-12-03T21:47:21+00:00",
   "2026-12-03T21:53:43+00:00",
@@ -10243,7 +10316,11 @@
   "2026-12-04T22:27:11+00:00",
   "2026-12-04T22:33:39+00:00",
   "2026-12-04T22:40:18+00:00",
-  "2026-12-04T22:46:40+00:00"
+  "2026-12-04T22:46:40+00:00",
+  "2026-12-04T22:53:10+00:00",
+  "2026-12-04T22:59:35+00:00",
+  "2026-12-04T23:05:30+00:00",
+  "2026-12-04T23:12:34+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -10439,6 +10516,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

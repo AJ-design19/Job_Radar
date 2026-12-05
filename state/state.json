@@ -281,9 +281,6 @@
   "day": "2026-12-05",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZM1JPWHg2aUJMV2NNaVI3NEVDYXdKcHJGV0JwVEEwVDhkV1dxZUlnUDZuSE1NQ2RLOER5N2VyNTNaX09uLU1WMDlKM1ZjdDhOdUFiazdjZGc2b3ZtTEcyT1Q5V2dJdHpjV3BOSQ?oc=5",
-   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yWFJrMjFlVktwLW5PWlBlNEJ1ZHZsV216bTJxMkEyUnZsd05nbHNHQVplTjVBa2VUT05BRzB1QjNaWllYZzVMdTE2aVlheDNseHdybXBkSlZGZ0x4VVQ0SzV3a0U5Zmc?oc=5",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FRHMzRmpZVnBsR2VPbDBHM2V5VHFDVm4xcjl6WFQ5bUFMS3hFMFRaa3B6YzFraE42Nnk5a3M4QmpNMHNzYmRRcDlYdE9wMW1yYnRzYW1FVmJhbnotQVFETmZpMU8zLVE5MHk4?oc=5",
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YakFwX0k1YWhqckVHUUhoM0xhYThrMFkxaTM0QWZza093a1IxdWFyMWw0Mk1fMUx4b3JwenUySV9OYUJ5VmlRZU5sOEIxbURYdmEyajFUcjI3RlJSMlRtU3JKN3R0MTVjUXFiSHc0QlNiWldLS2dn?oc=5",
    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZ3BPdXpJS2V1d0w5NjlyNHZULUJXZkV6NGtaZlJLS2tUdEU0OGpDYnhMRVhRdV80ZUFhUWk1SzJjN3J4cldFSDV6X1JLTFdXMjFoWUMwMnl3T2YyV3BmSUE5OGw4YzNDZGlNbnZjcENfdXg5YTJ5c0JDaXBUeXRfMUF1RGo2RHppV2JSb1huMF91OGN5UFVKWmVWdHZHa3RueXlhZjRVRkxwbHlMQzJxdTdjZXBFVnVOMnk1amRMdG1tTWYzVmJUbUdhT245MHhPQ1d1VHVVUWwyTGktNVdpWjdOenR3bnRPZlJHTjNVOE5yd0ZZZFptZG5rYTFMckhXb0VzcXFDUVTSAY4CQVVfeXFMTmVQczBpb2xoclh2aEVkY2doMXFLZXlpbUhRb3NSQV95enlwN2lEVmhvYzRwTXpLemtOcHlXV1g2a1FhaEVCWHY1MUtKN0hwOWRQa2ZBV3luemxoQUg1NENPXzRTejMtSEZXUHR4a0ZaTjhIcGp6UjdoeFdBcEtTUEU1cDR5WG1UeHNCUXFlcVRKMU0wVHBPTnh2cmtuU1VseGZWQ2ctVWFXdVlURERIUVN1eFJnOURCZlVsS3Ztdlp5RFotLUp4alZuUUlrX1l0MXdhQXdFbktSc2hKaTJ1UGpqaENoWFpKNVRFNG5fWnZVS2FoTW9zQXQwUE9VQ2VSbTUxd25uV3hWU3BGWE1n?oc=5",
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yZmpsWXJNMnBTSnRxU1N3MEJ3ZmtPb2l5YXp2ODVWdUFXdkVxamM0RmdBbXUwQUNYZFJIN2xlWW1NdF9xVEk5aEZCNnBQbVlfSEVhdThqSzBEVGFyRFBqN1hNNHp2dXRpdDhwaEZPWTU?oc=5",
@@ -880,7 +877,10 @@
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5COUlGUUpMZmdyWTRBd0Rxd2p2V25UMU1YRFdWY3ZwaFFzb1lyT2xlaFM3UVFPY0xEeFV4ei1zOXZGZEZsQnlNODJNQW5hRy03Y192aGU4aEhLYUlNaGI4ZUlYamxaLUFxM1VSX1hrTkQ?oc=5",
    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHkxajlwSmRWUGF1Vmt5cFVzTFhSWldnQmtYZjNkdmhIVG5MRnNFc2JTTzNNV0ZDeDIxVVY2MnRWanVPLW5tV0o0Y3E0Tmh3ekdiTEwxN05ralRqWS1vWGZJajRBVS1WTkF5YUREWmtJWG5TTmFLeHFOY0tmNDNGeUVyVi1BUHJNSFZCOTBEQUltSGw3OEp6bmdCQWUyVEIzdlpsRTFMLXRBLXBVTHk1Q180Y0RtODZQTnRzc3BRWkNnTzZtTzZNbW1lRU9qSVl2T0ItYXdUV1NIem5I0gHiAUFVX3lxTE9zMzBteWRmaElpQUtVLUxJaVpmM05ra1d2aVpvcHllQXp2anlwQnpUai05NTdsazA5ald2emVBbEdNTlZ3RmVUZjJoQ01VX0xZYWhTWUlnSUVmZkh6Z1hiRENIcEQ3amxxUWJMOXlEN1BYdW1tZEMwY2I5UFVaOTFPWnJ2QkRzWFFnbjFLbllRSVFjdElFb3ZFckE5MkwwazJNNHNBOGQxTEtvQnBUREdjblZiS3NDQlJXc0t1Y2lvckNvc2NxWnFWaXR1ckI2dmtmRlZlNk50SXAxUjVHS3lsWVE?oc=5",
    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXZLMnRqa1hPbW5hTHljOHdRVFNpcm1faDhodWJyVEdkY0NrZk9MZmYzcnp1NjdLQUY4MXJMcm5fQnFnYmhxUFFralZseXl4eGc1QWFPbUF3dFNTQmE0RlZQYjV2elV6RXdPdlpDSDgzcnF5QVhwc0lWVndNWlFkckhUX0dncUdqRnluUlJCeFJRQ1F1bGxCYUxrU1hWZDZuUk1YWlRzQVVpX2ctQ3Y3VXdERWZOY2dNdDVncEg1VWZzS0NfTGNpNGZKWE9LVmV0QWRQbjBqdnpna2VZUFRRdWRn?oc=5",
-   "https://news.google.com/rss/articles/CBMihwJBVV95cUxNN3JOMHhZLVdzSnVIQTlCeV9YSlU0U2ZLMG5kd3p3ZkpsaTRSYWZVWWN5Ny1KTDNOZUZpZ3R3aWZETXFGc2trYXAtalZvSWk4SzNpbGJPYXJBTWxCSHhHNTJKVzdDeWFic2s3SXE2QjRNREZhOGwtRkN3clItUDdLVFJUUV8xcUhra2x1LUdVM1ZEVmw4UElLUUVBb2ZtR05raDA0dVRmUFpqYjQyTFN2aXR2cXZxMXJwa1JsT2J0NWFxTUpoMmljZVE2alkwekptZ2hvTnVLNEJKT3dveUtad2hrTW5xaHZiUWtfVlJvSGR5cy1JVXdETy1Qd1BheFAyN1VCRHlHTQ?oc=5"
+   "https://news.google.com/rss/articles/CBMihwJBVV95cUxNN3JOMHhZLVdzSnVIQTlCeV9YSlU0U2ZLMG5kd3p3ZkpsaTRSYWZVWWN5Ny1KTDNOZUZpZ3R3aWZETXFGc2trYXAtalZvSWk4SzNpbGJPYXJBTWxCSHhHNTJKVzdDeWFic2s3SXE2QjRNREZhOGwtRkN3clItUDdLVFJUUV8xcUhra2x1LUdVM1ZEVmw4UElLUUVBb2ZtR05raDA0dVRmUFpqYjQyTFN2aXR2cXZxMXJwa1JsT2J0NWFxTUpoMmljZVE2alkwekptZ2hvTnVLNEJKT3dveUtad2hrTW5xaHZiUWtfVlJvSGR5cy1JVXdETy1Qd1BheFAyN1VCRHlHTQ?oc=5",
+   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMzF1RU1hOEpmMGhwejh4N0ZPRGU1UWVPc0ZIc0lsZDJwZnEzVlJEZFl6MS0zNVlzTm51RG1TcFJwMFFSYmU4NlJfMXo1dlN6MVNaWDZrYm9XYzhENXRSdHZkMk1WZ2E1cms4SWFRc194UmRpYU1HVXVoODlPRzMwNjhmZk9aNDQtcU9KTXNValVfTWJBVVlHZkFoTHJJSXVGWS0wQ3RVck85NFhNaHNKQXhhSGRtNFFqLWZ2c0g3ZjgyMHJkVEhQRUpFcUJXWFZ5YUhLRlpwdTlpMUVodDdsanhURVNmOFE?oc=5",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb1BDODhqekNLZXFHUmh3UGFhMm5DaGg0Xy01ZlV5cGI4Q2g1cXVack5oTmM0ZGl4TkVpMy1tY1J4bVhzQzVxVGs5VkJzRnl1amN4ckpDbnVFZWZWUHNiYmhySnZyS0h6WkZZSDl0akxESFFSMFZKWmIycWc1Q0FsT21aUGRpSl92NV8tNnlsOEw?oc=5",
+   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR1E5aGlKU0haWjNfSFhLSXh0Ul9wd1ZSbUlfNXBVb1JZeFJ2cjZVa0M5ckx2U05ySG5jQXpMVk94Z1NFTG9RNTU3MVpYaWNTcWtMRk1JcEtCNHBnQ25yM3ctLUNJUXdRcFNaV09obXdwU1JDN1FvQnJBbW54amxPVV9oWEtuZkdrMTYwRnd4cHpkb1FNcXFxbEtwUXZmVktXYzdDc01Rd1JzcDg0SGtueWd0V3p1bE1BQkd1cDZiT0NVRkxpdlZwanE2amJ2Q0NkZ1ZQNWhyREhDVEUxMUEwSnB3?oc=5"
   ],
   "titles": [
    {
@@ -1070,10 +1070,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 4,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3734,7 +3730,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T07:02:04+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3761,7 +3757,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T07:02:04+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3786,7 +3782,7 @@
    "elite": false,
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
-   "last_seen": "2026-12-05T07:02:04+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4233,7 +4229,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T07:02:04+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -4259,7 +4255,7 @@
    "first_seen": "2026-12-04T15:11:26+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-intern-4497519886",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T07:02:04+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-04T13:36:07+00:00",
    "posted_kind": "listed",
@@ -4816,7 +4812,7 @@
    "first_seen": "2026-12-04T17:33:37+00:00",
    "id": "id:https://interndoor.com/jobs/sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T07:02:04+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T16:35:30+00:00",
    "posted_kind": "listed",
@@ -5101,7 +5097,7 @@
    "first_seen": "2026-12-04T14:20:31+00:00",
    "id": "id:https://interndoor.com/jobs/tracelink-software-engineer-intern-4495790918",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T07:02:04+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-04T11:41:49+00:00",
    "posted_kind": "listed",
@@ -5128,7 +5124,7 @@
    "first_seen": "2026-12-04T05:37:36+00:00",
    "id": "id:https://interndoor.com/jobs/tracelink-sofware-engineer-intern-4495783308",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T07:02:04+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-04T05:28:19+00:00",
    "posted_kind": "listed",
@@ -8704,7 +8700,7 @@
    "elite": false,
    "first_seen": "2026-12-05T06:35:20+00:00",
    "id": "li:4497726457",
-   "last_seen": "2026-12-05T06:48:50+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "India",
    "posted": "2026-12-05",
    "posted_kind": "posted",
@@ -8748,7 +8744,7 @@
    "elite": false,
    "first_seen": "2026-12-05T06:48:50+00:00",
    "id": "li:4497729386",
-   "last_seen": "2026-12-05T06:55:32+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "India",
    "posted": "2026-12-05T06:35:51+00:00",
    "posted_kind": "posted",
@@ -8770,7 +8766,7 @@
    "elite": false,
    "first_seen": "2026-12-05T06:35:20+00:00",
    "id": "li:4497730254",
-   "last_seen": "2026-12-05T06:48:50+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "India",
    "posted": "2026-12-05",
    "posted_kind": "posted",
@@ -8792,7 +8788,7 @@
    "elite": false,
    "first_seen": "2026-12-05T06:48:50+00:00",
    "id": "li:4497733139",
-   "last_seen": "2026-12-05T06:55:32+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "India",
    "posted": "2026-12-05T06:34:51+00:00",
    "posted_kind": "posted",
@@ -9324,7 +9320,7 @@
    "elite": false,
    "first_seen": "2026-12-05T06:03:11+00:00",
    "id": "li:4498873683",
-   "last_seen": "2026-12-05T06:29:03+00:00",
+   "last_seen": "2026-12-05T07:10:21+00:00",
    "location": "India",
    "posted": "2026-12-05T05:58:14+00:00",
    "posted_kind": "posted",
@@ -9370,7 +9366,7 @@
    "elite": false,
    "first_seen": "2026-12-05T06:48:50+00:00",
    "id": "li:4498887214",
-   "last_seen": "2026-12-05T06:55:32+00:00",
+   "last_seen": "2026-12-05T07:25:14+00:00",
    "location": "Pune District, Maharashtra, India",
    "posted": "2026-12-05T06:39:51+00:00",
    "posted_kind": "posted",
@@ -10329,7 +10325,8 @@
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5"
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUtaY3RjeG5FdWhqVmJGYWUyZkJvVEllX1NESGtNbldvVXpra1pNNTNOLWlybGtLS0RTTXdOdEk0ZzhmYTJ5RHoyemliMXZxSjktT2UzNlJ4ZEFKa3NjV1U1aWJvY2JuZGxXcDgwbHoydm9rWXNmNGRMWkgwVDhUVGFuejNoYVMzNVFFbDBJRDJ2MWNwY3VrTktYdHNkT1RfOWxaZmtR?oc=5"
    ],
    "pages": {}
   },
@@ -10497,7 +10494,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -10778,13 +10775,6 @@
   "li:4498871968": "2026-12-05T06:48:50+00:00"
  },
  "scan_log": [
-  "2026-12-04T04:48:13+00:00",
-  "2026-12-04T04:54:30+00:00",
-  "2026-12-04T05:00:49+00:00",
-  "2026-12-04T05:06:42+00:00",
-  "2026-12-04T05:12:56+00:00",
-  "2026-12-04T05:19:04+00:00",
-  "2026-12-04T05:25:28+00:00",
   "2026-12-04T05:31:36+00:00",
   "2026-12-04T05:37:36+00:00",
   "2026-12-04T06:09:48+00:00",
@@ -11077,7 +11067,14 @@
   "2026-12-05T06:42:08+00:00",
   "2026-12-05T06:48:50+00:00",
   "2026-12-05T06:55:32+00:00",
-  "2026-12-05T07:02:04+00:00"
+  "2026-12-05T07:02:04+00:00",
+  "2026-12-05T07:08:21+00:00",
+  "2026-12-05T07:09:21+00:00",
+  "2026-12-05T07:10:21+00:00",
+  "2026-12-05T07:11:21+00:00",
+  "2026-12-05T07:12:21+00:00",
+  "2026-12-05T07:18:46+00:00",
+  "2026-12-05T07:25:14+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -11277,7 +11274,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 4,
+   "fetched": 24,
    "note": ""
   },
   "lv:cred": {

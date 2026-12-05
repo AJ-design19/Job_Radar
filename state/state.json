@@ -218,6 +218,7 @@
   "sambanovasystems|cloudplatformengineerintern": "2026-12-04T17:33:37+00:00",
   "sambanova|cloudplatformengineerinternindia": "2026-12-04T16:54:37+00:00",
   "sanas|mldaintern": "2026-11-11T12:47:50+00:00",
+  "sattvatimes|phpdeveloperintern": "2026-12-05T09:44:40+00:00",
   "seetharamtechservices|aiengineeringbusinessdevelopmentinternstrictlyworkfromofficesalemtamilnaduindia": "2026-12-04T09:19:09+00:00",
   "sigmoid|deinternsdetrainee": "2026-11-10T18:01:49+00:00",
   "siliconlabs|sqaintern": "2026-12-03T00:00:40+00:00",
@@ -1077,10 +1078,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 7,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3741,7 +3738,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T09:26:02+00:00",
+   "last_seen": "2026-12-05T09:50:52+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3768,7 +3765,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T09:26:02+00:00",
+   "last_seen": "2026-12-05T09:50:52+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3793,7 +3790,7 @@
    "elite": false,
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
-   "last_seen": "2026-12-05T09:26:02+00:00",
+   "last_seen": "2026-12-05T09:50:52+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4240,7 +4237,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T09:26:02+00:00",
+   "last_seen": "2026-12-05T09:50:52+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -4266,7 +4263,7 @@
    "first_seen": "2026-12-04T15:11:26+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-intern-4497519886",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T09:26:02+00:00",
+   "last_seen": "2026-12-05T09:50:52+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-04T13:36:07+00:00",
    "posted_kind": "listed",
@@ -4823,7 +4820,7 @@
    "first_seen": "2026-12-04T17:33:37+00:00",
    "id": "id:https://interndoor.com/jobs/sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T09:26:02+00:00",
+   "last_seen": "2026-12-05T09:50:52+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T16:35:30+00:00",
    "posted_kind": "listed",
@@ -5108,7 +5105,7 @@
    "first_seen": "2026-12-04T14:20:31+00:00",
    "id": "id:https://interndoor.com/jobs/tracelink-software-engineer-intern-4495790918",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T09:26:02+00:00",
+   "last_seen": "2026-12-05T09:50:52+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-04T11:41:49+00:00",
    "posted_kind": "listed",
@@ -5135,7 +5132,7 @@
    "first_seen": "2026-12-04T05:37:36+00:00",
    "id": "id:https://interndoor.com/jobs/tracelink-sofware-engineer-intern-4495783308",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T09:26:02+00:00",
+   "last_seen": "2026-12-05T09:50:52+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-04T05:28:19+00:00",
    "posted_kind": "listed",
@@ -7646,7 +7643,7 @@
    "elite": false,
    "first_seen": "2026-12-05T08:56:02+00:00",
    "id": "li:4497396851",
-   "last_seen": "2026-12-05T09:19:38+00:00",
+   "last_seen": "2026-12-05T09:50:52+00:00",
    "location": "India",
    "posted": "2026-12-05T08:43:03+00:00",
    "posted_kind": "posted",
@@ -8058,6 +8055,28 @@
    "stipend_inr_month": null,
    "title": "( Unpaid ) SDE Intern - Founding Tech Team",
    "url": "https://www.linkedin.com/jobs/view/4497522360",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497523076": {
+   "baseline": false,
+   "company": "Sattvatimes",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-05T09:44:40+00:00",
+   "id": "li:4497523076",
+   "last_seen": "2026-12-05T09:50:52+00:00",
+   "location": "Vishakhapatnam, Andhra Pradesh, India",
+   "posted": "2026-12-05T09:35:42+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "php developer intern",
+   "url": "https://www.linkedin.com/jobs/view/4497523076",
    "verifiable": false,
    "watch": ""
   },
@@ -10543,7 +10562,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -11106,10 +11125,6 @@
   "li:4498881581": "2026-12-05T08:15:56+00:00"
  },
  "scan_log": [
-  "2026-12-04T08:03:54+00:00",
-  "2026-12-04T08:10:30+00:00",
-  "2026-12-04T08:16:51+00:00",
-  "2026-12-04T08:17:51+00:00",
   "2026-12-04T08:18:51+00:00",
   "2026-12-04T08:19:51+00:00",
   "2026-12-04T08:20:51+00:00",
@@ -11405,7 +11420,11 @@
   "2026-12-05T09:18:38+00:00",
   "2026-12-05T09:19:38+00:00",
   "2026-12-05T09:20:38+00:00",
-  "2026-12-05T09:26:02+00:00"
+  "2026-12-05T09:26:02+00:00",
+  "2026-12-05T09:31:57+00:00",
+  "2026-12-05T09:38:25+00:00",
+  "2026-12-05T09:44:40+00:00",
+  "2026-12-05T09:50:52+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -11605,7 +11624,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 5,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

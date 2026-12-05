@@ -1096,6 +1096,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 13,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3700,7 +3704,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T14:29:21+00:00",
+   "last_seen": "2026-12-05T14:55:26+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3727,7 +3731,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T14:29:21+00:00",
+   "last_seen": "2026-12-05T14:55:26+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3752,7 +3756,7 @@
    "elite": false,
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
-   "last_seen": "2026-12-05T14:29:21+00:00",
+   "last_seen": "2026-12-05T14:55:26+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4199,7 +4203,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T14:29:21+00:00",
+   "last_seen": "2026-12-05T14:55:26+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -6741,7 +6745,7 @@
    "elite": false,
    "first_seen": "2026-12-05T13:56:59+00:00",
    "id": "li:4495796675",
-   "last_seen": "2026-12-05T14:29:21+00:00",
+   "last_seen": "2026-12-05T14:48:39+00:00",
    "location": "Greater Ahmedabad Area",
    "posted": "2026-12-05T13:46:01+00:00",
    "posted_kind": "posted",
@@ -9090,7 +9094,7 @@
    "elite": false,
    "first_seen": "2026-12-05T14:29:21+00:00",
    "id": "li:4497740870",
-   "last_seen": "2026-12-05T14:29:21+00:00",
+   "last_seen": "2026-12-05T14:48:39+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-05T14:28:24+00:00",
    "posted_kind": "posted",
@@ -9245,7 +9249,7 @@
    "elite": false,
    "first_seen": "2026-12-05T13:31:35+00:00",
    "id": "li:4497757171",
-   "last_seen": "2026-12-05T14:29:21+00:00",
+   "last_seen": "2026-12-05T14:42:15+00:00",
    "location": "India",
    "posted": "2026-12-05T13:17:36+00:00",
    "posted_kind": "posted",
@@ -11545,6 +11549,8 @@
   "li:4497741776": "2026-12-05T13:56:59+00:00",
   "li:4497742733": "2026-12-05T13:18:27+00:00",
   "li:4497743796": "2026-12-05T13:56:59+00:00",
+  "li:4497743864": "2026-12-05T14:48:39+00:00",
+  "li:4497743885": "2026-12-05T14:48:39+00:00",
   "li:4497745395": "2026-12-05T12:16:29+00:00",
   "li:4497747524": "2026-12-05T13:31:35+00:00",
   "li:4497748444": "2026-12-05T12:53:44+00:00",
@@ -11554,6 +11560,7 @@
   "li:4497753282": "2026-12-05T12:53:44+00:00",
   "li:4497753344": "2026-12-05T13:18:27+00:00",
   "li:4497758050": "2026-12-05T13:18:27+00:00",
+  "li:4497760081": "2026-12-05T14:48:39+00:00",
   "li:4498192685": "2026-12-03T16:56:54+00:00",
   "li:4498195608": "2026-12-03T16:56:54+00:00",
   "li:4498200492": "2026-12-03T17:22:52+00:00",
@@ -11565,10 +11572,6 @@
   "li:4498909089": "2026-12-05T12:16:29+00:00"
  },
  "scan_log": [
-  "2026-12-04T12:16:21+00:00",
-  "2026-12-04T12:22:50+00:00",
-  "2026-12-04T12:29:19+00:00",
-  "2026-12-04T12:35:41+00:00",
   "2026-12-04T12:42:39+00:00",
   "2026-12-04T12:48:55+00:00",
   "2026-12-04T12:55:35+00:00",
@@ -11864,7 +11867,11 @@
   "2026-12-05T14:10:01+00:00",
   "2026-12-05T14:16:11+00:00",
   "2026-12-05T14:22:45+00:00",
-  "2026-12-05T14:29:21+00:00"
+  "2026-12-05T14:29:21+00:00",
+  "2026-12-05T14:35:50+00:00",
+  "2026-12-05T14:42:15+00:00",
+  "2026-12-05T14:48:39+00:00",
+  "2026-12-05T14:55:26+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -12064,7 +12071,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 27,
+   "fetched": 17,
    "note": ""
   },
   "lv:cred": {

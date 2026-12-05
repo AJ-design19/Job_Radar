@@ -1115,7 +1115,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 12,
+   "count": 16,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -3722,7 +3722,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T22:30:10+00:00",
+   "last_seen": "2026-12-05T22:56:16+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3749,7 +3749,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T22:30:10+00:00",
+   "last_seen": "2026-12-05T22:56:16+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3774,7 +3774,7 @@
    "elite": false,
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
-   "last_seen": "2026-12-05T22:30:10+00:00",
+   "last_seen": "2026-12-05T22:56:16+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4221,7 +4221,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T22:30:10+00:00",
+   "last_seen": "2026-12-05T22:56:16+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -11601,7 +11601,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXkydTF1LTFqUjQ3Mm5fRGpvN0RxNXR1ZUl0UkMxUUhBWHJYV3pXSENQT08tWlR6dndjOS13cHNGM0ZsRkZlRFBMZml1bHVEZVBRQllyR2hpaVpFUFBlLVh6MTgwU2NERkwzSWEwNDU4aDhyNGJhNnJTb0RYTzNxVWJicXFHSGVNYzhZb09WZzBBNXRqZWdwNTFkWkQyMXBFWG1yQw?oc=5",
@@ -11923,7 +11923,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -12088,10 +12088,6 @@
   "li:4498920454": "2026-12-05T18:21:35+00:00"
  },
  "scan_log": [
-  "2026-12-04T18:51:35+00:00",
-  "2026-12-04T18:57:45+00:00",
-  "2026-12-04T19:03:41+00:00",
-  "2026-12-04T19:10:12+00:00",
   "2026-12-04T19:16:13+00:00",
   "2026-12-04T19:22:26+00:00",
   "2026-12-04T19:29:00+00:00",
@@ -12387,7 +12383,11 @@
   "2026-12-05T22:16:56+00:00",
   "2026-12-05T22:17:56+00:00",
   "2026-12-05T22:23:57+00:00",
-  "2026-12-05T22:30:10+00:00"
+  "2026-12-05T22:30:10+00:00",
+  "2026-12-05T22:36:25+00:00",
+  "2026-12-05T22:42:53+00:00",
+  "2026-12-05T22:49:35+00:00",
+  "2026-12-05T22:56:16+00:00"
  ],
  "source_stats": {
   "ab:linear": {

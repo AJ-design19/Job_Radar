@@ -3705,7 +3705,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T16:11:15+00:00",
+   "last_seen": "2026-12-05T16:23:54+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3732,7 +3732,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T16:11:15+00:00",
+   "last_seen": "2026-12-05T16:23:54+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3757,7 +3757,7 @@
    "elite": false,
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
-   "last_seen": "2026-12-05T16:11:15+00:00",
+   "last_seen": "2026-12-05T16:23:54+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4204,7 +4204,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T16:11:15+00:00",
+   "last_seen": "2026-12-05T16:23:54+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -7145,7 +7145,7 @@
    "elite": false,
    "first_seen": "2026-12-05T15:51:52+00:00",
    "id": "li:4496163761",
-   "last_seen": "2026-12-05T16:11:15+00:00",
+   "last_seen": "2026-12-05T16:23:54+00:00",
    "location": "India",
    "posted": "2026-12-05T15:39:53+00:00",
    "posted_kind": "posted",
@@ -7189,7 +7189,7 @@
    "elite": false,
    "first_seen": "2026-12-05T15:51:52+00:00",
    "id": "li:4496172224",
-   "last_seen": "2026-12-05T16:11:15+00:00",
+   "last_seen": "2026-12-05T16:23:54+00:00",
    "location": "India",
    "posted": "2026-12-05T15:41:53+00:00",
    "posted_kind": "posted",
@@ -9337,7 +9337,7 @@
    "elite": false,
    "first_seen": "2026-12-05T16:11:15+00:00",
    "id": "li:4497748697",
-   "last_seen": "2026-12-05T16:11:15+00:00",
+   "last_seen": "2026-12-05T16:17:30+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-05T16:07:17+00:00",
    "posted_kind": "posted",
@@ -9493,7 +9493,7 @@
    "elite": false,
    "first_seen": "2026-12-05T16:11:15+00:00",
    "id": "li:4497760184",
-   "last_seen": "2026-12-05T16:11:15+00:00",
+   "last_seen": "2026-12-05T16:17:30+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-05T16:03:17+00:00",
    "posted_kind": "posted",
@@ -11796,8 +11796,6 @@
   "li:4498909089": "2026-12-05T12:16:29+00:00"
  },
  "scan_log": [
-  "2026-12-04T14:02:02+00:00",
-  "2026-12-04T14:03:02+00:00",
   "2026-12-04T14:04:02+00:00",
   "2026-12-04T14:05:02+00:00",
   "2026-12-04T14:06:02+00:00",
@@ -12095,7 +12093,9 @@
   "2026-12-05T15:51:52+00:00",
   "2026-12-05T15:58:28+00:00",
   "2026-12-05T16:04:39+00:00",
-  "2026-12-05T16:11:15+00:00"
+  "2026-12-05T16:11:15+00:00",
+  "2026-12-05T16:17:30+00:00",
+  "2026-12-05T16:23:54+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -12295,7 +12295,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 4,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

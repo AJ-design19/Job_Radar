@@ -275,6 +275,7 @@
   "talentconnect|fullstackwebdevelopmentintern": "2026-12-04T04:27:25+00:00",
   "techolution|pythonaiintern": "2026-11-16T15:56:58+00:00",
   "techracpvtltd|aiengineerintern": "2026-12-05T08:35:55+00:00",
+  "techsculpttechnologiespvtltd|aipoweredfullstackdeveloperintern": "2026-12-05T19:25:30+00:00",
   "thales|embeddedsoftwareintern": "2026-11-10T18:01:49+00:00",
   "thales|softwareintern": "2026-11-10T18:01:49+00:00",
   "thekahanikaars|aisocialmediacontentcreationinternsremote": "2026-12-04T06:35:09+00:00",
@@ -3721,7 +3722,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T19:18:55+00:00",
+   "last_seen": "2026-12-05T19:44:33+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3748,7 +3749,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T19:18:55+00:00",
+   "last_seen": "2026-12-05T19:44:33+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3773,7 +3774,7 @@
    "elite": false,
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
-   "last_seen": "2026-12-05T19:18:55+00:00",
+   "last_seen": "2026-12-05T19:44:33+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4220,7 +4221,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T19:18:55+00:00",
+   "last_seen": "2026-12-05T19:44:33+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -6231,6 +6232,29 @@
    "stipend_inr_month": null,
    "title": "Business Development and Market Research Intern",
    "url": "https://www.linkedin.com/jobs/view/4490438747",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4494854779": {
+   "alerted_at": "2026-12-05T19:25:30+00:00",
+   "baseline": false,
+   "company": "TechSculpt Technologies Pvt Ltd",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-05T19:25:30+00:00",
+   "id": "li:4494854779",
+   "last_seen": "2026-12-05T19:44:33+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-05T19:19:31+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI-Powered Full-Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4494854779",
    "verifiable": false,
    "watch": ""
   },
@@ -11731,7 +11755,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -12042,6 +12066,7 @@
   "li:4497753164": "2026-12-05T12:16:29+00:00",
   "li:4497753282": "2026-12-05T12:53:44+00:00",
   "li:4497753344": "2026-12-05T13:18:27+00:00",
+  "li:4497753900": "2026-12-05T19:25:30+00:00",
   "li:4497755342": "2026-12-05T15:00:20+00:00",
   "li:4497758050": "2026-12-05T13:18:27+00:00",
   "li:4497760081": "2026-12-05T14:48:39+00:00",
@@ -12049,6 +12074,7 @@
   "li:4497761241": "2026-12-05T17:10:56+00:00",
   "li:4497761523": "2026-12-05T18:39:53+00:00",
   "li:4497767036": "2026-12-05T17:10:56+00:00",
+  "li:4497770173": "2026-12-05T19:25:30+00:00",
   "li:4498192685": "2026-12-03T16:56:54+00:00",
   "li:4498195608": "2026-12-03T16:56:54+00:00",
   "li:4498200492": "2026-12-03T17:22:52+00:00",
@@ -12062,10 +12088,6 @@
   "li:4498920454": "2026-12-05T18:21:35+00:00"
  },
  "scan_log": [
-  "2026-12-04T16:19:34+00:00",
-  "2026-12-04T16:20:34+00:00",
-  "2026-12-04T16:21:34+00:00",
-  "2026-12-04T16:22:34+00:00",
   "2026-12-04T16:23:34+00:00",
   "2026-12-04T16:24:34+00:00",
   "2026-12-04T16:25:34+00:00",
@@ -12361,7 +12383,11 @@
   "2026-12-05T18:59:28+00:00",
   "2026-12-05T19:05:52+00:00",
   "2026-12-05T19:12:36+00:00",
-  "2026-12-05T19:18:55+00:00"
+  "2026-12-05T19:18:55+00:00",
+  "2026-12-05T19:25:30+00:00",
+  "2026-12-05T19:31:54+00:00",
+  "2026-12-05T19:38:20+00:00",
+  "2026-12-05T19:44:33+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -12561,7 +12587,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 6,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

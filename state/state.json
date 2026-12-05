@@ -1114,6 +1114,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 21,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3718,7 +3722,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T20:57:40+00:00",
+   "last_seen": "2026-12-05T21:22:47+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3745,7 +3749,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T20:57:40+00:00",
+   "last_seen": "2026-12-05T21:22:47+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3770,7 +3774,7 @@
    "elite": false,
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
-   "last_seen": "2026-12-05T20:57:40+00:00",
+   "last_seen": "2026-12-05T21:22:47+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4217,7 +4221,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T20:57:40+00:00",
+   "last_seen": "2026-12-05T21:22:47+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -11508,7 +11512,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -11792,7 +11796,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -11913,7 +11917,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -12084,10 +12088,6 @@
   "li:4498920454": "2026-12-05T18:21:35+00:00"
  },
  "scan_log": [
-  "2026-12-04T17:35:37+00:00",
-  "2026-12-04T17:36:37+00:00",
-  "2026-12-04T17:37:37+00:00",
-  "2026-12-04T17:42:32+00:00",
   "2026-12-04T17:48:52+00:00",
   "2026-12-04T17:55:13+00:00",
   "2026-12-04T18:01:28+00:00",
@@ -12383,7 +12383,11 @@
   "2026-12-05T20:44:08+00:00",
   "2026-12-05T20:45:08+00:00",
   "2026-12-05T20:51:26+00:00",
-  "2026-12-05T20:57:40+00:00"
+  "2026-12-05T20:57:40+00:00",
+  "2026-12-05T21:03:50+00:00",
+  "2026-12-05T21:10:19+00:00",
+  "2026-12-05T21:16:34+00:00",
+  "2026-12-05T21:22:47+00:00"
  ],
  "source_stats": {
   "ab:linear": {

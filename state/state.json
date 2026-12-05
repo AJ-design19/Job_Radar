@@ -66,6 +66,7 @@
   "digitalyoushopai|aimlengineeringintern": "2026-12-04T09:19:09+00:00",
   "disbug|djangoaideveloperintern01yearofexperience": "2026-12-04T06:41:15+00:00",
   "dow|iscampusinternship2027": "2026-12-03T11:27:54+00:00",
+  "dssworldpvtltd|softwareengineerintern": "2026-12-05T10:29:30+00:00",
   "dunbradstreetindia|dataintern": "2026-12-04T12:16:21+00:00",
   "electronicartsea|datascienceintern": "2026-12-01T12:55:33+00:00",
   "electronicartsea|softwareengineeringintern": "2026-11-23T11:35:44+00:00",
@@ -1078,10 +1079,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 8,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3742,7 +3739,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T10:16:36+00:00",
+   "last_seen": "2026-12-05T10:42:33+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3769,7 +3766,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T10:16:36+00:00",
+   "last_seen": "2026-12-05T10:42:33+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3794,7 +3791,7 @@
    "elite": false,
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
-   "last_seen": "2026-12-05T10:16:36+00:00",
+   "last_seen": "2026-12-05T10:42:33+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4241,7 +4238,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T10:16:36+00:00",
+   "last_seen": "2026-12-05T10:42:33+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -4267,7 +4264,7 @@
    "first_seen": "2026-12-04T15:11:26+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-intern-4497519886",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T10:16:36+00:00",
+   "last_seen": "2026-12-05T10:42:33+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-04T13:36:07+00:00",
    "posted_kind": "listed",
@@ -4824,7 +4821,7 @@
    "first_seen": "2026-12-04T17:33:37+00:00",
    "id": "id:https://interndoor.com/jobs/sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T10:16:36+00:00",
+   "last_seen": "2026-12-05T10:42:33+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T16:35:30+00:00",
    "posted_kind": "listed",
@@ -5109,7 +5106,7 @@
    "first_seen": "2026-12-04T14:20:31+00:00",
    "id": "id:https://interndoor.com/jobs/tracelink-software-engineer-intern-4495790918",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T10:16:36+00:00",
+   "last_seen": "2026-12-05T10:42:33+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-04T11:41:49+00:00",
    "posted_kind": "listed",
@@ -5136,7 +5133,7 @@
    "first_seen": "2026-12-04T05:37:36+00:00",
    "id": "id:https://interndoor.com/jobs/tracelink-sofware-engineer-intern-4495783308",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-05T10:16:36+00:00",
+   "last_seen": "2026-12-05T10:42:33+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-04T05:28:19+00:00",
    "posted_kind": "listed",
@@ -8070,7 +8067,7 @@
    "elite": false,
    "first_seen": "2026-12-05T09:44:40+00:00",
    "id": "li:4497523076",
-   "last_seen": "2026-12-05T09:50:52+00:00",
+   "last_seen": "2026-12-05T10:42:33+00:00",
    "location": "Vishakhapatnam, Andhra Pradesh, India",
    "posted": "2026-12-05T09:35:42+00:00",
    "posted_kind": "posted",
@@ -9055,6 +9052,28 @@
    "stipend_inr_month": null,
    "title": "Technology-Intern",
    "url": "https://www.linkedin.com/jobs/view/4498509810",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4498510664": {
+   "baseline": false,
+   "company": "DSSWORLD Pvt. Ltd",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-05T10:29:30+00:00",
+   "id": "li:4498510664",
+   "last_seen": "2026-12-05T10:29:30+00:00",
+   "location": "India",
+   "posted": "2026-12-05T10:20:32+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498510664",
    "verifiable": false,
    "watch": ""
   },
@@ -10817,7 +10836,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -11125,10 +11144,6 @@
   "li:4498881581": "2026-12-05T08:15:56+00:00"
  },
  "scan_log": [
-  "2026-12-04T08:33:28+00:00",
-  "2026-12-04T08:40:16+00:00",
-  "2026-12-04T08:46:40+00:00",
-  "2026-12-04T08:53:17+00:00",
   "2026-12-04T09:00:00+00:00",
   "2026-12-04T09:06:30+00:00",
   "2026-12-04T09:12:48+00:00",
@@ -11424,7 +11439,11 @@
   "2026-12-05T09:57:31+00:00",
   "2026-12-05T10:03:58+00:00",
   "2026-12-05T10:10:35+00:00",
-  "2026-12-05T10:16:36+00:00"
+  "2026-12-05T10:16:36+00:00",
+  "2026-12-05T10:23:04+00:00",
+  "2026-12-05T10:29:30+00:00",
+  "2026-12-05T10:35:57+00:00",
+  "2026-12-05T10:42:33+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -11624,7 +11643,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

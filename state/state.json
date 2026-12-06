@@ -95,6 +95,7 @@
   "energyalternativesindia|bioinformaticsforclimateresearchinternshipinchennai": "2026-12-04T00:23:43+00:00",
   "energyalternativesindia|renewableenergyresearchinternshipinchennai": "2026-12-04T00:26:43+00:00",
   "energyalternativesindia|solarenergyresearchandstrategyinternshipinchennai": "2026-12-04T00:26:43+00:00",
+  "enxtai|aifilmmakinginternonsitenoida": "2026-12-06T11:47:35+00:00",
   "eveconsultancy|researchandpromotionsintern": "2026-12-05T13:18:27+00:00",
   "eveconsultancy|researchpromotionsintern": "2026-12-04T17:37:37+00:00",
   "f13technologies|awscloudintern": "2026-12-05T04:50:04+00:00",
@@ -349,7 +350,6 @@
   "day": "2026-12-06",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vMHhUWFhyXzNPRUZlbEFISTZjTVlDR3MzdDVBaV8tZmtwOWlqNUZVQVhPYVhzd1hBZWdNbGtjVjgtclN3TnREbThOazd3Z09ITGZqM3pOSFRYTjd5Z2NaX1ZaVXljdjBldnFmbQ?oc=5",
    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaY2hYRk5vQW1PWWtsV1ZkTklmQWpZNHg1d21Pc1Z0X0lvRHJkRF94ODZaTGVFaExaVUVyM0diUWxub1Rma21HMlNwMGgyT3l3NE5WNTluT3NNTVJhbUJEOWZJRVVuNE0?oc=5",
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Sa0tZcjZ6OC1yaGpxMkQ2V3dnRXQ2Ukt1WDdxSXYzTDdDWXg2ZmJVclFvZC05b0ZXRG1HbXM5VTg4a2pONU93bWxFTzRXYzhqbE9Db1kzY3NpVWtINzBIRkRlQ2NNaVAxYUtKcQ?oc=5",
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV3ktX3BlY2ZKSzNyRUJKTUNpM1NmLTl0UHNzcE9IT3lVaFo1X3FGTXlfTnhERlJ4bHcwQXJxVFkxdkNNVldFdk93LVRvNXlWbXNBTTVvTUZiWC1mYkNoSFpDd2pTMWhCTFQ2bHNnTzZqd1RtdllVOGZ1cTFYV2ZEWWFWTElNUXE4UlQ4QTlYYVNhbUh1aU4xTW01dWNPSUNUdzBPb3ZIWUhiVldIYTMxbHZXLVUyV2toUWZEaXgydmc5NFR5STcyYnh3MkQzWWdObUQw0gHOAUFVX3lxTFB4dEE5YjM1cHgzV1V4RXBPQWVONmVjZEV5UEhaZ1psMkE3M0thS3VqNnYzSEJ4SmR6STBPR1JuUXllbGlMblZNN2ZYUHBETDc1NFRCM1BicWVKT2FFZXRzVEoyNnU4d1oxV1FQck5LZG01Wk0xMGZYZFZLZEpZYmtYbHpOVUtpZUE4VjJvOWVodDlZR1NIczE4bG1mMWVWdFphMDdpVUtSOThSR3JZYTgyaUtMbGFuMl9JOVRMNFFOa3BLRFJicTRSSDhmcUZB?oc=5",
@@ -948,7 +948,8 @@
    "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRjg0aVl6RGVFbVlmMWZBdWh0Q25EcVcxdS1oeW9TSXIxaC0zUGFicnd4WlZxRFdXaTdqSEhESEhkc3F6VTVqM3FRWXBhYXByZktFMzVJcWRfVzZadndBcDJIdEVmSXo0aS1qOWplVmFIUnM4SFl1azVHZGY2S1FTckoxSXd4ZkhoTnFLVENxMFRoTm5TSUFHUzBwMVYteG1KM1ZBNjMtemJvRzFpV0ZmUDNTckJqSk1zeDRVZGs1RFN5WUhDV2ZGUkVvLXo2WFpDUjdaT2FTS3c5aWJPakg4UkgtREdfOFFxRTJBSnd2SUdLLXRvbUd3Q0hGcWZIOUtxd3dCUVB2SnlwWDFPYjR6azRyajYzR0RVNDQ4VDdDUEPSAaYCQVVfeXFMT25MbnhGX00zR3ppeDB0clYyOWtnUzdWOGZaNTd3V2hZbzNHY1RqLUs4c2JIQ3pLaFdKcHRKdkxjWnBSMHVETUFwVUZ4bUY5NU9GTmZwcTR1QmZ5ZjRhX01uSjJyVXdLQXVKMjBndVg0S3RyUkRKZFhxV2RjR25zRkdidHg0VnFiZC14ZElWUlBxTmVhMmJNSDdoWDQ3S2hPb1VMZUI4NmtiQ0ZiYWNDWXItcFdhWVNKd3VBeC1wR1JHNkhsS01sNmVKZFYtQm1aU1EyZnFFekZDdGFDY295QzEtdFU2ZTU3RXNLNXoxbjIxNThoa3VXSmdBWmVNb0p4enVfX0p6QlBzVHV4RlRfMS1NWGJhbFlRdzkzc2JiYjdnaGJocnBn?oc=5",
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VLVlNNFZucnZuU3lzQUR2QV9mY3Y0WnlJSXNoX0ZPTGVCS2dZTTdmbUlLUHhwTEF1ZFJ6Yk44ZGs2UzdVMmUwSTJKZ2U0SUt6U1Q5enRiUUFlcU5UQ05kdk8weXVSQXRlRE9wTQ?oc=5",
    "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNmRHdjBKTzczUnJwYmNHOUhHaXVDaFBVQktnNU5NekZQOEEtVzVCblBiM0lqMXdJa3hxQ1lUbkR3T2c2TVhZVnZrb3B0SkZaeDhQb0QxLVA2Y0o0eEE5Y1FxYU9hTEJGdVFiYW9xeU1jT016TkZmdFJRQWZVV1F6N3hxOVprQUpVTjBRQ2dXNmdjenZZYVItbHNmc1F3eXFYUGxlSzdrSks3ajdrZk10YWJkbHdIZ1BXTnQ4RW1iSDFwaHJkR2dYR2lnbXNoTHh3M2lKZnpGMTJ5Y2NxMzdYWEZ6aTN4Yi1CU29KeDBVR0ZCWHhfX1FLSWozcHlkVG15ek1WR0tn0gGMAkFVX3lxTE5RZ1NuZi1GQXRTeTZxT1czUlRLSVZGcFRxSngtZGd1ekVWWklOcHBqMUtLQ19YUWZyUUN0eFdxSDMwQVVSb2h0ZmM1SFZwcDFtSnVlM1p0SWY2Qld1T19Xa3puNDA2QjdIVnZudVo3VWY0WmVOeHZTSzlSZDNlUl9oejM0eVhvdmZFNjlRaG9ET285LWVrNVRSd0lGck9OQ3JDOHdEYktvZEJjRVJ3QUhPYVpBaUNjYjB6NkptbEpzdFJ5UnEzZFo2S2VwMTBidjhXdlJZNzZKcWhIUzhIMEtKa1VTZXNZeVExeC15dFBGWXl4Q1VDQ2V4Qml1Y2J2cXNkeEJNOHhpQ3lpLXY?oc=5",
-   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaHpvWDZlSklfLUdRcndIMzAxNE1vT1h1TzAtQlMtVnc0Q1diUEFhU2FBTjJxREtyTDh1UFhndHU5b2dzUTN3YWxBcnBrcnlCRXA1bWNYb2xaM21TaGlFV2I5U1JoWWUzLTVKMGMtQm1KMVkzenFFdjBzOWxnS1I4TjN5eV9rLUVMcjhVbjhXX2RDQXUzaExYa3UzQ3p5QU1fbDJYN0VSdnhuRFZLdlAzRGc4VFpoUHJ2cGt1NkZ1aXROTWloNG1RVG9oWUZqeDRnbkF1ZUlfMkRBR2RwSFVvSHNmQlBNTUUzbjlobDJGN1NZWjBJc050NHR2WV81Mmx3?oc=5"
+   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaHpvWDZlSklfLUdRcndIMzAxNE1vT1h1TzAtQlMtVnc0Q1diUEFhU2FBTjJxREtyTDh1UFhndHU5b2dzUTN3YWxBcnBrcnlCRXA1bWNYb2xaM21TaGlFV2I5U1JoWWUzLTVKMGMtQm1KMVkzenFFdjBzOWxnS1I4TjN5eV9rLUVMcjhVbjhXX2RDQXUzaExYa3UzQ3p5QU1fbDJYN0VSdnhuRFZLdlAzRGc4VFpoUHJ2cGt1NkZ1aXROTWloNG1RVG9oWUZqeDRnbkF1ZUlfMkRBR2RwSFVvSHNmQlBNTUUzbjlobDJGN1NZWjBJc050NHR2WV81Mmx3?oc=5",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUtQaGUydGtWa1ltektFVHdta1JpeVZGOUVmWUpZSGt4dFd5YjBGUmxJRDZ6YU9CVnRnM2poMjNnbEJaamR6UzdpQTI5X1F4UHRuU1J0VGZHNXpsTDZFM2hjWGduaVI1NFpUN2Q0TjhwNFBPQUwxeTJzOTRRanVxeno3bzRHbW9GUzBjblV3TU1KaUFKRXNlRnZlME1mZjVYc0hCdGZlNWVZalJjTFZvdFlzZw?oc=5"
   ],
   "titles": [
    {
@@ -3718,7 +3719,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T11:33:42+00:00",
+   "last_seen": "2026-12-06T11:55:45+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3745,7 +3746,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T11:33:42+00:00",
+   "last_seen": "2026-12-06T11:55:45+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3772,7 +3773,7 @@
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
    "last_checked": "2026-12-06T02:35:51+00:00",
-   "last_seen": "2026-12-06T11:33:42+00:00",
+   "last_seen": "2026-12-06T11:55:45+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4219,7 +4220,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T11:33:42+00:00",
+   "last_seen": "2026-12-06T11:55:45+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -10137,7 +10138,7 @@
    "elite": false,
    "first_seen": "2026-12-06T11:15:34+00:00",
    "id": "li:4497781739",
-   "last_seen": "2026-12-06T11:33:42+00:00",
+   "last_seen": "2026-12-06T11:47:35+00:00",
    "location": "India",
    "posted": "2026-12-06T11:14:36+00:00",
    "posted_kind": "posted",
@@ -10182,7 +10183,7 @@
    "elite": false,
    "first_seen": "2026-12-06T11:15:34+00:00",
    "id": "li:4497783601",
-   "last_seen": "2026-12-06T11:33:42+00:00",
+   "last_seen": "2026-12-06T11:47:35+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-06T11:09:36+00:00",
    "posted_kind": "posted",
@@ -10204,7 +10205,7 @@
    "elite": false,
    "first_seen": "2026-12-06T11:33:42+00:00",
    "id": "li:4497783625",
-   "last_seen": "2026-12-06T11:33:42+00:00",
+   "last_seen": "2026-12-06T11:47:35+00:00",
    "location": "India",
    "posted": "2026-12-06T11:20:53+00:00",
    "posted_kind": "posted",
@@ -10396,6 +10397,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497791343": {
+   "baseline": false,
+   "company": "ThinkNovaa",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T11:47:35+00:00",
+   "id": "li:4497791343",
+   "last_seen": "2026-12-06T11:47:35+00:00",
+   "location": "India",
+   "posted": "2026-12-06T11:24:35+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Machine Learning Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497791343",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497792113": {
    "alerted_at": "2026-12-06T08:16:48+00:00",
    "baseline": false,
@@ -10438,6 +10461,29 @@
    "stipend_inr_month": null,
    "title": "Machine Learning Intern",
    "url": "https://www.linkedin.com/jobs/view/4497793048",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497796185": {
+   "alerted_at": "2026-12-06T11:47:35+00:00",
+   "baseline": false,
+   "company": "EnxtAI",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T11:47:35+00:00",
+   "id": "li:4497796185",
+   "last_seen": "2026-12-06T11:47:35+00:00",
+   "location": "Noida, Uttar Pradesh, India",
+   "posted": "2026-12-06T11:41:39+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Filmmaking Intern (On-site | Noida)",
+   "url": "https://www.linkedin.com/jobs/view/4497796185",
    "verifiable": false,
    "watch": ""
   },
@@ -12371,7 +12417,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -12840,12 +12886,6 @@
   "li:4498960549": "2026-12-06T08:44:22+00:00"
  },
  "scan_log": [
-  "2026-12-05T07:31:54+00:00",
-  "2026-12-05T07:38:15+00:00",
-  "2026-12-05T07:44:57+00:00",
-  "2026-12-05T07:51:03+00:00",
-  "2026-12-05T07:57:23+00:00",
-  "2026-12-05T08:03:18+00:00",
   "2026-12-05T08:09:38+00:00",
   "2026-12-05T08:15:56+00:00",
   "2026-12-05T08:22:31+00:00",
@@ -13139,7 +13179,13 @@
   "2026-12-06T11:15:34+00:00",
   "2026-12-06T11:22:06+00:00",
   "2026-12-06T11:28:14+00:00",
-  "2026-12-06T11:33:42+00:00"
+  "2026-12-06T11:33:42+00:00",
+  "2026-12-06T11:40:26+00:00",
+  "2026-12-06T11:46:35+00:00",
+  "2026-12-06T11:47:35+00:00",
+  "2026-12-06T11:48:35+00:00",
+  "2026-12-06T11:49:35+00:00",
+  "2026-12-06T11:55:45+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -13339,7 +13385,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 12,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

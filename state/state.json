@@ -283,6 +283,7 @@
   "stripe|softwareengineerintern": "2026-11-16T17:10:16+00:00",
   "subspace|softwaredevelopmentinternshipinbangalore": "2026-12-04T00:23:43+00:00",
   "sunsystechsolpvtltd|backenddeveloperintern": "2026-12-04T15:36:35+00:00",
+  "sunsystechsolpvtltd|devopsdeveloperintern": "2026-12-06T10:04:49+00:00",
   "sunsystechsolpvtltd|frontenddeveloperintern": "2026-12-03T14:55:30+00:00",
   "sunsystechsolpvtltd|fullstackdeveloperintern": "2026-12-05T07:38:15+00:00",
   "superkalamycw23|reactnativeintern": "2026-11-26T01:36:36+00:00",
@@ -3714,7 +3715,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T09:58:16+00:00",
+   "last_seen": "2026-12-06T10:24:05+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3741,7 +3742,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T09:58:16+00:00",
+   "last_seen": "2026-12-06T10:24:05+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3768,7 +3769,7 @@
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
    "last_checked": "2026-12-06T02:35:51+00:00",
-   "last_seen": "2026-12-06T09:58:16+00:00",
+   "last_seen": "2026-12-06T10:24:05+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4215,7 +4216,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T09:58:16+00:00",
+   "last_seen": "2026-12-06T10:24:05+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -7356,6 +7357,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4496192824": {
+   "baseline": false,
+   "company": "SunsysTechsol Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T10:04:49+00:00",
+   "id": "li:4496192824",
+   "last_seen": "2026-12-06T10:17:39+00:00",
+   "location": "India",
+   "posted": "2026-12-06T09:49:51+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "DevOps Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4496192824",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4496194408": {
    "baseline": false,
    "company": "RegexByte Tech Solutions",
@@ -9447,7 +9470,7 @@
    "elite": false,
    "first_seen": "2026-12-06T09:42:21+00:00",
    "id": "li:4497741059",
-   "last_seen": "2026-12-06T09:51:26+00:00",
+   "last_seen": "2026-12-06T10:11:10+00:00",
    "location": "Sibsagar, Assam, India",
    "posted": "2026-12-06T09:17:27+00:00",
    "posted_kind": "posted",
@@ -10179,7 +10202,7 @@
    "elite": false,
    "first_seen": "2026-12-06T09:22:39+00:00",
    "id": "li:4497786171",
-   "last_seen": "2026-12-06T09:35:54+00:00",
+   "last_seen": "2026-12-06T10:04:49+00:00",
    "location": "India",
    "posted": "2026-12-06T08:56:40+00:00",
    "posted_kind": "posted",
@@ -10246,7 +10269,7 @@
    "elite": false,
    "first_seen": "2026-12-06T09:22:39+00:00",
    "id": "li:4497788006",
-   "last_seen": "2026-12-06T09:35:54+00:00",
+   "last_seen": "2026-12-06T10:04:49+00:00",
    "location": "India",
    "posted": "2026-12-06T08:59:40+00:00",
    "posted_kind": "posted",
@@ -12065,7 +12088,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -12228,7 +12251,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXkydTF1LTFqUjQ3Mm5fRGpvN0RxNXR1ZUl0UkMxUUhBWHJYV3pXSENQT08tWlR6dndjOS13cHNGM0ZsRkZlRFBMZml1bHVEZVBRQllyR2hpaVpFUFBlLVh6MTgwU2NERkwzSWEwNDU4aDhyNGJhNnJTb0RYTzNxVWJicXFHSGVNYzhZb09WZzBBNXRqZWdwNTFkWkQyMXBFWG1yQw?oc=5",
@@ -12723,10 +12746,6 @@
   "li:4498960549": "2026-12-06T08:44:22+00:00"
  },
  "scan_log": [
-  "2026-12-05T06:16:08+00:00",
-  "2026-12-05T06:22:19+00:00",
-  "2026-12-05T06:29:03+00:00",
-  "2026-12-05T06:35:20+00:00",
   "2026-12-05T06:42:08+00:00",
   "2026-12-05T06:48:50+00:00",
   "2026-12-05T06:55:32+00:00",
@@ -13022,7 +13041,11 @@
   "2026-12-06T09:44:21+00:00",
   "2026-12-06T09:45:21+00:00",
   "2026-12-06T09:51:26+00:00",
-  "2026-12-06T09:58:16+00:00"
+  "2026-12-06T09:58:16+00:00",
+  "2026-12-06T10:04:49+00:00",
+  "2026-12-06T10:11:10+00:00",
+  "2026-12-06T10:17:39+00:00",
+  "2026-12-06T10:24:05+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -13222,7 +13245,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 1,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

@@ -206,9 +206,11 @@
   "medinexworkforce|datascienceinternentrylevelfresherswelcome": "2026-12-05T13:18:27+00:00",
   "medinexworkforce|frontenddeveloperintern": "2026-12-04T15:11:26+00:00",
   "medinexworkforce|fullstackdeveloperinternentrylevelfresherswelcome": "2026-12-05T13:31:35+00:00",
+  "medinexworkforce|htmlcssjavascriptdeveloperinternentrylevelfresherswelcome": "2026-12-06T13:05:36+00:00",
   "medinexworkforce|javadeveloperintern": "2026-12-04T16:19:34+00:00",
   "medinexworkforce|javadeveloperinternentrylevelfresherswelcome": "2026-12-05T18:39:53+00:00",
   "medinexworkforce|machinelearningintern": "2026-12-03T15:15:23+00:00",
+  "medinexworkforce|pythondeveloperinternentrylevelfresherswelcome": "2026-12-06T13:05:36+00:00",
   "medinexworkforce|sqldeveloperinternentrylevelfresherswelcome": "2026-12-05T13:37:44+00:00",
   "medinexworkforce|webapplicationdeveloperintern": "2026-12-03T15:22:23+00:00",
   "medinexworkforce|webstylingdeveloperhtmlcssdeveloperintern": "2026-12-04T15:11:26+00:00",
@@ -238,6 +240,7 @@
   "o2intel|securityintern": "2026-12-04T15:11:26+00:00",
   "oaknorth|aiintern": "2026-11-18T08:29:08+00:00",
   "oaknorth|interngenai": "2026-11-18T08:37:08+00:00",
+  "oshohimalayaswellnessresort|aiengineerintern": "2026-12-06T12:52:51+00:00",
   "pairalabstechnologies|javaintern": "2026-12-05T08:35:55+00:00",
   "parkplacetechnologies|softwaredevelopmentintern": "2026-11-21T22:33:43+00:00",
   "paypal|softwareengineerintern": "2026-11-14T03:15:11+00:00",
@@ -265,6 +268,7 @@
   "rubrik|softwareengineeruiwinterintern": "2026-12-02T13:00:14+00:00",
   "rubrik|softwareengineerwinterintern": "2026-11-23T14:15:59+00:00",
   "rubrik|uisoftwareengineerintern": "2026-11-26T09:52:51+00:00",
+  "ryuzasecurity|researchanddevelopmentintern": "2026-12-06T12:52:51+00:00",
   "sainacloudsoftwaresolutions|aipythondeveloperintern": "2026-12-04T09:19:09+00:00",
   "sambanovasystems|cloudplatformengineerintern": "2026-12-04T17:33:37+00:00",
   "sambanova|cloudplatformengineerinternindia": "2026-12-04T16:54:37+00:00",
@@ -277,6 +281,7 @@
   "smallfare|dartdeveloperintern": "2026-12-04T12:03:12+00:00",
   "smallfare|pernstackdeveloperintern": "2026-12-04T13:07:57+00:00",
   "snapmint|motiongraphicsinteractiondesignintern": "2026-11-06T19:40:22+00:00",
+  "softorate|softwaredeveloperinternunpaid2028graduate": "2026-12-06T12:52:51+00:00",
   "softorate|softwareengineerinternunpaid2028graduate": "2026-12-05T06:48:50+00:00",
   "space|astronomyeventsintern": "2026-11-06T14:37:41+00:00",
   "spglobal|indexdesignintern": "2026-11-29T23:23:16+00:00",
@@ -1140,10 +1145,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 5,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3778,7 +3779,7 @@
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
    "last_checked": "2026-12-06T02:35:51+00:00",
-   "last_seen": "2026-12-06T12:46:21+00:00",
+   "last_seen": "2026-12-06T13:11:39+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -7432,6 +7433,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4496412263": {
+   "alerted_at": "2026-12-06T12:52:51+00:00",
+   "baseline": false,
+   "company": "Softorate",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T12:52:51+00:00",
+   "id": "li:4496412263",
+   "last_seen": "2026-12-06T13:11:39+00:00",
+   "location": "Pune District, Maharashtra, India",
+   "posted": "2026-12-06T12:49:53+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Developer Intern - Unpaid ( 2028 Graduate )",
+   "url": "https://www.linkedin.com/jobs/view/4496412263",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497147050": {
    "baseline": false,
    "company": "FuseCake",
@@ -10157,6 +10181,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497781953": {
+   "baseline": false,
+   "company": "MediNex Workforce",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T13:05:36+00:00",
+   "id": "li:4497781953",
+   "last_seen": "2026-12-06T13:11:39+00:00",
+   "location": "India",
+   "posted": "2026-12-06T12:53:37+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Python Developer Intern | Entry-Level | Freshers Welcome",
+   "url": "https://www.linkedin.com/jobs/view/4497781953",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497782572": {
    "alerted_at": "2026-12-06T08:44:22+00:00",
    "baseline": false,
@@ -10232,7 +10278,7 @@
    "elite": false,
    "first_seen": "2026-12-06T12:33:42+00:00",
    "id": "li:4497783822",
-   "last_seen": "2026-12-06T12:33:42+00:00",
+   "last_seen": "2026-12-06T13:11:39+00:00",
    "location": "India",
    "posted": "2026-12-06T12:31:43+00:00",
    "posted_kind": "posted",
@@ -10365,7 +10411,7 @@
    "elite": false,
    "first_seen": "2026-12-06T12:33:42+00:00",
    "id": "li:4497786743",
-   "last_seen": "2026-12-06T12:33:42+00:00",
+   "last_seen": "2026-12-06T13:11:39+00:00",
    "location": "India",
    "posted": "2026-12-06T12:31:43+00:00",
    "posted_kind": "posted",
@@ -10421,6 +10467,51 @@
    "stipend_inr_month": null,
    "title": "Generative AI Intern (Freshers)",
    "url": "https://www.linkedin.com/jobs/view/4497788006",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497788572": {
+   "alerted_at": "2026-12-06T12:52:51+00:00",
+   "baseline": false,
+   "company": "OSHO Himalayas Wellness Resort",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T12:52:51+00:00",
+   "id": "li:4497788572",
+   "last_seen": "2026-12-06T13:11:39+00:00",
+   "location": "Dharamshala, Himachal Pradesh, India",
+   "posted": "2026-12-06T12:47:53+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497788572",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497789542": {
+   "baseline": false,
+   "company": "Ryuza Security",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T12:52:51+00:00",
+   "id": "li:4497789542",
+   "last_seen": "2026-12-06T13:11:39+00:00",
+   "location": "Amritsar, Punjab, India",
+   "posted": "2026-12-06T12:37:53+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Research And Development Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497789542",
    "verifiable": false,
    "watch": ""
   },
@@ -10544,7 +10635,7 @@
    "elite": false,
    "first_seen": "2026-12-06T12:33:42+00:00",
    "id": "li:4498001083",
-   "last_seen": "2026-12-06T12:33:42+00:00",
+   "last_seen": "2026-12-06T12:59:16+00:00",
    "location": "Delhi, India",
    "posted": "2026-12-06T12:18:43+00:00",
    "posted_kind": "posted",
@@ -10555,6 +10646,28 @@
    "stipend_inr_month": null,
    "title": "iOS Developer Intern",
    "url": "https://www.linkedin.com/jobs/view/4498001083",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4498002130": {
+   "baseline": false,
+   "company": "MediNex Workforce",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T13:05:36+00:00",
+   "id": "li:4498002130",
+   "last_seen": "2026-12-06T13:11:39+00:00",
+   "location": "India",
+   "posted": "2026-12-06T12:52:37+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "HTML, CSS & JavaScript Developer Intern | Entry-Level | Freshers Welcome",
+   "url": "https://www.linkedin.com/jobs/view/4498002130",
    "verifiable": false,
    "watch": ""
   },
@@ -12625,7 +12738,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -12708,7 +12821,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -12955,14 +13068,12 @@
   "li:4498909089": "2026-12-05T12:16:29+00:00",
   "li:4498910863": "2026-12-05T18:21:35+00:00",
   "li:4498920454": "2026-12-05T18:21:35+00:00",
+  "li:4498955988": "2026-12-06T12:52:51+00:00",
   "li:4498959015": "2026-12-06T04:57:49+00:00",
-  "li:4498960549": "2026-12-06T08:44:22+00:00"
+  "li:4498960549": "2026-12-06T08:44:22+00:00",
+  "li:4498969386": "2026-12-06T12:52:51+00:00"
  },
  "scan_log": [
-  "2026-12-05T09:02:09+00:00",
-  "2026-12-05T09:08:18+00:00",
-  "2026-12-05T09:12:38+00:00",
-  "2026-12-05T09:13:38+00:00",
   "2026-12-05T09:14:38+00:00",
   "2026-12-05T09:15:38+00:00",
   "2026-12-05T09:16:38+00:00",
@@ -13258,7 +13369,11 @@
   "2026-12-06T12:27:25+00:00",
   "2026-12-06T12:33:42+00:00",
   "2026-12-06T12:39:59+00:00",
-  "2026-12-06T12:46:21+00:00"
+  "2026-12-06T12:46:21+00:00",
+  "2026-12-06T12:52:51+00:00",
+  "2026-12-06T12:59:16+00:00",
+  "2026-12-06T13:05:36+00:00",
+  "2026-12-06T13:11:39+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -13458,7 +13573,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 16,
    "note": ""
   },
   "lv:cred": {

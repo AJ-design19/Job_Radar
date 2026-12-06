@@ -1115,10 +1115,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 26,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3699,7 +3695,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T01:02:17+00:00",
+   "last_seen": "2026-12-06T01:28:36+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3726,7 +3722,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T01:02:17+00:00",
+   "last_seen": "2026-12-06T01:28:36+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3751,7 +3747,7 @@
    "elite": false,
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
-   "last_seen": "2026-12-06T01:02:17+00:00",
+   "last_seen": "2026-12-06T01:28:36+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4198,7 +4194,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T01:02:17+00:00",
+   "last_seen": "2026-12-06T01:28:36+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -10577,7 +10573,7 @@
    "elite": false,
    "first_seen": "2026-12-06T00:13:11+00:00",
    "id": "li:4498932578",
-   "last_seen": "2026-12-06T00:49:27+00:00",
+   "last_seen": "2026-12-06T01:28:36+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-06T00:11:12+00:00",
    "posted_kind": "posted",
@@ -10599,7 +10595,7 @@
    "elite": false,
    "first_seen": "2026-12-06T00:13:11+00:00",
    "id": "li:4498937480",
-   "last_seen": "2026-12-06T00:49:27+00:00",
+   "last_seen": "2026-12-06T01:28:36+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-06T00:11:12+00:00",
    "posted_kind": "posted",
@@ -11378,7 +11374,7 @@
  },
  "programs": {
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -11812,7 +11808,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -12045,10 +12041,6 @@
   "li:4498920454": "2026-12-05T18:21:35+00:00"
  },
  "scan_log": [
-  "2026-12-04T21:15:00+00:00",
-  "2026-12-04T21:21:48+00:00",
-  "2026-12-04T21:28:26+00:00",
-  "2026-12-04T21:34:53+00:00",
   "2026-12-04T21:41:20+00:00",
   "2026-12-04T21:47:43+00:00",
   "2026-12-04T21:50:28+00:00",
@@ -12344,7 +12336,11 @@
   "2026-12-06T00:43:10+00:00",
   "2026-12-06T00:49:27+00:00",
   "2026-12-06T00:56:12+00:00",
-  "2026-12-06T01:02:17+00:00"
+  "2026-12-06T01:02:17+00:00",
+  "2026-12-06T01:08:52+00:00",
+  "2026-12-06T01:15:38+00:00",
+  "2026-12-06T01:21:57+00:00",
+  "2026-12-06T01:28:36+00:00"
  ],
  "source_stats": {
   "ab:linear": {

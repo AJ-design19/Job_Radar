@@ -1115,10 +1115,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 3,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 28,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3699,7 +3695,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T03:07:06+00:00",
+   "last_seen": "2026-12-06T03:32:54+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-04T22:47:20+00:00",
    "posted_kind": "listed",
@@ -3726,7 +3722,7 @@
    "first_seen": "2026-12-04T23:19:12+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-rpa-4498804814",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T03:07:06+00:00",
+   "last_seen": "2026-12-06T03:32:54+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-04T22:47:52+00:00",
    "posted_kind": "listed",
@@ -3753,7 +3749,7 @@
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
    "last_checked": "2026-12-06T02:35:51+00:00",
-   "last_seen": "2026-12-06T03:07:06+00:00",
+   "last_seen": "2026-12-06T03:32:54+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -4200,7 +4196,7 @@
    "first_seen": "2026-12-04T23:05:30+00:00",
    "id": "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799",
    "last_checked": "2026-12-05T02:31:20+00:00",
-   "last_seen": "2026-12-06T03:07:06+00:00",
+   "last_seen": "2026-12-06T03:32:54+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-04T22:42:49+00:00",
    "posted_kind": "listed",
@@ -11461,7 +11457,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -12075,10 +12071,6 @@
   "li:4498920454": "2026-12-05T18:21:35+00:00"
  },
  "scan_log": [
-  "2026-12-04T23:28:17+00:00",
-  "2026-12-04T23:34:36+00:00",
-  "2026-12-04T23:40:59+00:00",
-  "2026-12-04T23:47:17+00:00",
   "2026-12-04T23:53:32+00:00",
   "2026-12-04T23:59:52+00:00",
   "2026-12-05T00:06:09+00:00",
@@ -12374,7 +12366,11 @@
   "2026-12-06T02:48:26+00:00",
   "2026-12-06T02:54:47+00:00",
   "2026-12-06T03:01:09+00:00",
-  "2026-12-06T03:07:06+00:00"
+  "2026-12-06T03:07:06+00:00",
+  "2026-12-06T03:13:28+00:00",
+  "2026-12-06T03:20:13+00:00",
+  "2026-12-06T03:26:30+00:00",
+  "2026-12-06T03:32:54+00:00"
  ],
  "source_stats": {
   "ab:linear": {

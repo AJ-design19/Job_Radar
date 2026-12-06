@@ -252,6 +252,7 @@
   "paypal|softwareengineerintern": "2026-11-14T03:15:11+00:00",
   "paytm|backendintern": "2026-11-19T10:28:32+00:00",
   "paytm|backendinternseaeurope": "2026-11-19T08:58:32+00:00",
+  "perfionixai|artificialintelligenceandmachinelearningintern": "2026-12-06T18:26:50+00:00",
   "pfizer|intern": "2026-12-02T13:11:19+00:00",
   "pharma|powerappsdeveloperintern": "2026-11-18T12:55:25+00:00",
   "philips|aiengineerintern": "2026-12-01T19:16:07+00:00",
@@ -1152,6 +1153,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 11,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -2372,7 +2377,7 @@
    "elite": false,
    "first_seen": "2026-12-06T16:33:42+00:00",
    "id": "id:https://interndoor.com/jobs/flam-artificial-intelligence-intern-4496402752",
-   "last_seen": "2026-12-06T18:13:33+00:00",
+   "last_seen": "2026-12-06T18:39:05+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-06T16:04:41+00:00",
    "posted_kind": "listed",
@@ -7508,6 +7513,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4496414392": {
+   "alerted_at": "2026-12-06T18:26:50+00:00",
+   "baseline": false,
+   "company": "Perfionix AI",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T18:26:50+00:00",
+   "id": "li:4496414392",
+   "last_seen": "2026-12-06T18:32:39+00:00",
+   "location": "Nagpur, Maharashtra, India",
+   "posted": "2026-12-06T18:07:51+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Artificial Intelligence And Machine Learning Intern",
+   "url": "https://www.linkedin.com/jobs/view/4496414392",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497147050": {
    "baseline": false,
    "company": "FuseCake",
@@ -10754,7 +10782,7 @@
    "elite": false,
    "first_seen": "2026-12-06T18:07:05+00:00",
    "id": "li:4497797658",
-   "last_seen": "2026-12-06T18:13:33+00:00",
+   "last_seen": "2026-12-06T18:26:50+00:00",
    "location": "India",
    "posted": "2026-12-06T18:00:07+00:00",
    "posted_kind": "posted",
@@ -10887,7 +10915,7 @@
    "elite": false,
    "first_seen": "2026-12-06T18:07:05+00:00",
    "id": "li:4498004368",
-   "last_seen": "2026-12-06T18:13:33+00:00",
+   "last_seen": "2026-12-06T18:26:50+00:00",
    "location": "India",
    "posted": "2026-12-06T18:00:07+00:00",
    "posted_kind": "posted",
@@ -10909,7 +10937,7 @@
    "elite": false,
    "first_seen": "2026-12-06T18:07:05+00:00",
    "id": "li:4498008168",
-   "last_seen": "2026-12-06T18:13:33+00:00",
+   "last_seen": "2026-12-06T18:20:10+00:00",
    "location": "India",
    "posted": "2026-12-06T17:38:07+00:00",
    "posted_kind": "posted",
@@ -11875,6 +11903,50 @@
    "stipend_inr_month": null,
    "title": "FULLSTACK WEB DEVELOPMENT INTERN",
    "url": "https://www.linkedin.com/jobs/view/4498968207",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4498971650": {
+   "baseline": false,
+   "company": "TalentConnect",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T18:26:50+00:00",
+   "id": "li:4498971650",
+   "last_seen": "2026-12-06T18:32:39+00:00",
+   "location": "India",
+   "posted": "2026-12-06T18:07:51+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "FULLSTACK WEB DEVELOPMENT INTERN",
+   "url": "https://www.linkedin.com/jobs/view/4498971650",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4498990246": {
+   "baseline": false,
+   "company": "TalentConnect",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T18:32:39+00:00",
+   "id": "li:4498990246",
+   "last_seen": "2026-12-06T18:32:39+00:00",
+   "location": "India",
+   "posted": "2026-12-06T18:07:41+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Data Science Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498990246",
    "verifiable": false,
    "watch": ""
   },
@@ -13015,7 +13087,7 @@
    "pages": {}
   },
   "Meta internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QjZnX2VzaGMzMWR6T19jOFp6dkhaRHd5eTZHdndDWElKSVE3djVYYkRlaTZwRWhRSXQxMktfZmF6UmZHeVJsN3llejNFVHN6NVRHTGhvUFI4c2lCOHdsRUVvV3lEeDVvdFQ0?oc=5",
@@ -13171,7 +13243,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -13341,10 +13413,6 @@
   "li:4498969386": "2026-12-06T12:52:51+00:00"
  },
  "scan_log": [
-  "2026-12-05T13:56:59+00:00",
-  "2026-12-05T14:03:37+00:00",
-  "2026-12-05T14:10:01+00:00",
-  "2026-12-05T14:16:11+00:00",
   "2026-12-05T14:22:45+00:00",
   "2026-12-05T14:29:21+00:00",
   "2026-12-05T14:35:50+00:00",
@@ -13640,7 +13708,11 @@
   "2026-12-06T17:54:44+00:00",
   "2026-12-06T18:01:23+00:00",
   "2026-12-06T18:07:05+00:00",
-  "2026-12-06T18:13:33+00:00"
+  "2026-12-06T18:13:33+00:00",
+  "2026-12-06T18:20:10+00:00",
+  "2026-12-06T18:26:50+00:00",
+  "2026-12-06T18:32:39+00:00",
+  "2026-12-06T18:39:05+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -13840,7 +13912,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 8,
+   "fetched": 6,
    "note": ""
   },
   "lv:cred": {

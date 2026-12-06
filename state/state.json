@@ -296,6 +296,7 @@
   "stripe|softwareengineerintern": "2026-11-16T17:10:16+00:00",
   "subspace|softwaredevelopmentinternshipinbangalore": "2026-12-04T00:23:43+00:00",
   "sunsystechsolpvtltd|backenddeveloperintern": "2026-12-04T15:36:35+00:00",
+  "sunsystechsolpvtltd|cybersecurityintern": "2026-12-06T17:31:07+00:00",
   "sunsystechsolpvtltd|devopsdeveloperintern": "2026-12-06T10:04:49+00:00",
   "sunsystechsolpvtltd|frontenddeveloperintern": "2026-12-03T14:55:30+00:00",
   "sunsystechsolpvtltd|fullstackdeveloperintern": "2026-12-05T07:38:15+00:00",
@@ -361,9 +362,6 @@
   "day": "2026-12-06",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaY2hYRk5vQW1PWWtsV1ZkTklmQWpZNHg1d21Pc1Z0X0lvRHJkRF94ODZaTGVFaExaVUVyM0diUWxub1Rma21HMlNwMGgyT3l3NE5WNTluT3NNTVJhbUJEOWZJRVVuNE0?oc=5",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Sa0tZcjZ6OC1yaGpxMkQ2V3dnRXQ2Ukt1WDdxSXYzTDdDWXg2ZmJVclFvZC05b0ZXRG1HbXM5VTg4a2pONU93bWxFTzRXYzhqbE9Db1kzY3NpVWtINzBIRkRlQ2NNaVAxYUtKcQ?oc=5",
-   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV3ktX3BlY2ZKSzNyRUJKTUNpM1NmLTl0UHNzcE9IT3lVaFo1X3FGTXlfTnhERlJ4bHcwQXJxVFkxdkNNVldFdk93LVRvNXlWbXNBTTVvTUZiWC1mYkNoSFpDd2pTMWhCTFQ2bHNnTzZqd1RtdllVOGZ1cTFYV2ZEWWFWTElNUXE4UlQ4QTlYYVNhbUh1aU4xTW01dWNPSUNUdzBPb3ZIWUhiVldIYTMxbHZXLVUyV2toUWZEaXgydmc5NFR5STcyYnh3MkQzWWdObUQw0gHOAUFVX3lxTFB4dEE5YjM1cHgzV1V4RXBPQWVONmVjZEV5UEhaZ1psMkE3M0thS3VqNnYzSEJ4SmR6STBPR1JuUXllbGlMblZNN2ZYUHBETDc1NFRCM1BicWVKT2FFZXRzVEoyNnU4d1oxV1FQck5LZG01Wk0xMGZYZFZLZEpZYmtYbHpOVUtpZUE4VjJvOWVodDlZR1NIczE4bG1mMWVWdFphMDdpVUtSOThSR3JZYTgyaUtMbGFuMl9JOVRMNFFOa3BLRFJicTRSSDhmcUZB?oc=5",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE83RDNSbzUzMk5vZ2V6eXoteFZDakJRZ001aG5JNVVhTW42QXktN2NoOVcwcFdwS0hIeEl2ZHNVNUpYUXZtN0R3T0gwaDVNMDBrTHZ4ci1QZXBwQzhfQmJlbGRLbUIyeXN5SUxIVXpB?oc=5",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3dlhDWW1KMExKaF9XWjJqR1YtV0dlR2RRRUJISDZ3elR6d05xTEhKVEZhWUNZekZheWVraXhYdG5iSm8tVDdmNlVsLXZxVWNHZFNMeTZkc0NoMnZrelg2SVNxSjRqR0RZS0ZKNkdHT3NyVXZHV3ZhM1ZR?oc=5",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lRDJZU0dEX3NxRkd5cmU4Q19GSHA3aFRNZDRVQS1GU0tWRFRpeE01WGwza01RdUgzYzVUMlNHWTlEc1FGdldEbkVmWmYyc3JzMFl2Tkc2SkhuNHpncHdYZ3RkTGF2Vl9wY1RhcnNR?oc=5",
@@ -960,7 +958,10 @@
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VLVlNNFZucnZuU3lzQUR2QV9mY3Y0WnlJSXNoX0ZPTGVCS2dZTTdmbUlLUHhwTEF1ZFJ6Yk44ZGs2UzdVMmUwSTJKZ2U0SUt6U1Q5enRiUUFlcU5UQ05kdk8weXVSQXRlRE9wTQ?oc=5",
    "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNmRHdjBKTzczUnJwYmNHOUhHaXVDaFBVQktnNU5NekZQOEEtVzVCblBiM0lqMXdJa3hxQ1lUbkR3T2c2TVhZVnZrb3B0SkZaeDhQb0QxLVA2Y0o0eEE5Y1FxYU9hTEJGdVFiYW9xeU1jT016TkZmdFJRQWZVV1F6N3hxOVprQUpVTjBRQ2dXNmdjenZZYVItbHNmc1F3eXFYUGxlSzdrSks3ajdrZk10YWJkbHdIZ1BXTnQ4RW1iSDFwaHJkR2dYR2lnbXNoTHh3M2lKZnpGMTJ5Y2NxMzdYWEZ6aTN4Yi1CU29KeDBVR0ZCWHhfX1FLSWozcHlkVG15ek1WR0tn0gGMAkFVX3lxTE5RZ1NuZi1GQXRTeTZxT1czUlRLSVZGcFRxSngtZGd1ekVWWklOcHBqMUtLQ19YUWZyUUN0eFdxSDMwQVVSb2h0ZmM1SFZwcDFtSnVlM1p0SWY2Qld1T19Xa3puNDA2QjdIVnZudVo3VWY0WmVOeHZTSzlSZDNlUl9oejM0eVhvdmZFNjlRaG9ET285LWVrNVRSd0lGck9OQ3JDOHdEYktvZEJjRVJ3QUhPYVpBaUNjYjB6NkptbEpzdFJ5UnEzZFo2S2VwMTBidjhXdlJZNzZKcWhIUzhIMEtKa1VTZXNZeVExeC15dFBGWXl4Q1VDQ2V4Qml1Y2J2cXNkeEJNOHhpQ3lpLXY?oc=5",
    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaHpvWDZlSklfLUdRcndIMzAxNE1vT1h1TzAtQlMtVnc0Q1diUEFhU2FBTjJxREtyTDh1UFhndHU5b2dzUTN3YWxBcnBrcnlCRXA1bWNYb2xaM21TaGlFV2I5U1JoWWUzLTVKMGMtQm1KMVkzenFFdjBzOWxnS1I4TjN5eV9rLUVMcjhVbjhXX2RDQXUzaExYa3UzQ3p5QU1fbDJYN0VSdnhuRFZLdlAzRGc4VFpoUHJ2cGt1NkZ1aXROTWloNG1RVG9oWUZqeDRnbkF1ZUlfMkRBR2RwSFVvSHNmQlBNTUUzbjlobDJGN1NZWjBJc050NHR2WV81Mmx3?oc=5",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUtQaGUydGtWa1ltektFVHdta1JpeVZGOUVmWUpZSGt4dFd5YjBGUmxJRDZ6YU9CVnRnM2poMjNnbEJaamR6UzdpQTI5X1F4UHRuU1J0VGZHNXpsTDZFM2hjWGduaVI1NFpUN2Q0TjhwNFBPQUwxeTJzOTRRanVxeno3bzRHbW9GUzBjblV3TU1KaUFKRXNlRnZlME1mZjVYc0hCdGZlNWVZalJjTFZvdFlzZw?oc=5"
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUtQaGUydGtWa1ltektFVHdta1JpeVZGOUVmWUpZSGt4dFd5YjBGUmxJRDZ6YU9CVnRnM2poMjNnbEJaamR6UzdpQTI5X1F4UHRuU1J0VGZHNXpsTDZFM2hjWGduaVI1NFpUN2Q0TjhwNFBPQUwxeTJzOTRRanVxeno3bzRHbW9GUzBjblV3TU1KaUFKRXNlRnZlME1mZjVYc0hCdGZlNWVZalJjTFZvdFlzZw?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzd2poTEZsdW5IYmowcWdheF9KV3lWMzVoQk0zS2NXaFRra0ZNYlZLR1pNVzh0bzBheDVkaC0zNUxRemtROHRfdnpQY1VZX3Y1WmgwRXdRNjJQMmVVbGoxRnMyTzBlZGlwaExF?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TM2FuLXgwMERNNmF6ZnUtUlJlQkFRaVFCWmdNd181T0RQcTdzQXM2ZElXdjkyeXZfbHVDaUE5eTItV2cyajhOYTVkOU1SRjdrU1pZd1FIS1RsemJZWWhueU8zUHdKNFVwbHh3?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rUEdtNkNNdldjOW1fM18yeWpRWndCOG9jejNyV1hDaTI2NmFlVjJnMHgxNXNYd3lDZlE4VkxfX25vSjBSWlRYcHlNOGJZeFZsZi01VDZVUE5kMG96NVRDSkIxbXJqRTF2dl9RZVB4T2tJYlJqMGc?oc=5"
   ],
   "titles": [
    {
@@ -2374,7 +2375,7 @@
    "elite": false,
    "first_seen": "2026-12-06T16:33:42+00:00",
    "id": "id:https://interndoor.com/jobs/flam-artificial-intelligence-intern-4496402752",
-   "last_seen": "2026-12-06T17:24:47+00:00",
+   "last_seen": "2026-12-06T17:48:25+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-06T16:04:41+00:00",
    "posted_kind": "listed",
@@ -7462,6 +7463,28 @@
    "stipend_inr_month": null,
    "title": "Machine Learning Intern",
    "url": "https://www.linkedin.com/jobs/view/4496198863",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4496409567": {
+   "baseline": false,
+   "company": "SunsysTechsol Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T17:31:07+00:00",
+   "id": "li:4496409567",
+   "last_seen": "2026-12-06T17:31:07+00:00",
+   "location": "India",
+   "posted": "2026-12-06T17:02:11+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Cyber Security Intern",
+   "url": "https://www.linkedin.com/jobs/view/4496409567",
    "verifiable": false,
    "watch": ""
   },
@@ -12749,7 +12772,12 @@
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tRVRIa1daWEg5VWF6T3V6M2hILWxfbktfNzRNSUU4VWJMUDZMTVk3S0NfcllxYS1EVWx6aUJjTGZjb2xkQXJ1UGtkZGlxQnFDNkw2Vw?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMU41X1U4QjBFTTVqMU9jcE4xeU1QLUJYbXE3S1lsajNEY0QxZm9sMlpMUWhvblRUdlU1M3lLeTlDejJDTXdEeEtqM0I4S0tVRGtsM2Ztc3RvYjhGREtWUXh2LVFoZHZRYzdpVXdNYS1NV0VjWE02SlU2dDFEQTlfNTg2eVRUcWZr?oc=5",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMjRzU2otNFhwaENPcUxjWUY5WnJqVXAxZ01Pb21hS3JOYTNaR1Z5c1l4blh4S0VpYlp5Zlh6ZTBZTUZ6NEpTbmpyVGp4Q0JyY2s4YmRBTFN1Rl9zME9iR0ZqUmhWQXZZNVZzUFBCRDViZ3dtN0xEUzZpMHZibHBXX2VlNGxoR2tteXdYdE5tOU83cmN5TnlGRWFMVzZleEtIcWtaUFBhWDNfR1ByYWc2M2xSeHJXSG8xbTBUZHEzQ1NFUzdJNmFmTjJUeUczNnNwZHc?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQXhCWTNtZ3luTTZmendEczgydTFINGVIbXlRVTJVcWI2Qkxfc0tuZksyNUJycGd2c2NLUmxpWnJqQWpOTWZVcVRVbnQxQlFtdVMweHZvMlc0aF9LMTlUNzlOR3B4VDVzTVVQWEcxNzQ4SVAyQ0RXRzBrN3BFcWNyOWFmV3N2UFJOVDJ6VUVzMG52WFRCQnZvVGtlRlBvQ1FGNjVwdlVRMWVfUi1QbjdjS2xuS1VYMGtfZkt6dTU5c01mTENqMmpvb2l1RFVDaF9PRUE?oc=5"
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQXhCWTNtZ3luTTZmendEczgydTFINGVIbXlRVTJVcWI2Qkxfc0tuZksyNUJycGd2c2NLUmxpWnJqQWpOTWZVcVRVbnQxQlFtdVMweHZvMlc0aF9LMTlUNzlOR3B4VDVzTVVQWEcxNzQ4SVAyQ0RXRzBrN3BFcWNyOWFmV3N2UFJOVDJ6VUVzMG52WFRCQnZvVGtlRlBvQ1FGNjVwdlVRMWVfUi1QbjdjS2xuS1VYMGtfZkt6dTU5c01mTENqMmpvb2l1RFVDaF9PRUE?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TM2FuLXgwMERNNmF6ZnUtUlJlQkFRaVFCWmdNd181T0RQcTdzQXM2ZElXdjkyeXZfbHVDaUE5eTItV2cyajhOYTVkOU1SRjdrU1pZd1FIS1RsemJZWWhueU8zUHdKNFVwbHh3?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vOGdNc2UwQUVseTV2TXh4NXJfY1R6azVGT1FQQVdmXzhPdnBHR3BFbzF1VWhfZG95X1BxWFBSdVBLX1NmNmZ6aVdVTE5XTV9kZEd4aW1YVG1fckdOX1Mtemp6MzFDRjhWWERDY3ZsZF83aUJtRXc?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE81aEVlNXYxcVRlSk9VS3FPVy10eTdQY18wUTJTYnNUWDdVbUctZkhMSUFJdjBySGktaW13bEhpbVROWGJUNG9Mc1JqZE9NdFBra1cyWUh0SnY5dFJVVzlPeUxNU09PUEhPU1VqSVR3?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1WcnBfb0otVXRNVGtuYURWbHBndjA5Z0MwU3FpcWJiY09ydUlIcWhtSTJ4dEVCY3B0OGYyRzA4cUZaVEd6ZGRMaFhoRHFyWXBVc2JvQnhpeHdUS2dXRjl1ckNfcjlMb2hjd2ZUbk1zYlJlQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FelNENFEzUk4wYzVOcDdYWXRnSXVwbVdobnVMOUdHRXUtWFE1Rm02QkxDWjNwWjAxSkJ2U2k5NXhrNGZ0dzl2V3hLZzlMY1NBUVpoTTV1c20wSjRWUzN6TV9VcTNsTHo2SWpr?oc=5"
    ],
    "pages": {}
   },
@@ -12881,7 +12909,8 @@
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNWpsRmdoMGd1em40V2dXd0J4dG9PYS1BOGhTRXFycTRmZDRUXzMzMnZtd2NGb2ZLVmhxUFVmOXRrNFpoOHBPMUd2YWhDZ3puc3Q5NEdpcmYtanA3SXZMdVlCbG9pakxfUWh5RF83d0tXa2JkY3luMkttU1JCSzhPaXBtemEyeng3cS1xcnZPMHlFT1NKY29sb2NQZk8tYWNENEtyXzE3X295dFdYajFkOFU0VlBQSkttdzNxd0hjZDE5cTVGTFluUHlhMEh4bXA3TEJQQ0twMGdieU5wZW9pcmw1MjlIV25CWldLei1iZndIZ9IB9wFBVV95cUxPNWdWVWthR3hDX2RKQ1FOdThNUktMaW9DSkpWOTV0TmRIRmtqZFhzcmlJaEMtaFBwNGVHb2NybWFJb3l0a0x1VUJIVV9Bdk1Lb1BnYzE5WHNmc0JUa3FaOWphRk9hcFE3d1JTOUZKQklLdGZaN2Mtai1LM3pyXzl3SmJkM0VvLUFwaDV6eGdtSU1aa1BHZTRFRHUzQW9tZ2FzaU5mblFyajktYmhjMkxFY210Wk82SnZuc3FUT2ZvdTVLbmwydUYycnNUdjhFZjJuTUs2ZjViNXhvSnN3eGlfeklxMmd5b2ZmT2w3cWd0RWFxeHNzdmxB?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVZwWkFFbS1JZWNWc3o4bHljWWFGRmJZdU9IZlZuQWU5Z0VzcjVTamZkMnJ2ZE5RNEIxNU1BQVhyMG1qU0VHbVZ2UkRMQ3B1TTZPb2xnT0NoUTlkTGZNQWNqMzBpNmdtOXozLUpDVDdPOGM5YUJiUUd0U3d5MUgwX0NJbnJJUi1WaXVVTFNQVjY?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV2c2OFNTUU5uVHlFZ0FDUGZHaGtjWkNUQ3FiQ3hKRUNsRVhFRHhkWW90YTRDU1VVT3drZklNTW5Db196MXFqSzQ1UXFQRzBkejdzRUp2SDZsUm1YWkVmUGFyMGxKSUhfTVF5elE1RzZhNUpUZHlBMVUxaEtiS1FQVlVoVnVfQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNWdWVWthR3hDX2RKQ1FOdThNUktMaW9DSkpWOTV0TmRIRmtqZFhzcmlJaEMtaFBwNGVHb2NybWFJb3l0a0x1VUJIVV9Bdk1Lb1BnYzE5WHNmc0JUa3FaOWphRk9hcFE3d1JTOUZKQklLdGZaN2Mtai1LM3pyXzl3SmJkM0VvLUFwaDV6eGdtSU1aa1BHZTRFRHUzQW9tZ2FzaU5mblFyajktYmhjMkxFY210Wk82SnZuc3FUT2ZvdTVLbmwydUYycnNUdjhFZjJuTUs2ZjViNXhvSnN3eGlfeklxMmd5b2ZmT2w3cWd0RWFxeHNzdmxB0gH3AUFVX3lxTE81Z1ZVa2FHeENfZEpDUU51OE1SS0xpb0NKSlY5NXROZEhGa2pkWHNyaUloQy1oUHA0ZUdvY3JtYUlveXRrTHVVQkhVX0F2TUtvUGdjMTlYc2ZzQlRrcVo5amFGT2FwUTd3UlM5RkpCSUt0Zlo3Yy1qLUszenJfOXdKYmQzRW8tQXBoNXp4Z21JTVprUEdlNEVEdTNBb21nYXNpTmZuUXJqOS1iaGMyTEVjbXRaTzZKdm5zcVRPZm91NUtubDJ1RjJyc1R2OEVmMm5NSzZmNWI1eG9Kc3d4aV96SXEyZ3lvZmZPbDdxZ3RFYXF4c3N2bEE?oc=5"
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNWdWVWthR3hDX2RKQ1FOdThNUktMaW9DSkpWOTV0TmRIRmtqZFhzcmlJaEMtaFBwNGVHb2NybWFJb3l0a0x1VUJIVV9Bdk1Lb1BnYzE5WHNmc0JUa3FaOWphRk9hcFE3d1JTOUZKQklLdGZaN2Mtai1LM3pyXzl3SmJkM0VvLUFwaDV6eGdtSU1aa1BHZTRFRHUzQW9tZ2FzaU5mblFyajktYmhjMkxFY210Wk82SnZuc3FUT2ZvdTVLbmwydUYycnNUdjhFZjJuTUs2ZjViNXhvSnN3eGlfeklxMmd5b2ZmT2w3cWd0RWFxeHNzdmxB0gH3AUFVX3lxTE81Z1ZVa2FHeENfZEpDUU51OE1SS0xpb0NKSlY5NXROZEhGa2pkWHNyaUloQy1oUHA0ZUdvY3JtYUlveXRrTHVVQkhVX0F2TUtvUGdjMTlYc2ZzQlRrcVo5amFGT2FwUTd3UlM5RkpCSUt0Zlo3Yy1qLUszenJfOXdKYmQzRW8tQXBoNXp4Z21JTVprUEdlNEVEdTNBb21nYXNpTmZuUXJqOS1iaGMyTEVjbXRaTzZKdm5zcVRPZm91NUtubDJ1RjJyc1R2OEVmMm5NSzZmNWI1eG9Kc3d4aV96SXEyZ3lvZmZPbDdxZ3RFYXF4c3N2bEE?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TM2FuLXgwMERNNmF6ZnUtUlJlQkFRaVFCWmdNd181T0RQcTdzQXM2ZElXdjkyeXZfbHVDaUE5eTItV2cyajhOYTVkOU1SRjdrU1pZd1FIS1RsemJZWWhueU8zUHdKNFVwbHh3?oc=5"
    ],
    "pages": {}
   },
@@ -13247,13 +13276,6 @@
   "li:4498969386": "2026-12-06T12:52:51+00:00"
  },
  "scan_log": [
-  "2026-12-05T12:55:44+00:00",
-  "2026-12-05T12:56:44+00:00",
-  "2026-12-05T13:00:29+00:00",
-  "2026-12-05T13:06:18+00:00",
-  "2026-12-05T13:12:37+00:00",
-  "2026-12-05T13:18:27+00:00",
-  "2026-12-05T13:25:24+00:00",
   "2026-12-05T13:31:35+00:00",
   "2026-12-05T13:37:44+00:00",
   "2026-12-05T13:44:23+00:00",
@@ -13546,7 +13568,14 @@
   "2026-12-06T17:05:29+00:00",
   "2026-12-06T17:12:05+00:00",
   "2026-12-06T17:18:40+00:00",
-  "2026-12-06T17:24:47+00:00"
+  "2026-12-06T17:24:47+00:00",
+  "2026-12-06T17:31:07+00:00",
+  "2026-12-06T17:33:54+00:00",
+  "2026-12-06T17:34:54+00:00",
+  "2026-12-06T17:35:54+00:00",
+  "2026-12-06T17:36:54+00:00",
+  "2026-12-06T17:42:19+00:00",
+  "2026-12-06T17:48:25+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -13742,6 +13771,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 5,
    "note": ""
   },
   "lv:cred": {

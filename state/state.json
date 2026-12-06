@@ -35,6 +35,7 @@
   "carrier|intern": "2026-11-17T09:09:14+00:00",
   "carrier|internmechengrg": "2026-11-17T18:45:58+00:00",
   "cast|fullstackintern": "2026-12-04T12:03:12+00:00",
+  "cedisipartners|iosdeveloperintern": "2026-12-06T12:33:42+00:00",
   "cgi|aimlintern": "2026-11-25T02:07:26+00:00",
   "claritiai|producttechnologybusinessintern": "2026-12-05T13:56:59+00:00",
   "cloudsek|cybersecurityinternoffensivesecurity": "2026-11-26T08:32:51+00:00",
@@ -1139,6 +1140,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 5,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3773,7 +3778,7 @@
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
    "last_checked": "2026-12-06T02:35:51+00:00",
-   "last_seen": "2026-12-06T12:21:02+00:00",
+   "last_seen": "2026-12-06T12:46:21+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -10205,7 +10210,7 @@
    "elite": false,
    "first_seen": "2026-12-06T11:33:42+00:00",
    "id": "li:4497783625",
-   "last_seen": "2026-12-06T11:47:35+00:00",
+   "last_seen": "2026-12-06T12:39:59+00:00",
    "location": "India",
    "posted": "2026-12-06T11:20:53+00:00",
    "posted_kind": "posted",
@@ -10216,6 +10221,28 @@
    "stipend_inr_month": null,
    "title": "Frontend Developer Intern",
    "url": "https://www.linkedin.com/jobs/view/4497783625",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497783822": {
+   "baseline": false,
+   "company": "JobSPhere",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T12:33:42+00:00",
+   "id": "li:4497783822",
+   "last_seen": "2026-12-06T12:33:42+00:00",
+   "location": "India",
+   "posted": "2026-12-06T12:31:43+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "MERN Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497783822",
    "verifiable": false,
    "watch": ""
   },
@@ -10330,6 +10357,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497786743": {
+   "baseline": false,
+   "company": "JobSPhere",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T12:33:42+00:00",
+   "id": "li:4497786743",
+   "last_seen": "2026-12-06T12:33:42+00:00",
+   "location": "India",
+   "posted": "2026-12-06T12:31:43+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "MEAN Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497786743",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497787035": {
    "baseline": false,
    "company": "JobSPhere",
@@ -10405,7 +10454,7 @@
    "elite": false,
    "first_seen": "2026-12-06T11:47:35+00:00",
    "id": "li:4497791343",
-   "last_seen": "2026-12-06T11:47:35+00:00",
+   "last_seen": "2026-12-06T12:39:59+00:00",
    "location": "India",
    "posted": "2026-12-06T11:24:35+00:00",
    "posted_kind": "posted",
@@ -10484,6 +10533,28 @@
    "stipend_inr_month": null,
    "title": "AI Filmmaking Intern (On-site | Noida)",
    "url": "https://www.linkedin.com/jobs/view/4497796185",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4498001083": {
+   "baseline": false,
+   "company": "CeDISI Partners",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-06T12:33:42+00:00",
+   "id": "li:4498001083",
+   "last_seen": "2026-12-06T12:33:42+00:00",
+   "location": "Delhi, India",
+   "posted": "2026-12-06T12:18:43+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "iOS Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498001083",
    "verifiable": false,
    "watch": ""
   },
@@ -12869,8 +12940,10 @@
   "li:4497776922": "2026-12-06T11:33:42+00:00",
   "li:4497780546": "2026-12-06T06:38:54+00:00",
   "li:4497780825": "2026-12-06T11:33:42+00:00",
+  "li:4497781929": "2026-12-06T12:33:42+00:00",
   "li:4497787172": "2026-12-06T06:38:54+00:00",
   "li:4497796144": "2026-12-06T11:33:42+00:00",
+  "li:4497797267": "2026-12-06T12:33:42+00:00",
   "li:4498192685": "2026-12-03T16:56:54+00:00",
   "li:4498195608": "2026-12-03T16:56:54+00:00",
   "li:4498200492": "2026-12-03T17:22:52+00:00",
@@ -12886,10 +12959,6 @@
   "li:4498960549": "2026-12-06T08:44:22+00:00"
  },
  "scan_log": [
-  "2026-12-05T08:35:55+00:00",
-  "2026-12-05T08:42:46+00:00",
-  "2026-12-05T08:49:29+00:00",
-  "2026-12-05T08:56:02+00:00",
   "2026-12-05T09:02:09+00:00",
   "2026-12-05T09:08:18+00:00",
   "2026-12-05T09:12:38+00:00",
@@ -13185,7 +13254,11 @@
   "2026-12-06T12:02:24+00:00",
   "2026-12-06T12:08:40+00:00",
   "2026-12-06T12:15:10+00:00",
-  "2026-12-06T12:21:02+00:00"
+  "2026-12-06T12:21:02+00:00",
+  "2026-12-06T12:27:25+00:00",
+  "2026-12-06T12:33:42+00:00",
+  "2026-12-06T12:39:59+00:00",
+  "2026-12-06T12:46:21+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -13385,7 +13458,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 3,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

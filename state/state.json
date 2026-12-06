@@ -3779,7 +3779,7 @@
    "first_seen": "2026-12-05T05:31:09+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258",
    "last_checked": "2026-12-06T02:35:51+00:00",
-   "last_seen": "2026-12-06T13:36:46+00:00",
+   "last_seen": "2026-12-06T13:59:49+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-05T04:45:06+00:00",
    "posted_kind": "listed",
@@ -7442,7 +7442,7 @@
    "elite": false,
    "first_seen": "2026-12-06T12:52:51+00:00",
    "id": "li:4496412263",
-   "last_seen": "2026-12-06T13:11:39+00:00",
+   "last_seen": "2026-12-06T13:50:52+00:00",
    "location": "Pune District, Maharashtra, India",
    "posted": "2026-12-06T12:49:53+00:00",
    "posted_kind": "posted",
@@ -10189,7 +10189,7 @@
    "elite": false,
    "first_seen": "2026-12-06T13:05:36+00:00",
    "id": "li:4497781953",
-   "last_seen": "2026-12-06T13:11:39+00:00",
+   "last_seen": "2026-12-06T13:43:22+00:00",
    "location": "India",
    "posted": "2026-12-06T12:53:37+00:00",
    "posted_kind": "posted",
@@ -10278,7 +10278,7 @@
    "elite": false,
    "first_seen": "2026-12-06T12:33:42+00:00",
    "id": "li:4497783822",
-   "last_seen": "2026-12-06T13:11:39+00:00",
+   "last_seen": "2026-12-06T13:50:52+00:00",
    "location": "India",
    "posted": "2026-12-06T12:31:43+00:00",
    "posted_kind": "posted",
@@ -10411,7 +10411,7 @@
    "elite": false,
    "first_seen": "2026-12-06T12:33:42+00:00",
    "id": "li:4497786743",
-   "last_seen": "2026-12-06T13:11:39+00:00",
+   "last_seen": "2026-12-06T13:50:52+00:00",
    "location": "India",
    "posted": "2026-12-06T12:31:43+00:00",
    "posted_kind": "posted",
@@ -10479,7 +10479,7 @@
    "elite": false,
    "first_seen": "2026-12-06T12:52:51+00:00",
    "id": "li:4497788572",
-   "last_seen": "2026-12-06T13:11:39+00:00",
+   "last_seen": "2026-12-06T13:50:52+00:00",
    "location": "Dharamshala, Himachal Pradesh, India",
    "posted": "2026-12-06T12:47:53+00:00",
    "posted_kind": "posted",
@@ -10501,7 +10501,7 @@
    "elite": false,
    "first_seen": "2026-12-06T12:52:51+00:00",
    "id": "li:4497789542",
-   "last_seen": "2026-12-06T13:11:39+00:00",
+   "last_seen": "2026-12-06T13:50:52+00:00",
    "location": "Amritsar, Punjab, India",
    "posted": "2026-12-06T12:37:53+00:00",
    "posted_kind": "posted",
@@ -10657,7 +10657,7 @@
    "elite": false,
    "first_seen": "2026-12-06T13:05:36+00:00",
    "id": "li:4498002130",
-   "last_seen": "2026-12-06T13:11:39+00:00",
+   "last_seen": "2026-12-06T13:43:22+00:00",
    "location": "India",
    "posted": "2026-12-06T12:52:37+00:00",
    "posted_kind": "posted",
@@ -12423,7 +12423,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -12459,7 +12459,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -13074,13 +13074,6 @@
   "li:4498969386": "2026-12-06T12:52:51+00:00"
  },
  "scan_log": [
-  "2026-12-05T09:18:38+00:00",
-  "2026-12-05T09:19:38+00:00",
-  "2026-12-05T09:20:38+00:00",
-  "2026-12-05T09:26:02+00:00",
-  "2026-12-05T09:31:57+00:00",
-  "2026-12-05T09:38:25+00:00",
-  "2026-12-05T09:44:40+00:00",
   "2026-12-05T09:50:52+00:00",
   "2026-12-05T09:57:31+00:00",
   "2026-12-05T10:03:58+00:00",
@@ -13373,7 +13366,14 @@
   "2026-12-06T13:17:45+00:00",
   "2026-12-06T13:24:01+00:00",
   "2026-12-06T13:30:18+00:00",
-  "2026-12-06T13:36:46+00:00"
+  "2026-12-06T13:36:46+00:00",
+  "2026-12-06T13:43:22+00:00",
+  "2026-12-06T13:49:09+00:00",
+  "2026-12-06T13:50:52+00:00",
+  "2026-12-06T13:51:52+00:00",
+  "2026-12-06T13:52:52+00:00",
+  "2026-12-06T13:53:52+00:00",
+  "2026-12-06T13:59:49+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -13569,6 +13569,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

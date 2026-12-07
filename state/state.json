@@ -1225,10 +1225,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:cisco/Cisco_Careers": {
    "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
@@ -1455,7 +1451,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/alcon-apprentice-design-control-4499238894",
-   "last_seen": "2026-12-07T20:54:13+00:00",
+   "last_seen": "2026-12-07T21:20:01+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-07T11:34:15+00:00",
    "posted_kind": "listed",
@@ -1762,7 +1758,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-devops-engineering-4496448643",
-   "last_seen": "2026-12-07T20:54:13+00:00",
+   "last_seen": "2026-12-07T21:20:01+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T11:47:39+00:00",
    "posted_kind": "listed",
@@ -1786,7 +1782,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-platform-infrastructure-4496462132",
-   "last_seen": "2026-12-07T20:54:13+00:00",
+   "last_seen": "2026-12-07T21:20:01+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T11:50:13+00:00",
    "posted_kind": "listed",
@@ -2468,7 +2464,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
-   "last_seen": "2026-12-07T20:54:13+00:00",
+   "last_seen": "2026-12-07T21:20:01+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2546,7 +2542,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
-   "last_seen": "2026-12-07T20:54:13+00:00",
+   "last_seen": "2026-12-07T21:20:01+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -3277,7 +3273,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-4496453728",
-   "last_seen": "2026-12-07T20:54:13+00:00",
+   "last_seen": "2026-12-07T21:20:01+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-07T11:59:23+00:00",
    "posted_kind": "listed",
@@ -4296,7 +4292,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
-   "last_seen": "2026-12-07T20:54:13+00:00",
+   "last_seen": "2026-12-07T21:20:01+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -13158,7 +13154,7 @@
    "elite": false,
    "first_seen": "2026-12-07T20:15:29+00:00",
    "id": "li:4498620840",
-   "last_seen": "2026-12-07T20:41:33+00:00",
+   "last_seen": "2026-12-07T21:13:20+00:00",
    "location": "India",
    "posted": "2026-12-07T19:46:30+00:00",
    "posted_kind": "posted",
@@ -15328,7 +15324,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -15544,10 +15540,6 @@
   "li:4499237305": "2026-12-07T07:57:46+00:00"
  },
  "scan_log": [
-  "2026-12-06T21:22:05+00:00",
-  "2026-12-06T21:28:26+00:00",
-  "2026-12-06T21:34:50+00:00",
-  "2026-12-06T21:41:19+00:00",
   "2026-12-06T21:47:31+00:00",
   "2026-12-06T21:53:59+00:00",
   "2026-12-06T22:01:01+00:00",
@@ -15843,7 +15835,11 @@
   "2026-12-07T20:34:58+00:00",
   "2026-12-07T20:41:33+00:00",
   "2026-12-07T20:47:33+00:00",
-  "2026-12-07T20:54:13+00:00"
+  "2026-12-07T20:54:13+00:00",
+  "2026-12-07T21:00:35+00:00",
+  "2026-12-07T21:07:03+00:00",
+  "2026-12-07T21:13:20+00:00",
+  "2026-12-07T21:20:01+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -16039,6 +16035,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

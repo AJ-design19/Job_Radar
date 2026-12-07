@@ -249,6 +249,7 @@
   "oaknorth|aiintern": "2026-11-18T08:29:08+00:00",
   "oaknorth|interngenai": "2026-11-18T08:37:08+00:00",
   "ofpeoplefoundation|aidigitalinnovationinternremoteopenworldwide": "2026-12-06T14:05:59+00:00",
+  "onespotai|securityresearchinternagenticai": "2026-12-07T00:57:52+00:00",
   "oshohimalayaswellnessresort|aiengineerintern": "2026-12-06T12:52:51+00:00",
   "pairalabstechnologies|javaintern": "2026-12-05T08:35:55+00:00",
   "parkplacetechnologies|softwaredevelopmentintern": "2026-11-21T22:33:43+00:00",
@@ -1158,6 +1159,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 3,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 18,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -2366,7 +2371,7 @@
    "elite": false,
    "first_seen": "2026-12-06T16:33:42+00:00",
    "id": "id:https://interndoor.com/jobs/flam-artificial-intelligence-intern-4496402752",
-   "last_seen": "2026-12-07T00:51:24+00:00",
+   "last_seen": "2026-12-07T01:16:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-06T16:04:41+00:00",
    "posted_kind": "listed",
@@ -10960,6 +10965,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4498022810": {
+   "alerted_at": "2026-12-07T00:57:52+00:00",
+   "baseline": false,
+   "company": "OneSpotAI",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-07T00:57:52+00:00",
+   "id": "li:4498022810",
+   "last_seen": "2026-12-07T00:57:52+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-07T00:37:54+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Security Research Intern, Agentic AI",
+   "url": "https://www.linkedin.com/jobs/view/4498022810",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4498222478": {
    "alerted_at": "2026-12-03T17:57:27+00:00",
    "baseline": false,
@@ -11990,7 +12018,7 @@
    "elite": false,
    "first_seen": "2026-12-07T00:19:02+00:00",
    "id": "li:4499204472",
-   "last_seen": "2026-12-07T00:51:24+00:00",
+   "last_seen": "2026-12-07T00:57:52+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-07T00:11:03+00:00",
    "posted_kind": "posted",
@@ -12013,7 +12041,7 @@
    "elite": false,
    "first_seen": "2026-12-07T00:19:02+00:00",
    "id": "li:4499205440",
-   "last_seen": "2026-12-07T00:51:24+00:00",
+   "last_seen": "2026-12-07T00:57:52+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-07T00:11:03+00:00",
    "posted_kind": "posted",
@@ -13498,10 +13526,6 @@
   "li:4498969386": "2026-12-06T12:52:51+00:00"
  },
  "scan_log": [
-  "2026-12-05T20:10:51+00:00",
-  "2026-12-05T20:17:40+00:00",
-  "2026-12-05T20:24:18+00:00",
-  "2026-12-05T20:30:40+00:00",
   "2026-12-05T20:36:59+00:00",
   "2026-12-05T20:41:08+00:00",
   "2026-12-05T20:42:08+00:00",
@@ -13797,7 +13821,11 @@
   "2026-12-07T00:32:00+00:00",
   "2026-12-07T00:38:01+00:00",
   "2026-12-07T00:44:47+00:00",
-  "2026-12-07T00:51:24+00:00"
+  "2026-12-07T00:51:24+00:00",
+  "2026-12-07T00:57:52+00:00",
+  "2026-12-07T01:03:44+00:00",
+  "2026-12-07T01:10:17+00:00",
+  "2026-12-07T01:16:18+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -13997,7 +14025,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 3,
+   "fetched": 4,
    "note": ""
   },
   "lv:cred": {

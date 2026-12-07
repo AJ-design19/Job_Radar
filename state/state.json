@@ -1160,7 +1160,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 5,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -2375,7 +2375,7 @@
    "elite": false,
    "first_seen": "2026-12-06T16:33:42+00:00",
    "id": "id:https://interndoor.com/jobs/flam-artificial-intelligence-intern-4496402752",
-   "last_seen": "2026-12-07T01:39:32+00:00",
+   "last_seen": "2026-12-07T02:05:52+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-06T16:04:41+00:00",
    "posted_kind": "listed",
@@ -13226,7 +13226,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -13329,7 +13329,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -13530,10 +13530,6 @@
   "li:4498969386": "2026-12-06T12:52:51+00:00"
  },
  "scan_log": [
-  "2026-12-05T20:57:40+00:00",
-  "2026-12-05T21:03:50+00:00",
-  "2026-12-05T21:10:19+00:00",
-  "2026-12-05T21:16:34+00:00",
   "2026-12-05T21:22:47+00:00",
   "2026-12-05T21:29:29+00:00",
   "2026-12-05T21:35:57+00:00",
@@ -13829,7 +13825,11 @@
   "2026-12-07T01:26:40+00:00",
   "2026-12-07T01:27:40+00:00",
   "2026-12-07T01:33:28+00:00",
-  "2026-12-07T01:39:32+00:00"
+  "2026-12-07T01:39:32+00:00",
+  "2026-12-07T01:46:17+00:00",
+  "2026-12-07T01:52:59+00:00",
+  "2026-12-07T01:59:35+00:00",
+  "2026-12-07T02:05:52+00:00"
  ],
  "source_stats": {
   "ab:linear": {

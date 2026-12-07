@@ -1160,6 +1160,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 3,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 22,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -2382,7 +2386,7 @@
    "first_seen": "2026-12-06T16:33:42+00:00",
    "id": "id:https://interndoor.com/jobs/flam-artificial-intelligence-intern-4496402752",
    "last_checked": "2026-12-07T02:31:32+00:00",
-   "last_seen": "2026-12-07T03:41:15+00:00",
+   "last_seen": "2026-12-07T04:06:45+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-06T16:04:41+00:00",
    "posted_kind": "listed",
@@ -11050,6 +11054,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4498052401": {
+   "baseline": false,
+   "company": "JobSPhere",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-07T03:47:48+00:00",
+   "id": "li:4498052401",
+   "last_seen": "2026-12-07T03:47:48+00:00",
+   "location": "India",
+   "posted": "2026-12-07T03:46:49+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "MERN Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498052401",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4498222478": {
    "alerted_at": "2026-12-03T17:57:27+00:00",
    "baseline": false,
@@ -13588,10 +13614,6 @@
   "li:4498969386": "2026-12-06T12:52:51+00:00"
  },
  "scan_log": [
-  "2026-12-05T23:02:42+00:00",
-  "2026-12-05T23:09:21+00:00",
-  "2026-12-05T23:15:50+00:00",
-  "2026-12-05T23:22:19+00:00",
   "2026-12-05T23:28:35+00:00",
   "2026-12-05T23:34:49+00:00",
   "2026-12-05T23:41:09+00:00",
@@ -13887,7 +13909,11 @@
   "2026-12-07T03:22:53+00:00",
   "2026-12-07T03:28:57+00:00",
   "2026-12-07T03:35:04+00:00",
-  "2026-12-07T03:41:15+00:00"
+  "2026-12-07T03:41:15+00:00",
+  "2026-12-07T03:47:48+00:00",
+  "2026-12-07T03:54:17+00:00",
+  "2026-12-07T04:00:37+00:00",
+  "2026-12-07T04:06:45+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -14087,7 +14113,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 1,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

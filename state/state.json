@@ -1224,6 +1224,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1474,7 +1478,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/alcon-apprentice-design-control-4499238894",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-07T11:34:15+00:00",
    "posted_kind": "listed",
@@ -1757,7 +1761,7 @@
    "elite": false,
    "first_seen": "2026-12-07T11:54:59+00:00",
    "id": "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-applied-ai-platforms-4496464034",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T11:01:43+00:00",
    "posted_kind": "listed",
@@ -1781,7 +1785,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-devops-engineering-4496448643",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T11:47:39+00:00",
    "posted_kind": "listed",
@@ -1805,7 +1809,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-platform-infrastructure-4496462132",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T11:50:13+00:00",
    "posted_kind": "listed",
@@ -1933,7 +1937,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/carousell-data-scientist-intern-ats-smartrecruiters-carousellgroup-744000165714964",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Bengaluru, in",
    "posted": "2026-12-07T10:16:55+00:00",
    "posted_kind": "listed",
@@ -2487,7 +2491,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2565,7 +2569,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -3296,7 +3300,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-4496453728",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-07T11:59:23+00:00",
    "posted_kind": "listed",
@@ -4315,7 +4319,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -5675,7 +5679,7 @@
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-07T19:52:26+00:00",
+   "last_seen": "2026-12-07T20:04:56+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -15330,7 +15334,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -15539,8 +15543,6 @@
   "li:4499237305": "2026-12-07T07:57:46+00:00"
  },
  "scan_log": [
-  "2026-12-06T21:13:29+00:00",
-  "2026-12-06T21:14:29+00:00",
   "2026-12-06T21:15:29+00:00",
   "2026-12-06T21:22:05+00:00",
   "2026-12-06T21:28:26+00:00",
@@ -15838,7 +15840,9 @@
   "2026-12-07T19:39:00+00:00",
   "2026-12-07T19:40:00+00:00",
   "2026-12-07T19:46:20+00:00",
-  "2026-12-07T19:52:26+00:00"
+  "2026-12-07T19:52:26+00:00",
+  "2026-12-07T19:58:56+00:00",
+  "2026-12-07T20:04:56+00:00"
  ],
  "source_stats": {
   "ab:linear": {

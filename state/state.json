@@ -89,6 +89,7 @@
   "cqual|softwaredevelopmentintern": "2026-12-05T13:18:27+00:00",
   "crearemind|webdeveloperintern": "2026-12-05T08:56:02+00:00",
   "credflowai|backenddeveloperinternship": "2026-11-29T18:06:57+00:00",
+  "creo|aiintern": "2026-12-07T22:44:21+00:00",
   "crizacltd|businessdevelopmentandmarketresearchintern": "2026-12-04T04:39:19+00:00",
   "crossinginfotech|backenddeveloperintern": "2026-12-07T05:07:20+00:00",
   "crossinginfotech|computerscienceengineerintern": "2026-12-07T04:44:13+00:00",
@@ -1227,10 +1228,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 4,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1485,7 +1482,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/alcon-apprentice-design-control-4499238894",
-   "last_seen": "2026-12-07T22:31:43+00:00",
+   "last_seen": "2026-12-07T22:57:06+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-07T11:34:15+00:00",
    "posted_kind": "listed",
@@ -1792,7 +1789,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-devops-engineering-4496448643",
-   "last_seen": "2026-12-07T22:31:43+00:00",
+   "last_seen": "2026-12-07T22:57:06+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T11:47:39+00:00",
    "posted_kind": "listed",
@@ -1816,7 +1813,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-platform-infrastructure-4496462132",
-   "last_seen": "2026-12-07T22:31:43+00:00",
+   "last_seen": "2026-12-07T22:57:06+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T11:50:13+00:00",
    "posted_kind": "listed",
@@ -2498,7 +2495,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
-   "last_seen": "2026-12-07T22:31:43+00:00",
+   "last_seen": "2026-12-07T22:57:06+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2576,7 +2573,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
-   "last_seen": "2026-12-07T22:31:43+00:00",
+   "last_seen": "2026-12-07T22:57:06+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -3307,7 +3304,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-4496453728",
-   "last_seen": "2026-12-07T22:31:43+00:00",
+   "last_seen": "2026-12-07T22:57:06+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-07T11:59:23+00:00",
    "posted_kind": "listed",
@@ -4326,7 +4323,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
-   "last_seen": "2026-12-07T22:31:43+00:00",
+   "last_seen": "2026-12-07T22:57:06+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -8675,6 +8672,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4496804956": {
+   "alerted_at": "2026-12-07T22:44:21+00:00",
+   "baseline": false,
+   "company": "Creo",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-07T22:44:21+00:00",
+   "id": "li:4496804956",
+   "last_seen": "2026-12-07T22:57:06+00:00",
+   "location": "India",
+   "posted": "2026-12-07T22:34:24+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Intern",
+   "url": "https://www.linkedin.com/jobs/view/4496804956",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497147050": {
    "baseline": false,
    "company": "FuseCake",
@@ -12721,7 +12741,7 @@
    "elite": false,
    "first_seen": "2026-12-07T22:17:06+00:00",
    "id": "li:4498296986",
-   "last_seen": "2026-12-07T22:20:06+00:00",
+   "last_seen": "2026-12-07T22:44:21+00:00",
    "location": "Delhi, Delhi, India",
    "posted": "2026-12-07T22:07:10+00:00",
    "posted_kind": "posted",
@@ -15052,7 +15072,7 @@
    "pages": {}
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -15208,7 +15228,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -15374,7 +15394,7 @@
    "pages": {}
   },
   "Walmart CodeHers": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -15597,10 +15617,6 @@
   "li:4499237305": "2026-12-07T07:57:46+00:00"
  },
  "scan_log": [
-  "2026-12-06T23:20:30+00:00",
-  "2026-12-06T23:21:30+00:00",
-  "2026-12-06T23:27:43+00:00",
-  "2026-12-06T23:34:02+00:00",
   "2026-12-06T23:40:22+00:00",
   "2026-12-06T23:46:52+00:00",
   "2026-12-06T23:53:12+00:00",
@@ -15896,7 +15912,11 @@
   "2026-12-07T22:21:06+00:00",
   "2026-12-07T22:22:06+00:00",
   "2026-12-07T22:25:21+00:00",
-  "2026-12-07T22:31:43+00:00"
+  "2026-12-07T22:31:43+00:00",
+  "2026-12-07T22:38:11+00:00",
+  "2026-12-07T22:44:21+00:00",
+  "2026-12-07T22:50:45+00:00",
+  "2026-12-07T22:57:06+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -16092,6 +16112,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

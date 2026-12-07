@@ -328,6 +328,7 @@
   "techolution|pythonaiintern": "2026-11-16T15:56:58+00:00",
   "techracpvtltd|aiengineerintern": "2026-12-05T08:35:55+00:00",
   "techsculpttechnologiespvtltd|aipoweredfullstackdeveloperintern": "2026-12-05T19:25:30+00:00",
+  "teradata|innovationandautomationintern": "2026-12-07T06:10:27+00:00",
   "thales|embeddedsoftwareintern": "2026-11-10T18:01:49+00:00",
   "thales|softwareintern": "2026-11-10T18:01:49+00:00",
   "thekahanikaars|aisocialmediacontentcreationinternsremote": "2026-12-04T06:35:09+00:00",
@@ -2393,7 +2394,7 @@
    "first_seen": "2026-12-06T16:33:42+00:00",
    "id": "id:https://interndoor.com/jobs/flam-artificial-intelligence-intern-4496402752",
    "last_checked": "2026-12-07T02:31:32+00:00",
-   "last_seen": "2026-12-07T05:45:12+00:00",
+   "last_seen": "2026-12-07T06:10:27+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-06T16:04:41+00:00",
    "posted_kind": "listed",
@@ -5011,6 +5012,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4498075460": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4498075460/",
+   "baseline": false,
+   "company": "Teradata",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-07T06:10:27+00:00",
+   "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4498075460",
+   "last_seen": "2026-12-07T06:10:27+00:00",
+   "location": "Navi Mumbai, Maharashtra, India",
+   "posted": "2026-12-07T05:58:28+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Innovation and Automation Intern",
+   "url": "https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4498075460",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/thales-embedded-software-intern-4489623386": {
    "baseline": false,
    "closed_strikes": 0,
@@ -7609,7 +7634,7 @@
    "elite": false,
    "first_seen": "2026-12-07T05:45:12+00:00",
    "id": "li:4496421748",
-   "last_seen": "2026-12-07T05:45:12+00:00",
+   "last_seen": "2026-12-07T06:10:27+00:00",
    "location": "Haveli, Maharashtra, India",
    "posted": "2026-12-07T05:42:13+00:00",
    "posted_kind": "posted",
@@ -7632,7 +7657,7 @@
    "elite": false,
    "first_seen": "2026-12-07T05:32:29+00:00",
    "id": "li:4496431358",
-   "last_seen": "2026-12-07T05:45:12+00:00",
+   "last_seen": "2026-12-07T06:10:27+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-07T05:20:30+00:00",
    "posted_kind": "posted",
@@ -11290,7 +11315,7 @@
    "elite": false,
    "first_seen": "2026-12-07T05:32:29+00:00",
    "id": "li:4498058981",
-   "last_seen": "2026-12-07T05:45:12+00:00",
+   "last_seen": "2026-12-07T06:10:27+00:00",
    "location": "India",
    "posted": "2026-12-07T05:20:30+00:00",
    "posted_kind": "posted",
@@ -11400,7 +11425,7 @@
    "elite": false,
    "first_seen": "2026-12-07T05:38:54+00:00",
    "id": "li:4498083009",
-   "last_seen": "2026-12-07T05:38:54+00:00",
+   "last_seen": "2026-12-07T06:10:27+00:00",
    "location": "India",
    "posted": "2026-12-07T05:27:56+00:00",
    "posted_kind": "posted",
@@ -13336,7 +13361,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -13841,6 +13866,7 @@
   "id:https://interndoor.com/jobs/volody-qa-intern-mumbai-based-only-4498895000": "2026-12-05T08:03:18+00:00",
   "id:https://interndoor.com/jobs/volody-software-tester-intern-4490435985": "2026-11-17T12:51:27+00:00",
   "id:https://interndoor.com/jobs/volody-software-tester-intern-mumbai-based-only-4493728984": "2026-11-23T09:45:44+00:00",
+  "id:https://interndoor.com/jobs/wabtec-software-development-trainee-ats-smartrecruiters-wabtec-3743990016895925": "2026-12-07T06:10:27+00:00",
   "id:https://interndoor.com/jobs/wex-software-development-trainee-1-4498534647": "2026-12-04T15:11:26+00:00",
   "id:https://interndoor.com/jobs/wex-software-development-trainee-4498514932": "2026-12-04T12:16:21+00:00",
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00",
@@ -13988,10 +14014,6 @@
   "li:4499211944": "2026-12-07T05:32:29+00:00"
  },
  "scan_log": [
-  "2026-12-06T01:21:57+00:00",
-  "2026-12-06T01:28:36+00:00",
-  "2026-12-06T01:34:54+00:00",
-  "2026-12-06T01:41:34+00:00",
   "2026-12-06T01:48:06+00:00",
   "2026-12-06T01:54:38+00:00",
   "2026-12-06T02:01:06+00:00",
@@ -14287,7 +14309,11 @@
   "2026-12-07T05:26:18+00:00",
   "2026-12-07T05:32:29+00:00",
   "2026-12-07T05:38:54+00:00",
-  "2026-12-07T05:45:12+00:00"
+  "2026-12-07T05:45:12+00:00",
+  "2026-12-07T05:51:48+00:00",
+  "2026-12-07T05:58:03+00:00",
+  "2026-12-07T06:03:52+00:00",
+  "2026-12-07T06:10:27+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -14487,7 +14513,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 18,
    "note": ""
   },
   "lv:cred": {

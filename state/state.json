@@ -178,6 +178,7 @@
   "inspotit|fullstackdeveloperinternfreshers": "2026-12-06T09:22:39+00:00",
   "inspotit|generativeaiinternfreshers": "2026-12-06T09:22:39+00:00",
   "internovoventures|aigrowthopsintern": "2026-12-07T05:32:29+00:00",
+  "internovoventures|devopsintern": "2026-12-07T06:55:05+00:00",
   "iqvia|intern": "2026-11-24T13:08:56+00:00",
   "irdeto|socintern": "2026-11-06T19:40:22+00:00",
   "isourse|aimlengineerinternship": "2026-11-14T03:15:11+00:00",
@@ -2398,7 +2399,7 @@
    "first_seen": "2026-12-06T16:33:42+00:00",
    "id": "id:https://interndoor.com/jobs/flam-artificial-intelligence-intern-4496402752",
    "last_checked": "2026-12-07T02:31:32+00:00",
-   "last_seen": "2026-12-07T06:36:02+00:00",
+   "last_seen": "2026-12-07T07:01:30+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-06T16:04:41+00:00",
    "posted_kind": "listed",
@@ -5025,7 +5026,7 @@
    "elite": false,
    "first_seen": "2026-12-07T06:10:27+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4498075460",
-   "last_seen": "2026-12-07T06:36:02+00:00",
+   "last_seen": "2026-12-07T07:01:30+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-07T05:58:28+00:00",
    "posted_kind": "listed",
@@ -7638,7 +7639,7 @@
    "elite": false,
    "first_seen": "2026-12-07T05:45:12+00:00",
    "id": "li:4496421748",
-   "last_seen": "2026-12-07T06:29:24+00:00",
+   "last_seen": "2026-12-07T06:42:26+00:00",
    "location": "Haveli, Maharashtra, India",
    "posted": "2026-12-07T05:42:13+00:00",
    "posted_kind": "posted",
@@ -7683,7 +7684,7 @@
    "elite": false,
    "first_seen": "2026-12-07T06:36:02+00:00",
    "id": "li:4496425840",
-   "last_seen": "2026-12-07T06:36:02+00:00",
+   "last_seen": "2026-12-07T07:01:30+00:00",
    "location": "India",
    "posted": "2026-12-07T06:32:03+00:00",
    "posted_kind": "posted",
@@ -7697,6 +7698,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4496426748": {
+   "baseline": false,
+   "company": "Internovo Ventures",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-07T06:55:05+00:00",
+   "id": "li:4496426748",
+   "last_seen": "2026-12-07T07:01:30+00:00",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-12-07T06:42:06+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "DevOps Intern",
+   "url": "https://www.linkedin.com/jobs/view/4496426748",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4496431358": {
    "alerted_at": "2026-12-07T05:32:29+00:00",
    "baseline": false,
@@ -7706,7 +7729,7 @@
    "elite": false,
    "first_seen": "2026-12-07T05:32:29+00:00",
    "id": "li:4496431358",
-   "last_seen": "2026-12-07T06:36:02+00:00",
+   "last_seen": "2026-12-07T06:42:26+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-07T05:20:30+00:00",
    "posted_kind": "posted",
@@ -7751,7 +7774,7 @@
    "elite": false,
    "first_seen": "2026-12-07T06:36:02+00:00",
    "id": "li:4496440249",
-   "last_seen": "2026-12-07T06:36:02+00:00",
+   "last_seen": "2026-12-07T07:01:30+00:00",
    "location": "Bangalore Urban, Karnataka, India",
    "posted": "2026-12-07T06:29:03+00:00",
    "posted_kind": "posted",
@@ -11409,7 +11432,7 @@
    "elite": false,
    "first_seen": "2026-12-07T05:32:29+00:00",
    "id": "li:4498058981",
-   "last_seen": "2026-12-07T06:36:02+00:00",
+   "last_seen": "2026-12-07T06:42:26+00:00",
    "location": "India",
    "posted": "2026-12-07T05:20:30+00:00",
    "posted_kind": "posted",
@@ -13543,7 +13566,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -13894,7 +13917,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -14108,10 +14131,6 @@
   "li:4499211944": "2026-12-07T05:32:29+00:00"
  },
  "scan_log": [
-  "2026-12-06T02:13:46+00:00",
-  "2026-12-06T02:19:50+00:00",
-  "2026-12-06T02:25:29+00:00",
-  "2026-12-06T02:26:29+00:00",
   "2026-12-06T02:27:29+00:00",
   "2026-12-06T02:28:29+00:00",
   "2026-12-06T02:29:29+00:00",
@@ -14407,7 +14426,11 @@
   "2026-12-07T06:16:33+00:00",
   "2026-12-07T06:23:03+00:00",
   "2026-12-07T06:29:24+00:00",
-  "2026-12-07T06:36:02+00:00"
+  "2026-12-07T06:36:02+00:00",
+  "2026-12-07T06:42:26+00:00",
+  "2026-12-07T06:48:54+00:00",
+  "2026-12-07T06:55:05+00:00",
+  "2026-12-07T07:01:30+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -14607,7 +14630,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 19,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

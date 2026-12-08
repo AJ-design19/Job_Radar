@@ -1276,10 +1276,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 12,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1869,7 +1865,7 @@
    "elite": false,
    "first_seen": "2026-12-08T17:59:35+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-trainee-ai-engineer-4500011384",
-   "last_seen": "2026-12-08T19:51:08+00:00",
+   "last_seen": "2026-12-08T20:15:44+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T16:54:55+00:00",
    "posted_kind": "listed",
@@ -5099,7 +5095,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/q2-machine-learning-engineer-intern-4499856333",
-   "last_seen": "2026-12-08T19:51:08+00:00",
+   "last_seen": "2026-12-08T20:15:44+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T11:24:52+00:00",
    "posted_kind": "listed",
@@ -5441,7 +5437,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-data-engineering-4499850581",
-   "last_seen": "2026-12-08T19:51:08+00:00",
+   "last_seen": "2026-12-08T20:15:44+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-08T11:04:32+00:00",
    "posted_kind": "listed",
@@ -5830,7 +5826,7 @@
    "elite": false,
    "first_seen": "2026-12-08T14:00:33+00:00",
    "id": "id:https://interndoor.com/jobs/uniphore-full-stack-ai-engineer-internship-4499856810",
-   "last_seen": "2026-12-08T19:51:08+00:00",
+   "last_seen": "2026-12-08T20:15:44+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:14:17+00:00",
    "posted_kind": "listed",
@@ -16925,7 +16921,7 @@
    "pages": {}
   },
   "Walmart CodeHers": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -17168,10 +17164,6 @@
   "li:4500019661": "2026-12-08T17:59:35+00:00"
  },
  "scan_log": [
-  "2026-12-08T05:59:43+00:00",
-  "2026-12-08T06:06:11+00:00",
-  "2026-12-08T06:09:32+00:00",
-  "2026-12-08T06:10:32+00:00",
   "2026-12-08T06:11:32+00:00",
   "2026-12-08T06:12:32+00:00",
   "2026-12-08T06:13:32+00:00",
@@ -17467,7 +17459,11 @@
   "2026-12-08T19:31:36+00:00",
   "2026-12-08T19:38:03+00:00",
   "2026-12-08T19:44:42+00:00",
-  "2026-12-08T19:51:08+00:00"
+  "2026-12-08T19:51:08+00:00",
+  "2026-12-08T19:57:44+00:00",
+  "2026-12-08T20:03:24+00:00",
+  "2026-12-08T20:09:33+00:00",
+  "2026-12-08T20:15:44+00:00"
  ],
  "source_stats": {
   "ab:linear": {

@@ -320,6 +320,7 @@
   "philips|softwareintern": "2026-11-26T19:35:19+00:00",
   "planystechnologies|cintern": "2026-12-01T05:42:04+00:00",
   "proofpoint|airesearchintern": "2026-12-03T17:57:27+00:00",
+  "pullfactor|contentwritingresearchintern": "2026-12-08T01:48:11+00:00",
   "q2|softwareengineerintern": "2026-12-04T11:01:24+00:00",
   "qad|apprenticeengineer": "2026-12-04T13:07:57+00:00",
   "qpiai|cybersecurityintern": "2026-11-23T11:35:44+00:00",
@@ -1231,10 +1232,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 5,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -2502,7 +2499,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
-   "last_seen": "2026-12-08T01:29:03+00:00",
+   "last_seen": "2026-12-08T01:48:11+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2580,7 +2577,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
-   "last_seen": "2026-12-08T01:29:03+00:00",
+   "last_seen": "2026-12-08T01:48:11+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -4306,7 +4303,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
-   "last_seen": "2026-12-08T01:29:03+00:00",
+   "last_seen": "2026-12-08T01:48:11+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -13250,6 +13247,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4498683078": {
+   "baseline": false,
+   "company": "PULL|factor",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T01:48:11+00:00",
+   "id": "li:4498683078",
+   "last_seen": "2026-12-08T01:48:11+00:00",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted": "2026-12-08T01:45:15+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Content Writing & Research Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498683078",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4498829618": {
    "baseline": false,
    "company": "GrowthGear",
@@ -14913,7 +14932,7 @@
  },
  "programs": {
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -15370,7 +15389,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -15668,9 +15687,6 @@
   "li:4499237305": "2026-12-07T07:57:46+00:00"
  },
  "scan_log": [
-  "2026-12-07T02:31:42+00:00",
-  "2026-12-07T02:57:56+00:00",
-  "2026-12-07T02:58:56+00:00",
   "2026-12-07T02:59:56+00:00",
   "2026-12-07T03:00:56+00:00",
   "2026-12-07T03:03:46+00:00",
@@ -15967,7 +15983,10 @@
   "2026-12-08T01:09:50+00:00",
   "2026-12-08T01:16:18+00:00",
   "2026-12-08T01:22:53+00:00",
-  "2026-12-08T01:29:03+00:00"
+  "2026-12-08T01:29:03+00:00",
+  "2026-12-08T01:35:04+00:00",
+  "2026-12-08T01:41:36+00:00",
+  "2026-12-08T01:48:11+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -16167,7 +16186,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

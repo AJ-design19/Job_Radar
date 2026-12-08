@@ -1277,7 +1277,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 2,
+   "count": 1,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -1861,7 +1861,7 @@
    "elite": false,
    "first_seen": "2026-12-08T17:59:35+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-trainee-ai-engineer-4500011384",
-   "last_seen": "2026-12-08T22:17:34+00:00",
+   "last_seen": "2026-12-08T22:43:20+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T16:54:55+00:00",
    "posted_kind": "listed",
@@ -5015,7 +5015,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/philips-software-intern-4498681662",
-   "last_seen": "2026-12-08T22:17:34+00:00",
+   "last_seen": "2026-12-08T22:43:20+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:26:49+00:00",
    "posted_kind": "listed",
@@ -5091,7 +5091,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/q2-machine-learning-engineer-intern-4499856333",
-   "last_seen": "2026-12-08T22:17:34+00:00",
+   "last_seen": "2026-12-08T22:43:20+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T11:24:52+00:00",
    "posted_kind": "listed",
@@ -5433,7 +5433,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-data-engineering-4499850581",
-   "last_seen": "2026-12-08T22:17:34+00:00",
+   "last_seen": "2026-12-08T22:43:20+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-08T11:04:32+00:00",
    "posted_kind": "listed",
@@ -16379,7 +16379,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -16924,7 +16924,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -17161,10 +17161,6 @@
   "li:4500019661": "2026-12-08T17:59:35+00:00"
  },
  "scan_log": [
-  "2026-12-08T07:45:09+00:00",
-  "2026-12-08T07:46:09+00:00",
-  "2026-12-08T07:47:09+00:00",
-  "2026-12-08T07:48:09+00:00",
   "2026-12-08T07:49:09+00:00",
   "2026-12-08T07:50:09+00:00",
   "2026-12-08T07:51:09+00:00",
@@ -17460,7 +17456,11 @@
   "2026-12-08T21:59:02+00:00",
   "2026-12-08T22:05:14+00:00",
   "2026-12-08T22:11:28+00:00",
-  "2026-12-08T22:17:34+00:00"
+  "2026-12-08T22:17:34+00:00",
+  "2026-12-08T22:24:01+00:00",
+  "2026-12-08T22:30:39+00:00",
+  "2026-12-08T22:36:48+00:00",
+  "2026-12-08T22:43:20+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -17660,7 +17660,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 1,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

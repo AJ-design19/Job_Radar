@@ -1233,10 +1233,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 9,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -2510,7 +2506,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T04:13:19+00:00",
+   "last_seen": "2026-12-08T04:38:47+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2590,7 +2586,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T04:13:19+00:00",
+   "last_seen": "2026-12-08T04:38:47+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -4322,7 +4318,7 @@
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T04:13:19+00:00",
+   "last_seen": "2026-12-08T04:38:47+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -14215,7 +14211,7 @@
    "elite": false,
    "first_seen": "2026-12-08T04:01:45+00:00",
    "id": "li:4499492503",
-   "last_seen": "2026-12-08T04:06:45+00:00",
+   "last_seen": "2026-12-08T04:38:47+00:00",
    "location": "India",
    "posted": "2026-12-08T04:00:47+00:00",
    "posted_kind": "posted",
@@ -14237,7 +14233,7 @@
    "elite": false,
    "first_seen": "2026-12-08T03:59:45+00:00",
    "id": "li:4499499146",
-   "last_seen": "2026-12-08T04:06:45+00:00",
+   "last_seen": "2026-12-08T04:38:47+00:00",
    "location": "India",
    "posted": "2026-12-08T03:43:46+00:00",
    "posted_kind": "posted",
@@ -14259,7 +14255,7 @@
    "elite": false,
    "first_seen": "2026-12-08T03:59:45+00:00",
    "id": "li:4499802135",
-   "last_seen": "2026-12-08T04:06:45+00:00",
+   "last_seen": "2026-12-08T04:38:47+00:00",
    "location": "India",
    "posted": "2026-12-08T03:57:46+00:00",
    "posted_kind": "posted",
@@ -14281,7 +14277,7 @@
    "elite": false,
    "first_seen": "2026-12-08T03:59:45+00:00",
    "id": "li:4499805050",
-   "last_seen": "2026-12-08T04:06:45+00:00",
+   "last_seen": "2026-12-08T04:38:47+00:00",
    "location": "India",
    "posted": "2026-12-08T03:50:46+00:00",
    "posted_kind": "posted",
@@ -15823,10 +15819,6 @@
   "li:4499495311": "2026-12-08T03:59:45+00:00"
  },
  "scan_log": [
-  "2026-12-07T05:26:18+00:00",
-  "2026-12-07T05:32:29+00:00",
-  "2026-12-07T05:38:54+00:00",
-  "2026-12-07T05:45:12+00:00",
   "2026-12-07T05:51:48+00:00",
   "2026-12-07T05:58:03+00:00",
   "2026-12-07T06:03:52+00:00",
@@ -16122,7 +16114,11 @@
   "2026-12-08T04:04:45+00:00",
   "2026-12-08T04:05:45+00:00",
   "2026-12-08T04:06:45+00:00",
-  "2026-12-08T04:13:19+00:00"
+  "2026-12-08T04:13:19+00:00",
+  "2026-12-08T04:19:58+00:00",
+  "2026-12-08T04:26:29+00:00",
+  "2026-12-08T04:32:48+00:00",
+  "2026-12-08T04:38:47+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -16322,7 +16318,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 11,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

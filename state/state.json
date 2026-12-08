@@ -1276,6 +1276,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 12,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1865,7 +1869,7 @@
    "elite": false,
    "first_seen": "2026-12-08T17:59:35+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-trainee-ai-engineer-4500011384",
-   "last_seen": "2026-12-08T19:25:11+00:00",
+   "last_seen": "2026-12-08T19:51:08+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T16:54:55+00:00",
    "posted_kind": "listed",
@@ -5095,7 +5099,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/q2-machine-learning-engineer-intern-4499856333",
-   "last_seen": "2026-12-08T19:25:11+00:00",
+   "last_seen": "2026-12-08T19:51:08+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T11:24:52+00:00",
    "posted_kind": "listed",
@@ -5437,7 +5441,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-data-engineering-4499850581",
-   "last_seen": "2026-12-08T19:25:11+00:00",
+   "last_seen": "2026-12-08T19:51:08+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-08T11:04:32+00:00",
    "posted_kind": "listed",
@@ -5826,7 +5830,7 @@
    "elite": false,
    "first_seen": "2026-12-08T14:00:33+00:00",
    "id": "id:https://interndoor.com/jobs/uniphore-full-stack-ai-engineer-internship-4499856810",
-   "last_seen": "2026-12-08T19:25:11+00:00",
+   "last_seen": "2026-12-08T19:51:08+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:14:17+00:00",
    "posted_kind": "listed",
@@ -10040,7 +10044,7 @@
    "elite": false,
    "first_seen": "2026-12-08T19:08:35+00:00",
    "id": "li:4497477424",
-   "last_seen": "2026-12-08T19:25:11+00:00",
+   "last_seen": "2026-12-08T19:31:36+00:00",
    "location": "India",
    "posted": "2026-12-08T18:57:57+00:00",
    "posted_kind": "posted",
@@ -10062,7 +10066,7 @@
    "elite": false,
    "first_seen": "2026-12-08T18:30:34+00:00",
    "id": "li:4497480182",
-   "last_seen": "2026-12-08T19:25:11+00:00",
+   "last_seen": "2026-12-08T19:31:36+00:00",
    "location": "Mangaluru, Karnataka, India",
    "posted": "2026-12-08T18:29:35+00:00",
    "posted_kind": "posted",
@@ -17164,10 +17168,6 @@
   "li:4500019661": "2026-12-08T17:59:35+00:00"
  },
  "scan_log": [
-  "2026-12-08T05:34:04+00:00",
-  "2026-12-08T05:40:40+00:00",
-  "2026-12-08T05:46:58+00:00",
-  "2026-12-08T05:53:31+00:00",
   "2026-12-08T05:59:43+00:00",
   "2026-12-08T06:06:11+00:00",
   "2026-12-08T06:09:32+00:00",
@@ -17463,7 +17463,11 @@
   "2026-12-08T19:16:35+00:00",
   "2026-12-08T19:17:35+00:00",
   "2026-12-08T19:18:35+00:00",
-  "2026-12-08T19:25:11+00:00"
+  "2026-12-08T19:25:11+00:00",
+  "2026-12-08T19:31:36+00:00",
+  "2026-12-08T19:38:03+00:00",
+  "2026-12-08T19:44:42+00:00",
+  "2026-12-08T19:51:08+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -17663,7 +17667,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 7,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

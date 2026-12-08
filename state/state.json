@@ -1263,7 +1263,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 3,
+   "count": 1,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -2544,7 +2544,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T11:54:53+00:00",
+   "last_seen": "2026-12-08T12:18:56+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2624,7 +2624,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T11:54:53+00:00",
+   "last_seen": "2026-12-08T12:18:56+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -14917,7 +14917,7 @@
    "elite": false,
    "first_seen": "2026-12-08T11:04:13+00:00",
    "id": "li:4499850581",
-   "last_seen": "2026-12-08T11:35:38+00:00",
+   "last_seen": "2026-12-08T12:12:29+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-08T11:03:14+00:00",
    "posted_kind": "posted",
@@ -14939,7 +14939,7 @@
    "elite": false,
    "first_seen": "2026-12-08T11:04:13+00:00",
    "id": "li:4499856333",
-   "last_seen": "2026-12-08T11:35:38+00:00",
+   "last_seen": "2026-12-08T12:12:29+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T10:59:14+00:00",
    "posted_kind": "posted",
@@ -14962,7 +14962,7 @@
    "elite": false,
    "first_seen": "2026-12-08T10:58:19+00:00",
    "id": "li:4499857276",
-   "last_seen": "2026-12-08T11:35:38+00:00",
+   "last_seen": "2026-12-08T12:12:29+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T10:57:21+00:00",
    "posted_kind": "posted",
@@ -16213,7 +16213,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -16300,7 +16300,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -16518,10 +16518,6 @@
   "li:4499826451": "2026-12-08T07:48:09+00:00"
  },
  "scan_log": [
-  "2026-12-07T16:44:49+00:00",
-  "2026-12-07T16:45:49+00:00",
-  "2026-12-07T16:46:49+00:00",
-  "2026-12-07T16:47:49+00:00",
   "2026-12-07T16:48:49+00:00",
   "2026-12-07T16:49:49+00:00",
   "2026-12-07T16:50:49+00:00",
@@ -16817,7 +16813,11 @@
   "2026-12-08T11:35:38+00:00",
   "2026-12-08T11:42:03+00:00",
   "2026-12-08T11:48:32+00:00",
-  "2026-12-08T11:54:53+00:00"
+  "2026-12-08T11:54:53+00:00",
+  "2026-12-08T12:01:17+00:00",
+  "2026-12-08T12:06:43+00:00",
+  "2026-12-08T12:12:29+00:00",
+  "2026-12-08T12:18:56+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -17013,6 +17013,11 @@
   "internscan": {
    "capped": false,
    "fetched": 18,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

@@ -326,6 +326,7 @@
   "qad|apprenticeengineer": "2026-12-04T13:07:57+00:00",
   "qpiai|cybersecurityintern": "2026-11-23T11:35:44+00:00",
   "quickshelf|webdeveloperinternship": "2026-12-05T17:43:13+00:00",
+  "qurinomsolutions|flutterdeveloperinternshiplocationecilhyderabad": "2026-12-08T05:21:04+00:00",
   "qurinomsolutions|mernstackdeveloperinternshiplocationecilhyderabad": "2026-12-07T15:20:57+00:00",
   "randelalabs|engineerintern": "2026-12-07T10:31:35+00:00",
   "ranktop3onamazonharpymedia|aiautomationintern": "2026-11-12T18:13:38+00:00",
@@ -2514,7 +2515,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T05:02:47+00:00",
+   "last_seen": "2026-12-08T05:27:27+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2594,7 +2595,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T05:02:47+00:00",
+   "last_seen": "2026-12-08T05:27:27+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -4326,7 +4327,7 @@
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T05:02:47+00:00",
+   "last_seen": "2026-12-08T05:27:27+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -8703,6 +8704,28 @@
    "stipend_inr_month": null,
    "title": "AI Intern",
    "url": "https://www.linkedin.com/jobs/view/4496804956",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4496857587": {
+   "baseline": false,
+   "company": "Qurinom Solutions",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T05:21:04+00:00",
+   "id": "li:4496857587",
+   "last_seen": "2026-12-08T05:21:04+00:00",
+   "location": "Hyderabad, Telangana, India",
+   "posted": "2026-12-08T05:17:05+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Flutter Developer Internship (Location - Ecil , Hyderabad)",
+   "url": "https://www.linkedin.com/jobs/view/4496857587",
    "verifiable": false,
    "watch": ""
   },
@@ -15827,10 +15850,6 @@
   "li:4499495311": "2026-12-08T03:59:45+00:00"
  },
  "scan_log": [
-  "2026-12-07T06:16:33+00:00",
-  "2026-12-07T06:23:03+00:00",
-  "2026-12-07T06:29:24+00:00",
-  "2026-12-07T06:36:02+00:00",
   "2026-12-07T06:42:26+00:00",
   "2026-12-07T06:48:54+00:00",
   "2026-12-07T06:55:05+00:00",
@@ -16126,7 +16145,11 @@
   "2026-12-08T04:45:18+00:00",
   "2026-12-08T04:51:34+00:00",
   "2026-12-08T04:57:40+00:00",
-  "2026-12-08T05:02:47+00:00"
+  "2026-12-08T05:02:47+00:00",
+  "2026-12-08T05:08:48+00:00",
+  "2026-12-08T05:14:47+00:00",
+  "2026-12-08T05:21:04+00:00",
+  "2026-12-08T05:27:27+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -16322,6 +16345,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 4,
    "note": ""
   },
   "lv:cred": {

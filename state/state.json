@@ -1232,7 +1232,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 2,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -2502,7 +2502,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
-   "last_seen": "2026-12-08T01:03:32+00:00",
+   "last_seen": "2026-12-08T01:29:03+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2580,7 +2580,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
-   "last_seen": "2026-12-08T01:03:32+00:00",
+   "last_seen": "2026-12-08T01:29:03+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -3925,30 +3925,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/irdeto-soc-intern-4488194751": {
-   "baseline": false,
-   "closed_at": "2026-11-27T02:31:36+00:00",
-   "closed_strikes": 2,
-   "company": "Irdeto",
-   "deadline": "",
-   "desc": "",
-   "first_seen": "2026-11-06T19:40:22+00:00",
-   "id": "id:https://interndoor.com/jobs/irdeto-soc-intern-4488194751",
-   "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-11-08T01:25:23+00:00",
-   "location": "Noida, Uttar Pradesh, India",
-   "posted": "2026-11-06T17:59:56+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "score": 5,
-   "src": "interndoor",
-   "status": "closed",
-   "stipend_inr_month": null,
-   "tech_checked": true,
-   "title": "SOC Intern",
-   "url": "https://interndoor.com/jobs/irdeto-soc-intern-4488194751",
-   "verifiable": false
-  },
   "id:https://interndoor.com/jobs/isourse-ai-ml-engineer-internship-in-delhi-4491029012": {
    "alerted_at": "2026-11-14T03:15:11+00:00",
    "apply_url": "https://internshala.com/internship/detail/ai-ml-engineer-internship-in-delhi-at-isourse1794546017/?utm_campaign=interndoor&utm_source=interndoor&ref=interndoor",
@@ -4330,7 +4306,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
-   "last_seen": "2026-12-08T01:03:32+00:00",
+   "last_seen": "2026-12-08T01:29:03+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -13260,7 +13236,7 @@
    "elite": false,
    "first_seen": "2026-12-08T00:06:43+00:00",
    "id": "li:4498650899",
-   "last_seen": "2026-12-08T00:57:27+00:00",
+   "last_seen": "2026-12-08T01:16:18+00:00",
    "location": "India",
    "posted": "2026-12-08T00:03:45+00:00",
    "posted_kind": "posted",
@@ -14126,7 +14102,7 @@
    "elite": false,
    "first_seen": "2026-12-08T00:19:24+00:00",
    "id": "li:4499480193",
-   "last_seen": "2026-12-08T00:57:27+00:00",
+   "last_seen": "2026-12-08T01:16:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T00:11:26+00:00",
    "posted_kind": "posted",
@@ -15285,7 +15261,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -15394,7 +15370,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -15692,10 +15668,6 @@
   "li:4499237305": "2026-12-07T07:57:46+00:00"
  },
  "scan_log": [
-  "2026-12-07T02:05:52+00:00",
-  "2026-12-07T02:12:08+00:00",
-  "2026-12-07T02:18:41+00:00",
-  "2026-12-07T02:25:03+00:00",
   "2026-12-07T02:31:42+00:00",
   "2026-12-07T02:57:56+00:00",
   "2026-12-07T02:58:56+00:00",
@@ -15991,7 +15963,11 @@
   "2026-12-08T00:44:20+00:00",
   "2026-12-08T00:50:58+00:00",
   "2026-12-08T00:57:27+00:00",
-  "2026-12-08T01:03:32+00:00"
+  "2026-12-08T01:03:32+00:00",
+  "2026-12-08T01:09:50+00:00",
+  "2026-12-08T01:16:18+00:00",
+  "2026-12-08T01:22:53+00:00",
+  "2026-12-08T01:29:03+00:00"
  ],
  "source_stats": {
   "ab:linear": {

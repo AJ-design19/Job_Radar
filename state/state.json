@@ -126,6 +126,7 @@
   "dow|iscampusinternship2027": "2026-12-03T11:27:54+00:00",
   "dssworldpvtltd|softwareengineerintern": "2026-12-05T10:29:30+00:00",
   "dunbradstreetindia|dataintern": "2026-12-04T12:16:21+00:00",
+  "easypay|technologyinternunpaidinternshipremote": "2026-12-08T09:57:41+00:00",
   "edmo|softwareengineerintern": "2026-12-07T18:42:09+00:00",
   "ekamapps|aiengineerintern": "2026-12-07T20:15:29+00:00",
   "electronicartsea|datascienceintern": "2026-12-01T12:55:33+00:00",
@@ -426,6 +427,7 @@
   "vidyagxp|reactjsdeveloperintern": "2026-12-07T06:23:03+00:00",
   "visa|swengineerintern": "2026-11-06T00:01:52+00:00",
   "visteonindia|engineerintern": "2026-11-25T19:28:14+00:00",
+  "vrtmanagementgroupllc|aiandmlintern": "2026-12-08T09:57:41+00:00",
   "wabteccorporation|technicianapprentice": "2026-12-03T14:55:30+00:00",
   "wayfair|machinelearningintern": "2026-11-26T00:44:36+00:00",
   "wayfair|softwareengineerintern": "2026-12-02T13:11:19+00:00",
@@ -2533,7 +2535,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T09:32:13+00:00",
+   "last_seen": "2026-12-08T09:57:41+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2613,7 +2615,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T09:32:13+00:00",
+   "last_seen": "2026-12-08T09:57:41+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -8575,6 +8577,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4496466937": {
+   "alerted_at": "2026-12-08T09:57:41+00:00",
+   "baseline": false,
+   "company": "VRT Management Group, LLC.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T09:57:41+00:00",
+   "id": "li:4496466937",
+   "last_seen": "2026-12-08T09:57:41+00:00",
+   "location": "Hyderabad, Telangana, India",
+   "posted": "2026-12-08T09:51:42+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI and ML Intern",
+   "url": "https://www.linkedin.com/jobs/view/4496466937",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4496469879": {
    "baseline": false,
    "company": "MediNex Workforce",
@@ -9528,6 +9553,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497402769": {
+   "baseline": false,
+   "company": "Easy Pay",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T09:57:41+00:00",
+   "id": "li:4497402769",
+   "last_seen": "2026-12-08T09:57:41+00:00",
+   "location": "Pune Division, Maharashtra, India",
+   "posted": "2026-12-08T09:51:42+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Technology Intern \u2013 Unpaid Internship | Remote",
+   "url": "https://www.linkedin.com/jobs/view/4497402769",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497404508": {
    "baseline": false,
    "company": "Kimbal",
@@ -9550,6 +9597,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497405763": {
+   "baseline": false,
+   "company": "Zebra Technologies",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T09:57:41+00:00",
+   "id": "li:4497405763",
+   "last_seen": "2026-12-08T09:57:41+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-08T09:51:42+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4497405763",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497407257": {
    "baseline": false,
    "company": "Internovo Ventures",
@@ -9569,6 +9638,28 @@
    "stipend_inr_month": null,
    "title": "DevOps & Full-Stack Intern",
    "url": "https://www.linkedin.com/jobs/view/4497407257",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497418150": {
+   "baseline": false,
+   "company": "ThinkNovaa Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T09:57:41+00:00",
+   "id": "li:4497418150",
+   "last_seen": "2026-12-08T09:57:41+00:00",
+   "location": "India",
+   "posted": "2026-12-08T09:53:42+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer intern",
+   "url": "https://www.linkedin.com/jobs/view/4497418150",
    "verifiable": false,
    "watch": ""
   },
@@ -14721,6 +14812,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499850062": {
+   "baseline": false,
+   "company": "SunsysTechsol Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T09:57:41+00:00",
+   "id": "li:4499850062",
+   "last_seen": "2026-12-08T09:57:41+00:00",
+   "location": "India",
+   "posted": "2026-12-08T09:54:42+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499850062",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -15509,7 +15622,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -15554,7 +15667,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -15865,7 +15978,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -16007,7 +16120,7 @@
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -16258,10 +16371,6 @@
   "li:4499826451": "2026-12-08T07:48:09+00:00"
  },
  "scan_log": [
-  "2026-12-07T13:12:58+00:00",
-  "2026-12-07T13:19:07+00:00",
-  "2026-12-07T13:25:15+00:00",
-  "2026-12-07T13:31:24+00:00",
   "2026-12-07T13:37:34+00:00",
   "2026-12-07T13:43:27+00:00",
   "2026-12-07T13:49:44+00:00",
@@ -16557,7 +16666,11 @@
   "2026-12-08T09:14:18+00:00",
   "2026-12-08T09:20:35+00:00",
   "2026-12-08T09:26:40+00:00",
-  "2026-12-08T09:32:13+00:00"
+  "2026-12-08T09:32:13+00:00",
+  "2026-12-08T09:38:41+00:00",
+  "2026-12-08T09:45:19+00:00",
+  "2026-12-08T09:51:23+00:00",
+  "2026-12-08T09:57:41+00:00"
  ],
  "source_stats": {
   "ab:linear": {

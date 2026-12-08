@@ -1253,7 +1253,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 3,
+   "count": 1,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -2534,7 +2534,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T08:18:19+00:00",
+   "last_seen": "2026-12-08T08:42:56+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2614,7 +2614,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T08:18:19+00:00",
+   "last_seen": "2026-12-08T08:42:56+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -4346,7 +4346,7 @@
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T08:18:19+00:00",
+   "last_seen": "2026-12-08T08:42:56+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -14485,7 +14485,7 @@
    "elite": false,
    "first_seen": "2026-12-08T07:48:09+00:00",
    "id": "li:4499812909",
-   "last_seen": "2026-12-08T08:07:09+00:00",
+   "last_seen": "2026-12-08T08:36:33+00:00",
    "location": "India",
    "posted": "2026-12-08T07:43:10+00:00",
    "posted_kind": "posted",
@@ -14507,7 +14507,7 @@
    "elite": false,
    "first_seen": "2026-12-08T07:48:09+00:00",
    "id": "li:4499814840",
-   "last_seen": "2026-12-08T08:07:09+00:00",
+   "last_seen": "2026-12-08T08:36:33+00:00",
    "location": "India",
    "posted": "2026-12-08T07:31:10+00:00",
    "posted_kind": "posted",
@@ -14551,7 +14551,7 @@
    "elite": false,
    "first_seen": "2026-12-08T07:48:09+00:00",
    "id": "li:4499816598",
-   "last_seen": "2026-12-08T08:07:09+00:00",
+   "last_seen": "2026-12-08T08:36:33+00:00",
    "location": "India",
    "posted": "2026-12-08T07:40:10+00:00",
    "posted_kind": "posted",
@@ -14595,7 +14595,7 @@
    "elite": false,
    "first_seen": "2026-12-08T07:48:09+00:00",
    "id": "li:4499827509",
-   "last_seen": "2026-12-08T08:10:09+00:00",
+   "last_seen": "2026-12-08T08:36:33+00:00",
    "location": "India",
    "posted": "2026-12-08T07:46:10+00:00",
    "posted_kind": "posted",
@@ -15594,7 +15594,7 @@
    "pages": {}
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -16146,10 +16146,6 @@
   "li:4499826451": "2026-12-08T07:48:09+00:00"
  },
  "scan_log": [
-  "2026-12-07T12:38:32+00:00",
-  "2026-12-07T12:44:49+00:00",
-  "2026-12-07T12:50:51+00:00",
-  "2026-12-07T12:55:29+00:00",
   "2026-12-07T12:56:29+00:00",
   "2026-12-07T12:57:29+00:00",
   "2026-12-07T12:58:29+00:00",
@@ -16445,7 +16441,11 @@
   "2026-12-08T08:11:09+00:00",
   "2026-12-08T08:12:09+00:00",
   "2026-12-08T08:13:09+00:00",
-  "2026-12-08T08:18:19+00:00"
+  "2026-12-08T08:18:19+00:00",
+  "2026-12-08T08:24:22+00:00",
+  "2026-12-08T08:30:18+00:00",
+  "2026-12-08T08:36:33+00:00",
+  "2026-12-08T08:42:56+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -16645,7 +16645,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 5,
+   "fetched": 13,
    "note": ""
   },
   "lv:cred": {

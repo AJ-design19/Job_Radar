@@ -214,6 +214,7 @@
   "inspotit|generativeaiinternfreshers": "2026-12-06T09:22:39+00:00",
   "intangles|designresearchintern": "2026-12-07T07:57:46+00:00",
   "internovoventures|aigrowthopsintern": "2026-12-07T05:32:29+00:00",
+  "internovoventures|devopsfullstackintern": "2026-12-08T09:32:13+00:00",
   "internovoventures|devopsintern": "2026-12-07T06:55:05+00:00",
   "internovoventures|devopsinternship": "2026-12-07T12:25:54+00:00",
   "internovoventures|fullstackdevopsintern": "2026-12-08T06:44:03+00:00",
@@ -233,6 +234,7 @@
   "kaushalsaathi|devopsdeveloperintern": "2026-12-06T03:59:14+00:00",
   "kaushalsaathi|mobileappdeveloperintern": "2026-12-03T14:42:27+00:00",
   "kaushalsaathi|softwareengineerintern": "2026-12-05T15:51:52+00:00",
+  "kimbal|batterycellmodellingengineerintern6months": "2026-12-08T09:32:13+00:00",
   "kloudkradlepvtltd|softwaredeveloperintern": "2026-12-03T15:14:23+00:00",
   "kookfresh|mobileappdeveloperintern": "2026-12-04T11:53:05+00:00",
   "krunalkumarshah|pythondeveloperintern": "2026-12-06T07:30:17+00:00",
@@ -1253,10 +1255,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 18,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -2535,7 +2533,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T09:07:53+00:00",
+   "last_seen": "2026-12-08T09:32:13+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2615,7 +2613,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T09:07:53+00:00",
+   "last_seen": "2026-12-08T09:32:13+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -8874,7 +8872,7 @@
    "elite": false,
    "first_seen": "2026-12-08T08:49:14+00:00",
    "id": "li:4496887839",
-   "last_seen": "2026-12-08T08:55:32+00:00",
+   "last_seen": "2026-12-08T09:32:13+00:00",
    "location": "Bangalore Urban, Karnataka, India",
    "posted": "2026-12-08T08:27:15+00:00",
    "posted_kind": "posted",
@@ -8896,7 +8894,7 @@
    "elite": false,
    "first_seen": "2026-12-08T08:49:14+00:00",
    "id": "li:4496893830",
-   "last_seen": "2026-12-08T08:55:32+00:00",
+   "last_seen": "2026-12-08T09:32:13+00:00",
    "location": "Ghaziabad, Uttar Pradesh, India",
    "posted": "2026-12-08T08:40:15+00:00",
    "posted_kind": "posted",
@@ -9527,6 +9525,50 @@
    "stipend_inr_month": null,
    "title": "Frontend Developer Intern \u2013 React.js, JavaScript, HTML5, CSS3 & UI/UX",
    "url": "https://www.linkedin.com/jobs/view/4497398406",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497404508": {
+   "baseline": false,
+   "company": "Kimbal",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T09:32:13+00:00",
+   "id": "li:4497404508",
+   "last_seen": "2026-12-08T09:32:13+00:00",
+   "location": "Gautam Buddha Nagar, Uttar Pradesh, India",
+   "posted": "2026-12-08T09:06:14+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Battery Cell Modelling Engineer - Intern (6 months)",
+   "url": "https://www.linkedin.com/jobs/view/4497404508",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497407257": {
+   "baseline": false,
+   "company": "Internovo Ventures",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T09:32:13+00:00",
+   "id": "li:4497407257",
+   "last_seen": "2026-12-08T09:32:13+00:00",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-12-08T09:12:14+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "DevOps & Full-Stack Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497407257",
    "verifiable": false,
    "watch": ""
   },
@@ -16216,10 +16258,6 @@
   "li:4499826451": "2026-12-08T07:48:09+00:00"
  },
  "scan_log": [
-  "2026-12-07T13:00:29+00:00",
-  "2026-12-07T13:01:29+00:00",
-  "2026-12-07T13:02:29+00:00",
-  "2026-12-07T13:06:49+00:00",
   "2026-12-07T13:12:58+00:00",
   "2026-12-07T13:19:07+00:00",
   "2026-12-07T13:25:15+00:00",
@@ -16515,7 +16553,11 @@
   "2026-12-08T08:49:14+00:00",
   "2026-12-08T08:55:32+00:00",
   "2026-12-08T09:01:53+00:00",
-  "2026-12-08T09:07:53+00:00"
+  "2026-12-08T09:07:53+00:00",
+  "2026-12-08T09:14:18+00:00",
+  "2026-12-08T09:20:35+00:00",
+  "2026-12-08T09:26:40+00:00",
+  "2026-12-08T09:32:13+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -16711,6 +16753,11 @@
   "internscan": {
    "capped": false,
    "fetched": 18,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 7,
    "note": ""
   },
   "lv:cred": {

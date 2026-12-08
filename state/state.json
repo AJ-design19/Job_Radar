@@ -348,6 +348,7 @@
   "siliconlabs|sqaintern": "2026-12-03T00:00:40+00:00",
   "skillnexgen|frontenddeveloperintern": "2026-12-05T05:31:09+00:00",
   "skillnexgen|fullstackdeveloperintern": "2026-12-06T20:13:50+00:00",
+  "skxywtf|worldtradefactorythefuturebelongstoyouaimlquantitativeresearchanalystintern": "2026-12-08T00:06:43+00:00",
   "smallfare|dartdeveloperintern": "2026-12-04T12:03:12+00:00",
   "smallfare|pernstackdeveloperintern": "2026-12-04T13:07:57+00:00",
   "smartdatasolutions|internaiengineer": "2026-12-07T12:07:08+00:00",
@@ -436,7 +437,7 @@
  },
  "discovery": {
   "count": 0,
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "init": true,
   "seen": [
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNakhjbm1WcEZGY2lxRjUtQ1Z3cEJ4T2E4WDdpbFpyRDdzT21rbVJjRWhKWUNPV2hWRndvdWNXbTRTS0VxT0lueUVDWVFrakV5SzVZRnFMenNwbkFmQkhmT3YwTF94WTlaRWRGVG1VbkU5bmI2bU5GX2tGOUEtUDI0SVB5dmctX2J2ZlRUV0doTnFEaWhIZFUyY2FtRGlzZlhub2VET25MVGJKMHdsbnZzQ1RobnFTSUtVTVhoZUt2MlJidWlYLW8xWWJn?oc=5",
@@ -1228,6 +1229,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1769,7 +1774,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-devops-engineering-4496448643",
-   "last_seen": "2026-12-07T23:47:52+00:00",
+   "last_seen": "2026-12-08T00:12:52+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T11:47:39+00:00",
    "posted_kind": "listed",
@@ -1793,7 +1798,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-platform-infrastructure-4496462132",
-   "last_seen": "2026-12-07T23:47:52+00:00",
+   "last_seen": "2026-12-08T00:12:52+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T11:50:13+00:00",
    "posted_kind": "listed",
@@ -2475,7 +2480,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
-   "last_seen": "2026-12-07T23:47:52+00:00",
+   "last_seen": "2026-12-08T00:12:52+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2553,7 +2558,7 @@
    "elite": false,
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
-   "last_seen": "2026-12-07T23:47:52+00:00",
+   "last_seen": "2026-12-08T00:12:52+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -3284,7 +3289,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-4496453728",
-   "last_seen": "2026-12-07T23:47:52+00:00",
+   "last_seen": "2026-12-08T00:12:52+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-07T11:59:23+00:00",
    "posted_kind": "listed",
@@ -4303,7 +4308,7 @@
    "elite": false,
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
-   "last_seen": "2026-12-07T23:47:52+00:00",
+   "last_seen": "2026-12-08T00:12:52+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -13224,6 +13229,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4498650899": {
+   "alerted_at": "2026-12-08T00:06:43+00:00",
+   "baseline": false,
+   "company": "SKXYWTF",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T00:06:43+00:00",
+   "id": "li:4498650899",
+   "last_seen": "2026-12-08T00:06:43+00:00",
+   "location": "India",
+   "posted": "2026-12-08T00:03:45+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "World Trade Factory - The Future Belongs to You - AI/ML Quantitative Research Analyst Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498650899",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4498829618": {
    "baseline": false,
    "company": "GrowthGear",
@@ -14848,7 +14876,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -15597,10 +15625,6 @@
   "li:4499237305": "2026-12-07T07:57:46+00:00"
  },
  "scan_log": [
-  "2026-12-07T00:32:00+00:00",
-  "2026-12-07T00:38:01+00:00",
-  "2026-12-07T00:44:47+00:00",
-  "2026-12-07T00:51:24+00:00",
   "2026-12-07T00:57:52+00:00",
   "2026-12-07T01:03:44+00:00",
   "2026-12-07T01:10:17+00:00",
@@ -15896,7 +15920,11 @@
   "2026-12-07T23:28:40+00:00",
   "2026-12-07T23:35:25+00:00",
   "2026-12-07T23:41:50+00:00",
-  "2026-12-07T23:47:52+00:00"
+  "2026-12-07T23:47:52+00:00",
+  "2026-12-07T23:54:20+00:00",
+  "2026-12-08T00:00:39+00:00",
+  "2026-12-08T00:06:43+00:00",
+  "2026-12-08T00:12:52+00:00"
  ],
  "source_stats": {
   "ab:linear": {

@@ -2536,7 +2536,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T11:04:13+00:00",
+   "last_seen": "2026-12-08T11:28:59+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2616,7 +2616,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T11:04:13+00:00",
+   "last_seen": "2026-12-08T11:28:59+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -8609,7 +8609,7 @@
    "elite": false,
    "first_seen": "2026-12-08T10:29:59+00:00",
    "id": "li:4496467251",
-   "last_seen": "2026-12-08T10:58:19+00:00",
+   "last_seen": "2026-12-08T11:28:59+00:00",
    "location": "India",
    "posted": "2026-12-08T10:24:00+00:00",
    "posted_kind": "posted",
@@ -9628,7 +9628,7 @@
    "elite": false,
    "first_seen": "2026-12-08T09:57:41+00:00",
    "id": "li:4497405763",
-   "last_seen": "2026-12-08T10:58:19+00:00",
+   "last_seen": "2026-12-08T11:28:59+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T09:51:42+00:00",
    "posted_kind": "posted",
@@ -9672,7 +9672,7 @@
    "elite": false,
    "first_seen": "2026-12-08T10:58:19+00:00",
    "id": "li:4497416615",
-   "last_seen": "2026-12-08T11:04:13+00:00",
+   "last_seen": "2026-12-08T11:22:38+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-08T10:49:21+00:00",
    "posted_kind": "posted",
@@ -14865,7 +14865,7 @@
    "elite": false,
    "first_seen": "2026-12-08T10:29:59+00:00",
    "id": "li:4499848362",
-   "last_seen": "2026-12-08T10:58:19+00:00",
+   "last_seen": "2026-12-08T11:28:59+00:00",
    "location": "India",
    "posted": "2026-12-08T10:24:00+00:00",
    "posted_kind": "posted",
@@ -14909,7 +14909,7 @@
    "elite": false,
    "first_seen": "2026-12-08T11:04:13+00:00",
    "id": "li:4499850581",
-   "last_seen": "2026-12-08T11:04:13+00:00",
+   "last_seen": "2026-12-08T11:28:59+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-08T11:03:14+00:00",
    "posted_kind": "posted",
@@ -14931,7 +14931,7 @@
    "elite": false,
    "first_seen": "2026-12-08T11:04:13+00:00",
    "id": "li:4499856333",
-   "last_seen": "2026-12-08T11:04:13+00:00",
+   "last_seen": "2026-12-08T11:28:59+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T10:59:14+00:00",
    "posted_kind": "posted",
@@ -14954,7 +14954,7 @@
    "elite": false,
    "first_seen": "2026-12-08T10:58:19+00:00",
    "id": "li:4499857276",
-   "last_seen": "2026-12-08T11:04:13+00:00",
+   "last_seen": "2026-12-08T11:28:59+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T10:57:21+00:00",
    "posted_kind": "posted",
@@ -15968,7 +15968,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -16205,7 +16205,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -16387,6 +16387,7 @@
   "li:4497382416": "2026-12-04T04:02:14+00:00",
   "li:4497391023": "2026-12-04T04:02:14+00:00",
   "li:4497420218": "2026-12-08T10:29:59+00:00",
+  "li:4497424524": "2026-12-08T11:28:59+00:00",
   "li:4497500546": "2026-12-04T08:18:51+00:00",
   "li:4497512708": "2026-12-04T12:16:21+00:00",
   "li:4497513041": "2026-12-04T08:40:16+00:00",
@@ -16508,10 +16509,6 @@
   "li:4499826451": "2026-12-08T07:48:09+00:00"
  },
  "scan_log": [
-  "2026-12-07T16:36:49+00:00",
-  "2026-12-07T16:37:49+00:00",
-  "2026-12-07T16:38:49+00:00",
-  "2026-12-07T16:39:49+00:00",
   "2026-12-07T16:40:49+00:00",
   "2026-12-07T16:41:49+00:00",
   "2026-12-07T16:42:49+00:00",
@@ -16807,7 +16804,11 @@
   "2026-12-08T10:45:31+00:00",
   "2026-12-08T10:52:00+00:00",
   "2026-12-08T10:58:19+00:00",
-  "2026-12-08T11:04:13+00:00"
+  "2026-12-08T11:04:13+00:00",
+  "2026-12-08T11:10:33+00:00",
+  "2026-12-08T11:16:09+00:00",
+  "2026-12-08T11:22:38+00:00",
+  "2026-12-08T11:28:59+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -17007,7 +17008,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 5,
+   "fetched": 18,
    "note": ""
   },
   "lv:cred": {

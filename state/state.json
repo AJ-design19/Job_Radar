@@ -183,6 +183,7 @@
   "harmanindia|intern": "2026-11-05T17:37:01+00:00",
   "harmanindia|internconnectivity": "2026-11-11T12:47:50+00:00",
   "harmanindia|systemtestvalidationintern": "2026-12-03T13:32:01+00:00",
+  "healthsynctechnologies|backenddeveloperintern": "2026-12-08T05:34:04+00:00",
   "hewlettpackardenterprise|intern": "2026-11-18T12:17:25+00:00",
   "hewlettpackardenterprise|phdresearchinternairesearchlab": "2026-11-16T15:56:58+00:00",
   "honeywellaerospace|internbachelorshardwareeng": "2026-11-05T10:19:00+00:00",
@@ -2515,7 +2516,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T05:27:27+00:00",
+   "last_seen": "2026-12-08T05:53:31+00:00",
    "location": "Noida, UP, India",
    "posted": "2026-12-07T15:58:49+00:00",
    "posted_kind": "listed",
@@ -2595,7 +2596,7 @@
    "first_seen": "2026-12-07T18:42:09+00:00",
    "id": "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T05:27:27+00:00",
+   "last_seen": "2026-12-08T05:53:31+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-07T17:22:52+00:00",
    "posted_kind": "listed",
@@ -4327,7 +4328,7 @@
    "first_seen": "2026-12-07T13:49:44+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944",
    "last_checked": "2026-12-08T02:32:29+00:00",
-   "last_seen": "2026-12-08T05:27:27+00:00",
+   "last_seen": "2026-12-08T05:53:31+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-07T13:18:39+00:00",
    "posted_kind": "listed",
@@ -8715,7 +8716,7 @@
    "elite": false,
    "first_seen": "2026-12-08T05:21:04+00:00",
    "id": "li:4496857587",
-   "last_seen": "2026-12-08T05:21:04+00:00",
+   "last_seen": "2026-12-08T05:46:58+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-08T05:17:05+00:00",
    "posted_kind": "posted",
@@ -8726,6 +8727,28 @@
    "stipend_inr_month": null,
    "title": "Flutter Developer Internship (Location - Ecil , Hyderabad)",
    "url": "https://www.linkedin.com/jobs/view/4496857587",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4496869170": {
+   "baseline": false,
+   "company": "HealthSync Technologies",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T05:34:04+00:00",
+   "id": "li:4496869170",
+   "last_seen": "2026-12-08T05:46:58+00:00",
+   "location": "Kerala, India",
+   "posted": "2026-12-08T05:29:05+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Backend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4496869170",
    "verifiable": false,
    "watch": ""
   },
@@ -14322,6 +14345,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499810379": {
+   "baseline": false,
+   "company": "techolution",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-08T05:34:04+00:00",
+   "id": "li:4499810379",
+   "last_seen": "2026-12-08T05:46:58+00:00",
+   "location": "Hyderabad, Telangana, India",
+   "posted": "2026-12-08T05:31:05+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Python AI Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499810379",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -15098,7 +15143,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -15850,10 +15895,6 @@
   "li:4499495311": "2026-12-08T03:59:45+00:00"
  },
  "scan_log": [
-  "2026-12-07T06:42:26+00:00",
-  "2026-12-07T06:48:54+00:00",
-  "2026-12-07T06:55:05+00:00",
-  "2026-12-07T07:01:30+00:00",
   "2026-12-07T07:07:50+00:00",
   "2026-12-07T07:11:14+00:00",
   "2026-12-07T07:12:14+00:00",
@@ -16149,7 +16190,11 @@
   "2026-12-08T05:08:48+00:00",
   "2026-12-08T05:14:47+00:00",
   "2026-12-08T05:21:04+00:00",
-  "2026-12-08T05:27:27+00:00"
+  "2026-12-08T05:27:27+00:00",
+  "2026-12-08T05:34:04+00:00",
+  "2026-12-08T05:40:40+00:00",
+  "2026-12-08T05:46:58+00:00",
+  "2026-12-08T05:53:31+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -16349,7 +16394,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 4,
+   "fetched": 6,
    "note": ""
   },
   "lv:cred": {

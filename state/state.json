@@ -1276,6 +1276,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 4,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 13,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1865,7 +1869,7 @@
    "elite": false,
    "first_seen": "2026-12-08T17:59:35+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-trainee-ai-engineer-4500011384",
-   "last_seen": "2026-12-08T20:41:54+00:00",
+   "last_seen": "2026-12-08T21:06:42+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T16:54:55+00:00",
    "posted_kind": "listed",
@@ -5019,7 +5023,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/philips-software-intern-4498681662",
-   "last_seen": "2026-12-08T20:41:54+00:00",
+   "last_seen": "2026-12-08T21:06:42+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:26:49+00:00",
    "posted_kind": "listed",
@@ -5095,7 +5099,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/q2-machine-learning-engineer-intern-4499856333",
-   "last_seen": "2026-12-08T20:41:54+00:00",
+   "last_seen": "2026-12-08T21:06:42+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T11:24:52+00:00",
    "posted_kind": "listed",
@@ -5437,7 +5441,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-data-engineering-4499850581",
-   "last_seen": "2026-12-08T20:41:54+00:00",
+   "last_seen": "2026-12-08T21:06:42+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-08T11:04:32+00:00",
    "posted_kind": "listed",
@@ -5826,7 +5830,7 @@
    "elite": false,
    "first_seen": "2026-12-08T14:00:33+00:00",
    "id": "id:https://interndoor.com/jobs/uniphore-full-stack-ai-engineer-internship-4499856810",
-   "last_seen": "2026-12-08T20:41:54+00:00",
+   "last_seen": "2026-12-08T21:06:42+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:14:17+00:00",
    "posted_kind": "listed",
@@ -17164,10 +17168,6 @@
   "li:4500019661": "2026-12-08T17:59:35+00:00"
  },
  "scan_log": [
-  "2026-12-08T06:15:32+00:00",
-  "2026-12-08T06:16:32+00:00",
-  "2026-12-08T06:17:32+00:00",
-  "2026-12-08T06:18:32+00:00",
   "2026-12-08T06:19:32+00:00",
   "2026-12-08T06:20:32+00:00",
   "2026-12-08T06:21:32+00:00",
@@ -17463,7 +17463,11 @@
   "2026-12-08T20:22:12+00:00",
   "2026-12-08T20:28:37+00:00",
   "2026-12-08T20:35:08+00:00",
-  "2026-12-08T20:41:54+00:00"
+  "2026-12-08T20:41:54+00:00",
+  "2026-12-08T20:47:59+00:00",
+  "2026-12-08T20:54:35+00:00",
+  "2026-12-08T21:00:59+00:00",
+  "2026-12-08T21:06:42+00:00"
  ],
  "source_stats": {
   "ab:linear": {

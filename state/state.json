@@ -1264,10 +1264,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 24,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1805,7 +1801,7 @@
    "elite": false,
    "first_seen": "2026-12-08T12:48:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-intern-engineering-and-technology-2027-opportunities-4474322510",
-   "last_seen": "2026-12-08T13:05:14+00:00",
+   "last_seen": "2026-12-08T13:18:02+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T10:54:41+00:00",
    "posted_kind": "listed",
@@ -1829,7 +1825,7 @@
    "elite": false,
    "first_seen": "2026-12-08T12:48:44+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-intern-engineering-and-technology-2027-opportunities-4474326362",
-   "last_seen": "2026-12-08T13:05:14+00:00",
+   "last_seen": "2026-12-08T13:18:02+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-08T10:54:17+00:00",
    "posted_kind": "listed",
@@ -4983,7 +4979,7 @@
    "elite": false,
    "first_seen": "2026-12-08T12:48:44+00:00",
    "id": "id:https://interndoor.com/jobs/philips-software-intern-4498681662",
-   "last_seen": "2026-12-08T13:05:14+00:00",
+   "last_seen": "2026-12-08T13:18:02+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:26:49+00:00",
    "posted_kind": "listed",
@@ -5059,7 +5055,7 @@
    "elite": false,
    "first_seen": "2026-12-08T12:48:44+00:00",
    "id": "id:https://interndoor.com/jobs/q2-machine-learning-engineer-intern-4499856333",
-   "last_seen": "2026-12-08T13:05:14+00:00",
+   "last_seen": "2026-12-08T13:18:02+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T11:24:52+00:00",
    "posted_kind": "listed",
@@ -5401,7 +5397,7 @@
    "elite": false,
    "first_seen": "2026-12-08T12:48:44+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-data-engineering-4499850581",
-   "last_seen": "2026-12-08T13:05:14+00:00",
+   "last_seen": "2026-12-08T13:18:02+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-08T11:04:32+00:00",
    "posted_kind": "listed",
@@ -13798,7 +13794,7 @@
    "elite": false,
    "first_seen": "2026-12-08T12:37:05+00:00",
    "id": "li:4498681662",
-   "last_seen": "2026-12-08T12:59:25+00:00",
+   "last_seen": "2026-12-08T13:18:02+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:26:06+00:00",
    "posted_kind": "posted",
@@ -15106,7 +15102,7 @@
    "elite": false,
    "first_seen": "2026-12-08T12:37:05+00:00",
    "id": "li:4499856810",
-   "last_seen": "2026-12-08T12:59:25+00:00",
+   "last_seen": "2026-12-08T13:18:02+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:14:06+00:00",
    "posted_kind": "posted",
@@ -16151,7 +16147,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -16286,7 +16282,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -16695,8 +16691,6 @@
   "li:4499874029": "2026-12-08T12:37:05+00:00"
  },
  "scan_log": [
-  "2026-12-07T17:01:49+00:00",
-  "2026-12-07T17:02:49+00:00",
   "2026-12-07T17:03:49+00:00",
   "2026-12-07T17:04:49+00:00",
   "2026-12-07T17:05:49+00:00",
@@ -16994,7 +16988,9 @@
   "2026-12-08T12:48:44+00:00",
   "2026-12-08T12:52:43+00:00",
   "2026-12-08T12:59:25+00:00",
-  "2026-12-08T13:05:14+00:00"
+  "2026-12-08T13:05:14+00:00",
+  "2026-12-08T13:11:30+00:00",
+  "2026-12-08T13:18:02+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -17194,7 +17190,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 18,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

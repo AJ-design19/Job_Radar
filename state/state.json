@@ -1828,7 +1828,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-intern-engineering-and-technology-2027-opportunities-4474326362",
-   "last_seen": "2026-12-08T15:08:00+00:00",
+   "last_seen": "2026-12-08T15:33:12+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-08T10:54:17+00:00",
    "posted_kind": "listed",
@@ -4982,7 +4982,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/philips-software-intern-4498681662",
-   "last_seen": "2026-12-08T15:08:00+00:00",
+   "last_seen": "2026-12-08T15:33:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:26:49+00:00",
    "posted_kind": "listed",
@@ -5058,7 +5058,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/q2-machine-learning-engineer-intern-4499856333",
-   "last_seen": "2026-12-08T15:08:00+00:00",
+   "last_seen": "2026-12-08T15:33:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T11:24:52+00:00",
    "posted_kind": "listed",
@@ -5400,7 +5400,7 @@
    "elite": false,
    "first_seen": "2026-12-08T13:24:33+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-data-engineering-4499850581",
-   "last_seen": "2026-12-08T15:08:00+00:00",
+   "last_seen": "2026-12-08T15:33:12+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-08T11:04:32+00:00",
    "posted_kind": "listed",
@@ -5789,7 +5789,7 @@
    "elite": false,
    "first_seen": "2026-12-08T14:00:33+00:00",
    "id": "id:https://interndoor.com/jobs/uniphore-full-stack-ai-engineer-internship-4499856810",
-   "last_seen": "2026-12-08T15:08:00+00:00",
+   "last_seen": "2026-12-08T15:33:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T12:14:17+00:00",
    "posted_kind": "listed",
@@ -14554,7 +14554,7 @@
    "elite": false,
    "first_seen": "2026-12-08T15:08:00+00:00",
    "id": "li:4499010197",
-   "last_seen": "2026-12-08T15:08:00+00:00",
+   "last_seen": "2026-12-08T15:14:32+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-08T14:57:01+00:00",
    "posted_kind": "posted",
@@ -15219,7 +15219,7 @@
    "elite": false,
    "first_seen": "2026-12-08T14:55:30+00:00",
    "id": "li:4499873761",
-   "last_seen": "2026-12-08T15:08:00+00:00",
+   "last_seen": "2026-12-08T15:33:12+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-08T14:49:45+00:00",
    "posted_kind": "posted",
@@ -16802,6 +16802,7 @@
   "li:4498959015": "2026-12-06T04:57:49+00:00",
   "li:4498960549": "2026-12-06T08:44:22+00:00",
   "li:4498969386": "2026-12-06T12:52:51+00:00",
+  "li:4499008191": "2026-12-08T15:14:32+00:00",
   "li:4499211944": "2026-12-07T05:32:29+00:00",
   "li:4499223610": "2026-12-07T07:57:46+00:00",
   "li:4499237305": "2026-12-07T07:57:46+00:00",
@@ -16812,10 +16813,6 @@
   "li:4499874029": "2026-12-08T12:37:05+00:00"
  },
  "scan_log": [
-  "2026-12-07T19:20:10+00:00",
-  "2026-12-07T19:26:07+00:00",
-  "2026-12-07T19:32:00+00:00",
-  "2026-12-07T19:33:00+00:00",
   "2026-12-07T19:34:00+00:00",
   "2026-12-07T20:11:29+00:00",
   "2026-12-07T20:12:29+00:00",
@@ -17111,7 +17108,11 @@
   "2026-12-08T14:49:27+00:00",
   "2026-12-08T14:55:30+00:00",
   "2026-12-08T15:01:50+00:00",
-  "2026-12-08T15:08:00+00:00"
+  "2026-12-08T15:08:00+00:00",
+  "2026-12-08T15:14:32+00:00",
+  "2026-12-08T15:20:54+00:00",
+  "2026-12-08T15:27:11+00:00",
+  "2026-12-08T15:33:12+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -17311,7 +17312,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 6,
+   "fetched": 4,
    "note": ""
   },
   "lv:cred": {

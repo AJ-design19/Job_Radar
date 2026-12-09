@@ -1278,6 +1278,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 4,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1857,7 +1861,7 @@
    "first_seen": "2026-12-08T17:59:35+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-trainee-ai-engineer-4500011384",
    "last_checked": "2026-12-09T02:36:16+00:00",
-   "last_seen": "2026-12-09T04:10:46+00:00",
+   "last_seen": "2026-12-09T04:35:37+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T16:54:55+00:00",
    "posted_kind": "listed",
@@ -16630,7 +16634,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -17072,7 +17076,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -17336,10 +17340,6 @@
   "li:4500221196": "2026-12-09T04:10:46+00:00"
  },
  "scan_log": [
-  "2026-12-08T10:30:59+00:00",
-  "2026-12-08T10:31:59+00:00",
-  "2026-12-08T10:32:59+00:00",
-  "2026-12-08T10:33:59+00:00",
   "2026-12-08T10:34:59+00:00",
   "2026-12-08T10:35:59+00:00",
   "2026-12-08T10:36:59+00:00",
@@ -17635,7 +17635,11 @@
   "2026-12-09T03:51:27+00:00",
   "2026-12-09T03:57:46+00:00",
   "2026-12-09T04:04:19+00:00",
-  "2026-12-09T04:10:46+00:00"
+  "2026-12-09T04:10:46+00:00",
+  "2026-12-09T04:16:52+00:00",
+  "2026-12-09T04:23:14+00:00",
+  "2026-12-09T04:29:29+00:00",
+  "2026-12-09T04:35:37+00:00"
  ],
  "source_stats": {
   "ab:linear": {

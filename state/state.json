@@ -170,6 +170,7 @@
   "freelance|creativeandresearchintern": "2026-12-06T10:30:07+00:00",
   "fruitbowldigital|shopifydeveloperintern": "2026-12-04T13:07:57+00:00",
   "fusecake|remotefullstackdeveloperinternunpaid3months4hoursday": "2026-12-04T09:19:09+00:00",
+  "futureinterns|cybersecurityintern": "2026-12-09T14:44:26+00:00",
   "futureinterns|machinelearningintern": "2026-12-06T15:28:09+00:00",
   "futureinterns|promptengineeringintern": "2026-12-03T15:15:23+00:00",
   "futureinterns|webdeveloperintern": "2026-12-04T15:04:41+00:00",
@@ -4078,7 +4079,7 @@
    "elite": false,
    "first_seen": "2026-12-09T12:48:54+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-4499346381",
-   "last_seen": "2026-12-09T14:25:12+00:00",
+   "last_seen": "2026-12-09T14:50:48+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-09T11:56:40+00:00",
    "posted_kind": "listed",
@@ -4104,7 +4105,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-09T14:25:12+00:00",
+   "last_seen": "2026-12-09T14:50:48+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4448,7 +4449,7 @@
    "elite": false,
    "first_seen": "2026-12-09T08:17:39+00:00",
    "id": "id:https://interndoor.com/jobs/menstrupedia-php-developer-intern-4497926539",
-   "last_seen": "2026-12-09T14:25:12+00:00",
+   "last_seen": "2026-12-09T14:50:48+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-09T07:48:25+00:00",
    "posted_kind": "listed",
@@ -4684,7 +4685,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-09T14:25:12+00:00",
+   "last_seen": "2026-12-09T14:50:48+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -5366,7 +5367,7 @@
    "elite": false,
    "first_seen": "2026-12-09T13:45:54+00:00",
    "id": "id:https://interndoor.com/jobs/refyne-india-flutter-developer-intern-4497971345",
-   "last_seen": "2026-12-09T14:25:12+00:00",
+   "last_seen": "2026-12-09T14:50:48+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-09T12:26:41+00:00",
    "posted_kind": "listed",
@@ -13449,6 +13450,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497978433": {
+   "baseline": false,
+   "company": "Future Interns",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T14:44:26+00:00",
+   "id": "li:4497978433",
+   "last_seen": "2026-12-09T14:44:26+00:00",
+   "location": "India",
+   "posted": "2026-12-09T14:30:31+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Cyber Security Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497978433",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4498001083": {
    "baseline": false,
    "company": "CeDISI Partners",
@@ -16343,7 +16366,7 @@
    "elite": false,
    "first_seen": "2026-12-09T14:12:10+00:00",
    "id": "li:4499344889",
-   "last_seen": "2026-12-09T14:25:12+00:00",
+   "last_seen": "2026-12-09T14:50:48+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-09T13:58:12+00:00",
    "posted_kind": "posted",
@@ -16388,7 +16411,7 @@
    "elite": false,
    "first_seen": "2026-12-09T14:12:10+00:00",
    "id": "li:4499362324",
-   "last_seen": "2026-12-09T14:18:46+00:00",
+   "last_seen": "2026-12-09T14:44:26+00:00",
    "location": "Pune District, Maharashtra, India",
    "posted": "2026-12-09T14:01:13+00:00",
    "posted_kind": "posted",
@@ -18004,7 +18027,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -18679,10 +18702,6 @@
   "li:4500266749": "2026-12-09T11:50:30+00:00"
  },
  "scan_log": [
-  "2026-12-08T23:15:26+00:00",
-  "2026-12-08T23:21:47+00:00",
-  "2026-12-08T23:27:06+00:00",
-  "2026-12-08T23:28:06+00:00",
   "2026-12-08T23:29:06+00:00",
   "2026-12-08T23:30:06+00:00",
   "2026-12-08T23:31:06+00:00",
@@ -18978,7 +18997,11 @@
   "2026-12-09T14:06:18+00:00",
   "2026-12-09T14:12:10+00:00",
   "2026-12-09T14:18:46+00:00",
-  "2026-12-09T14:25:12+00:00"
+  "2026-12-09T14:25:12+00:00",
+  "2026-12-09T14:31:39+00:00",
+  "2026-12-09T14:38:04+00:00",
+  "2026-12-09T14:44:26+00:00",
+  "2026-12-09T14:50:48+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -19178,7 +19201,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 1,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

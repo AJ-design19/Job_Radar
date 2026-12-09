@@ -492,6 +492,7 @@
   "valoriatechnology|salesforcedeveloperintern": "2026-12-08T10:29:59+00:00",
   "vidyaa|ailearningintern": "2026-12-07T07:51:20+00:00",
   "vidyagxp|reactjsdeveloperintern": "2026-12-07T06:23:03+00:00",
+  "vinceai|informationtechnologyintern": "2026-12-09T22:31:57+00:00",
   "visa|swengineerintern": "2026-11-06T00:01:52+00:00",
   "visteonindia|engineerintern": "2026-11-25T19:28:14+00:00",
   "vrtmanagementgroupllc|aiandmlintern": "2026-12-08T09:57:41+00:00",
@@ -1328,10 +1329,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 26,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4072,7 +4069,7 @@
    "elite": false,
    "first_seen": "2026-12-09T12:48:54+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-4499346381",
-   "last_seen": "2026-12-09T22:12:50+00:00",
+   "last_seen": "2026-12-09T22:38:19+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-09T11:56:40+00:00",
    "posted_kind": "listed",
@@ -4098,7 +4095,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-09T22:12:50+00:00",
+   "last_seen": "2026-12-09T22:38:19+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4228,7 +4225,7 @@
    "elite": false,
    "first_seen": "2026-12-09T15:41:43+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
-   "last_seen": "2026-12-09T22:12:50+00:00",
+   "last_seen": "2026-12-09T22:38:19+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-09T14:37:30+00:00",
    "posted_kind": "listed",
@@ -5384,7 +5381,7 @@
    "elite": false,
    "first_seen": "2026-12-09T13:45:54+00:00",
    "id": "id:https://interndoor.com/jobs/refyne-india-flutter-developer-intern-4497971345",
-   "last_seen": "2026-12-09T22:12:50+00:00",
+   "last_seen": "2026-12-09T22:38:19+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-09T12:26:41+00:00",
    "posted_kind": "listed",
@@ -15643,6 +15640,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499062120": {
+   "baseline": false,
+   "company": "Vince AI",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T22:31:57+00:00",
+   "id": "li:4499062120",
+   "last_seen": "2026-12-09T22:38:19+00:00",
+   "location": "Thanjavur, Tamil Nadu, India",
+   "posted": "2026-12-09T22:11:01+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Information Technology Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499062120",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499087565": {
    "baseline": false,
    "company": "JobSPhere",
@@ -19039,10 +19058,6 @@
   "li:4500455664": "2026-12-09T21:17:55+00:00"
  },
  "scan_log": [
-  "2026-12-09T06:15:40+00:00",
-  "2026-12-09T06:41:09+00:00",
-  "2026-12-09T06:42:09+00:00",
-  "2026-12-09T06:43:09+00:00",
   "2026-12-09T06:44:09+00:00",
   "2026-12-09T06:45:09+00:00",
   "2026-12-09T06:46:09+00:00",
@@ -19338,7 +19353,11 @@
   "2026-12-09T21:54:06+00:00",
   "2026-12-09T22:00:33+00:00",
   "2026-12-09T22:06:24+00:00",
-  "2026-12-09T22:12:50+00:00"
+  "2026-12-09T22:12:50+00:00",
+  "2026-12-09T22:19:01+00:00",
+  "2026-12-09T22:25:29+00:00",
+  "2026-12-09T22:31:57+00:00",
+  "2026-12-09T22:38:19+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -19538,7 +19557,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

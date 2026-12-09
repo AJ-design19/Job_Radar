@@ -4074,7 +4074,7 @@
    "elite": false,
    "first_seen": "2026-12-09T12:48:54+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-4499346381",
-   "last_seen": "2026-12-09T16:07:18+00:00",
+   "last_seen": "2026-12-09T16:32:13+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-09T11:56:40+00:00",
    "posted_kind": "listed",
@@ -4100,7 +4100,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-09T16:07:18+00:00",
+   "last_seen": "2026-12-09T16:32:13+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4230,7 +4230,7 @@
    "elite": false,
    "first_seen": "2026-12-09T15:41:43+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
-   "last_seen": "2026-12-09T16:07:18+00:00",
+   "last_seen": "2026-12-09T16:32:13+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-09T14:37:30+00:00",
    "posted_kind": "listed",
@@ -4468,7 +4468,7 @@
    "elite": false,
    "first_seen": "2026-12-09T08:17:39+00:00",
    "id": "id:https://interndoor.com/jobs/menstrupedia-php-developer-intern-4497926539",
-   "last_seen": "2026-12-09T16:07:18+00:00",
+   "last_seen": "2026-12-09T16:32:13+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-09T07:48:25+00:00",
    "posted_kind": "listed",
@@ -4704,7 +4704,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-09T16:07:18+00:00",
+   "last_seen": "2026-12-09T16:32:13+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -5386,7 +5386,7 @@
    "elite": false,
    "first_seen": "2026-12-09T13:45:54+00:00",
    "id": "id:https://interndoor.com/jobs/refyne-india-flutter-developer-intern-4497971345",
-   "last_seen": "2026-12-09T16:07:18+00:00",
+   "last_seen": "2026-12-09T16:32:13+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-09T12:26:41+00:00",
    "posted_kind": "listed",
@@ -6842,7 +6842,7 @@
    "elite": false,
    "first_seen": "2026-12-09T07:32:09+00:00",
    "id": "li:4453416357",
-   "last_seen": "2026-12-09T16:07:18+00:00",
+   "last_seen": "2026-12-09T16:25:58+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-09T07:17:13+00:00",
    "posted_kind": "posted",
@@ -13522,7 +13522,7 @@
    "elite": false,
    "first_seen": "2026-12-09T15:28:43+00:00",
    "id": "li:4497994078",
-   "last_seen": "2026-12-09T15:54:26+00:00",
+   "last_seen": "2026-12-09T16:32:13+00:00",
    "location": "India",
    "posted": "2026-12-09T15:26:44+00:00",
    "posted_kind": "posted",
@@ -18038,7 +18038,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -18766,10 +18766,6 @@
   "li:4500266749": "2026-12-09T11:50:30+00:00"
  },
  "scan_log": [
-  "2026-12-09T00:55:33+00:00",
-  "2026-12-09T00:56:33+00:00",
-  "2026-12-09T00:57:33+00:00",
-  "2026-12-09T00:58:33+00:00",
   "2026-12-09T00:59:33+00:00",
   "2026-12-09T01:05:59+00:00",
   "2026-12-09T01:12:19+00:00",
@@ -19065,7 +19061,11 @@
   "2026-12-09T15:48:15+00:00",
   "2026-12-09T15:54:26+00:00",
   "2026-12-09T16:01:00+00:00",
-  "2026-12-09T16:07:18+00:00"
+  "2026-12-09T16:07:18+00:00",
+  "2026-12-09T16:13:26+00:00",
+  "2026-12-09T16:19:33+00:00",
+  "2026-12-09T16:25:58+00:00",
+  "2026-12-09T16:32:13+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -19265,7 +19265,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 3,
+   "fetched": 7,
    "note": ""
   },
   "lv:cred": {

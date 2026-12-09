@@ -1279,7 +1279,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 12,
+   "count": 16,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -1861,7 +1861,7 @@
    "first_seen": "2026-12-08T17:59:35+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-trainee-ai-engineer-4500011384",
    "last_checked": "2026-12-09T02:36:16+00:00",
-   "last_seen": "2026-12-09T03:20:22+00:00",
+   "last_seen": "2026-12-09T03:44:59+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T16:54:55+00:00",
    "posted_kind": "listed",
@@ -16516,13 +16516,13 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -16927,7 +16927,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -17293,10 +17293,6 @@
   "li:4500019661": "2026-12-08T17:59:35+00:00"
  },
  "scan_log": [
-  "2026-12-08T10:22:59+00:00",
-  "2026-12-08T10:23:59+00:00",
-  "2026-12-08T10:24:59+00:00",
-  "2026-12-08T10:25:59+00:00",
   "2026-12-08T10:26:59+00:00",
   "2026-12-08T10:27:59+00:00",
   "2026-12-08T10:28:59+00:00",
@@ -17592,7 +17588,11 @@
   "2026-12-09T03:07:51+00:00",
   "2026-12-09T03:08:51+00:00",
   "2026-12-09T03:14:14+00:00",
-  "2026-12-09T03:20:22+00:00"
+  "2026-12-09T03:20:22+00:00",
+  "2026-12-09T03:26:19+00:00",
+  "2026-12-09T03:32:11+00:00",
+  "2026-12-09T03:38:28+00:00",
+  "2026-12-09T03:44:59+00:00"
  ],
  "source_stats": {
   "ab:linear": {

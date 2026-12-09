@@ -265,8 +265,10 @@
   "maxeyetechnologies|softwareengineerintern": "2026-12-05T04:18:22+00:00",
   "maxgentechnologiespvtltd|cybersecurityinternshipinsuratmehsanaahmedabad": "2026-12-05T00:37:19+00:00",
   "maxgentechnologiespvtltd|datascienceinternshipinkolhapurpunesolapur": "2026-12-05T00:37:19+00:00",
+  "maxgentechnologiespvtltd|fullstackdevelopmentinternshipinahmedabadanandgandhinagar": "2026-12-09T00:16:02+00:00",
   "maxgentechnologiespvtltd|generativeaiinternshipinahmedabad": "2026-12-07T00:19:02+00:00",
   "maxgentechnologiespvtltd|machinelearninginternshipinahmedabad": "2026-12-07T00:19:02+00:00",
+  "maxgentechnologiespvtltd|mlaiinternshipinahmedabadrajkot": "2026-12-09T00:16:02+00:00",
   "maxgentechnologiespvtltd|pythondeveloperinternshipinahmedabad": "2026-12-06T00:13:11+00:00",
   "mazelprimetechnologiespvtltd|frontenddeveloperintern": "2026-12-08T07:48:09+00:00",
   "medinexworkforce|applicationsoftwaredeveloperintern": "2026-12-03T15:10:23+00:00",
@@ -1276,10 +1278,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 17,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1865,7 +1863,7 @@
    "elite": false,
    "first_seen": "2026-12-08T17:59:35+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-trainee-ai-engineer-4500011384",
-   "last_seen": "2026-12-08T23:57:12+00:00",
+   "last_seen": "2026-12-09T00:22:28+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T16:54:55+00:00",
    "posted_kind": "listed",
@@ -15580,6 +15578,117 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500082811": {
+   "baseline": false,
+   "company": "Maxgen technologies Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T00:16:02+00:00",
+   "id": "li:4500082811",
+   "last_seen": "2026-12-09T00:22:28+00:00",
+   "location": "Ahmedabad, Gujarat, India",
+   "posted": "2026-12-09T00:11:03+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Development Internship in Ahmedabad, Anand, Gandhinagar",
+   "url": "https://www.linkedin.com/jobs/view/4500082811",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500089570": {
+   "alerted_at": "2026-12-09T00:16:02+00:00",
+   "baseline": false,
+   "company": "Maxgen technologies Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T00:16:02+00:00",
+   "id": "li:4500089570",
+   "last_seen": "2026-12-09T00:22:28+00:00",
+   "location": "Rajkot, Gujarat, India",
+   "posted": "2026-12-09T00:11:03+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "ML/AI Internship in Ahmedabad, Rajkot",
+   "url": "https://www.linkedin.com/jobs/view/4500089570",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500095447": {
+   "baseline": false,
+   "company": "Maxgen technologies Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T00:16:02+00:00",
+   "id": "li:4500095447",
+   "last_seen": "2026-12-09T00:22:28+00:00",
+   "location": "Anand, Gujarat, India",
+   "posted": "2026-12-09T00:11:03+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Development Internship in Ahmedabad, Anand, Gandhinagar",
+   "url": "https://www.linkedin.com/jobs/view/4500095447",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500097378": {
+   "baseline": false,
+   "company": "Maxgen technologies Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T00:16:02+00:00",
+   "id": "li:4500097378",
+   "last_seen": "2026-12-09T00:22:28+00:00",
+   "location": "Gandhinagar, Gujarat, India",
+   "posted": "2026-12-09T00:11:03+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Development Internship in Ahmedabad, Anand, Gandhinagar",
+   "url": "https://www.linkedin.com/jobs/view/4500097378",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500099164": {
+   "baseline": false,
+   "company": "Maxgen technologies Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T00:16:02+00:00",
+   "id": "li:4500099164",
+   "last_seen": "2026-12-09T00:22:28+00:00",
+   "location": "Ahmedabad, Gujarat, India",
+   "posted": "2026-12-09T00:11:03+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "ML/AI Internship in Ahmedabad, Rajkot",
+   "url": "https://www.linkedin.com/jobs/view/4500099164",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -16552,7 +16661,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -16753,7 +16862,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -17162,10 +17271,6 @@
   "li:4500019661": "2026-12-08T17:59:35+00:00"
  },
  "scan_log": [
-  "2026-12-08T08:04:09+00:00",
-  "2026-12-08T08:05:09+00:00",
-  "2026-12-08T08:06:09+00:00",
-  "2026-12-08T08:07:09+00:00",
   "2026-12-08T08:08:09+00:00",
   "2026-12-08T08:09:09+00:00",
   "2026-12-08T08:10:09+00:00",
@@ -17461,7 +17566,11 @@
   "2026-12-08T23:37:24+00:00",
   "2026-12-08T23:44:03+00:00",
   "2026-12-08T23:50:43+00:00",
-  "2026-12-08T23:57:12+00:00"
+  "2026-12-08T23:57:12+00:00",
+  "2026-12-09T00:03:27+00:00",
+  "2026-12-09T00:09:50+00:00",
+  "2026-12-09T00:16:02+00:00",
+  "2026-12-09T00:22:28+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -17661,7 +17770,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 6,
+   "fetched": 9,
    "note": ""
   },
   "lv:cred": {

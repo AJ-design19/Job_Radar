@@ -520,7 +520,6 @@
   "day": "2026-12-09",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbEpvb2hJRDJTYlVvV0JKS3Q1Z3JhRkx5UGxzbnRRdjQ2bzI3RkVhX0ZyaDFpSHgxSnFXQUxTNndaMXpmTG1KWE0yTXJ1UEJ4YVpKcm00YWI4MnV4b2s4TTNFeDhzN3BaZ3pSWGFxZGc5RDZzWE0wUVVycElhdi13NV9aYU9GZlQyVW1TcjZicEN6c3FwT2FRbDVTNi1ISmtFVzFuNjJWaTFfZnpkXzV0bXNxTXNsWEJxY1djSTNMUWZtVVdveGVUNtIBzwFBVV95cUxPTHpYcXA5ODByNlp4VGhFNW4ySnBqUHRtVDNyTXpIR3A3WHBsT3VTRzZFR0N1ZU9Vek12dl9QaEJOX2tIQVB3WnZPZDFUaW1HSHg2UHlHbEJIYXhSODU5cTAwVGsyWnBBUm95V1Zrb01YR2pqZFFOaWxCRF9aR1k4ZEVNdmtyMkV3WkJrOUVuWW1OcnVWdUQxMUdLVm5UU3k3aE15WFItQk0walFwckNjZmo2Z0Jhb0M4WXY3REhwNkpCZGtELWhmZVRjVXU0Zmc?oc=5",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaHBERU8zRV81Y2RxbzVrZVBCRGFqcXVsOHlPTThxYWRzNmhmUm91WVlzcjczZW1zVk1mcFF6RFJYajFybm5BLThadmlhRThUMFRzdlotdE5vTjMxMFkzd3dSQ0ZNUmVjNnBvQldUeGVpRlM3TDBCMTdDaUdpVk4wOTA3ZWVraXA3WDZzbWEwZzdQbGEyQ005MDdvWjJyR3A5ZE40TGZndGNYcU54QkE?oc=5",
    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTW9sSEtDWjNELUVKaTVxamlrWmZLVG8xcVNKQXBKNFlRLXllMzdxaEphWDFMdExrMXEzVFo0Wk9yS1hXOVlZZ1EwTjVIQXJERGZUQ2EwV0NSQmViRTVnaTZYNGRldzJISjFrYUNVMmxTX2ZBelhpQWFDbmNJMlRIS2JqTGxaZzhiSkFOSFVfekpHVDhjUmZBVThKVVplbldBeURWMk9XZllWbk03T3hTWE11ZDFkNDZ2UHY5QUthN0dmemwwSi1ERTVlbFRuZ2N3eTRiWlpn?oc=5",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uVEMxWkdSc1Boem5fRzA5MGdxZzJ6Yk11dWItQ0JvNHMwWUpmLUY1dVMtNUl1aGU3aWFpUFlld2RHRWlXRDhGcnFEWEFFdF9tQ3lxb096dUx4WVd2OXBGNE5EbXItS3pUN3FaV0dSSjBrNmxudEZEQk5B0gGOAUFVX3lxTE5RNjhTdklqUlVHSHNMeVo1WEFBVi1Yc19PVVZWM095eXpkWDBuV0RVSWJXbnBBb3VnOFpqaDUxejF3c3FXUWVNeWNSUXdoS3hQZjVOdmxaVlJqaEZ6SWJPTURMYkVNTVJFLUNsNGxmaWhSWkQxV1AtczlKX3lYZ0tpelItZ295YW1Ia0dDX1E?oc=5",
@@ -1119,7 +1118,8 @@
    "https://news.google.com/rss/articles/CBMihgJBVV95cUxNck10cDY0c2VwNTVETjFfMVpwMnJnYnV0a3R4RGpzUlNzUGo1QWFNeHE2X1pSendOTFlZY0RMOGxnakRqNlRFTEFjTGhhaFdOdHFseW16M2N3U0lKbElyakdMVGd4Yk4zVGJFT0JuRUNMY3lObWhPRER3TGhRQjBOc0ZkLTJOS0ZuTmNSZWZjMjVTMkF4eTEwd19GQmc4UTBraFBrSnVYc2JiV19ReVdBdklwdk1PYUxjbVdlOVN4eDJOZGFPYmhBVDVsOXdEN0RKWWoyYU9xSHV5ZW9iMzhhN3ZiWDd6dVlBY0xfeC1xVExLMFhPbjlpbmcydlYwRnNTSUxjX2hB?oc=5",
    "https://news.google.com/rss/articles/CBMihgJBVV95cUxNck10cDY0c2VwNTVETjFfMVpwMnJnYnV0a3R4RGpzUlNzUGo1QWFNeHE2X1pSendOTFlZY0RMOGxnakRqNlRFTEFjTGhhaFdOdHFseW16M2N3U0lKbElyakdMVGd4Yk4zVGJFT0JuRUNMY3lObWhPRER3TGhRQjBOc0ZkLTJOS0ZuTmNSZWZjMjVTMkF4eTEwd19GQmc4UTBraFBrSnVYc2JiV19ReVdBdklwdk1PYUxjbVdlOVN4eDJOZGFPYmhBVDVsOXdEN0RKWWoyYU9xSHV5ZW9iMzhhN3ZiWDd6dVlBY0xfeC1xVExLMFhPbjlpbmcydlYwRnNTSUxjX2hB0gGMAkFVX3lxTE4yVVVJcnpJNlVKZ0hQSlAxNzZHXzJZalpNa0ItcFZ6VlJhR1NOMUdUdU1iWXNyUnVTcVA3SEVSTF9CV0VPNS1zVmJDQlZReDVicG1hQ0tMMFY4M0JGQjQ4T0h1ZW5yTGt1MVdST0VxeTU4RVlEa0pJaDZYRTdqZ09pcEI0SmE4OTFZRXhuVDhOWkFzRGdZRTVTMmdMeWhFcmtjRWRuX2luQlpWMmFKYTE1dW1OOHJnMDN0dGlIU21fVkEzQjdmMFlVZ1BHdnA5QVlkSEhPZ0o2OGZSZlBtWVVzRDRzNjlLcldXN3daVW5TT2loLVM1S1lpZmtBeC1kNTVIMTd1VmpzS0FGcmM?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGLU4tbUREM1pITk9obWhUcFhBZVNqcUw3UVRUSmlTTzZqYWRhYWJnYjJvVFF4QW4wSEF2MTJYUy1nRDdtd2VYS0hKZkh2eWg0Vml5amtKU0Jrd0QzTzQwU3R6aG9VTXZaRXhF?oc=5",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS1d4bkJtSkJUUmpaWXJsajVZNlVITnVoUEQyWjI0aWY0VmhvLXBRbF9oWmQ2aGN2RmJRUG5Ddi05cHF6Nmo1a0QxYjlvaUxoVzlRWnpGY2F0ZDJnT1NEb0I3SmNCeEl4eGJlbmczM2gybDhxTi1ZalZ3S2wydWdKcmh6enNWQVBhcjRGX1BPdk11WmZQSmxvX2VRNHVndkx1RFNiNlJtdUFsdi1ERFBz?oc=5"
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS1d4bkJtSkJUUmpaWXJsajVZNlVITnVoUEQyWjI0aWY0VmhvLXBRbF9oWmQ2aGN2RmJRUG5Ddi05cHF6Nmo1a0QxYjlvaUxoVzlRWnpGY2F0ZDJnT1NEb0I3SmNCeEl4eGJlbmczM2gybDhxTi1ZalZ3S2wydWdKcmh6enNWQVBhcjRGX1BPdk11WmZQSmxvX2VRNHVndkx1RFNiNlJtdUFsdi1ERFBz?oc=5",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPejR4bE5QT25yR1AzNWE3OHJMRnNZT2NjY0Q3blh0dzUxMzdYXzRWNUZJVm9TVFo0bUZmV1dfUlg5UE9UUlZaNFFDemdaUE00a2hxNnh5MTR0OG1pMnhlYWNnNU9vS2lMY1lKMDdfaDN6YW5ta3VKQnA3SEdjUzlMY040eVYyMkVHV2dBS1ptQ20zb0JiNHVWWHpPZXdUOWhw?oc=5"
   ],
   "titles": [
    {
@@ -1320,10 +1320,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 22,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4092,7 +4088,7 @@
    "elite": false,
    "first_seen": "2026-12-09T12:48:54+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-4499346381",
-   "last_seen": "2026-12-09T18:50:31+00:00",
+   "last_seen": "2026-12-09T19:14:02+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-09T11:56:40+00:00",
    "posted_kind": "listed",
@@ -4118,7 +4114,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-09T18:50:31+00:00",
+   "last_seen": "2026-12-09T19:14:02+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4248,7 +4244,7 @@
    "elite": false,
    "first_seen": "2026-12-09T15:41:43+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
-   "last_seen": "2026-12-09T18:50:31+00:00",
+   "last_seen": "2026-12-09T19:14:02+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-09T14:37:30+00:00",
    "posted_kind": "listed",
@@ -4486,7 +4482,7 @@
    "elite": false,
    "first_seen": "2026-12-09T08:17:39+00:00",
    "id": "id:https://interndoor.com/jobs/menstrupedia-php-developer-intern-4497926539",
-   "last_seen": "2026-12-09T18:50:31+00:00",
+   "last_seen": "2026-12-09T19:14:02+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-09T07:48:25+00:00",
    "posted_kind": "listed",
@@ -4722,7 +4718,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-09T18:50:31+00:00",
+   "last_seen": "2026-12-09T19:14:02+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -5404,7 +5400,7 @@
    "elite": false,
    "first_seen": "2026-12-09T13:45:54+00:00",
    "id": "id:https://interndoor.com/jobs/refyne-india-flutter-developer-intern-4497971345",
-   "last_seen": "2026-12-09T18:50:31+00:00",
+   "last_seen": "2026-12-09T19:14:02+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-09T12:26:41+00:00",
    "posted_kind": "listed",
@@ -14294,7 +14290,7 @@
    "elite": false,
    "first_seen": "2026-12-09T18:32:13+00:00",
    "id": "li:4498312273",
-   "last_seen": "2026-12-09T18:38:11+00:00",
+   "last_seen": "2026-12-09T19:14:02+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-09T18:21:14+00:00",
    "posted_kind": "posted",
@@ -18218,7 +18214,6 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -18878,15 +18873,6 @@
   "li:4500424574": "2026-12-09T17:09:46+00:00"
  },
  "scan_log": [
-  "2026-12-09T03:01:51+00:00",
-  "2026-12-09T03:02:51+00:00",
-  "2026-12-09T03:03:51+00:00",
-  "2026-12-09T03:04:51+00:00",
-  "2026-12-09T03:05:51+00:00",
-  "2026-12-09T03:06:51+00:00",
-  "2026-12-09T03:07:51+00:00",
-  "2026-12-09T03:08:51+00:00",
-  "2026-12-09T03:14:14+00:00",
   "2026-12-09T03:20:22+00:00",
   "2026-12-09T03:26:19+00:00",
   "2026-12-09T03:32:11+00:00",
@@ -19177,7 +19163,16 @@
   "2026-12-09T18:32:13+00:00",
   "2026-12-09T18:38:11+00:00",
   "2026-12-09T18:44:41+00:00",
-  "2026-12-09T18:50:31+00:00"
+  "2026-12-09T18:50:31+00:00",
+  "2026-12-09T18:57:00+00:00",
+  "2026-12-09T19:03:20+00:00",
+  "2026-12-09T19:08:02+00:00",
+  "2026-12-09T19:09:02+00:00",
+  "2026-12-09T19:10:02+00:00",
+  "2026-12-09T19:11:02+00:00",
+  "2026-12-09T19:12:02+00:00",
+  "2026-12-09T19:13:02+00:00",
+  "2026-12-09T19:14:02+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -19373,6 +19368,11 @@
   "internscan": {
    "capped": false,
    "fetched": 18,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 9,
    "note": ""
   },
   "lv:cred": {

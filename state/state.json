@@ -1278,10 +1278,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 5,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:cisco/Cisco_Careers": {
    "count": 19,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
@@ -1843,7 +1839,7 @@
    "elite": false,
    "first_seen": "2026-12-08T17:59:35+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-trainee-ai-engineer-4500011384",
-   "last_seen": "2026-12-09T01:37:47+00:00",
+   "last_seen": "2026-12-09T02:03:24+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T16:54:55+00:00",
    "posted_kind": "listed",
@@ -17251,10 +17247,6 @@
   "li:4500019661": "2026-12-08T17:59:35+00:00"
  },
  "scan_log": [
-  "2026-12-08T08:55:32+00:00",
-  "2026-12-08T09:01:53+00:00",
-  "2026-12-08T09:07:53+00:00",
-  "2026-12-08T09:14:18+00:00",
   "2026-12-08T09:20:35+00:00",
   "2026-12-08T09:26:40+00:00",
   "2026-12-08T09:32:13+00:00",
@@ -17550,7 +17542,11 @@
   "2026-12-09T01:18:53+00:00",
   "2026-12-09T01:25:04+00:00",
   "2026-12-09T01:31:39+00:00",
-  "2026-12-09T01:37:47+00:00"
+  "2026-12-09T01:37:47+00:00",
+  "2026-12-09T01:44:23+00:00",
+  "2026-12-09T01:50:52+00:00",
+  "2026-12-09T01:57:18+00:00",
+  "2026-12-09T02:03:24+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -17746,6 +17742,11 @@
   "internscan": {
    "capped": false,
    "fetched": 18,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

@@ -258,11 +258,13 @@
   "karparivartan|environmentalresearchinterns": "2026-12-04T09:19:09+00:00",
   "kaushalsaathi|aimachinelearningintern": "2026-12-05T18:36:53+00:00",
   "kaushalsaathi|devopsdeveloperintern": "2026-12-06T03:59:14+00:00",
+  "kaushalsaathi|frontenddeveloperintern": "2026-12-09T15:35:24+00:00",
   "kaushalsaathi|mobileappdeveloperintern": "2026-12-03T14:42:27+00:00",
   "kaushalsaathi|softwareengineerintern": "2026-12-05T15:51:52+00:00",
   "kiaratechsolutionsprivatelimited|artificialintelligenceengineerintern": "2026-12-09T11:49:30+00:00",
   "kimbal|batterycellmodellingengineerintern6months": "2026-12-08T09:32:13+00:00",
   "kloudkradlepvtltd|softwaredeveloperintern": "2026-12-03T15:14:23+00:00",
+  "konecranes|diplomaengineertrainee": "2026-12-09T15:41:43+00:00",
   "kookfresh|mobileappdeveloperintern": "2026-12-04T11:53:05+00:00",
   "krunalkumarshah|pythondeveloperintern": "2026-12-06T07:30:17+00:00",
   "labcorp|dataanalystintern": "2026-12-04T23:19:12+00:00",
@@ -423,6 +425,7 @@
   "stripe|softwareengineerintern": "2026-11-16T17:10:16+00:00",
   "subspace|softwaredevelopmentinternshipinbangalore": "2026-12-04T00:23:43+00:00",
   "suneetiinitiatives|researchandanalysisintern": "2026-12-07T22:17:06+00:00",
+  "sunsystechsolpvtltd|aimachinelearningintern": "2026-12-09T15:28:43+00:00",
   "sunsystechsolpvtltd|backenddeveloperintern": "2026-12-04T15:36:35+00:00",
   "sunsystechsolpvtltd|cybersecurityintern": "2026-12-06T17:31:07+00:00",
   "sunsystechsolpvtltd|devopsdeveloperintern": "2026-12-06T10:04:49+00:00",
@@ -1315,10 +1318,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 4,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 18,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4083,7 +4082,7 @@
    "elite": false,
    "first_seen": "2026-12-09T12:48:54+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-4499346381",
-   "last_seen": "2026-12-09T15:16:11+00:00",
+   "last_seen": "2026-12-09T15:41:43+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-09T11:56:40+00:00",
    "posted_kind": "listed",
@@ -4109,7 +4108,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-09T15:16:11+00:00",
+   "last_seen": "2026-12-09T15:41:43+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4227,6 +4226,30 @@
    "stipend_inr_month": null,
    "title": "IT Intern",
    "url": "https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4456571447/",
+   "baseline": false,
+   "company": "Konecranes",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T15:41:43+00:00",
+   "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
+   "last_seen": "2026-12-09T15:41:43+00:00",
+   "location": "New Delhi, Delhi, India",
+   "posted": "2026-12-09T14:37:30+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Diploma Engineer Trainee",
+   "url": "https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
    "verifiable": false,
    "watch": ""
   },
@@ -4453,7 +4476,7 @@
    "elite": false,
    "first_seen": "2026-12-09T08:17:39+00:00",
    "id": "id:https://interndoor.com/jobs/menstrupedia-php-developer-intern-4497926539",
-   "last_seen": "2026-12-09T15:16:11+00:00",
+   "last_seen": "2026-12-09T15:41:43+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-09T07:48:25+00:00",
    "posted_kind": "listed",
@@ -4689,7 +4712,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-09T15:16:11+00:00",
+   "last_seen": "2026-12-09T15:41:43+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -5371,7 +5394,7 @@
    "elite": false,
    "first_seen": "2026-12-09T13:45:54+00:00",
    "id": "id:https://interndoor.com/jobs/refyne-india-flutter-developer-intern-4497971345",
-   "last_seen": "2026-12-09T15:16:11+00:00",
+   "last_seen": "2026-12-09T15:41:43+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-09T12:26:41+00:00",
    "posted_kind": "listed",
@@ -6827,7 +6850,7 @@
    "elite": false,
    "first_seen": "2026-12-09T07:32:09+00:00",
    "id": "li:4453416357",
-   "last_seen": "2026-12-09T07:32:09+00:00",
+   "last_seen": "2026-12-09T15:41:43+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-09T07:17:13+00:00",
    "posted_kind": "posted",
@@ -13454,6 +13477,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497974910": {
+   "baseline": false,
+   "company": "kaushalsaathi",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T15:35:24+00:00",
+   "id": "li:4497974910",
+   "last_seen": "2026-12-09T15:35:24+00:00",
+   "location": "India",
+   "posted": "2026-12-09T15:21:26+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497974910",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497978433": {
    "baseline": false,
    "company": "Future Interns",
@@ -13473,6 +13518,29 @@
    "stipend_inr_month": null,
    "title": "Cyber Security Intern",
    "url": "https://www.linkedin.com/jobs/view/4497978433",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497994078": {
+   "alerted_at": "2026-12-09T15:28:43+00:00",
+   "baseline": false,
+   "company": "SunsysTechsol Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T15:28:43+00:00",
+   "id": "li:4497994078",
+   "last_seen": "2026-12-09T15:41:43+00:00",
+   "location": "India",
+   "posted": "2026-12-09T15:26:44+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI / Machine Learning Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497994078",
    "verifiable": false,
    "watch": ""
   },
@@ -17957,7 +18025,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -17972,7 +18040,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -18416,7 +18484,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -18706,10 +18774,6 @@
   "li:4500266749": "2026-12-09T11:50:30+00:00"
  },
  "scan_log": [
-  "2026-12-08T23:44:03+00:00",
-  "2026-12-08T23:50:43+00:00",
-  "2026-12-08T23:57:12+00:00",
-  "2026-12-09T00:03:27+00:00",
   "2026-12-09T00:09:50+00:00",
   "2026-12-09T00:16:02+00:00",
   "2026-12-09T00:22:28+00:00",
@@ -19005,7 +19069,11 @@
   "2026-12-09T14:57:16+00:00",
   "2026-12-09T15:03:28+00:00",
   "2026-12-09T15:10:03+00:00",
-  "2026-12-09T15:16:11+00:00"
+  "2026-12-09T15:16:11+00:00",
+  "2026-12-09T15:22:20+00:00",
+  "2026-12-09T15:28:43+00:00",
+  "2026-12-09T15:35:24+00:00",
+  "2026-12-09T15:41:43+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -19201,6 +19269,11 @@
   "internscan": {
    "capped": false,
    "fetched": 18,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 4,
    "note": ""
   },
   "lv:cred": {

@@ -200,6 +200,7 @@
   "harmanindia|internconnectivity": "2026-11-11T12:47:50+00:00",
   "harmanindia|systemtestvalidationintern": "2026-12-03T13:32:01+00:00",
   "healthsynctechnologies|backenddeveloperintern": "2026-12-08T05:34:04+00:00",
+  "hertzworkz|flutterappdeveloperintern": "2026-12-09T10:00:44+00:00",
   "hertzworkz|fullstackdeveloperintern": "2026-12-09T04:42:03+00:00",
   "hewlettpackardenterprise|intern": "2026-11-18T12:17:25+00:00",
   "hewlettpackardenterprise|phdresearchinternairesearchlab": "2026-11-16T15:56:58+00:00",
@@ -271,6 +272,7 @@
   "lseg|aimlintern": "2026-11-16T13:33:57+00:00",
   "lupyd|softwareintern": "2026-12-06T04:25:41+00:00",
   "luxevenueai|developerinternship": "2026-12-03T17:22:52+00:00",
+  "magnateinfotech|artificialintelligenceengineerintern": "2026-12-09T10:00:44+00:00",
   "marsascendtechnologies|businessdevelopmentinternsdevopsinternaws": "2026-12-07T06:36:02+00:00",
   "maxeyetechnologies|softwareengineerintern": "2026-12-05T04:18:22+00:00",
   "maxgentechnologiespvtltd|cybersecurityinternshipinsuratmehsanaahmedabad": "2026-12-05T00:37:19+00:00",
@@ -374,6 +376,7 @@
   "redientsecurity|technologyintern": "2026-12-05T16:57:52+00:00",
   "regexbytetechsolutions|engineerintern": "2026-12-06T06:38:54+00:00",
   "rollsroyce|interncomputationalmethodologyproject": "2026-12-01T15:14:23+00:00",
+  "rovaai|aiengineeringintern": "2026-12-09T10:00:44+00:00",
   "roxilersystems|fullstackaitraineeinternshipinpune": "2026-11-19T00:37:59+00:00",
   "rubrik|softwareengineercpdwinterintern": "2026-11-04T02:17:54+00:00",
   "rubrik|softwareengineeruiwinterintern": "2026-12-02T13:00:14+00:00",
@@ -1298,6 +1301,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4408,7 +4415,7 @@
    "elite": false,
    "first_seen": "2026-12-09T08:17:39+00:00",
    "id": "id:https://interndoor.com/jobs/menstrupedia-php-developer-intern-4497926539",
-   "last_seen": "2026-12-09T09:47:30+00:00",
+   "last_seen": "2026-12-09T10:13:11+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-09T07:48:25+00:00",
    "posted_kind": "listed",
@@ -10011,6 +10018,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497416889": {
+   "baseline": false,
+   "company": "HertzworkZ",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T10:00:44+00:00",
+   "id": "li:4497416889",
+   "last_seen": "2026-12-09T10:06:46+00:00",
+   "location": "India",
+   "posted": "2026-12-09T09:57:45+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Flutter App Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497416889",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497418150": {
    "baseline": false,
    "company": "ThinkNovaa Pvt. Ltd.",
@@ -12972,7 +13001,7 @@
    "elite": false,
    "first_seen": "2026-12-09T09:43:30+00:00",
    "id": "li:4497941718",
-   "last_seen": "2026-12-09T09:47:30+00:00",
+   "last_seen": "2026-12-09T10:06:46+00:00",
    "location": "India",
    "posted": "2026-12-09T09:41:32+00:00",
    "posted_kind": "posted",
@@ -12983,6 +13012,28 @@
    "stipend_inr_month": null,
    "title": "Full Stack Web Development Intern",
    "url": "https://www.linkedin.com/jobs/view/4497941718",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4497942574": {
+   "baseline": false,
+   "company": "Magnate Infotech",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T10:00:44+00:00",
+   "id": "li:4497942574",
+   "last_seen": "2026-12-09T10:06:46+00:00",
+   "location": "Vadodara, Gujarat, India",
+   "posted": "2026-12-09T09:54:45+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Artificial Intelligence Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497942574",
    "verifiable": false,
    "watch": ""
   },
@@ -15325,7 +15376,7 @@
    "elite": false,
    "first_seen": "2026-12-09T09:35:09+00:00",
    "id": "li:4499302107",
-   "last_seen": "2026-12-09T09:47:30+00:00",
+   "last_seen": "2026-12-09T10:06:46+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-09T09:32:10+00:00",
    "posted_kind": "posted",
@@ -15668,6 +15719,29 @@
    "stipend_inr_month": null,
    "title": "MERN Stack Application Developer Intern",
    "url": "https://www.linkedin.com/jobs/view/4499326087",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4499327681": {
+   "alerted_at": "2026-12-09T10:00:44+00:00",
+   "baseline": false,
+   "company": "ROVA AI",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T10:00:44+00:00",
+   "id": "li:4499327681",
+   "last_seen": "2026-12-09T10:06:46+00:00",
+   "location": "Gurugram, Haryana, India",
+   "posted": "2026-12-09",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Engineering Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499327681",
    "verifiable": false,
    "watch": ""
   },
@@ -16098,7 +16172,7 @@
    "elite": false,
    "first_seen": "2026-12-09T09:35:09+00:00",
    "id": "li:4499849557",
-   "last_seen": "2026-12-09T09:47:30+00:00",
+   "last_seen": "2026-12-09T10:06:46+00:00",
    "location": "Coimbatore, Tamil Nadu, India",
    "posted": "2026-12-09T09:26:10+00:00",
    "posted_kind": "posted",
@@ -17556,7 +17630,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -17981,6 +18055,7 @@
   "li:4499314794": "2026-12-09T08:30:18+00:00",
   "li:4499316410": "2026-12-09T06:51:09+00:00",
   "li:4499317663": "2026-12-09T08:30:18+00:00",
+  "li:4499317976": "2026-12-09T10:06:46+00:00",
   "li:4499320578": "2026-12-09T08:23:58+00:00",
   "li:4499328337": "2026-12-09T08:36:43+00:00",
   "li:4499331184": "2026-12-09T08:23:58+00:00",
@@ -18001,10 +18076,6 @@
   "li:4500242629": "2026-12-09T08:36:43+00:00"
  },
  "scan_log": [
-  "2026-12-08T16:26:47+00:00",
-  "2026-12-08T16:27:47+00:00",
-  "2026-12-08T16:28:47+00:00",
-  "2026-12-08T16:29:47+00:00",
   "2026-12-08T16:30:47+00:00",
   "2026-12-08T16:31:47+00:00",
   "2026-12-08T16:32:47+00:00",
@@ -18300,7 +18371,11 @@
   "2026-12-09T09:44:30+00:00",
   "2026-12-09T09:45:30+00:00",
   "2026-12-09T09:46:30+00:00",
-  "2026-12-09T09:47:30+00:00"
+  "2026-12-09T09:47:30+00:00",
+  "2026-12-09T09:53:54+00:00",
+  "2026-12-09T10:00:44+00:00",
+  "2026-12-09T10:06:46+00:00",
+  "2026-12-09T10:13:11+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -18500,7 +18575,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 7,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

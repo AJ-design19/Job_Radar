@@ -6,6 +6,7 @@
   "adobe|adobeinternfy27": "2026-11-11T18:58:29+00:00",
   "adorebitstechnology|pythondeveloperintern": "2026-12-05T15:12:40+00:00",
   "aftershoot|machinelearningintern": "2026-11-16T17:38:38+00:00",
+  "agampath|frontendengineeringinternagampath": "2026-12-09T08:23:58+00:00",
   "agentropic|aiforwarddeployedengineerintern": "2026-12-06T08:44:22+00:00",
   "airbusindia|maintenanceengineeringintern": "2026-11-16T23:19:01+00:00",
   "aiventratechnologies|dataengineeringintern": "2026-12-05T15:00:20+00:00",
@@ -300,6 +301,7 @@
   "megawattz|softwareengineerintern": "2026-12-04T11:14:15+00:00",
   "melsystemsandservicesltd|proposalengineerapplicationengineerinternindustrialautomation": "2026-12-07T22:20:06+00:00",
   "menstrupedia|laraveldeveloperintern": "2026-11-23T09:21:44+00:00",
+  "menstrupedia|phpdeveloperintern": "2026-12-09T08:17:39+00:00",
   "menstrupedia|phplaraveldeveloperintern": "2026-11-25T07:17:42+00:00",
   "microntechnology|intern": "2026-11-25T02:07:26+00:00",
   "microntechnology|interndrampe": "2026-12-07T13:49:44+00:00",
@@ -313,6 +315,7 @@
   "mondelzinternational|technicalintern": "2026-11-16T13:33:57+00:00",
   "msd|digitalhumanhealthintern": "2026-11-17T17:23:58+00:00",
   "mysiviycw22|aiautomationintern": "2026-12-08T07:10:05+00:00",
+  "myyuno|fullstackdeveloperintern": "2026-12-09T08:23:58+00:00",
   "navadrishti|unpaidsdeinternfoundingtechteam": "2026-12-04T12:03:12+00:00",
   "neowealthandassetmanagement|internaiengineer": "2026-12-06T08:38:26+00:00",
   "neuramachai|awsdevopsintern": "2026-12-04T09:57:47+00:00",
@@ -1288,10 +1291,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1879,7 +1878,7 @@
    "first_seen": "2026-12-08T17:59:35+00:00",
    "id": "id:https://interndoor.com/jobs/baker-hughes-trainee-ai-engineer-4500011384",
    "last_checked": "2026-12-09T02:36:16+00:00",
-   "last_seen": "2026-12-09T08:05:02+00:00",
+   "last_seen": "2026-12-09T08:11:25+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-08T16:54:55+00:00",
    "posted_kind": "listed",
@@ -4390,6 +4389,30 @@
    "stipend_inr_month": null,
    "title": "PHP Laravel Developer Intern",
    "url": "https://interndoor.com/jobs/menstrupedia-intern-php-laravel-developer-4493082989",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/menstrupedia-php-developer-intern-4497926539": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4497926539/",
+   "baseline": false,
+   "company": "Menstrupedia",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T08:17:39+00:00",
+   "id": "id:https://interndoor.com/jobs/menstrupedia-php-developer-intern-4497926539",
+   "last_seen": "2026-12-09T08:30:18+00:00",
+   "location": "Ahmedabad, Gujarat, India",
+   "posted": "2026-12-09T07:48:25+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "PHP Developer Intern",
+   "url": "https://interndoor.com/jobs/menstrupedia-php-developer-intern-4497926539",
    "verifiable": false,
    "watch": ""
   },
@@ -15442,6 +15465,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499317615": {
+   "baseline": false,
+   "company": "JobSPhere",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T08:23:58+00:00",
+   "id": "li:4499317615",
+   "last_seen": "2026-12-09T08:23:58+00:00",
+   "location": "India",
+   "posted": "2026-12-09T08:05:59+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499317615",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499320191": {
    "baseline": false,
    "company": "Onified.ai",
@@ -15505,6 +15550,50 @@
    "stipend_inr_month": null,
    "title": "MERN Stack Application Developer Intern",
    "url": "https://www.linkedin.com/jobs/view/4499326087",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4499328254": {
+   "baseline": false,
+   "company": "MYYUNO",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T08:23:58+00:00",
+   "id": "li:4499328254",
+   "last_seen": "2026-12-09T08:30:18+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-09T08:01:59+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499328254",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4499331151": {
+   "baseline": false,
+   "company": "Agampath",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-09T08:23:58+00:00",
+   "id": "li:4499331151",
+   "last_seen": "2026-12-09T08:23:58+00:00",
+   "location": "Madhya Pradesh, India",
+   "posted": "2026-12-09T08:18:59+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Engineering Intern \u2014 Agampath",
+   "url": "https://www.linkedin.com/jobs/view/4499331151",
    "verifiable": false,
    "watch": ""
   },
@@ -16975,7 +17064,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -17088,7 +17177,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -17726,7 +17815,11 @@
   "li:4499223610": "2026-12-07T07:57:46+00:00",
   "li:4499237305": "2026-12-07T07:57:46+00:00",
   "li:4499310308": "2026-12-09T05:13:20+00:00",
+  "li:4499314794": "2026-12-09T08:30:18+00:00",
   "li:4499316410": "2026-12-09T06:51:09+00:00",
+  "li:4499317663": "2026-12-09T08:30:18+00:00",
+  "li:4499320578": "2026-12-09T08:23:58+00:00",
+  "li:4499331184": "2026-12-09T08:23:58+00:00",
   "li:4499493396": "2026-12-08T03:59:45+00:00",
   "li:4499495311": "2026-12-08T03:59:45+00:00",
   "li:4499812450": "2026-12-09T05:06:58+00:00",
@@ -17738,13 +17831,10 @@
   "li:4500213436": "2026-12-09T04:04:19+00:00",
   "li:4500221196": "2026-12-09T04:10:46+00:00",
   "li:4500224939": "2026-12-09T07:00:09+00:00",
+  "li:4500235814": "2026-12-09T08:23:58+00:00",
   "li:4500236412": "2026-12-09T06:45:09+00:00"
  },
  "scan_log": [
-  "2026-12-08T15:39:46+00:00",
-  "2026-12-08T15:45:55+00:00",
-  "2026-12-08T15:52:32+00:00",
-  "2026-12-08T15:58:56+00:00",
   "2026-12-08T16:04:44+00:00",
   "2026-12-08T16:09:47+00:00",
   "2026-12-08T16:10:47+00:00",
@@ -18040,7 +18130,11 @@
   "2026-12-09T07:46:24+00:00",
   "2026-12-09T07:52:59+00:00",
   "2026-12-09T07:59:16+00:00",
-  "2026-12-09T08:05:02+00:00"
+  "2026-12-09T08:05:02+00:00",
+  "2026-12-09T08:11:25+00:00",
+  "2026-12-09T08:17:39+00:00",
+  "2026-12-09T08:23:58+00:00",
+  "2026-12-09T08:30:18+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -18240,7 +18334,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 3,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

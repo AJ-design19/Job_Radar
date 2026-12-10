@@ -434,6 +434,7 @@
   "skillnexgen|fullstackdeveloperintern": "2026-12-06T20:13:50+00:00",
   "skxywtf|worldtradefactorythefuturebelongstoyouaimlquantitativeresearchanalystintern": "2026-12-08T00:06:43+00:00",
   "smallfare|dartdeveloperintern": "2026-12-04T12:03:12+00:00",
+  "smallfare|flutterdeveloperintern": "2026-12-10T07:24:18+00:00",
   "smallfare|pernstackdeveloperintern": "2026-12-04T13:07:57+00:00",
   "smartdatasolutions|internaiengineer": "2026-12-07T12:07:08+00:00",
   "snapmint|motiongraphicsinteractiondesignintern": "2026-11-06T19:40:22+00:00",
@@ -1688,7 +1689,7 @@
    "elite": false,
    "first_seen": "2026-12-10T04:23:28+00:00",
    "id": "id:https://interndoor.com/jobs/alvarez-and-marsal-contract-analyst-digital-and-technology-services-global-capability-cen-4500614010",
-   "last_seen": "2026-12-10T07:11:41+00:00",
+   "last_seen": "2026-12-10T07:36:46+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-10T00:09:18+00:00",
    "posted_kind": "listed",
@@ -4286,7 +4287,7 @@
    "first_seen": "2026-12-09T15:41:43+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
    "last_checked": "2026-12-10T02:30:11+00:00",
-   "last_seen": "2026-12-10T07:11:41+00:00",
+   "last_seen": "2026-12-10T07:36:46+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-09T14:37:30+00:00",
    "posted_kind": "listed",
@@ -14515,7 +14516,7 @@
    "elite": false,
    "first_seen": "2026-12-10T06:18:41+00:00",
    "id": "li:4498366835",
-   "last_seen": "2026-12-10T07:10:41+00:00",
+   "last_seen": "2026-12-10T07:30:33+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T06:03:42+00:00",
    "posted_kind": "posted",
@@ -14548,6 +14549,28 @@
    "stipend_inr_month": null,
    "title": "Java Developer Internship",
    "url": "https://www.linkedin.com/jobs/view/4498369460",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4498394213": {
+   "baseline": false,
+   "company": "Small Fare",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-10T07:24:18+00:00",
+   "id": "li:4498394213",
+   "last_seen": "2026-12-10T07:24:18+00:00",
+   "location": "India",
+   "posted": "2026-12-10T07:21:19+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Flutter Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498394213",
    "verifiable": false,
    "watch": ""
   },
@@ -17998,7 +18021,7 @@
    "elite": false,
    "first_seen": "2026-12-10T06:18:41+00:00",
    "id": "li:4500648887",
-   "last_seen": "2026-12-10T07:10:41+00:00",
+   "last_seen": "2026-12-10T07:30:33+00:00",
    "location": "India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -18020,7 +18043,7 @@
    "elite": false,
    "first_seen": "2026-12-10T06:18:41+00:00",
    "id": "li:4500648895",
-   "last_seen": "2026-12-10T07:10:41+00:00",
+   "last_seen": "2026-12-10T07:30:33+00:00",
    "location": "India",
    "posted": "2026-12-10T06:17:42+00:00",
    "posted_kind": "posted",
@@ -18064,7 +18087,7 @@
    "elite": false,
    "first_seen": "2026-12-10T06:18:41+00:00",
    "id": "li:4500665418",
-   "last_seen": "2026-12-10T07:10:41+00:00",
+   "last_seen": "2026-12-10T07:30:33+00:00",
    "location": "India",
    "posted": "2026-12-10T06:17:42+00:00",
    "posted_kind": "posted",
@@ -18108,7 +18131,7 @@
    "elite": false,
    "first_seen": "2026-12-10T06:18:41+00:00",
    "id": "li:4500666478",
-   "last_seen": "2026-12-10T07:10:41+00:00",
+   "last_seen": "2026-12-10T07:30:33+00:00",
    "location": "India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -18154,7 +18177,7 @@
    "elite": false,
    "first_seen": "2026-12-10T07:05:41+00:00",
    "id": "li:4500669293",
-   "last_seen": "2026-12-10T07:05:41+00:00",
+   "last_seen": "2026-12-10T07:24:18+00:00",
    "location": "India",
    "posted": "2026-12-10T06:58:42+00:00",
    "posted_kind": "posted",
@@ -19054,7 +19077,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -19350,7 +19373,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -19394,7 +19417,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -19580,6 +19603,7 @@
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00",
   "li:4474974039": "2026-12-09T12:41:54+00:00",
   "li:4489554891": "2026-12-05T11:43:58+00:00",
+  "li:4490705067": "2026-12-10T07:24:18+00:00",
   "li:4495467944": "2026-12-04T06:09:48+00:00",
   "li:4495779554": "2026-12-04T06:35:09+00:00",
   "li:4496100334": "2026-12-04T11:14:15+00:00",
@@ -19801,10 +19825,6 @@
   "li:4500455664": "2026-12-09T21:17:55+00:00"
  },
  "scan_log": [
-  "2026-12-09T16:25:58+00:00",
-  "2026-12-09T16:32:13+00:00",
-  "2026-12-09T16:38:58+00:00",
-  "2026-12-09T16:45:19+00:00",
   "2026-12-09T16:51:36+00:00",
   "2026-12-09T16:57:53+00:00",
   "2026-12-09T17:03:30+00:00",
@@ -20100,7 +20120,11 @@
   "2026-12-10T07:08:41+00:00",
   "2026-12-10T07:09:41+00:00",
   "2026-12-10T07:10:41+00:00",
-  "2026-12-10T07:11:41+00:00"
+  "2026-12-10T07:11:41+00:00",
+  "2026-12-10T07:17:45+00:00",
+  "2026-12-10T07:24:18+00:00",
+  "2026-12-10T07:30:33+00:00",
+  "2026-12-10T07:36:46+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -20296,6 +20320,11 @@
   "internscan": {
    "capped": false,
    "fetched": 18,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

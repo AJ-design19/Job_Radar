@@ -1,4 +1,4 @@
-# Internship opportunity tracker - 09 Dec 2026
+# Internship opportunity tracker - 10 Dec 2026
 Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical' = usual pattern, check the official page.
 
 ## Check / apply now
@@ -36,7 +36,6 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 ## Later in the year
 - **Amazon SDE Intern (India)** [A] current round: 2027 graduates, NOT your batch · usually Aug, Sep, Oct - 6-month internship; radar reads amazon.jobs and flags a 2028-batch round _(confirmed)_ · where: amazon.jobs
   - 🔗 [Data Scientist I Intern](https://interndoor.com/jobs/amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572) · Chennai, Tamil Nadu, IND
-  - 🔗 [SDE I Intern , Amazon University Talent Acquisition](https://interndoor.com/jobs/amazon-sde-i-intern-amazon-university-talent-acquisition-ats-amazon-ind-10508052) · Bengaluru, KA, India
   - 🔗 [Support Engineer Intern](https://interndoor.com/jobs/amazon-support-engineer-intern-2027-ats-amazon-ind-10498163) · Bengaluru, KA, India
 - **Google Software Engineering Intern, Summer 2027** [A] 2027 and 2028 penultimate · usually May, Jun - applications closed around 28 Jun 2026; you are already in this process, so prepare. Next cycle opens around Jun 2027 _(reported)_ · where: Google careers
   - 🔗 [Forward Deployed Engineer Intern](https://interndoor.com/jobs/google-forward-deployed-engineer-intern-2027-4489727942) · Bengaluru, Karnataka, India

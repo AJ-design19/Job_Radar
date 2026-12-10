@@ -1411,6 +1411,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 83,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -5435,7 +5439,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453",
-   "last_seen": "2026-12-10T19:56:32+00:00",
+   "last_seen": "2026-12-10T20:21:58+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-10T16:48:38+00:00",
    "posted_kind": "listed",
@@ -6586,7 +6590,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-technical-artist-intern-4498752677",
-   "last_seen": "2026-12-10T19:56:32+00:00",
+   "last_seen": "2026-12-10T20:21:58+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T15:59:13+00:00",
    "posted_kind": "listed",
@@ -20587,7 +20591,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -20886,7 +20890,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -21365,10 +21369,6 @@
   "li:4500815322": "2026-12-10T11:37:22+00:00"
  },
  "scan_log": [
-  "2026-12-10T09:10:36+00:00",
-  "2026-12-10T09:17:08+00:00",
-  "2026-12-10T09:23:20+00:00",
-  "2026-12-10T09:29:42+00:00",
   "2026-12-10T09:35:33+00:00",
   "2026-12-10T09:42:14+00:00",
   "2026-12-10T09:48:36+00:00",
@@ -21664,7 +21664,11 @@
   "2026-12-10T19:36:53+00:00",
   "2026-12-10T19:43:06+00:00",
   "2026-12-10T19:49:56+00:00",
-  "2026-12-10T19:56:32+00:00"
+  "2026-12-10T19:56:32+00:00",
+  "2026-12-10T20:02:57+00:00",
+  "2026-12-10T20:09:36+00:00",
+  "2026-12-10T20:16:05+00:00",
+  "2026-12-10T20:21:58+00:00"
  ],
  "source_stats": {
   "ab:linear": {

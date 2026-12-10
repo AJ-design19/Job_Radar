@@ -4221,7 +4221,7 @@
    "elite": false,
    "first_seen": "2026-12-09T15:41:43+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
-   "last_seen": "2026-12-10T00:34:43+00:00",
+   "last_seen": "2026-12-10T01:00:26+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-09T14:37:30+00:00",
    "posted_kind": "listed",
@@ -5377,7 +5377,7 @@
    "elite": false,
    "first_seen": "2026-12-09T13:45:54+00:00",
    "id": "id:https://interndoor.com/jobs/refyne-india-flutter-developer-intern-4497971345",
-   "last_seen": "2026-12-10T00:34:43+00:00",
+   "last_seen": "2026-12-10T01:00:26+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-09T12:26:41+00:00",
    "posted_kind": "listed",
@@ -17463,7 +17463,7 @@
    "elite": false,
    "first_seen": "2026-12-10T00:34:43+00:00",
    "id": "li:4500601508",
-   "last_seen": "2026-12-10T00:34:43+00:00",
+   "last_seen": "2026-12-10T01:00:26+00:00",
    "location": "Rajkot, Gujarat, India",
    "posted": "2026-12-10T00:11:48+00:00",
    "posted_kind": "posted",
@@ -17485,7 +17485,7 @@
    "elite": false,
    "first_seen": "2026-12-10T00:21:49+00:00",
    "id": "li:4500604299",
-   "last_seen": "2026-12-10T00:34:43+00:00",
+   "last_seen": "2026-12-10T01:00:26+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-10T00:10:52+00:00",
    "posted_kind": "posted",
@@ -17507,7 +17507,7 @@
    "elite": false,
    "first_seen": "2026-12-10T00:34:43+00:00",
    "id": "li:4500605319",
-   "last_seen": "2026-12-10T00:34:43+00:00",
+   "last_seen": "2026-12-10T01:00:26+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-10T00:10:48+00:00",
    "posted_kind": "posted",
@@ -17529,7 +17529,7 @@
    "elite": false,
    "first_seen": "2026-12-10T00:34:43+00:00",
    "id": "li:4500614158",
-   "last_seen": "2026-12-10T00:34:43+00:00",
+   "last_seen": "2026-12-10T01:00:26+00:00",
    "location": "Rajkot, Gujarat, India",
    "posted": "2026-12-10T00:10:48+00:00",
    "posted_kind": "posted",
@@ -17551,7 +17551,7 @@
    "elite": false,
    "first_seen": "2026-12-10T00:34:43+00:00",
    "id": "li:4500620159",
-   "last_seen": "2026-12-10T00:34:43+00:00",
+   "last_seen": "2026-12-10T01:00:26+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-10T00:11:48+00:00",
    "posted_kind": "posted",
@@ -18384,7 +18384,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -18730,7 +18730,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -19187,10 +19187,6 @@
   "li:4500455664": "2026-12-09T21:17:55+00:00"
  },
  "scan_log": [
-  "2026-12-09T07:07:09+00:00",
-  "2026-12-09T07:08:09+00:00",
-  "2026-12-09T07:09:09+00:00",
-  "2026-12-09T07:10:09+00:00",
   "2026-12-09T07:11:09+00:00",
   "2026-12-09T07:12:09+00:00",
   "2026-12-09T07:13:09+00:00",
@@ -19486,7 +19482,11 @@
   "2026-12-10T00:15:09+00:00",
   "2026-12-10T00:21:49+00:00",
   "2026-12-10T00:28:26+00:00",
-  "2026-12-10T00:34:43+00:00"
+  "2026-12-10T00:34:43+00:00",
+  "2026-12-10T00:41:05+00:00",
+  "2026-12-10T00:47:28+00:00",
+  "2026-12-10T00:53:57+00:00",
+  "2026-12-10T01:00:26+00:00"
  ],
  "source_stats": {
   "ab:linear": {

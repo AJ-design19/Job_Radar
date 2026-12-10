@@ -199,6 +199,7 @@
   "gevernova|softwareengineeringintern": "2026-11-25T18:02:14+00:00",
   "gokwik|softwaredevelopmentintern": "2026-11-12T11:51:51+00:00",
   "google|customerandpartnersolutionsengineeringinternbsmssummer2027english": "2026-12-10T08:27:00+00:00",
+  "google|customersolutionsengineeringintern": "2026-12-10T08:33:25+00:00",
   "google|forwarddeployedengineerintern": "2026-11-16T11:57:57+00:00",
   "gopalksaxenacenterforadvancedresearchgscar|airesearchinternonlyforacademics": "2026-12-07T09:47:34+00:00",
   "greedyadventures|fullstackaiagentsintern": "2026-12-05T02:31:30+00:00",
@@ -428,6 +429,7 @@
   "sambanova|cloudplatformengineerinternindia": "2026-12-04T16:54:37+00:00",
   "sanas|mldaintern": "2026-11-11T12:47:50+00:00",
   "sattvatimes|phpdeveloperintern": "2026-12-05T09:44:40+00:00",
+  "scaler|aiautomationintern": "2026-12-10T08:33:25+00:00",
   "seagatetechnology|interndataengineering": "2026-12-08T11:04:13+00:00",
   "seetharamtechservices|aiengineeringbusinessdevelopmentinternstrictlyworkfromofficesalemtamilnaduindia": "2026-12-04T09:19:09+00:00",
   "sigmoid|deinternsdetrainee": "2026-11-10T18:01:49+00:00",
@@ -520,6 +522,7 @@
   "vorlyninnovationspvtltd|softwareengineerintern": "2026-12-10T07:05:41+00:00",
   "vrtmanagementgroupllc|aiandmlintern": "2026-12-08T09:57:41+00:00",
   "wabteccorporation|technicianapprentice": "2026-12-03T14:55:30+00:00",
+  "wavexatechnologie|softwareengineerintern": "2026-12-10T08:39:39+00:00",
   "wayfair|machinelearningintern": "2026-11-26T00:44:36+00:00",
   "wayfair|securityengineerintern": "2026-12-10T06:18:41+00:00",
   "wayfair|softwareengineerintern": "2026-12-02T13:11:19+00:00",
@@ -1364,6 +1367,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 51,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1690,7 +1697,7 @@
    "elite": false,
    "first_seen": "2026-12-10T04:23:28+00:00",
    "id": "id:https://interndoor.com/jobs/alvarez-and-marsal-contract-analyst-digital-and-technology-services-global-capability-cen-4500614010",
-   "last_seen": "2026-12-10T08:27:00+00:00",
+   "last_seen": "2026-12-10T08:52:02+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-10T00:09:18+00:00",
    "posted_kind": "listed",
@@ -3416,6 +3423,31 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620": {
+   "alerted_at": "2026-12-10T08:33:25+00:00",
+   "apply_url": "https://careers.google.com/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern/?src=interndoor&utm_source=interndoor&utm_medium=jobposting&utm_campaign=contract&ref=interndoor",
+   "baseline": false,
+   "company": "Google",
+   "deadline": "",
+   "desc": "",
+   "elite": true,
+   "first_seen": "2026-12-10T08:33:25+00:00",
+   "id": "id:https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620",
+   "last_seen": "2026-12-10T08:52:02+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-10T08:22:25+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 6,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Customer Solutions Engineering Intern",
+   "url": "https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620",
+   "verifiable": false,
+   "watch": "Google"
+  },
   "id:https://interndoor.com/jobs/google-forward-deployed-engineer-intern-2027-4489727942": {
    "alerted_at": "2026-11-16T11:57:57+00:00",
    "apply_url": "https://careers.google.com/jobs/results/96299220855595718-forward-deployed-engineer-intern/?src=interndoor&utm_source=interndoor&utm_medium=jobposting&utm_campaign=contract&ref=interndoor",
@@ -4288,7 +4320,7 @@
    "first_seen": "2026-12-09T15:41:43+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
    "last_checked": "2026-12-10T02:30:11+00:00",
-   "last_seen": "2026-12-10T08:27:00+00:00",
+   "last_seen": "2026-12-10T08:52:02+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-09T14:37:30+00:00",
    "posted_kind": "listed",
@@ -5624,6 +5656,31 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/scaler-ai-automation-intern-marketing-4498380867": {
+   "alerted_at": "2026-12-10T08:33:25+00:00",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498380867/",
+   "baseline": false,
+   "company": "Scaler",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-10T08:33:25+00:00",
+   "id": "id:https://interndoor.com/jobs/scaler-ai-automation-intern-marketing-4498380867",
+   "last_seen": "2026-12-10T08:52:02+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-10T08:03:27+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 6,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Automation Intern",
+   "url": "https://interndoor.com/jobs/scaler-ai-automation-intern-marketing-4498380867",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/seagate-technology-intern-data-engineering-4499850581": {
    "apply_url": "https://seagatecareers.com/job/Pune-Intern-Data-Engineering/1456290800/?feedId=326100&utm_source=interndoor&utm_campaign=interndoor&source=APPLICANT_SOURCE-3-387&ref=interndoor",
    "baseline": false,
@@ -6169,6 +6226,30 @@
    "stipend_inr_month": null,
    "title": "Machine Learning Intern",
    "url": "https://interndoor.com/jobs/wayfair-machine-learning-intern-4495209952",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/wayfair-security-engineer-intern-4498366835": {
+   "apply_url": "https://wayfair.avature.net/en_US/careers?folderId=21977&src=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Wayfair",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-10T08:33:25+00:00",
+   "id": "id:https://interndoor.com/jobs/wayfair-security-engineer-intern-4498366835",
+   "last_seen": "2026-12-10T08:52:02+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-10T06:27:23+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Security Engineer Intern",
+   "url": "https://interndoor.com/jobs/wayfair-security-engineer-intern-4498366835",
    "verifiable": false,
    "watch": ""
   },
@@ -13157,6 +13238,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4497934952": {
+   "baseline": false,
+   "company": "Wavexa Technologie",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-10T08:39:39+00:00",
+   "id": "li:4497934952",
+   "last_seen": "2026-12-10T08:39:39+00:00",
+   "location": "Visakhapatnam, Andhra Pradesh, India",
+   "posted": "2026-12-10T08:28:41+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497934952",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4497941718": {
    "baseline": false,
    "company": "Deckoviz Space Labs",
@@ -14607,7 +14710,7 @@
    "elite": true,
    "first_seen": "2026-12-10T08:27:00+00:00",
    "id": "li:4498393620",
-   "last_seen": "2026-12-10T08:27:00+00:00",
+   "last_seen": "2026-12-10T08:39:39+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T08:22:01+00:00",
    "posted_kind": "posted",
@@ -18357,7 +18460,7 @@
    "elite": false,
    "first_seen": "2026-12-10T08:27:00+00:00",
    "id": "li:4500670414",
-   "last_seen": "2026-12-10T08:27:00+00:00",
+   "last_seen": "2026-12-10T08:39:39+00:00",
    "location": "India",
    "posted": "2026-12-10T08:03:01+00:00",
    "posted_kind": "posted",
@@ -18379,7 +18482,7 @@
    "elite": false,
    "first_seen": "2026-12-10T08:27:00+00:00",
    "id": "li:4500672332",
-   "last_seen": "2026-12-10T08:27:00+00:00",
+   "last_seen": "2026-12-10T08:39:39+00:00",
    "location": "India",
    "posted": "2026-12-10T08:10:01+00:00",
    "posted_kind": "posted",
@@ -19205,7 +19308,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -19279,7 +19382,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -19720,7 +19823,7 @@
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -19787,8 +19890,10 @@
   "id:https://interndoor.com/jobs/juspay-quality-engineer-intern-ats-juspay-juspay-qe05": "2026-11-17T13:43:27+00:00",
   "id:https://interndoor.com/jobs/marbles-health-embedded-systems-r-and-d-intern-4496728559": "2026-12-01T15:38:23+00:00",
   "id:https://interndoor.com/jobs/mastek-engineering-apprentice-4492369849": "2026-11-23T10:41:44+00:00",
+  "id:https://interndoor.com/jobs/nected-qa-intern-4500661597": "2026-12-10T08:33:25+00:00",
   "id:https://interndoor.com/jobs/northern-trust-apprentice-4497615931": "2026-12-02T12:28:31+00:00",
   "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799": "2026-12-04T23:19:12+00:00",
+  "id:https://interndoor.com/jobs/oceaneering-apprentice-product-engineering-ats-oraclecloud-ebfr-fa-us2-oraclecloud-com-12102": "2026-12-10T08:33:25+00:00",
   "id:https://interndoor.com/jobs/oceaneering-apprentice-software-development-ats-oraclecloud-ebfr-fa-us2-oraclecloud-com-12116": "2026-12-09T06:41:09+00:00",
   "id:https://interndoor.com/jobs/rolls-royce-intern-software-testing-and-diagnostic-2027-4496270750": "2026-12-01T09:31:58+00:00",
   "id:https://interndoor.com/jobs/siemens-qa-intern-4492179801": "2026-11-19T18:20:45+00:00",
@@ -20028,10 +20133,6 @@
   "li:4500679008": "2026-12-10T07:55:36+00:00"
  },
  "scan_log": [
-  "2026-12-09T18:09:10+00:00",
-  "2026-12-09T18:10:10+00:00",
-  "2026-12-09T18:13:34+00:00",
-  "2026-12-09T18:19:54+00:00",
   "2026-12-09T18:26:13+00:00",
   "2026-12-09T18:32:13+00:00",
   "2026-12-09T18:38:11+00:00",
@@ -20327,7 +20428,11 @@
   "2026-12-10T08:07:43+00:00",
   "2026-12-10T08:14:19+00:00",
   "2026-12-10T08:20:33+00:00",
-  "2026-12-10T08:27:00+00:00"
+  "2026-12-10T08:27:00+00:00",
+  "2026-12-10T08:33:25+00:00",
+  "2026-12-10T08:39:39+00:00",
+  "2026-12-10T08:45:56+00:00",
+  "2026-12-10T08:52:02+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -20527,7 +20632,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 14,
    "note": ""
   },
   "lv:cred": {

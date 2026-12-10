@@ -1412,7 +1412,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 2,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -4255,7 +4255,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-10T21:12:23+00:00",
+   "last_seen": "2026-12-10T21:38:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -5439,7 +5439,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453",
-   "last_seen": "2026-12-10T21:12:23+00:00",
+   "last_seen": "2026-12-10T21:38:14+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-10T16:48:38+00:00",
    "posted_kind": "listed",
@@ -6590,7 +6590,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-technical-artist-intern-4498752677",
-   "last_seen": "2026-12-10T21:12:23+00:00",
+   "last_seen": "2026-12-10T21:38:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T15:59:13+00:00",
    "posted_kind": "listed",
@@ -19772,6 +19772,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4501038340": {
+   "baseline": false,
+   "company": "MilegiJob.com",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-10T21:25:35+00:00",
+   "id": "li:4501038340",
+   "last_seen": "2026-12-10T21:25:35+00:00",
+   "location": "Noida, Uttar Pradesh, India",
+   "posted": "2026-12-10T21:08:37+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "DevOps Intern",
+   "url": "https://www.linkedin.com/jobs/view/4501038340",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -20499,7 +20521,7 @@
  },
  "programs": {
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -20872,7 +20894,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21366,13 +21388,10 @@
   "li:4500689396": "2026-12-10T09:54:38+00:00",
   "li:4500692338": "2026-12-10T09:48:36+00:00",
   "li:4500699503": "2026-12-10T11:17:22+00:00",
-  "li:4500815322": "2026-12-10T11:37:22+00:00"
+  "li:4500815322": "2026-12-10T11:37:22+00:00",
+  "li:4501033828": "2026-12-10T21:25:35+00:00"
  },
  "scan_log": [
-  "2026-12-10T10:26:01+00:00",
-  "2026-12-10T10:32:26+00:00",
-  "2026-12-10T11:17:22+00:00",
-  "2026-12-10T11:18:22+00:00",
   "2026-12-10T11:19:22+00:00",
   "2026-12-10T11:20:22+00:00",
   "2026-12-10T11:21:22+00:00",
@@ -21668,7 +21687,11 @@
   "2026-12-10T20:53:32+00:00",
   "2026-12-10T20:59:57+00:00",
   "2026-12-10T21:05:57+00:00",
-  "2026-12-10T21:12:23+00:00"
+  "2026-12-10T21:12:23+00:00",
+  "2026-12-10T21:18:57+00:00",
+  "2026-12-10T21:25:35+00:00",
+  "2026-12-10T21:32:03+00:00",
+  "2026-12-10T21:38:14+00:00"
  ],
  "source_stats": {
   "ab:linear": {

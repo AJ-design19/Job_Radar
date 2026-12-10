@@ -1336,7 +1336,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 2,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -4227,7 +4227,7 @@
    "first_seen": "2026-12-09T15:41:43+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
    "last_checked": "2026-12-10T02:30:11+00:00",
-   "last_seen": "2026-12-10T03:14:59+00:00",
+   "last_seen": "2026-12-10T03:39:51+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-09T14:37:30+00:00",
    "posted_kind": "listed",
@@ -5387,7 +5387,7 @@
    "first_seen": "2026-12-09T13:45:54+00:00",
    "id": "id:https://interndoor.com/jobs/refyne-india-flutter-developer-intern-4497971345",
    "last_checked": "2026-12-10T02:30:11+00:00",
-   "last_seen": "2026-12-10T03:14:59+00:00",
+   "last_seen": "2026-12-10T03:39:51+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-09T12:26:41+00:00",
    "posted_kind": "listed",
@@ -6348,26 +6348,6 @@
    "url": "https://interndoor.com/jobs/zypp-electric-search-engine-optimization-intern-4495964757",
    "verifiable": false,
    "watch": ""
-  },
-  "is:https://apply.careers.microsoft.com/careers/job/1970393556641091": {
-   "closed_at": "2026-11-10T10:10:01+00:00",
-   "company": "Microsoft",
-   "deadline": "",
-   "desc": "",
-   "first_seen": "2026-11-03T04:41:33+00:00",
-   "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556641091",
-   "last_seen": "2026-11-10T03:27:38+00:00",
-   "location": "India, Multiple Locations, Multiple Locations",
-   "posted": "2026-02-27",
-   "reason": "",
-   "score": 6,
-   "src": "internscan",
-   "status": "closed",
-   "stipend_inr_month": null,
-   "tech_checked": true,
-   "title": "Research Sciences INTERN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556641091",
-   "verifiable": true
   },
   "is:https://apply.careers.microsoft.com/careers/job/1970393556917519": {
    "company": "Microsoft",
@@ -16788,7 +16768,7 @@
    "elite": false,
    "first_seen": "2026-12-10T02:39:59+00:00",
    "id": "li:4499650239",
-   "last_seen": "2026-12-10T03:13:59+00:00",
+   "last_seen": "2026-12-10T03:27:22+00:00",
    "location": "India",
    "posted": "2026-12-10T02:29:03+00:00",
    "posted_kind": "posted",
@@ -18507,6 +18487,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -18521,6 +18502,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -18601,6 +18583,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -18800,13 +18783,13 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -18967,6 +18950,7 @@
    "pages": {}
   },
   "Uber HackTag": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -19262,10 +19246,6 @@
   "li:4500455664": "2026-12-09T21:17:55+00:00"
  },
  "scan_log": [
-  "2026-12-09T12:27:54+00:00",
-  "2026-12-09T12:28:54+00:00",
-  "2026-12-09T12:29:54+00:00",
-  "2026-12-09T12:30:54+00:00",
   "2026-12-09T12:31:54+00:00",
   "2026-12-09T12:32:54+00:00",
   "2026-12-09T12:33:54+00:00",
@@ -19561,7 +19541,11 @@
   "2026-12-10T03:11:59+00:00",
   "2026-12-10T03:12:59+00:00",
   "2026-12-10T03:13:59+00:00",
-  "2026-12-10T03:14:59+00:00"
+  "2026-12-10T03:14:59+00:00",
+  "2026-12-10T03:21:04+00:00",
+  "2026-12-10T03:27:22+00:00",
+  "2026-12-10T03:33:33+00:00",
+  "2026-12-10T03:39:51+00:00"
  ],
  "source_stats": {
   "ab:linear": {

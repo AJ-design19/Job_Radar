@@ -482,6 +482,7 @@
   "teradata|innovationandautomationintern": "2026-12-07T06:10:27+00:00",
   "thales|embeddedsoftwareintern": "2026-11-10T18:01:49+00:00",
   "thales|softwareintern": "2026-11-10T18:01:49+00:00",
+  "thedayhr|desktopapplicationdeveloperintern": "2026-12-10T09:29:42+00:00",
   "thekahanikaars|aisocialmediacontentcreationinternsremote": "2026-12-04T06:35:09+00:00",
   "thekahanikaars|aisocialmediainternsremote": "2026-12-06T06:11:36+00:00",
   "thelayeredstudio|businessdevelopmentresearchintern": "2026-12-05T08:35:55+00:00",
@@ -1367,10 +1368,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 52,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1697,7 +1694,7 @@
    "elite": false,
    "first_seen": "2026-12-10T04:23:28+00:00",
    "id": "id:https://interndoor.com/jobs/alvarez-and-marsal-contract-analyst-digital-and-technology-services-global-capability-cen-4500614010",
-   "last_seen": "2026-12-10T09:17:08+00:00",
+   "last_seen": "2026-12-10T09:42:14+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-10T00:09:18+00:00",
    "posted_kind": "listed",
@@ -3433,7 +3430,7 @@
    "elite": true,
    "first_seen": "2026-12-10T08:33:25+00:00",
    "id": "id:https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620",
-   "last_seen": "2026-12-10T09:17:08+00:00",
+   "last_seen": "2026-12-10T09:42:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T08:22:25+00:00",
    "posted_kind": "listed",
@@ -4320,7 +4317,7 @@
    "first_seen": "2026-12-09T15:41:43+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
    "last_checked": "2026-12-10T02:30:11+00:00",
-   "last_seen": "2026-12-10T09:17:08+00:00",
+   "last_seen": "2026-12-10T09:42:14+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-09T14:37:30+00:00",
    "posted_kind": "listed",
@@ -5666,7 +5663,7 @@
    "elite": false,
    "first_seen": "2026-12-10T08:33:25+00:00",
    "id": "id:https://interndoor.com/jobs/scaler-ai-automation-intern-marketing-4498380867",
-   "last_seen": "2026-12-10T09:17:08+00:00",
+   "last_seen": "2026-12-10T09:42:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T08:03:27+00:00",
    "posted_kind": "listed",
@@ -6238,7 +6235,7 @@
    "elite": false,
    "first_seen": "2026-12-10T08:33:25+00:00",
    "id": "id:https://interndoor.com/jobs/wayfair-security-engineer-intern-4498366835",
-   "last_seen": "2026-12-10T09:17:08+00:00",
+   "last_seen": "2026-12-10T09:42:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T06:27:23+00:00",
    "posted_kind": "listed",
@@ -8774,6 +8771,28 @@
    "stipend_inr_month": null,
    "title": "AI Growth Ops Intern",
    "url": "https://www.linkedin.com/jobs/view/4496431358",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4496439043": {
+   "baseline": false,
+   "company": "ThedayHR",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-10T09:29:42+00:00",
+   "id": "li:4496439043",
+   "last_seen": "2026-12-10T09:42:14+00:00",
+   "location": "India",
+   "posted": "2026-12-10T09:25:43+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Desktop Application Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4496439043",
    "verifiable": false,
    "watch": ""
   },
@@ -20179,10 +20198,6 @@
   "li:4500679008": "2026-12-10T07:55:36+00:00"
  },
  "scan_log": [
-  "2026-12-09T18:50:31+00:00",
-  "2026-12-09T18:57:00+00:00",
-  "2026-12-09T19:03:20+00:00",
-  "2026-12-09T19:08:02+00:00",
   "2026-12-09T19:09:02+00:00",
   "2026-12-09T19:10:02+00:00",
   "2026-12-09T19:11:02+00:00",
@@ -20478,7 +20493,11 @@
   "2026-12-10T08:57:59+00:00",
   "2026-12-10T09:04:02+00:00",
   "2026-12-10T09:10:36+00:00",
-  "2026-12-10T09:17:08+00:00"
+  "2026-12-10T09:17:08+00:00",
+  "2026-12-10T09:23:20+00:00",
+  "2026-12-10T09:29:42+00:00",
+  "2026-12-10T09:35:33+00:00",
+  "2026-12-10T09:42:14+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -20674,6 +20693,11 @@
   "internscan": {
    "capped": false,
    "fetched": 18,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

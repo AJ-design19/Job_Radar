@@ -1333,6 +1333,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 4,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 29,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4221,7 +4225,7 @@
    "elite": false,
    "first_seen": "2026-12-09T15:41:43+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-diploma-engineer-trainee-det-4458881598",
-   "last_seen": "2026-12-10T01:00:26+00:00",
+   "last_seen": "2026-12-10T01:26:01+00:00",
    "location": "New Delhi, Delhi, India",
    "posted": "2026-12-09T14:37:30+00:00",
    "posted_kind": "listed",
@@ -5377,7 +5381,7 @@
    "elite": false,
    "first_seen": "2026-12-09T13:45:54+00:00",
    "id": "id:https://interndoor.com/jobs/refyne-india-flutter-developer-intern-4497971345",
-   "last_seen": "2026-12-10T01:00:26+00:00",
+   "last_seen": "2026-12-10T01:26:01+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-09T12:26:41+00:00",
    "posted_kind": "listed",
@@ -18384,7 +18388,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -18730,7 +18734,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -18785,7 +18789,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -19187,10 +19191,6 @@
   "li:4500455664": "2026-12-09T21:17:55+00:00"
  },
  "scan_log": [
-  "2026-12-09T07:11:09+00:00",
-  "2026-12-09T07:12:09+00:00",
-  "2026-12-09T07:13:09+00:00",
-  "2026-12-09T07:14:09+00:00",
   "2026-12-09T07:15:09+00:00",
   "2026-12-09T07:16:09+00:00",
   "2026-12-09T07:17:09+00:00",
@@ -19486,7 +19486,11 @@
   "2026-12-10T00:41:05+00:00",
   "2026-12-10T00:47:28+00:00",
   "2026-12-10T00:53:57+00:00",
-  "2026-12-10T01:00:26+00:00"
+  "2026-12-10T01:00:26+00:00",
+  "2026-12-10T01:06:44+00:00",
+  "2026-12-10T01:13:36+00:00",
+  "2026-12-10T01:19:46+00:00",
+  "2026-12-10T01:26:01+00:00"
  ],
  "source_stats": {
   "ab:linear": {

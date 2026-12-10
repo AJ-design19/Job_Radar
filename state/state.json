@@ -1654,7 +1654,7 @@
    "elite": true,
    "first_seen": "2026-12-10T11:17:22+00:00",
    "id": "id:https://interndoor.com/jobs/adobe-apprentice-tech-4498377144",
-   "last_seen": "2026-12-10T19:05:14+00:00",
+   "last_seen": "2026-12-10T19:30:53+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-10T06:43:32+00:00",
    "posted_kind": "listed",
@@ -3496,7 +3496,7 @@
    "elite": true,
    "first_seen": "2026-12-10T08:33:25+00:00",
    "id": "id:https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620",
-   "last_seen": "2026-12-10T19:05:14+00:00",
+   "last_seen": "2026-12-10T19:30:53+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T08:22:25+00:00",
    "posted_kind": "listed",
@@ -5435,7 +5435,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453",
-   "last_seen": "2026-12-10T19:05:14+00:00",
+   "last_seen": "2026-12-10T19:30:53+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-10T16:48:38+00:00",
    "posted_kind": "listed",
@@ -5754,7 +5754,7 @@
    "elite": false,
    "first_seen": "2026-12-10T08:33:25+00:00",
    "id": "id:https://interndoor.com/jobs/scaler-ai-automation-intern-marketing-4498380867",
-   "last_seen": "2026-12-10T19:05:14+00:00",
+   "last_seen": "2026-12-10T19:30:53+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T08:03:27+00:00",
    "posted_kind": "listed",
@@ -6562,7 +6562,7 @@
    "elite": false,
    "first_seen": "2026-12-10T11:17:22+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-mathematician-intern-ats-greenhouse-zyngacareers-6226383004",
-   "last_seen": "2026-12-10T19:05:14+00:00",
+   "last_seen": "2026-12-10T19:30:53+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T09:59:11+00:00",
    "posted_kind": "listed",
@@ -6586,7 +6586,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-technical-artist-intern-4498752677",
-   "last_seen": "2026-12-10T19:05:14+00:00",
+   "last_seen": "2026-12-10T19:30:53+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T15:59:13+00:00",
    "posted_kind": "listed",
@@ -20521,7 +20521,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -20551,7 +20551,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -20640,7 +20640,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -20996,7 +20996,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -21055,7 +21055,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21365,10 +21365,6 @@
   "li:4500815322": "2026-12-10T11:37:22+00:00"
  },
  "scan_log": [
-  "2026-12-10T08:20:33+00:00",
-  "2026-12-10T08:27:00+00:00",
-  "2026-12-10T08:33:25+00:00",
-  "2026-12-10T08:39:39+00:00",
   "2026-12-10T08:45:56+00:00",
   "2026-12-10T08:52:02+00:00",
   "2026-12-10T08:57:59+00:00",
@@ -21664,7 +21660,11 @@
   "2026-12-10T18:46:24+00:00",
   "2026-12-10T18:52:50+00:00",
   "2026-12-10T18:59:13+00:00",
-  "2026-12-10T19:05:14+00:00"
+  "2026-12-10T19:05:14+00:00",
+  "2026-12-10T19:11:50+00:00",
+  "2026-12-10T19:18:01+00:00",
+  "2026-12-10T19:24:31+00:00",
+  "2026-12-10T19:30:53+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -21869,7 +21869,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 12,
+   "fetched": 6,
    "note": ""
   },
   "lv:cred": {

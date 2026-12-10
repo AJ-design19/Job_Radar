@@ -1625,7 +1625,7 @@
    "elite": true,
    "first_seen": "2026-12-10T11:17:22+00:00",
    "id": "id:https://interndoor.com/jobs/adobe-apprentice-tech-4498377144",
-   "last_seen": "2026-12-10T12:41:39+00:00",
+   "last_seen": "2026-12-10T13:07:18+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-10T06:43:32+00:00",
    "posted_kind": "listed",
@@ -1781,7 +1781,7 @@
    "elite": false,
    "first_seen": "2026-12-10T04:23:28+00:00",
    "id": "id:https://interndoor.com/jobs/alvarez-and-marsal-contract-analyst-digital-and-technology-services-global-capability-cen-4500614010",
-   "last_seen": "2026-12-10T12:41:39+00:00",
+   "last_seen": "2026-12-10T13:07:18+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-10T00:09:18+00:00",
    "posted_kind": "listed",
@@ -3467,7 +3467,7 @@
    "elite": true,
    "first_seen": "2026-12-10T08:33:25+00:00",
    "id": "id:https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620",
-   "last_seen": "2026-12-10T12:41:39+00:00",
+   "last_seen": "2026-12-10T13:07:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T08:22:25+00:00",
    "posted_kind": "listed",
@@ -5700,7 +5700,7 @@
    "elite": false,
    "first_seen": "2026-12-10T08:33:25+00:00",
    "id": "id:https://interndoor.com/jobs/scaler-ai-automation-intern-marketing-4498380867",
-   "last_seen": "2026-12-10T12:41:39+00:00",
+   "last_seen": "2026-12-10T13:07:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T08:03:27+00:00",
    "posted_kind": "listed",
@@ -6272,7 +6272,7 @@
    "elite": false,
    "first_seen": "2026-12-10T08:33:25+00:00",
    "id": "id:https://interndoor.com/jobs/wayfair-security-engineer-intern-4498366835",
-   "last_seen": "2026-12-10T12:41:39+00:00",
+   "last_seen": "2026-12-10T13:07:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T06:27:23+00:00",
    "posted_kind": "listed",
@@ -6508,7 +6508,7 @@
    "elite": false,
    "first_seen": "2026-12-10T11:17:22+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-mathematician-intern-ats-greenhouse-zyngacareers-6226383004",
-   "last_seen": "2026-12-10T12:41:39+00:00",
+   "last_seen": "2026-12-10T13:07:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T09:59:11+00:00",
    "posted_kind": "listed",
@@ -7266,7 +7266,7 @@
    "elite": false,
    "first_seen": "2026-12-10T12:29:40+00:00",
    "id": "li:4492201728",
-   "last_seen": "2026-12-10T12:41:39+00:00",
+   "last_seen": "2026-12-10T13:07:18+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-10T12:25:41+00:00",
    "posted_kind": "posted",
@@ -15615,7 +15615,7 @@
    "elite": false,
    "first_seen": "2026-12-10T12:14:22+00:00",
    "id": "li:4498726834",
-   "last_seen": "2026-12-10T12:41:39+00:00",
+   "last_seen": "2026-12-10T13:07:18+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -15638,7 +15638,7 @@
    "elite": false,
    "first_seen": "2026-12-10T12:29:40+00:00",
    "id": "li:4498727721",
-   "last_seen": "2026-12-10T12:41:39+00:00",
+   "last_seen": "2026-12-10T13:07:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T12:22:41+00:00",
    "posted_kind": "posted",
@@ -20259,7 +20259,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -20540,10 +20540,6 @@
   "li:4500815322": "2026-12-10T11:37:22+00:00"
  },
  "scan_log": [
-  "2026-12-10T01:13:36+00:00",
-  "2026-12-10T01:19:46+00:00",
-  "2026-12-10T01:26:01+00:00",
-  "2026-12-10T01:32:12+00:00",
   "2026-12-10T01:38:20+00:00",
   "2026-12-10T01:44:41+00:00",
   "2026-12-10T01:50:48+00:00",
@@ -20839,7 +20835,11 @@
   "2026-12-10T12:23:39+00:00",
   "2026-12-10T12:29:40+00:00",
   "2026-12-10T12:35:23+00:00",
-  "2026-12-10T12:41:39+00:00"
+  "2026-12-10T12:41:39+00:00",
+  "2026-12-10T12:47:59+00:00",
+  "2026-12-10T12:54:16+00:00",
+  "2026-12-10T13:00:42+00:00",
+  "2026-12-10T13:07:18+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -21044,7 +21044,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 7,
+   "fetched": 8,
    "note": ""
   },
   "lv:cred": {

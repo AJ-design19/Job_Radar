@@ -358,6 +358,7 @@
   "menstrupedia|laraveldeveloperintern": "2026-11-23T09:21:44+00:00",
   "menstrupedia|phpdeveloperintern": "2026-12-09T08:17:39+00:00",
   "menstrupedia|phplaraveldeveloperintern": "2026-11-25T07:17:42+00:00",
+  "microntechnology|automationintern": "2026-12-11T01:05:35+00:00",
   "microntechnology|intern": "2026-11-25T02:07:26+00:00",
   "microntechnology|interndrampe": "2026-12-07T13:49:44+00:00",
   "microntechnology|technicianapprentice": "2026-12-07T10:12:45+00:00",
@@ -1415,6 +1416,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 3,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4221,7 +4226,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T00:52:26+00:00",
+   "last_seen": "2026-12-11T01:17:47+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4605,6 +4610,30 @@
    "stipend_inr_month": null,
    "title": "PHP Developer Intern",
    "url": "https://interndoor.com/jobs/menstrupedia-php-developer-intern-4497926539",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/micron-technology-automation-intern-4499786339": {
+   "apply_url": "https://careers.micron.com/careers/job/44273937?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Micron Technology",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-11T01:05:35+00:00",
+   "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-4499786339",
+   "last_seen": "2026-12-11T01:17:47+00:00",
+   "location": "Gujarat, India",
+   "posted": "2026-12-11T00:29:14+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Automation Intern",
+   "url": "https://interndoor.com/jobs/micron-technology-automation-intern-4499786339",
    "verifiable": false,
    "watch": ""
   },
@@ -5405,7 +5434,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453",
-   "last_seen": "2026-12-11T00:52:26+00:00",
+   "last_seen": "2026-12-11T01:17:47+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-10T16:48:38+00:00",
    "posted_kind": "listed",
@@ -6556,7 +6585,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-technical-artist-intern-4498752677",
-   "last_seen": "2026-12-11T00:52:26+00:00",
+   "last_seen": "2026-12-11T01:17:47+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T15:59:13+00:00",
    "posted_kind": "listed",
@@ -19793,7 +19822,7 @@
    "elite": false,
    "first_seen": "2026-12-11T00:14:14+00:00",
    "id": "li:4501064732",
-   "last_seen": "2026-12-11T00:52:26+00:00",
+   "last_seen": "2026-12-11T00:58:48+00:00",
    "location": "Rajkot, Gujarat, India",
    "posted": "2026-12-11T00:11:16+00:00",
    "posted_kind": "posted",
@@ -19815,7 +19844,7 @@
    "elite": false,
    "first_seen": "2026-12-11T00:14:14+00:00",
    "id": "li:4501069547",
-   "last_seen": "2026-12-11T00:52:26+00:00",
+   "last_seen": "2026-12-11T00:58:48+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-11T00:11:16+00:00",
    "posted_kind": "posted",
@@ -19838,7 +19867,7 @@
    "elite": false,
    "first_seen": "2026-12-11T00:14:14+00:00",
    "id": "li:4501084263",
-   "last_seen": "2026-12-11T00:52:26+00:00",
+   "last_seen": "2026-12-11T00:58:48+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-11T00:11:16+00:00",
    "posted_kind": "posted",
@@ -20665,7 +20694,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21452,10 +21481,6 @@
   "li:4501033828": "2026-12-10T21:25:35+00:00"
  },
  "scan_log": [
-  "2026-12-10T14:49:03+00:00",
-  "2026-12-10T14:50:03+00:00",
-  "2026-12-10T14:51:03+00:00",
-  "2026-12-10T14:52:03+00:00",
   "2026-12-10T14:53:03+00:00",
   "2026-12-10T14:54:03+00:00",
   "2026-12-10T14:55:03+00:00",
@@ -21751,7 +21776,11 @@
   "2026-12-11T00:33:28+00:00",
   "2026-12-11T00:39:54+00:00",
   "2026-12-11T00:46:06+00:00",
-  "2026-12-11T00:52:26+00:00"
+  "2026-12-11T00:52:26+00:00",
+  "2026-12-11T00:58:48+00:00",
+  "2026-12-11T01:05:35+00:00",
+  "2026-12-11T01:11:54+00:00",
+  "2026-12-11T01:17:47+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -21956,7 +21985,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 6,
    "note": ""
   },
   "lv:cred": {

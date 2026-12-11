@@ -1427,6 +1427,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 19,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4243,7 +4247,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T08:13:03+00:00",
+   "last_seen": "2026-12-11T08:38:07+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4641,7 +4645,7 @@
    "first_seen": "2026-12-11T01:05:35+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-4499786339",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T08:13:03+00:00",
+   "last_seen": "2026-12-11T08:38:07+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-11T00:29:14+00:00",
    "posted_kind": "listed",
@@ -6085,7 +6089,7 @@
    "elite": false,
    "first_seen": "2026-12-11T07:41:54+00:00",
    "id": "id:https://interndoor.com/jobs/times-internet-credit-risk-and-analytics-intern-4499109885",
-   "last_seen": "2026-12-11T08:13:03+00:00",
+   "last_seen": "2026-12-11T08:38:07+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-11T05:59:06+00:00",
    "posted_kind": "listed",
@@ -18975,7 +18979,7 @@
    "elite": false,
    "first_seen": "2026-12-11T08:13:03+00:00",
    "id": "li:4500119283",
-   "last_seen": "2026-12-11T08:13:03+00:00",
+   "last_seen": "2026-12-11T08:25:50+00:00",
    "location": "Dhule, Maharashtra, India",
    "posted": "2026-12-11T08:05:08+00:00",
    "posted_kind": "posted",
@@ -20164,6 +20168,50 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4501313915": {
+   "baseline": false,
+   "company": "Talent to Job",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-11T08:25:50+00:00",
+   "id": "li:4501313915",
+   "last_seen": "2026-12-11T08:25:50+00:00",
+   "location": "India",
+   "posted": "2026-12-11T08:13:53+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "FRONTEND DEVELOPMENT INTERN",
+   "url": "https://www.linkedin.com/jobs/view/4501313915",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4501331424": {
+   "baseline": false,
+   "company": "Talent to Job",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-11T08:25:50+00:00",
+   "id": "li:4501331424",
+   "last_seen": "2026-12-11T08:25:50+00:00",
+   "location": "India",
+   "posted": "2026-12-11T08:18:53+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "FULLSTACK WEB DEVELOPMENT INTERN",
+   "url": "https://www.linkedin.com/jobs/view/4501331424",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -21129,7 +21177,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -21766,10 +21814,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-10T18:29:44+00:00",
-  "2026-12-10T18:30:44+00:00",
-  "2026-12-10T18:31:44+00:00",
-  "2026-12-10T18:32:44+00:00",
   "2026-12-10T18:33:44+00:00",
   "2026-12-10T18:34:44+00:00",
   "2026-12-10T18:35:44+00:00",
@@ -22065,7 +22109,11 @@
   "2026-12-11T07:54:41+00:00",
   "2026-12-11T08:01:04+00:00",
   "2026-12-11T08:07:03+00:00",
-  "2026-12-11T08:13:03+00:00"
+  "2026-12-11T08:13:03+00:00",
+  "2026-12-11T08:19:29+00:00",
+  "2026-12-11T08:25:50+00:00",
+  "2026-12-11T08:31:54+00:00",
+  "2026-12-11T08:38:07+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -22270,7 +22318,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 4,
+   "fetched": 8,
    "note": ""
   },
   "lv:cred": {

@@ -1434,7 +1434,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 2,
+   "count": 6,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -2175,7 +2175,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501326713",
-   "last_seen": "2026-12-11T11:24:39+00:00",
+   "last_seen": "2026-12-11T11:49:48+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-11T10:05:08+00:00",
    "posted_kind": "listed",
@@ -2199,7 +2199,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501328722",
-   "last_seen": "2026-12-11T11:24:39+00:00",
+   "last_seen": "2026-12-11T11:49:48+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-11T09:54:23+00:00",
    "posted_kind": "listed",
@@ -2223,7 +2223,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501331679",
-   "last_seen": "2026-12-11T11:24:39+00:00",
+   "last_seen": "2026-12-11T11:49:48+00:00",
    "location": "Gurgaon, Haryana, India",
    "posted": "2026-12-11T09:53:40+00:00",
    "posted_kind": "listed",
@@ -3881,7 +3881,7 @@
    "first_seen": "2026-11-16T22:02:38+00:00",
    "id": "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-cyber-sec-4491503820",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-11T11:24:39+00:00",
+   "last_seen": "2026-12-11T11:49:48+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-16T21:50:47+00:00",
    "posted_kind": "listed",
@@ -4272,7 +4272,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T11:24:39+00:00",
+   "last_seen": "2026-12-11T11:30:43+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4670,7 +4670,7 @@
    "first_seen": "2026-12-11T01:05:35+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-4499786339",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T11:24:39+00:00",
+   "last_seen": "2026-12-11T11:49:48+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-11T00:29:14+00:00",
    "posted_kind": "listed",
@@ -6114,7 +6114,7 @@
    "elite": false,
    "first_seen": "2026-12-11T07:41:54+00:00",
    "id": "id:https://interndoor.com/jobs/times-internet-credit-risk-and-analytics-intern-4499109885",
-   "last_seen": "2026-12-11T11:24:39+00:00",
+   "last_seen": "2026-12-11T11:49:48+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-11T05:59:06+00:00",
    "posted_kind": "listed",
@@ -21006,7 +21006,7 @@
  },
  "programs": {
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21436,7 +21436,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21508,7 +21508,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -21586,7 +21586,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21882,10 +21882,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-10T20:09:36+00:00",
-  "2026-12-10T20:16:05+00:00",
-  "2026-12-10T20:21:58+00:00",
-  "2026-12-10T20:28:16+00:00",
   "2026-12-10T20:34:24+00:00",
   "2026-12-10T20:41:03+00:00",
   "2026-12-10T20:47:07+00:00",
@@ -22181,7 +22177,11 @@
   "2026-12-11T11:05:59+00:00",
   "2026-12-11T11:12:16+00:00",
   "2026-12-11T11:18:38+00:00",
-  "2026-12-11T11:24:39+00:00"
+  "2026-12-11T11:24:39+00:00",
+  "2026-12-11T11:30:43+00:00",
+  "2026-12-11T11:37:06+00:00",
+  "2026-12-11T11:43:33+00:00",
+  "2026-12-11T11:49:48+00:00"
  ],
  "source_stats": {
   "ab:linear": {

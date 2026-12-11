@@ -54,6 +54,7 @@
   "bestexresearch|internfixonboardingelectronictradingengineer": "2026-12-05T16:57:52+00:00",
   "bhanderiinfotech|fullstackdeveloperintern": "2026-12-04T08:40:16+00:00",
   "bijasa|agenticfullstackengineerinternaisdlc": "2026-12-07T09:47:34+00:00",
+  "bimawalagroup|investmentresearchintern": "2026-12-11T08:50:28+00:00",
   "blockones|firmwareinterninaiproduct": "2026-12-11T03:44:01+00:00",
   "bluebex|softwareengineerintern": "2026-12-09T04:42:03+00:00",
   "bluemachinesai|forwarddeployedengineerintern": "2026-11-26T07:58:51+00:00",
@@ -277,6 +278,7 @@
   "irdeto|socintern": "2026-11-06T19:40:22+00:00",
   "isourse|aimlengineerinternship": "2026-11-14T03:15:11+00:00",
   "ivyschoolai|instructoraiengineerintern": "2026-12-09T14:12:10+00:00",
+  "jobifficom|backenddeveloperintern": "2026-12-11T08:44:23+00:00",
   "jobs4panindia|backenddeveloperintern": "2026-12-10T09:54:38+00:00",
   "jobsphere|cloudcomputinganalystintern": "2026-12-04T17:48:52+00:00",
   "jobsphere|frontenddeveloperintern": "2026-12-04T17:48:52+00:00",
@@ -1427,10 +1429,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 19,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4247,7 +4245,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T08:38:07+00:00",
+   "last_seen": "2026-12-11T09:02:56+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4645,7 +4643,7 @@
    "first_seen": "2026-12-11T01:05:35+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-4499786339",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T08:38:07+00:00",
+   "last_seen": "2026-12-11T09:02:56+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-11T00:29:14+00:00",
    "posted_kind": "listed",
@@ -6089,7 +6087,7 @@
    "elite": false,
    "first_seen": "2026-12-11T07:41:54+00:00",
    "id": "id:https://interndoor.com/jobs/times-internet-credit-risk-and-analytics-intern-4499109885",
-   "last_seen": "2026-12-11T08:38:07+00:00",
+   "last_seen": "2026-12-11T09:02:56+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-11T05:59:06+00:00",
    "posted_kind": "listed",
@@ -15797,6 +15795,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4498723330": {
+   "baseline": false,
+   "company": "Jobiffi.com",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-11T08:44:23+00:00",
+   "id": "li:4498723330",
+   "last_seen": "2026-12-11T09:02:56+00:00",
+   "location": "India",
+   "posted": "2026-12-11T08:40:24+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Backend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498723330",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4498726834": {
    "baseline": false,
    "company": "Diebold Nixdorf",
@@ -17014,6 +17034,28 @@
    "stipend_inr_month": null,
    "title": "Prompt Engineering Intern",
    "url": "https://www.linkedin.com/jobs/view/4499100877",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4499129221": {
+   "baseline": false,
+   "company": "Bimawala Group",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-11T08:50:28+00:00",
+   "id": "li:4499129221",
+   "last_seen": "2026-12-11T08:50:28+00:00",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-12-11T08:44:33+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Investment Research Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499129221",
    "verifiable": false,
    "watch": ""
   },
@@ -18979,7 +19021,7 @@
    "elite": false,
    "first_seen": "2026-12-11T08:13:03+00:00",
    "id": "li:4500119283",
-   "last_seen": "2026-12-11T08:25:50+00:00",
+   "last_seen": "2026-12-11T08:56:52+00:00",
    "location": "Dhule, Maharashtra, India",
    "posted": "2026-12-11T08:05:08+00:00",
    "posted_kind": "posted",
@@ -20176,7 +20218,7 @@
    "elite": false,
    "first_seen": "2026-12-11T08:25:50+00:00",
    "id": "li:4501313915",
-   "last_seen": "2026-12-11T08:25:50+00:00",
+   "last_seen": "2026-12-11T08:50:28+00:00",
    "location": "India",
    "posted": "2026-12-11T08:13:53+00:00",
    "posted_kind": "posted",
@@ -20198,7 +20240,7 @@
    "elite": false,
    "first_seen": "2026-12-11T08:25:50+00:00",
    "id": "li:4501331424",
-   "last_seen": "2026-12-11T08:25:50+00:00",
+   "last_seen": "2026-12-11T09:02:56+00:00",
    "location": "India",
    "posted": "2026-12-11T08:18:53+00:00",
    "posted_kind": "posted",
@@ -21133,7 +21175,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-09T21:15:55+00:00",
    "news_seen": [
@@ -21177,7 +21219,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -21814,10 +21856,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-10T18:33:44+00:00",
-  "2026-12-10T18:34:44+00:00",
-  "2026-12-10T18:35:44+00:00",
-  "2026-12-10T18:36:44+00:00",
   "2026-12-10T18:37:44+00:00",
   "2026-12-10T18:38:44+00:00",
   "2026-12-10T18:39:44+00:00",
@@ -22113,7 +22151,11 @@
   "2026-12-11T08:19:29+00:00",
   "2026-12-11T08:25:50+00:00",
   "2026-12-11T08:31:54+00:00",
-  "2026-12-11T08:38:07+00:00"
+  "2026-12-11T08:38:07+00:00",
+  "2026-12-11T08:44:23+00:00",
+  "2026-12-11T08:50:28+00:00",
+  "2026-12-11T08:56:52+00:00",
+  "2026-12-11T09:02:56+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -22318,7 +22360,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 8,
+   "fetched": 7,
    "note": ""
   },
   "lv:cred": {

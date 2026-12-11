@@ -1415,10 +1415,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4225,7 +4221,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T00:28:14+00:00",
+   "last_seen": "2026-12-11T00:52:26+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -5409,7 +5405,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453",
-   "last_seen": "2026-12-11T00:28:14+00:00",
+   "last_seen": "2026-12-11T00:52:26+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-10T16:48:38+00:00",
    "posted_kind": "listed",
@@ -6560,7 +6556,7 @@
    "elite": false,
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-technical-artist-intern-4498752677",
-   "last_seen": "2026-12-11T00:28:14+00:00",
+   "last_seen": "2026-12-11T00:52:26+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T15:59:13+00:00",
    "posted_kind": "listed",
@@ -18158,7 +18154,7 @@
    "elite": false,
    "first_seen": "2026-12-10T23:45:14+00:00",
    "id": "li:4499762771",
-   "last_seen": "2026-12-11T00:27:14+00:00",
+   "last_seen": "2026-12-11T00:33:28+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-10T23:41:16+00:00",
    "posted_kind": "posted",
@@ -19797,7 +19793,7 @@
    "elite": false,
    "first_seen": "2026-12-11T00:14:14+00:00",
    "id": "li:4501064732",
-   "last_seen": "2026-12-11T00:27:14+00:00",
+   "last_seen": "2026-12-11T00:52:26+00:00",
    "location": "Rajkot, Gujarat, India",
    "posted": "2026-12-11T00:11:16+00:00",
    "posted_kind": "posted",
@@ -19819,7 +19815,7 @@
    "elite": false,
    "first_seen": "2026-12-11T00:14:14+00:00",
    "id": "li:4501069547",
-   "last_seen": "2026-12-11T00:27:14+00:00",
+   "last_seen": "2026-12-11T00:52:26+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-11T00:11:16+00:00",
    "posted_kind": "posted",
@@ -19842,7 +19838,7 @@
    "elite": false,
    "first_seen": "2026-12-11T00:14:14+00:00",
    "id": "li:4501084263",
-   "last_seen": "2026-12-11T00:27:14+00:00",
+   "last_seen": "2026-12-11T00:52:26+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-11T00:11:16+00:00",
    "posted_kind": "posted",
@@ -20609,6 +20605,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -20638,6 +20635,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -20652,6 +20650,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -20666,6 +20665,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -20724,6 +20724,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -20745,6 +20746,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -21013,6 +21015,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -21078,6 +21081,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -21125,6 +21129,7 @@
    "pages": {}
   },
   "Uber HackTag": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21136,11 +21141,13 @@
    "pages": {}
   },
   "Uber internship (India)": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Walmart CodeHers": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21445,10 +21452,6 @@
   "li:4501033828": "2026-12-10T21:25:35+00:00"
  },
  "scan_log": [
-  "2026-12-10T14:45:03+00:00",
-  "2026-12-10T14:46:03+00:00",
-  "2026-12-10T14:47:03+00:00",
-  "2026-12-10T14:48:03+00:00",
   "2026-12-10T14:49:03+00:00",
   "2026-12-10T14:50:03+00:00",
   "2026-12-10T14:51:03+00:00",
@@ -21744,7 +21747,11 @@
   "2026-12-11T00:25:14+00:00",
   "2026-12-11T00:26:14+00:00",
   "2026-12-11T00:27:14+00:00",
-  "2026-12-11T00:28:14+00:00"
+  "2026-12-11T00:28:14+00:00",
+  "2026-12-11T00:33:28+00:00",
+  "2026-12-11T00:39:54+00:00",
+  "2026-12-11T00:46:06+00:00",
+  "2026-12-11T00:52:26+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -21945,6 +21952,11 @@
   "internscan": {
    "capped": false,
    "fetched": 19,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

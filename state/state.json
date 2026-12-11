@@ -1421,7 +1421,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 2,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -4228,7 +4228,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T04:15:39+00:00",
+   "last_seen": "2026-12-11T04:21:54+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4626,7 +4626,7 @@
    "first_seen": "2026-12-11T01:05:35+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-4499786339",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T04:15:39+00:00",
+   "last_seen": "2026-12-11T04:21:54+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-11T00:29:14+00:00",
    "posted_kind": "listed",
@@ -5440,7 +5440,7 @@
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T04:15:39+00:00",
+   "last_seen": "2026-12-11T04:21:54+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-10T16:48:38+00:00",
    "posted_kind": "listed",
@@ -6599,7 +6599,7 @@
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-technical-artist-intern-4498752677",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T04:15:39+00:00",
+   "last_seen": "2026-12-11T04:21:54+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T15:59:13+00:00",
    "posted_kind": "listed",
@@ -21597,7 +21597,6 @@
   "li:4501033828": "2026-12-10T21:25:35+00:00"
  },
  "scan_log": [
-  "2026-12-10T15:21:03+00:00",
   "2026-12-10T15:22:03+00:00",
   "2026-12-10T15:23:03+00:00",
   "2026-12-10T15:24:03+00:00",
@@ -21896,7 +21895,8 @@
   "2026-12-11T03:57:03+00:00",
   "2026-12-11T04:03:06+00:00",
   "2026-12-11T04:09:30+00:00",
-  "2026-12-11T04:15:39+00:00"
+  "2026-12-11T04:15:39+00:00",
+  "2026-12-11T04:21:54+00:00"
  ],
  "source_stats": {
   "ab:linear": {

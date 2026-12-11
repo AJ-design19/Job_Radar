@@ -1417,10 +1417,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 3,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 5,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4237,7 +4233,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T02:34:06+00:00",
+   "last_seen": "2026-12-11T03:00:13+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4635,7 +4631,7 @@
    "first_seen": "2026-12-11T01:05:35+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-4499786339",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T02:34:06+00:00",
+   "last_seen": "2026-12-11T03:00:13+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-11T00:29:14+00:00",
    "posted_kind": "listed",
@@ -5449,7 +5445,7 @@
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T02:34:06+00:00",
+   "last_seen": "2026-12-11T03:00:13+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-10T16:48:38+00:00",
    "posted_kind": "listed",
@@ -6608,7 +6604,7 @@
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-technical-artist-intern-4498752677",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T02:34:06+00:00",
+   "last_seen": "2026-12-11T03:00:13+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T15:59:13+00:00",
    "posted_kind": "listed",
@@ -21145,7 +21141,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21538,10 +21534,6 @@
   "li:4501033828": "2026-12-10T21:25:35+00:00"
  },
  "scan_log": [
-  "2026-12-10T15:05:03+00:00",
-  "2026-12-10T15:06:03+00:00",
-  "2026-12-10T15:07:03+00:00",
-  "2026-12-10T15:08:03+00:00",
   "2026-12-10T15:09:03+00:00",
   "2026-12-10T15:10:03+00:00",
   "2026-12-10T15:11:03+00:00",
@@ -21837,7 +21829,11 @@
   "2026-12-11T02:14:40+00:00",
   "2026-12-11T02:21:25+00:00",
   "2026-12-11T02:27:52+00:00",
-  "2026-12-11T02:34:06+00:00"
+  "2026-12-11T02:34:06+00:00",
+  "2026-12-11T02:40:50+00:00",
+  "2026-12-11T02:47:10+00:00",
+  "2026-12-11T02:53:41+00:00",
+  "2026-12-11T03:00:13+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -22038,6 +22034,11 @@
   "internscan": {
    "capped": false,
    "fetched": 19,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

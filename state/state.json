@@ -1459,7 +1459,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 2,
+   "count": 1,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -2232,7 +2232,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501328722",
-   "last_seen": "2026-12-11T19:47:55+00:00",
+   "last_seen": "2026-12-11T20:13:10+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-11T09:54:23+00:00",
    "posted_kind": "listed",
@@ -2256,7 +2256,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501331679",
-   "last_seen": "2026-12-11T19:47:55+00:00",
+   "last_seen": "2026-12-11T20:13:10+00:00",
    "location": "Gurgaon, Haryana, India",
    "posted": "2026-12-11T09:53:40+00:00",
    "posted_kind": "listed",
@@ -4162,32 +4162,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/ibm-software-developer-intern-4488220086": {
-   "apply_url": "https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=140170&source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "IBM",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-11T11:32:50+00:00",
-   "id": "id:https://interndoor.com/jobs/ibm-software-developer-intern-4488220086",
-   "last_checked": "2026-11-29T02:30:10+00:00",
-   "last_seen": "2026-11-11T19:48:29+00:00",
-   "location": "Kochi, Kerala, India",
-   "posted": "2026-11-11T11:04:31+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Developer Intern",
-   "url": "https://interndoor.com/jobs/ibm-software-developer-intern-4488220086",
-   "verifiable": false,
-   "watch": ""
-  },
   "id:https://interndoor.com/jobs/ibm-software-developer-intern-4495787804": {
    "apply_url": "https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=132606&source=interndoor&ref=interndoor",
    "baseline": false,
@@ -4911,7 +4885,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T19:47:55+00:00",
+   "last_seen": "2026-12-11T20:13:10+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4987,7 +4961,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/netcore-cybersecurity-intern-4500140135",
-   "last_seen": "2026-12-11T19:47:55+00:00",
+   "last_seen": "2026-12-11T20:13:10+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-11T11:16:46+00:00",
    "posted_kind": "listed",
@@ -5936,7 +5910,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/sophos-threat-analyst-intern-ats-ashby-sophos-93b80bbf-f956-4710-a7db-054f49d4d084",
-   "last_seen": "2026-12-11T19:41:19+00:00",
+   "last_seen": "2026-12-11T20:13:10+00:00",
    "location": "India",
    "posted": "2026-12-11T11:08:03+00:00",
    "posted_kind": "listed",
@@ -17479,7 +17453,7 @@
    "elite": false,
    "first_seen": "2026-12-11T19:22:08+00:00",
    "id": "li:4499189499",
-   "last_seen": "2026-12-11T19:34:56+00:00",
+   "last_seen": "2026-12-11T20:06:49+00:00",
    "location": "India",
    "posted": "2026-12-11T19:19:09+00:00",
    "posted_kind": "posted",
@@ -21866,7 +21840,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -22751,10 +22725,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-11T03:50:31+00:00",
-  "2026-12-11T04:28:38+00:00",
-  "2026-12-11T04:29:38+00:00",
-  "2026-12-11T04:30:38+00:00",
   "2026-12-11T04:31:38+00:00",
   "2026-12-11T04:32:38+00:00",
   "2026-12-11T04:33:38+00:00",
@@ -23050,7 +23020,11 @@
   "2026-12-11T19:28:52+00:00",
   "2026-12-11T19:34:56+00:00",
   "2026-12-11T19:41:19+00:00",
-  "2026-12-11T19:47:55+00:00"
+  "2026-12-11T19:47:55+00:00",
+  "2026-12-11T19:54:49+00:00",
+  "2026-12-11T20:01:07+00:00",
+  "2026-12-11T20:06:49+00:00",
+  "2026-12-11T20:13:10+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -23256,6 +23230,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

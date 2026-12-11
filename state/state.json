@@ -4223,7 +4223,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T09:53:55+00:00",
+   "last_seen": "2026-12-11T10:06:52+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4621,7 +4621,7 @@
    "first_seen": "2026-12-11T01:05:35+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-4499786339",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T09:53:55+00:00",
+   "last_seen": "2026-12-11T10:06:52+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-11T00:29:14+00:00",
    "posted_kind": "listed",
@@ -6065,7 +6065,7 @@
    "elite": false,
    "first_seen": "2026-12-11T07:41:54+00:00",
    "id": "id:https://interndoor.com/jobs/times-internet-credit-risk-and-analytics-intern-4499109885",
-   "last_seen": "2026-12-11T09:53:55+00:00",
+   "last_seen": "2026-12-11T10:06:52+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-11T05:59:06+00:00",
    "posted_kind": "listed",
@@ -19021,7 +19021,7 @@
    "elite": false,
    "first_seen": "2026-12-11T09:41:20+00:00",
    "id": "li:4500125251",
-   "last_seen": "2026-12-11T09:53:55+00:00",
+   "last_seen": "2026-12-11T10:06:52+00:00",
    "location": "India",
    "posted": "2026-12-11T09:12:21+00:00",
    "posted_kind": "posted",
@@ -20240,7 +20240,7 @@
    "elite": false,
    "first_seen": "2026-12-11T09:53:55+00:00",
    "id": "li:4501326713",
-   "last_seen": "2026-12-11T09:53:55+00:00",
+   "last_seen": "2026-12-11T10:06:52+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-11T09:52:57+00:00",
    "posted_kind": "posted",
@@ -20262,7 +20262,7 @@
    "elite": false,
    "first_seen": "2026-12-11T09:53:55+00:00",
    "id": "li:4501328722",
-   "last_seen": "2026-12-11T09:53:55+00:00",
+   "last_seen": "2026-12-11T10:06:52+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-11T09:52:57+00:00",
    "posted_kind": "posted",
@@ -20306,7 +20306,7 @@
    "elite": false,
    "first_seen": "2026-12-11T09:53:55+00:00",
    "id": "li:4501331679",
-   "last_seen": "2026-12-11T09:53:55+00:00",
+   "last_seen": "2026-12-11T10:06:52+00:00",
    "location": "Gurgaon, Haryana, India",
    "posted": "2026-12-11T09:52:57+00:00",
    "posted_kind": "posted",
@@ -21214,7 +21214,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -21438,7 +21438,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -21922,8 +21922,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-10T18:59:13+00:00",
-  "2026-12-10T19:05:14+00:00",
   "2026-12-10T19:11:50+00:00",
   "2026-12-10T19:18:01+00:00",
   "2026-12-10T19:24:31+00:00",
@@ -22221,7 +22219,9 @@
   "2026-12-11T09:35:02+00:00",
   "2026-12-11T09:41:20+00:00",
   "2026-12-11T09:47:41+00:00",
-  "2026-12-11T09:53:55+00:00"
+  "2026-12-11T09:53:55+00:00",
+  "2026-12-11T10:00:35+00:00",
+  "2026-12-11T10:06:52+00:00"
  ],
  "source_stats": {
   "ab:linear": {

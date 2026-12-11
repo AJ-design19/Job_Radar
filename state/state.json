@@ -2232,7 +2232,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501328722",
-   "last_seen": "2026-12-11T20:13:10+00:00",
+   "last_seen": "2026-12-11T20:19:30+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-11T09:54:23+00:00",
    "posted_kind": "listed",
@@ -2256,7 +2256,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501331679",
-   "last_seen": "2026-12-11T20:13:10+00:00",
+   "last_seen": "2026-12-11T20:19:30+00:00",
    "location": "Gurgaon, Haryana, India",
    "posted": "2026-12-11T09:53:40+00:00",
    "posted_kind": "listed",
@@ -4885,7 +4885,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T20:13:10+00:00",
+   "last_seen": "2026-12-11T20:38:30+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4961,7 +4961,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/netcore-cybersecurity-intern-4500140135",
-   "last_seen": "2026-12-11T20:13:10+00:00",
+   "last_seen": "2026-12-11T20:38:30+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-11T11:16:46+00:00",
    "posted_kind": "listed",
@@ -5910,7 +5910,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/sophos-threat-analyst-intern-ats-ashby-sophos-93b80bbf-f956-4710-a7db-054f49d4d084",
-   "last_seen": "2026-12-11T20:13:10+00:00",
+   "last_seen": "2026-12-11T20:38:30+00:00",
    "location": "India",
    "posted": "2026-12-11T11:08:03+00:00",
    "posted_kind": "listed",
@@ -17453,7 +17453,7 @@
    "elite": false,
    "first_seen": "2026-12-11T19:22:08+00:00",
    "id": "li:4499189499",
-   "last_seen": "2026-12-11T20:06:49+00:00",
+   "last_seen": "2026-12-11T20:19:30+00:00",
    "location": "India",
    "posted": "2026-12-11T19:19:09+00:00",
    "posted_kind": "posted",
@@ -21840,7 +21840,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -22725,10 +22725,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-11T04:31:38+00:00",
-  "2026-12-11T04:32:38+00:00",
-  "2026-12-11T04:33:38+00:00",
-  "2026-12-11T04:34:38+00:00",
   "2026-12-11T04:35:38+00:00",
   "2026-12-11T04:36:38+00:00",
   "2026-12-11T04:37:38+00:00",
@@ -23024,7 +23020,11 @@
   "2026-12-11T19:54:49+00:00",
   "2026-12-11T20:01:07+00:00",
   "2026-12-11T20:06:49+00:00",
-  "2026-12-11T20:13:10+00:00"
+  "2026-12-11T20:13:10+00:00",
+  "2026-12-11T20:19:30+00:00",
+  "2026-12-11T20:25:47+00:00",
+  "2026-12-11T20:32:17+00:00",
+  "2026-12-11T20:38:30+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -23234,7 +23234,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

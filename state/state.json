@@ -324,6 +324,7 @@
   "labcorp|rpaintern": "2026-12-04T23:19:12+00:00",
   "labcorp|softwaredevelopmentintern": "2026-12-05T05:31:09+00:00",
   "laneway|cybersecurityintern": "2026-12-03T17:22:52+00:00",
+  "lazietechprivatelimited|fullstackdeveloperintern": "2026-12-11T17:05:01+00:00",
   "lexsilabs|aiagentengineerintern": "2026-11-13T16:30:32+00:00",
   "lexsilabs|airesearchinternship": "2026-11-13T15:54:32+00:00",
   "lh2ailabs|softwaredevelopmentengineerintern": "2026-12-04T16:19:34+00:00",
@@ -1450,6 +1451,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 6,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -2220,7 +2225,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501328722",
-   "last_seen": "2026-12-11T16:59:27+00:00",
+   "last_seen": "2026-12-11T17:23:58+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-11T09:54:23+00:00",
    "posted_kind": "listed",
@@ -2244,7 +2249,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501331679",
-   "last_seen": "2026-12-11T16:59:27+00:00",
+   "last_seen": "2026-12-11T17:23:58+00:00",
    "location": "Gurgaon, Haryana, India",
    "posted": "2026-12-11T09:53:40+00:00",
    "posted_kind": "listed",
@@ -3317,32 +3322,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/ge-healthcare-software-intern-4489931071": {
-   "baseline": false,
-   "closed_at": "2026-11-15T02:30:10+00:00",
-   "closed_strikes": 2,
-   "company": "GE HealthCare",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-11T10:17:16+00:00",
-   "id": "id:https://interndoor.com/jobs/ge-healthcare-software-intern-4489931071",
-   "last_checked": "2026-11-15T02:30:10+00:00",
-   "last_seen": "2026-11-11T17:07:50+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-11T10:06:16+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "closed",
-   "stipend_inr_month": null,
-   "title": "Software Intern",
-   "url": "https://interndoor.com/jobs/ge-healthcare-software-intern-4489931071",
-   "verifiable": false,
-   "watch": ""
-  },
   "id:https://interndoor.com/jobs/ge-vernova-co-op-intern-6-4494941460": {
    "apply_url": "https://careers.gevernova.com/co-op-intern-6/job/R5054938?ref=interndoor",
    "baseline": false,
@@ -3653,32 +3632,6 @@
    "stipend_inr_month": null,
    "title": "Full Stack Developer Intern",
    "url": "https://interndoor.com/jobs/greedygame-full-stack-developer-intern-4496298915",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/gsk-statistics-intern-4488201918": {
-   "baseline": false,
-   "closed_at": "2026-11-19T02:30:21+00:00",
-   "closed_strikes": 2,
-   "company": "GSK",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-11T10:57:16+00:00",
-   "id": "id:https://interndoor.com/jobs/gsk-statistics-intern-4488201918",
-   "last_checked": "2026-11-19T02:30:21+00:00",
-   "last_seen": "2026-11-11T17:07:50+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-11T10:45:26+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "closed",
-   "stipend_inr_month": null,
-   "title": "Statistics Intern",
-   "url": "https://interndoor.com/jobs/gsk-statistics-intern-4488201918",
    "verifiable": false,
    "watch": ""
   },
@@ -4951,7 +4904,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T16:59:27+00:00",
+   "last_seen": "2026-12-11T17:23:58+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -5027,7 +4980,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/netcore-cybersecurity-intern-4500140135",
-   "last_seen": "2026-12-11T16:59:27+00:00",
+   "last_seen": "2026-12-11T17:23:58+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-11T11:16:46+00:00",
    "posted_kind": "listed",
@@ -5976,7 +5929,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/sophos-threat-analyst-intern-ats-ashby-sophos-93b80bbf-f956-4710-a7db-054f49d4d084",
-   "last_seen": "2026-12-11T16:59:27+00:00",
+   "last_seen": "2026-12-11T17:23:58+00:00",
    "location": "India",
    "posted": "2026-12-11T11:08:03+00:00",
    "posted_kind": "listed",
@@ -6181,7 +6134,7 @@
    "elite": false,
    "first_seen": "2026-12-11T07:41:54+00:00",
    "id": "id:https://interndoor.com/jobs/times-internet-credit-risk-and-analytics-intern-4499109885",
-   "last_seen": "2026-12-11T16:59:27+00:00",
+   "last_seen": "2026-12-11T17:23:58+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-11T05:59:06+00:00",
    "posted_kind": "listed",
@@ -17208,7 +17161,7 @@
    "elite": false,
    "first_seen": "2026-12-11T15:55:07+00:00",
    "id": "li:4499103826",
-   "last_seen": "2026-12-11T16:59:27+00:00",
+   "last_seen": "2026-12-11T17:05:01+00:00",
    "location": "India",
    "posted": "2026-12-11T15:52:14+00:00",
    "posted_kind": "posted",
@@ -17407,7 +17360,7 @@
    "elite": false,
    "first_seen": "2026-12-11T16:16:15+00:00",
    "id": "li:4499172428",
-   "last_seen": "2026-12-11T16:59:27+00:00",
+   "last_seen": "2026-12-11T17:05:01+00:00",
    "location": "India",
    "posted": "2026-12-11T16:07:16+00:00",
    "posted_kind": "posted",
@@ -17429,7 +17382,7 @@
    "elite": false,
    "first_seen": "2026-12-11T16:16:15+00:00",
    "id": "li:4499182078",
-   "last_seen": "2026-12-11T16:59:27+00:00",
+   "last_seen": "2026-12-11T17:05:01+00:00",
    "location": "India",
    "posted": "2026-12-11T15:56:16+00:00",
    "posted_kind": "posted",
@@ -19596,6 +19549,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500141439": {
+   "baseline": false,
+   "company": "LaZie Tech Private Limited",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-11T17:05:01+00:00",
+   "id": "li:4500141439",
+   "last_seen": "2026-12-11T17:17:44+00:00",
+   "location": "Sardulgarh, Punjab, India",
+   "posted": "2026-12-11T16:42:03+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500141439",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4500144714": {
    "alerted_at": "2026-12-11T15:10:29+00:00",
    "baseline": false,
@@ -21102,6 +21077,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4501385545": {
+   "baseline": false,
+   "company": "Talent to Job",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-11T17:17:44+00:00",
+   "id": "li:4501385545",
+   "last_seen": "2026-12-11T17:17:44+00:00",
+   "location": "India",
+   "posted": "2026-12-11T17:08:45+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "FRONTEND DEVELOPMENT INTERN",
+   "url": "https://www.linkedin.com/jobs/view/4501385545",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -21709,7 +21706,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -21873,7 +21870,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-09T21:15:55+00:00",
    "news_seen": [
@@ -22052,7 +22049,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -22109,7 +22106,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -22165,7 +22162,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -22223,7 +22220,7 @@
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -22235,7 +22232,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -22568,10 +22565,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-10T23:44:14+00:00",
-  "2026-12-10T23:45:14+00:00",
-  "2026-12-10T23:46:14+00:00",
-  "2026-12-10T23:47:14+00:00",
   "2026-12-10T23:48:14+00:00",
   "2026-12-10T23:49:14+00:00",
   "2026-12-10T23:50:14+00:00",
@@ -22867,7 +22860,11 @@
   "2026-12-11T16:40:33+00:00",
   "2026-12-11T16:46:59+00:00",
   "2026-12-11T16:53:05+00:00",
-  "2026-12-11T16:59:27+00:00"
+  "2026-12-11T16:59:27+00:00",
+  "2026-12-11T17:05:01+00:00",
+  "2026-12-11T17:11:27+00:00",
+  "2026-12-11T17:17:44+00:00",
+  "2026-12-11T17:23:58+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -23077,7 +23074,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 8,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

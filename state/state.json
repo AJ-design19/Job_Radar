@@ -1449,6 +1449,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 4,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -2207,7 +2211,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501328722",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:48:03+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-11T09:54:23+00:00",
    "posted_kind": "listed",
@@ -2231,7 +2235,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501331679",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:48:03+00:00",
    "location": "Gurgaon, Haryana, India",
    "posted": "2026-12-11T09:53:40+00:00",
    "posted_kind": "listed",
@@ -3522,7 +3526,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/globalfoundries-intern-fab-engineering-4500125592",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:48:03+00:00",
    "location": "Bangalore Rural, Karnataka, India",
    "posted": "2026-12-11T11:10:21+00:00",
    "posted_kind": "listed",
@@ -4938,7 +4942,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:48:03+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -5014,7 +5018,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/netcore-cybersecurity-intern-4500140135",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:48:03+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-11T11:16:46+00:00",
    "posted_kind": "listed",
@@ -5963,7 +5967,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/sophos-threat-analyst-intern-ats-ashby-sophos-93b80bbf-f956-4710-a7db-054f49d4d084",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:48:03+00:00",
    "location": "India",
    "posted": "2026-12-11T11:08:03+00:00",
    "posted_kind": "listed",
@@ -6168,7 +6172,7 @@
    "elite": false,
    "first_seen": "2026-12-11T07:41:54+00:00",
    "id": "id:https://interndoor.com/jobs/times-internet-credit-risk-and-analytics-intern-4499109885",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:48:03+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-11T05:59:06+00:00",
    "posted_kind": "listed",
@@ -16263,7 +16267,7 @@
    "elite": false,
    "first_seen": "2026-12-11T14:44:51+00:00",
    "id": "li:4498785874",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:41:35+00:00",
    "location": "India",
    "posted": "2026-12-11T14:41:54+00:00",
    "posted_kind": "posted",
@@ -17328,7 +17332,7 @@
    "elite": false,
    "first_seen": "2026-12-11T15:10:29+00:00",
    "id": "li:4499169326",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:41:35+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-11T14:53:30+00:00",
    "posted_kind": "posted",
@@ -19526,7 +19530,7 @@
    "elite": false,
    "first_seen": "2026-12-11T15:10:29+00:00",
    "id": "li:4500144714",
-   "last_seen": "2026-12-11T15:23:26+00:00",
+   "last_seen": "2026-12-11T15:41:35+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-11T15:01:30+00:00",
    "posted_kind": "posted",
@@ -21588,7 +21592,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -22132,7 +22136,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -22462,10 +22466,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-10T23:29:14+00:00",
-  "2026-12-10T23:30:14+00:00",
-  "2026-12-10T23:31:14+00:00",
-  "2026-12-10T23:32:14+00:00",
   "2026-12-10T23:33:14+00:00",
   "2026-12-10T23:34:14+00:00",
   "2026-12-10T23:35:14+00:00",
@@ -22761,7 +22761,11 @@
   "2026-12-11T15:04:15+00:00",
   "2026-12-11T15:10:29+00:00",
   "2026-12-11T15:17:06+00:00",
-  "2026-12-11T15:23:26+00:00"
+  "2026-12-11T15:23:26+00:00",
+  "2026-12-11T15:29:36+00:00",
+  "2026-12-11T15:35:18+00:00",
+  "2026-12-11T15:41:35+00:00",
+  "2026-12-11T15:48:03+00:00"
  ],
  "source_stats": {
   "ab:linear": {

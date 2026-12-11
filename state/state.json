@@ -4245,7 +4245,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T06:08:38+00:00",
+   "last_seen": "2026-12-11T06:33:16+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -4643,7 +4643,7 @@
    "first_seen": "2026-12-11T01:05:35+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-4499786339",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T06:08:38+00:00",
+   "last_seen": "2026-12-11T06:33:16+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-11T00:29:14+00:00",
    "posted_kind": "listed",
@@ -5457,7 +5457,7 @@
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T06:08:38+00:00",
+   "last_seen": "2026-12-11T06:33:16+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-12-10T16:48:38+00:00",
    "posted_kind": "listed",
@@ -6616,7 +6616,7 @@
    "first_seen": "2026-12-10T17:19:44+00:00",
    "id": "id:https://interndoor.com/jobs/zynga-technical-artist-intern-4498752677",
    "last_checked": "2026-12-11T02:33:56+00:00",
-   "last_seen": "2026-12-11T06:08:38+00:00",
+   "last_seen": "2026-12-11T06:33:16+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T15:59:13+00:00",
    "posted_kind": "listed",
@@ -18957,7 +18957,7 @@
    "elite": false,
    "first_seen": "2026-12-11T05:33:38+00:00",
    "id": "li:4500106398",
-   "last_seen": "2026-12-11T06:08:38+00:00",
+   "last_seen": "2026-12-11T06:26:58+00:00",
    "location": "Vadodara, Gujarat, India",
    "posted": "2026-12-11T05:30:40+00:00",
    "posted_kind": "posted",
@@ -19977,7 +19977,7 @@
    "elite": false,
    "first_seen": "2026-12-11T05:27:38+00:00",
    "id": "li:4500870483",
-   "last_seen": "2026-12-11T05:56:38+00:00",
+   "last_seen": "2026-12-11T06:26:58+00:00",
    "location": "India",
    "posted": "2026-12-11T05:09:42+00:00",
    "posted_kind": "posted",
@@ -20132,7 +20132,7 @@
    "elite": false,
    "first_seen": "2026-12-11T04:51:38+00:00",
    "id": "li:4501096813",
-   "last_seen": "2026-12-11T06:08:38+00:00",
+   "last_seen": "2026-12-11T06:26:58+00:00",
    "location": "Kozhikode, Kerala, India",
    "posted": "2026-12-11T04:48:40+00:00",
    "posted_kind": "posted",
@@ -20944,6 +20944,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -20964,7 +20965,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21097,7 +21098,7 @@
    "suppressed": 1
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -21746,10 +21747,6 @@
   "li:4501033828": "2026-12-10T21:25:35+00:00"
  },
  "scan_log": [
-  "2026-12-10T18:09:44+00:00",
-  "2026-12-10T18:10:44+00:00",
-  "2026-12-10T18:11:44+00:00",
-  "2026-12-10T18:12:44+00:00",
   "2026-12-10T18:13:44+00:00",
   "2026-12-10T18:14:44+00:00",
   "2026-12-10T18:15:44+00:00",
@@ -22045,7 +22042,11 @@
   "2026-12-11T06:05:38+00:00",
   "2026-12-11T06:06:38+00:00",
   "2026-12-11T06:07:38+00:00",
-  "2026-12-11T06:08:38+00:00"
+  "2026-12-11T06:08:38+00:00",
+  "2026-12-11T06:14:44+00:00",
+  "2026-12-11T06:20:44+00:00",
+  "2026-12-11T06:26:58+00:00",
+  "2026-12-11T06:33:16+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -22250,7 +22251,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 3,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

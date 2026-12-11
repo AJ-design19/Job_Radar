@@ -1445,7 +1445,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 2,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -2190,7 +2190,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501326713",
-   "last_seen": "2026-12-11T13:24:50+00:00",
+   "last_seen": "2026-12-11T13:50:15+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-11T10:05:08+00:00",
    "posted_kind": "listed",
@@ -2214,7 +2214,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501328722",
-   "last_seen": "2026-12-11T13:24:50+00:00",
+   "last_seen": "2026-12-11T13:50:15+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-11T09:54:23+00:00",
    "posted_kind": "listed",
@@ -2238,7 +2238,7 @@
    "elite": false,
    "first_seen": "2026-12-11T10:19:58+00:00",
    "id": "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501331679",
-   "last_seen": "2026-12-11T13:24:50+00:00",
+   "last_seen": "2026-12-11T13:50:15+00:00",
    "location": "Gurgaon, Haryana, India",
    "posted": "2026-12-11T09:53:40+00:00",
    "posted_kind": "listed",
@@ -3529,7 +3529,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/globalfoundries-intern-fab-engineering-4500125592",
-   "last_seen": "2026-12-11T13:24:50+00:00",
+   "last_seen": "2026-12-11T13:50:15+00:00",
    "location": "Bangalore Rural, Karnataka, India",
    "posted": "2026-12-11T11:10:21+00:00",
    "posted_kind": "listed",
@@ -3920,7 +3920,7 @@
    "first_seen": "2026-11-16T22:02:38+00:00",
    "id": "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-cyber-sec-4491503820",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-11T13:24:50+00:00",
+   "last_seen": "2026-12-11T13:50:15+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-16T21:50:47+00:00",
    "posted_kind": "listed",
@@ -5021,7 +5021,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/netcore-cybersecurity-intern-4500140135",
-   "last_seen": "2026-12-11T13:24:50+00:00",
+   "last_seen": "2026-12-11T13:50:15+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-11T11:16:46+00:00",
    "posted_kind": "listed",
@@ -5970,7 +5970,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/sophos-threat-analyst-intern-ats-ashby-sophos-93b80bbf-f956-4710-a7db-054f49d4d084",
-   "last_seen": "2026-12-11T13:24:50+00:00",
+   "last_seen": "2026-12-11T13:50:15+00:00",
    "location": "India",
    "posted": "2026-12-11T11:08:03+00:00",
    "posted_kind": "listed",
@@ -6046,7 +6046,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/synopsys-inc-campus-intern-technical-engineering-4501350271",
-   "last_seen": "2026-12-11T13:24:50+00:00",
+   "last_seen": "2026-12-11T13:50:15+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-11T11:39:41+00:00",
    "posted_kind": "listed",
@@ -6175,7 +6175,7 @@
    "elite": false,
    "first_seen": "2026-12-11T07:41:54+00:00",
    "id": "id:https://interndoor.com/jobs/times-internet-credit-risk-and-analytics-intern-4499109885",
-   "last_seen": "2026-12-11T13:24:50+00:00",
+   "last_seen": "2026-12-11T13:50:15+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-11T05:59:06+00:00",
    "posted_kind": "listed",
@@ -17267,7 +17267,7 @@
    "elite": false,
    "first_seen": "2026-12-11T13:06:14+00:00",
    "id": "li:4499155577",
-   "last_seen": "2026-12-11T13:18:05+00:00",
+   "last_seen": "2026-12-11T13:37:13+00:00",
    "location": "Pune District, Maharashtra, India",
    "posted": "2026-12-11T13:05:15+00:00",
    "posted_kind": "posted",
@@ -19320,6 +19320,28 @@
    "stipend_inr_month": null,
    "title": "Design Law Research Intern",
    "url": "https://www.linkedin.com/jobs/view/4500134240",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500136930": {
+   "baseline": false,
+   "company": "FruitBowl Digital",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-11T13:37:13+00:00",
+   "id": "li:4500136930",
+   "last_seen": "2026-12-11T13:37:13+00:00",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-12-11T13:22:15+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Shopify Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500136930",
    "verifiable": false,
    "watch": ""
   },
@@ -21430,7 +21452,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21768,7 +21790,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -21970,6 +21992,7 @@
   "id:https://interndoor.com/jobs/wex-software-development-trainee-1-4498534647": "2026-12-04T15:11:26+00:00",
   "id:https://interndoor.com/jobs/wex-software-development-trainee-4498514932": "2026-12-04T12:16:21+00:00",
   "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00",
+  "li:4448882727": "2026-12-11T13:37:13+00:00",
   "li:4474974039": "2026-12-09T12:41:54+00:00",
   "li:4489554891": "2026-12-05T11:43:58+00:00",
   "li:4490705067": "2026-12-10T07:24:18+00:00",
@@ -22217,10 +22240,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-10T23:06:14+00:00",
-  "2026-12-10T23:07:14+00:00",
-  "2026-12-10T23:08:14+00:00",
-  "2026-12-10T23:09:14+00:00",
   "2026-12-10T23:10:14+00:00",
   "2026-12-10T23:11:14+00:00",
   "2026-12-10T23:12:14+00:00",
@@ -22516,7 +22535,11 @@
   "2026-12-11T13:06:14+00:00",
   "2026-12-11T13:12:06+00:00",
   "2026-12-11T13:18:05+00:00",
-  "2026-12-11T13:24:50+00:00"
+  "2026-12-11T13:24:50+00:00",
+  "2026-12-11T13:31:27+00:00",
+  "2026-12-11T13:37:13+00:00",
+  "2026-12-11T13:43:44+00:00",
+  "2026-12-11T13:50:15+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -22726,7 +22749,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 4,
+   "fetched": 6,
    "note": ""
   },
   "lv:cred": {

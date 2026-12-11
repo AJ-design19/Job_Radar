@@ -4850,7 +4850,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-11T21:54:20+00:00",
+   "last_seen": "2026-12-11T22:19:31+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4926,7 +4926,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/netcore-cybersecurity-intern-4500140135",
-   "last_seen": "2026-12-11T21:54:20+00:00",
+   "last_seen": "2026-12-11T22:19:31+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-11T11:16:46+00:00",
    "posted_kind": "listed",
@@ -5875,7 +5875,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:59:46+00:00",
    "id": "id:https://interndoor.com/jobs/sophos-threat-analyst-intern-ats-ashby-sophos-93b80bbf-f956-4710-a7db-054f49d4d084",
-   "last_seen": "2026-12-11T21:54:20+00:00",
+   "last_seen": "2026-12-11T22:19:31+00:00",
    "location": "India",
    "posted": "2026-12-11T11:08:03+00:00",
    "posted_kind": "listed",
@@ -21233,7 +21233,7 @@
    "elite": false,
    "first_seen": "2026-12-11T20:57:54+00:00",
    "id": "li:4501514917",
-   "last_seen": "2026-12-11T21:54:20+00:00",
+   "last_seen": "2026-12-11T22:00:41+00:00",
    "location": "India",
    "posted": "2026-12-11T20:48:57+00:00",
    "posted_kind": "posted",
@@ -22199,7 +22199,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -22699,6 +22699,7 @@
   "li:4500421768": "2026-12-09T17:16:28+00:00",
   "li:4500424574": "2026-12-09T17:09:46+00:00",
   "li:4500455664": "2026-12-09T21:17:55+00:00",
+  "li:4500506870": "2026-12-11T22:19:31+00:00",
   "li:4500671907": "2026-12-10T12:14:22+00:00",
   "li:4500676596": "2026-12-10T09:48:36+00:00",
   "li:4500679008": "2026-12-10T07:55:36+00:00",
@@ -22710,10 +22711,6 @@
   "li:4501323539": "2026-12-11T08:13:03+00:00"
  },
  "scan_log": [
-  "2026-12-11T04:58:38+00:00",
-  "2026-12-11T04:59:38+00:00",
-  "2026-12-11T05:00:38+00:00",
-  "2026-12-11T05:01:38+00:00",
   "2026-12-11T05:02:38+00:00",
   "2026-12-11T05:03:38+00:00",
   "2026-12-11T05:04:38+00:00",
@@ -23009,7 +23006,11 @@
   "2026-12-11T21:51:20+00:00",
   "2026-12-11T21:52:20+00:00",
   "2026-12-11T21:53:20+00:00",
-  "2026-12-11T21:54:20+00:00"
+  "2026-12-11T21:54:20+00:00",
+  "2026-12-11T22:00:41+00:00",
+  "2026-12-11T22:06:34+00:00",
+  "2026-12-11T22:12:54+00:00",
+  "2026-12-11T22:19:31+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -23219,7 +23220,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

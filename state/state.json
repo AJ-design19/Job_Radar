@@ -135,6 +135,7 @@
   "credflowai|backenddeveloperinternship": "2026-11-29T18:06:57+00:00",
   "creo|aiintern": "2026-12-07T22:44:21+00:00",
   "criclivein|fullstackdeveloperintern": "2026-12-12T12:43:58+00:00",
+  "criclivein|machinelearningintern": "2026-12-12T14:47:04+00:00",
   "criclivein|webdeveloperintern": "2026-12-12T13:25:41+00:00",
   "crizacltd|businessdevelopmentandmarketresearchintern": "2026-12-04T04:39:19+00:00",
   "crossinginfotech|backenddeveloperintern": "2026-12-07T05:07:20+00:00",
@@ -4461,7 +4462,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T14:40:15+00:00",
+   "last_seen": "2026-12-12T14:47:04+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4488,7 +4489,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T14:40:15+00:00",
+   "last_seen": "2026-12-12T14:47:04+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -5035,7 +5036,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
-   "last_seen": "2026-12-12T14:40:15+00:00",
+   "last_seen": "2026-12-12T14:47:04+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -18771,7 +18772,7 @@
    "elite": false,
    "first_seen": "2026-12-12T13:56:41+00:00",
    "id": "li:4499543163",
-   "last_seen": "2026-12-12T14:40:15+00:00",
+   "last_seen": "2026-12-12T14:47:04+00:00",
    "location": "India",
    "posted": "2026-12-12T13:49:43+00:00",
    "posted_kind": "posted",
@@ -18874,6 +18875,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499555895": {
+   "baseline": false,
+   "company": "Weskill",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-12T14:47:04+00:00",
+   "id": "li:4499555895",
+   "last_seen": "2026-12-12T14:47:04+00:00",
+   "location": "India",
+   "posted": "2026-12-12T14:44:07+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Machine Learning Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499555895",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499556606": {
    "baseline": false,
    "company": "Dhineu",
@@ -18915,6 +18938,29 @@
    "stipend_inr_month": null,
    "title": "Web Developer Intern",
    "url": "https://www.linkedin.com/jobs/view/4499568237",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4499569310": {
+   "alerted_at": "2026-12-12T14:47:04+00:00",
+   "baseline": false,
+   "company": "Criclive.in",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-12T14:47:04+00:00",
+   "id": "li:4499569310",
+   "last_seen": "2026-12-12T14:47:04+00:00",
+   "location": "Patna, Bihar, India",
+   "posted": "2026-12-12T14:45:07+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Machine Learning Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499569310",
    "verifiable": false,
    "watch": ""
   },
@@ -23588,7 +23634,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -24112,7 +24158,6 @@
   "li:4501575759": "2026-12-12T04:36:22+00:00"
  },
  "scan_log": [
-  "2026-12-11T21:02:43+00:00",
   "2026-12-11T21:03:43+00:00",
   "2026-12-11T21:04:43+00:00",
   "2026-12-11T21:40:20+00:00",
@@ -24411,7 +24456,8 @@
   "2026-12-12T14:21:15+00:00",
   "2026-12-12T14:27:32+00:00",
   "2026-12-12T14:33:51+00:00",
-  "2026-12-12T14:40:15+00:00"
+  "2026-12-12T14:40:15+00:00",
+  "2026-12-12T14:47:04+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -24621,7 +24667,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 3,
+   "fetched": 5,
    "note": ""
   },
   "lv:cred": {

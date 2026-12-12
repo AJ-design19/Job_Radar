@@ -1940,7 +1940,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/amgen-undergrad-intern-commercial-data-science-ats-workday-amgen-wd1-careers-r-263911",
-   "last_seen": "2026-12-12T14:14:41+00:00",
+   "last_seen": "2026-12-12T14:40:15+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-12T11:02:40+00:00",
    "posted_kind": "listed",
@@ -2990,7 +2990,7 @@
    "elite": false,
    "first_seen": "2026-12-12T09:58:45+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898",
-   "last_seen": "2026-12-12T14:14:41+00:00",
+   "last_seen": "2026-12-12T14:40:15+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-12T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4461,7 +4461,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T14:14:41+00:00",
+   "last_seen": "2026-12-12T14:40:15+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4488,7 +4488,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T14:14:41+00:00",
+   "last_seen": "2026-12-12T14:40:15+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -5035,7 +5035,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
-   "last_seen": "2026-12-12T14:14:41+00:00",
+   "last_seen": "2026-12-12T14:40:15+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -18771,7 +18771,7 @@
    "elite": false,
    "first_seen": "2026-12-12T13:56:41+00:00",
    "id": "li:4499543163",
-   "last_seen": "2026-12-12T14:13:41+00:00",
+   "last_seen": "2026-12-12T14:40:15+00:00",
    "location": "India",
    "posted": "2026-12-12T13:49:43+00:00",
    "posted_kind": "posted",
@@ -18860,7 +18860,7 @@
    "elite": false,
    "first_seen": "2026-12-12T13:25:41+00:00",
    "id": "li:4499555770",
-   "last_seen": "2026-12-12T14:14:41+00:00",
+   "last_seen": "2026-12-12T14:33:51+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-12T13:22:43+00:00",
    "posted_kind": "posted",
@@ -23259,6 +23259,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -23358,6 +23359,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -24110,10 +24112,6 @@
   "li:4501575759": "2026-12-12T04:36:22+00:00"
  },
  "scan_log": [
-  "2026-12-11T20:51:36+00:00",
-  "2026-12-11T20:57:54+00:00",
-  "2026-12-11T21:00:43+00:00",
-  "2026-12-11T21:01:43+00:00",
   "2026-12-11T21:02:43+00:00",
   "2026-12-11T21:03:43+00:00",
   "2026-12-11T21:04:43+00:00",
@@ -24409,7 +24407,11 @@
   "2026-12-12T14:11:41+00:00",
   "2026-12-12T14:12:41+00:00",
   "2026-12-12T14:13:41+00:00",
-  "2026-12-12T14:14:41+00:00"
+  "2026-12-12T14:14:41+00:00",
+  "2026-12-12T14:21:15+00:00",
+  "2026-12-12T14:27:32+00:00",
+  "2026-12-12T14:33:51+00:00",
+  "2026-12-12T14:40:15+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -24619,7 +24621,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 4,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

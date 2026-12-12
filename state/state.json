@@ -2958,7 +2958,7 @@
    "elite": false,
    "first_seen": "2026-12-12T09:58:45+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898",
-   "last_seen": "2026-12-12T11:53:46+00:00",
+   "last_seen": "2026-12-12T12:18:38+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-12T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4429,7 +4429,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T11:53:46+00:00",
+   "last_seen": "2026-12-12T12:18:38+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4456,7 +4456,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T11:53:46+00:00",
+   "last_seen": "2026-12-12T12:18:38+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -18694,7 +18694,7 @@
    "elite": false,
    "first_seen": "2026-12-12T11:47:42+00:00",
    "id": "li:4499544993",
-   "last_seen": "2026-12-12T11:47:42+00:00",
+   "last_seen": "2026-12-12T12:12:20+00:00",
    "location": "India",
    "posted": "2026-12-12T11:35:44+00:00",
    "posted_kind": "posted",
@@ -18738,7 +18738,7 @@
    "elite": false,
    "first_seen": "2026-12-12T11:47:42+00:00",
    "id": "li:4499556606",
-   "last_seen": "2026-12-12T11:47:42+00:00",
+   "last_seen": "2026-12-12T12:12:20+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-12T11:40:44+00:00",
    "posted_kind": "posted",
@@ -20533,7 +20533,7 @@
    "elite": false,
    "first_seen": "2026-12-12T11:34:57+00:00",
    "id": "li:4500553988",
-   "last_seen": "2026-12-12T11:47:42+00:00",
+   "last_seen": "2026-12-12T12:12:20+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:58+00:00",
    "posted_kind": "posted",
@@ -20798,7 +20798,7 @@
    "elite": false,
    "first_seen": "2026-12-12T11:34:57+00:00",
    "id": "li:4500564536",
-   "last_seen": "2026-12-12T11:47:42+00:00",
+   "last_seen": "2026-12-12T12:12:20+00:00",
    "location": "India",
    "posted": "2026-12-12T11:24:58+00:00",
    "posted_kind": "posted",
@@ -20820,7 +20820,7 @@
    "elite": false,
    "first_seen": "2026-12-12T11:14:51+00:00",
    "id": "li:4500565440",
-   "last_seen": "2026-12-12T11:47:42+00:00",
+   "last_seen": "2026-12-12T12:12:20+00:00",
    "location": "India",
    "posted": "2026-12-12T11:05:53+00:00",
    "posted_kind": "posted",
@@ -20842,7 +20842,7 @@
    "elite": false,
    "first_seen": "2026-12-12T11:34:57+00:00",
    "id": "li:4500567382",
-   "last_seen": "2026-12-12T11:47:42+00:00",
+   "last_seen": "2026-12-12T12:12:20+00:00",
    "location": "India",
    "posted": "2026-12-12T11:12:58+00:00",
    "posted_kind": "posted",
@@ -20886,7 +20886,7 @@
    "elite": false,
    "first_seen": "2026-12-12T11:34:57+00:00",
    "id": "li:4500572233",
-   "last_seen": "2026-12-12T11:47:42+00:00",
+   "last_seen": "2026-12-12T12:12:20+00:00",
    "location": "India",
    "posted": "2026-12-12T11:15:58+00:00",
    "posted_kind": "posted",
@@ -20908,7 +20908,7 @@
    "elite": false,
    "first_seen": "2026-12-12T11:34:57+00:00",
    "id": "li:4500576199",
-   "last_seen": "2026-12-12T11:47:42+00:00",
+   "last_seen": "2026-12-12T12:12:20+00:00",
    "location": "India",
    "posted": "2026-12-12T11:33:58+00:00",
    "posted_kind": "posted",
@@ -23350,7 +23350,7 @@
    "pages": {}
   },
   "Meta internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QjZnX2VzaGMzMWR6T19jOFp6dkhaRHd5eTZHdndDWElKSVE3djVYYkRlaTZwRWhRSXQxMktfZmF6UmZHeVJsN3llejNFVHN6NVRHTGhvUFI4c2lCOHdsRUVvV3lEeDVvdFQ0?oc=5",
@@ -23424,7 +23424,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -23501,7 +23501,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -23849,10 +23849,6 @@
   "li:4501575759": "2026-12-12T04:36:22+00:00"
  },
  "scan_log": [
-  "2026-12-11T18:09:44+00:00",
-  "2026-12-11T18:10:44+00:00",
-  "2026-12-11T18:11:44+00:00",
-  "2026-12-11T18:12:44+00:00",
   "2026-12-11T18:13:44+00:00",
   "2026-12-11T18:14:44+00:00",
   "2026-12-11T18:15:44+00:00",
@@ -24148,7 +24144,11 @@
   "2026-12-12T11:34:57+00:00",
   "2026-12-12T11:41:32+00:00",
   "2026-12-12T11:47:42+00:00",
-  "2026-12-12T11:53:46+00:00"
+  "2026-12-12T11:53:46+00:00",
+  "2026-12-12T11:59:48+00:00",
+  "2026-12-12T12:05:58+00:00",
+  "2026-12-12T12:12:20+00:00",
+  "2026-12-12T12:18:38+00:00"
  ],
  "source_stats": {
   "ab:linear": {

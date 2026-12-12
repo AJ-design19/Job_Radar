@@ -4464,7 +4464,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T16:59:10+00:00",
+   "last_seen": "2026-12-12T17:25:12+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4491,7 +4491,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T16:59:10+00:00",
+   "last_seen": "2026-12-12T17:25:12+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -5038,7 +5038,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
-   "last_seen": "2026-12-12T16:59:10+00:00",
+   "last_seen": "2026-12-12T17:25:12+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -7160,7 +7160,7 @@
    "elite": false,
    "first_seen": "2026-12-12T16:15:06+00:00",
    "id": "li:4441507988",
-   "last_seen": "2026-12-12T16:59:10+00:00",
+   "last_seen": "2026-12-12T17:12:32+00:00",
    "location": "India",
    "posted": "2026-12-12T15:58:08+00:00",
    "posted_kind": "posted",
@@ -8293,7 +8293,7 @@
    "elite": false,
    "first_seen": "2026-12-12T16:15:06+00:00",
    "id": "li:4495839912",
-   "last_seen": "2026-12-12T16:59:10+00:00",
+   "last_seen": "2026-12-12T17:12:32+00:00",
    "location": "India",
    "posted": "2026-12-12T16:09:08+00:00",
    "posted_kind": "posted",
@@ -18965,6 +18965,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499561783": {
+   "baseline": false,
+   "company": "SunsysTechsol Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-12T17:19:00+00:00",
+   "id": "li:4499561783",
+   "last_seen": "2026-12-12T17:25:12+00:00",
+   "location": "India",
+   "posted": "2026-12-12T16:57:01+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499561783",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499568237": {
    "baseline": false,
    "company": "Criclive.in",
@@ -22709,6 +22731,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4501733248": {
+   "baseline": false,
+   "company": "Talent to Job",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-12T17:25:12+00:00",
+   "id": "li:4501733248",
+   "last_seen": "2026-12-12T17:25:12+00:00",
+   "location": "India",
+   "posted": "2026-12-12",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "FULLSTACK WEB DEVELOPMENT INTERN",
+   "url": "https://www.linkedin.com/jobs/view/4501733248",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -23303,7 +23347,7 @@
  },
  "programs": {
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -23359,7 +23403,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -24160,6 +24204,7 @@
   "li:4499495311": "2026-12-08T03:59:45+00:00",
   "li:4499551935": "2026-12-12T13:28:41+00:00",
   "li:4499558240": "2026-12-12T11:14:51+00:00",
+  "li:4499571422": "2026-12-12T17:19:00+00:00",
   "li:4499601087": "2026-12-10T14:48:03+00:00",
   "li:4499679993": "2026-12-10T13:13:48+00:00",
   "li:4499687636": "2026-12-10T13:19:56+00:00",
@@ -24226,13 +24271,10 @@
   "li:4500815322": "2026-12-10T11:37:22+00:00",
   "li:4501033828": "2026-12-10T21:25:35+00:00",
   "li:4501323539": "2026-12-11T08:13:03+00:00",
-  "li:4501575759": "2026-12-12T04:36:22+00:00"
+  "li:4501575759": "2026-12-12T04:36:22+00:00",
+  "li:4501717887": "2026-12-12T17:25:12+00:00"
  },
  "scan_log": [
-  "2026-12-12T03:51:02+00:00",
-  "2026-12-12T03:57:47+00:00",
-  "2026-12-12T04:04:14+00:00",
-  "2026-12-12T04:10:57+00:00",
   "2026-12-12T04:17:39+00:00",
   "2026-12-12T04:23:59+00:00",
   "2026-12-12T04:30:27+00:00",
@@ -24528,7 +24570,11 @@
   "2026-12-12T16:40:19+00:00",
   "2026-12-12T16:46:40+00:00",
   "2026-12-12T16:52:48+00:00",
-  "2026-12-12T16:59:10+00:00"
+  "2026-12-12T16:59:10+00:00",
+  "2026-12-12T17:05:59+00:00",
+  "2026-12-12T17:12:32+00:00",
+  "2026-12-12T17:19:00+00:00",
+  "2026-12-12T17:25:12+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -24738,7 +24784,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 5,
+   "fetched": 8,
    "note": ""
   },
   "lv:cred": {

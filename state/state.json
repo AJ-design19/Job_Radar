@@ -1504,6 +1504,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1927,7 +1931,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/amgen-undergrad-intern-commercial-data-science-ats-workday-amgen-wd1-careers-r-263911",
-   "last_seen": "2026-12-12T12:43:58+00:00",
+   "last_seen": "2026-12-12T13:09:24+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-12T11:02:40+00:00",
    "posted_kind": "listed",
@@ -3005,7 +3009,7 @@
    "elite": false,
    "first_seen": "2026-12-12T09:58:45+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898",
-   "last_seen": "2026-12-12T12:43:58+00:00",
+   "last_seen": "2026-12-12T13:09:24+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-12T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4476,7 +4480,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T12:43:58+00:00",
+   "last_seen": "2026-12-12T13:09:24+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4503,7 +4507,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T12:43:58+00:00",
+   "last_seen": "2026-12-12T13:09:24+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -5050,7 +5054,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
-   "last_seen": "2026-12-12T12:43:58+00:00",
+   "last_seen": "2026-12-12T13:09:24+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -18809,7 +18813,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:43:58+00:00",
    "id": "li:4499555767",
-   "last_seen": "2026-12-12T12:43:58+00:00",
+   "last_seen": "2026-12-12T13:02:41+00:00",
    "location": "Patna, Bihar, India",
    "posted": "2026-12-12T12:33:59+00:00",
    "posted_kind": "posted",
@@ -20839,6 +20843,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500563873": {
+   "baseline": false,
+   "company": "College KakshA",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-12T12:56:28+00:00",
+   "id": "li:4500563873",
+   "last_seen": "2026-12-12T13:02:41+00:00",
+   "location": "Maharashtra, India",
+   "posted": "2026-12-12T12:30:30+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer Intern \u2013 React.js & UI Development",
+   "url": "https://www.linkedin.com/jobs/view/4500563873",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4500564181": {
    "baseline": false,
    "company": "College KakshA",
@@ -21001,7 +21027,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:43:58+00:00",
    "id": "li:4500573398",
-   "last_seen": "2026-12-12T12:43:58+00:00",
+   "last_seen": "2026-12-12T13:02:41+00:00",
    "location": "India",
    "posted": "2026-12-12T12:29:59+00:00",
    "posted_kind": "posted",
@@ -21023,7 +21049,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:43:58+00:00",
    "id": "li:4500575423",
-   "last_seen": "2026-12-12T12:43:58+00:00",
+   "last_seen": "2026-12-12T13:02:41+00:00",
    "location": "Maharashtra, India",
    "posted": "2026-12-12T12:30:59+00:00",
    "posted_kind": "posted",
@@ -22463,7 +22489,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:43:58+00:00",
    "id": "li:4501707667",
-   "last_seen": "2026-12-12T12:43:58+00:00",
+   "last_seen": "2026-12-12T13:02:41+00:00",
    "location": "India",
    "posted": "2026-12-12T12:16:59+00:00",
    "posted_kind": "posted",
@@ -23509,7 +23535,7 @@
    "pages": {}
   },
   "Meta internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QjZnX2VzaGMzMWR6T19jOFp6dkhaRHd5eTZHdndDWElKSVE3djVYYkRlaTZwRWhRSXQxMktfZmF6UmZHeVJsN3llejNFVHN6NVRHTGhvUFI4c2lCOHdsRUVvV3lEeDVvdFQ0?oc=5",
@@ -23599,7 +23625,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -23993,6 +24019,7 @@
   "li:4500562330": "2026-12-12T09:10:13+00:00",
   "li:4500562625": "2026-12-12T11:14:51+00:00",
   "li:4500565774": "2026-12-12T12:43:58+00:00",
+  "li:4500566729": "2026-12-12T12:56:28+00:00",
   "li:4500573123": "2026-12-12T11:01:55+00:00",
   "li:4500576121": "2026-12-12T11:01:55+00:00",
   "li:4500576163": "2026-12-12T11:21:51+00:00",
@@ -24010,10 +24037,6 @@
   "li:4501575759": "2026-12-12T04:36:22+00:00"
  },
  "scan_log": [
-  "2026-12-11T18:17:44+00:00",
-  "2026-12-11T18:18:44+00:00",
-  "2026-12-11T18:19:44+00:00",
-  "2026-12-11T18:20:44+00:00",
   "2026-12-11T18:21:44+00:00",
   "2026-12-11T18:22:44+00:00",
   "2026-12-11T18:23:44+00:00",
@@ -24309,7 +24332,11 @@
   "2026-12-12T12:25:16+00:00",
   "2026-12-12T12:31:26+00:00",
   "2026-12-12T12:37:37+00:00",
-  "2026-12-12T12:43:58+00:00"
+  "2026-12-12T12:43:58+00:00",
+  "2026-12-12T12:50:06+00:00",
+  "2026-12-12T12:56:28+00:00",
+  "2026-12-12T13:02:41+00:00",
+  "2026-12-12T13:09:24+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -24519,7 +24546,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 14,
    "note": ""
   },
   "lv:cred": {

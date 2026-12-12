@@ -1521,6 +1521,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 6,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4381,7 +4385,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T20:25:56+00:00",
+   "last_seen": "2026-12-12T20:32:46+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4408,7 +4412,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T20:25:56+00:00",
+   "last_seen": "2026-12-12T20:32:46+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -4955,7 +4959,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
-   "last_seen": "2026-12-12T20:25:56+00:00",
+   "last_seen": "2026-12-12T20:32:46+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -24209,7 +24213,6 @@
   "li:4501717887": "2026-12-12T17:25:12+00:00"
  },
  "scan_log": [
-  "2026-12-12T05:55:59+00:00",
   "2026-12-12T06:01:58+00:00",
   "2026-12-12T06:08:18+00:00",
   "2026-12-12T06:14:57+00:00",
@@ -24508,7 +24511,8 @@
   "2026-12-12T20:06:38+00:00",
   "2026-12-12T20:13:00+00:00",
   "2026-12-12T20:19:22+00:00",
-  "2026-12-12T20:25:56+00:00"
+  "2026-12-12T20:25:56+00:00",
+  "2026-12-12T20:32:46+00:00"
  ],
  "source_stats": {
   "ab:linear": {

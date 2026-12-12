@@ -1520,10 +1520,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 5,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4384,7 +4380,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T18:41:50+00:00",
+   "last_seen": "2026-12-12T19:08:24+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4411,7 +4407,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T18:41:50+00:00",
+   "last_seen": "2026-12-12T19:08:24+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -4958,7 +4954,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
-   "last_seen": "2026-12-12T18:41:50+00:00",
+   "last_seen": "2026-12-12T19:08:24+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -7123,7 +7119,7 @@
    "elite": false,
    "first_seen": "2026-12-12T18:35:26+00:00",
    "id": "li:4477101779",
-   "last_seen": "2026-12-12T18:35:26+00:00",
+   "last_seen": "2026-12-12T19:08:24+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-12T18:30:34+00:00",
    "posted_kind": "posted",
@@ -18887,7 +18883,7 @@
    "elite": false,
    "first_seen": "2026-12-12T17:19:00+00:00",
    "id": "li:4499561783",
-   "last_seen": "2026-12-12T18:09:48+00:00",
+   "last_seen": "2026-12-12T18:48:24+00:00",
    "location": "India",
    "posted": "2026-12-12T16:57:01+00:00",
    "posted_kind": "posted",
@@ -22653,7 +22649,7 @@
    "elite": false,
    "first_seen": "2026-12-12T17:25:12+00:00",
    "id": "li:4501733248",
-   "last_seen": "2026-12-12T18:09:48+00:00",
+   "last_seen": "2026-12-12T18:48:24+00:00",
    "location": "India",
    "posted": "2026-12-12",
    "posted_kind": "posted",
@@ -23267,7 +23263,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -23492,7 +23488,7 @@
    "suppressed": 1
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -24190,10 +24186,6 @@
   "li:4501717887": "2026-12-12T17:25:12+00:00"
  },
  "scan_log": [
-  "2026-12-12T05:33:51+00:00",
-  "2026-12-12T05:36:08+00:00",
-  "2026-12-12T05:37:08+00:00",
-  "2026-12-12T05:38:08+00:00",
   "2026-12-12T05:39:08+00:00",
   "2026-12-12T05:40:08+00:00",
   "2026-12-12T05:41:08+00:00",
@@ -24489,7 +24481,11 @@
   "2026-12-12T18:23:11+00:00",
   "2026-12-12T18:29:23+00:00",
   "2026-12-12T18:35:26+00:00",
-  "2026-12-12T18:41:50+00:00"
+  "2026-12-12T18:41:50+00:00",
+  "2026-12-12T18:48:24+00:00",
+  "2026-12-12T18:55:03+00:00",
+  "2026-12-12T19:01:37+00:00",
+  "2026-12-12T19:08:24+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -24699,7 +24695,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

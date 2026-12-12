@@ -149,6 +149,7 @@
   "crowecapabilitiescenterindia|msftaibusinesssolutionstechnicalintern": "2026-11-17T18:45:58+00:00",
   "crowecapabilitiescenterindia|netsuitetechnicalintern": "2026-11-17T18:45:58+00:00",
   "csforall|productengineeringintern": "2026-12-04T18:20:05+00:00",
+  "cttcbhubaneswar|cloudcomputingintern": "2026-12-12T10:30:09+00:00",
   "cybertoddler|aipoweredcyberlabdeveloperinternfreshersremotect01": "2026-12-04T15:50:02+00:00",
   "decentro|softwaredeveloperintern": "2026-11-05T10:19:00+00:00",
   "deckovizspacelabs|fullstackwebdevelopmentintern": "2026-12-09T09:43:30+00:00",
@@ -1491,6 +1492,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 13,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -2971,7 +2976,7 @@
    "elite": false,
    "first_seen": "2026-12-12T09:58:45+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898",
-   "last_seen": "2026-12-12T10:17:22+00:00",
+   "last_seen": "2026-12-12T10:43:01+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-12T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4494,7 +4499,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T10:17:22+00:00",
+   "last_seen": "2026-12-12T10:43:01+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4521,7 +4526,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T10:17:22+00:00",
+   "last_seen": "2026-12-12T10:43:01+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -17329,6 +17334,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499155504": {
+   "baseline": false,
+   "company": "Cttc Bhubaneswar",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-12T10:30:09+00:00",
+   "id": "li:4499155504",
+   "last_seen": "2026-12-12T10:30:09+00:00",
+   "location": "Bhubaneshwar, Odisha, India",
+   "posted": "2026-12-12T10:26:11+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Cloud Computing Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499155504",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499155577": {
    "baseline": false,
    "company": "MHTECHIN\u2122",
@@ -20641,7 +20668,7 @@
    "elite": false,
    "first_seen": "2026-12-12T10:10:50+00:00",
    "id": "li:4500563334",
-   "last_seen": "2026-12-12T10:10:50+00:00",
+   "last_seen": "2026-12-12T10:30:09+00:00",
    "location": "Greater Delhi Area",
    "posted": "2026-12-12T09:42:52+00:00",
    "posted_kind": "posted",
@@ -20685,7 +20712,7 @@
    "elite": false,
    "first_seen": "2026-12-12T10:10:50+00:00",
    "id": "li:4500564207",
-   "last_seen": "2026-12-12T10:10:50+00:00",
+   "last_seen": "2026-12-12T10:30:09+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-12T10:03:52+00:00",
    "posted_kind": "posted",
@@ -22701,7 +22728,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -22871,7 +22898,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -22917,7 +22944,7 @@
    "suppressed": 1
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -23597,10 +23624,6 @@
   "li:4501575759": "2026-12-12T04:36:22+00:00"
  },
  "scan_log": [
-  "2026-12-11T16:53:05+00:00",
-  "2026-12-11T16:59:27+00:00",
-  "2026-12-11T17:05:01+00:00",
-  "2026-12-11T17:11:27+00:00",
   "2026-12-11T17:17:44+00:00",
   "2026-12-11T17:23:58+00:00",
   "2026-12-11T17:30:25+00:00",
@@ -23896,7 +23919,11 @@
   "2026-12-12T09:58:45+00:00",
   "2026-12-12T10:04:54+00:00",
   "2026-12-12T10:10:50+00:00",
-  "2026-12-12T10:17:22+00:00"
+  "2026-12-12T10:17:22+00:00",
+  "2026-12-12T10:23:27+00:00",
+  "2026-12-12T10:30:09+00:00",
+  "2026-12-12T10:36:42+00:00",
+  "2026-12-12T10:43:01+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -24106,7 +24133,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 9,
+   "fetched": 6,
    "note": ""
   },
   "lv:cred": {

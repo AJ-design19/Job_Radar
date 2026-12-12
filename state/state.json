@@ -1521,10 +1521,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 6,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4385,7 +4381,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T20:00:09+00:00",
+   "last_seen": "2026-12-12T20:25:56+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4412,7 +4408,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-12T20:00:09+00:00",
+   "last_seen": "2026-12-12T20:25:56+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -4959,7 +4955,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
-   "last_seen": "2026-12-12T20:00:09+00:00",
+   "last_seen": "2026-12-12T20:25:56+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -7124,7 +7120,7 @@
    "elite": false,
    "first_seen": "2026-12-12T18:35:26+00:00",
    "id": "li:4477101779",
-   "last_seen": "2026-12-12T19:53:47+00:00",
+   "last_seen": "2026-12-12T20:25:56+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-12T18:30:34+00:00",
    "posted_kind": "posted",
@@ -18910,7 +18906,7 @@
    "elite": false,
    "first_seen": "2026-12-12T19:53:47+00:00",
    "id": "li:4499563321",
-   "last_seen": "2026-12-12T19:53:47+00:00",
+   "last_seen": "2026-12-12T20:25:56+00:00",
    "location": "Patna, Bihar, India",
    "posted": "2026-12-12T19:51:48+00:00",
    "posted_kind": "posted",
@@ -23528,7 +23524,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -24213,10 +24209,6 @@
   "li:4501717887": "2026-12-12T17:25:12+00:00"
  },
  "scan_log": [
-  "2026-12-12T05:47:08+00:00",
-  "2026-12-12T05:48:08+00:00",
-  "2026-12-12T05:49:08+00:00",
-  "2026-12-12T05:50:08+00:00",
   "2026-12-12T05:55:59+00:00",
   "2026-12-12T06:01:58+00:00",
   "2026-12-12T06:08:18+00:00",
@@ -24512,7 +24504,11 @@
   "2026-12-12T19:41:07+00:00",
   "2026-12-12T19:47:30+00:00",
   "2026-12-12T19:53:47+00:00",
-  "2026-12-12T20:00:09+00:00"
+  "2026-12-12T20:00:09+00:00",
+  "2026-12-12T20:06:38+00:00",
+  "2026-12-12T20:13:00+00:00",
+  "2026-12-12T20:19:22+00:00",
+  "2026-12-12T20:25:56+00:00"
  ],
  "source_stats": {
   "ab:linear": {

@@ -408,6 +408,7 @@
   "medinexworkforce|cybersecurityinternentrylevelfresherswelcome": "2026-12-05T18:45:56+00:00",
   "medinexworkforce|datascienceintern": "2026-12-12T11:34:57+00:00",
   "medinexworkforce|datascienceinternentrylevelfresherswelcome": "2026-12-05T13:18:27+00:00",
+  "medinexworkforce|devopsengineerintern": "2026-12-13T17:01:02+00:00",
   "medinexworkforce|devopsengineerinternentrylevelfresherswelcome": "2026-12-06T14:05:59+00:00",
   "medinexworkforce|frontenddeveloperintern": "2026-12-04T15:11:26+00:00",
   "medinexworkforce|fullstackdeveloperintern": "2026-12-12T11:34:57+00:00",
@@ -660,6 +661,7 @@
   "valeo|internrd1": "2026-11-18T19:33:45+00:00",
   "valoriatechnology|salesforcedeveloperintern": "2026-12-08T10:29:59+00:00",
   "vcubemarketing|artificialintelligencemachinelearningintern": "2026-12-13T13:04:51+00:00",
+  "vcubemarketing|fullstackdeveloperintern": "2026-12-13T17:01:02+00:00",
   "vetifi|flutterappdeveloperintern": "2026-12-12T10:10:50+00:00",
   "vidyaa|ailearningintern": "2026-12-07T07:51:20+00:00",
   "vidyagxp|reactjsdeveloperintern": "2026-12-07T06:23:03+00:00",
@@ -1541,7 +1543,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 3,
+   "count": 1,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -4908,7 +4910,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T16:42:04+00:00",
+   "last_seen": "2026-12-13T17:07:19+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -22662,6 +22664,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500908899": {
+   "baseline": false,
+   "company": "V Cube Marketing",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T17:01:02+00:00",
+   "id": "li:4500908899",
+   "last_seen": "2026-12-13T17:01:02+00:00",
+   "location": "India",
+   "posted": "2026-12-13T16:45:03+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500908899",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4500910663": {
    "alerted_at": "2026-12-13T13:04:51+00:00",
    "baseline": false,
@@ -22682,6 +22706,28 @@
    "stipend_inr_month": null,
    "title": "Artificial Intelligence / Machine Learning Intern",
    "url": "https://www.linkedin.com/jobs/view/4500910663",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500911897": {
+   "baseline": false,
+   "company": "MediNex Workforce",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T17:01:02+00:00",
+   "id": "li:4500911897",
+   "last_seen": "2026-12-13T17:01:02+00:00",
+   "location": "India",
+   "posted": "2026-12-13T16:59:03+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "DevOps Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500911897",
    "verifiable": false,
    "watch": ""
   },
@@ -22792,6 +22838,28 @@
    "stipend_inr_month": null,
    "title": "Full Stack Web Developer Intern",
    "url": "https://www.linkedin.com/jobs/view/4500927035",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500932163": {
+   "baseline": false,
+   "company": "MediNex Workforce",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T17:01:02+00:00",
+   "id": "li:4500932163",
+   "last_seen": "2026-12-13T17:01:02+00:00",
+   "location": "India",
+   "posted": "2026-12-13T17:00:03+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Backend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500932163",
    "verifiable": false,
    "watch": ""
   },
@@ -25032,6 +25100,8 @@
   "li:4500906852": "2026-12-13T12:45:52+00:00",
   "li:4500920017": "2026-12-13T10:23:49+00:00",
   "li:4500924101": "2026-12-13T12:45:52+00:00",
+  "li:4500924392": "2026-12-13T17:01:02+00:00",
+  "li:4500933153": "2026-12-13T17:01:02+00:00",
   "li:4501033828": "2026-12-10T21:25:35+00:00",
   "li:4501323539": "2026-12-11T08:13:03+00:00",
   "li:4501575759": "2026-12-12T04:36:22+00:00",
@@ -25041,10 +25111,6 @@
   "li:4501767927": "2026-12-13T14:28:27+00:00"
  },
  "scan_log": [
-  "2026-12-12T22:06:49+00:00",
-  "2026-12-12T22:07:49+00:00",
-  "2026-12-12T22:08:49+00:00",
-  "2026-12-12T22:09:49+00:00",
   "2026-12-12T22:10:49+00:00",
   "2026-12-12T22:11:49+00:00",
   "2026-12-12T22:12:49+00:00",
@@ -25340,7 +25406,11 @@
   "2026-12-13T16:23:21+00:00",
   "2026-12-13T16:29:55+00:00",
   "2026-12-13T16:35:50+00:00",
-  "2026-12-13T16:42:04+00:00"
+  "2026-12-13T16:42:04+00:00",
+  "2026-12-13T16:48:24+00:00",
+  "2026-12-13T16:54:41+00:00",
+  "2026-12-13T17:01:02+00:00",
+  "2026-12-13T17:07:19+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -25550,7 +25620,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 1,
+   "fetched": 6,
    "note": ""
   },
   "lv:cred": {

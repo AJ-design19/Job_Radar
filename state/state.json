@@ -4731,7 +4731,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-13T18:19:55+00:00",
+   "last_seen": "2026-12-13T18:45:29+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4913,7 +4913,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T18:19:55+00:00",
+   "last_seen": "2026-12-13T18:45:29+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -22852,7 +22852,7 @@
    "elite": false,
    "first_seen": "2026-12-13T17:39:40+00:00",
    "id": "li:4500923150",
-   "last_seen": "2026-12-13T18:13:29+00:00",
+   "last_seen": "2026-12-13T18:38:59+00:00",
    "location": "India",
    "posted": "2026-12-13T17:23:41+00:00",
    "posted_kind": "posted",
@@ -24772,7 +24772,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -25231,10 +25231,6 @@
   "li:4501767927": "2026-12-13T14:28:27+00:00"
  },
  "scan_log": [
-  "2026-12-12T22:58:22+00:00",
-  "2026-12-12T23:05:01+00:00",
-  "2026-12-12T23:11:57+00:00",
-  "2026-12-12T23:18:17+00:00",
   "2026-12-12T23:24:53+00:00",
   "2026-12-12T23:31:25+00:00",
   "2026-12-12T23:37:57+00:00",
@@ -25530,7 +25526,11 @@
   "2026-12-13T18:11:29+00:00",
   "2026-12-13T18:12:29+00:00",
   "2026-12-13T18:13:29+00:00",
-  "2026-12-13T18:19:55+00:00"
+  "2026-12-13T18:19:55+00:00",
+  "2026-12-13T18:26:09+00:00",
+  "2026-12-13T18:32:22+00:00",
+  "2026-12-13T18:38:59+00:00",
+  "2026-12-13T18:45:29+00:00"
  ],
  "source_stats": {
   "ab:linear": {

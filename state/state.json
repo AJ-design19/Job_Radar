@@ -11,6 +11,7 @@
   "agampath|frontendengineeringinternagampath": "2026-12-09T08:23:58+00:00",
   "agentropic|aiforwarddeployedengineerintern": "2026-12-06T08:44:22+00:00",
   "ai2see|aimlengineerintern": "2026-12-10T07:43:17+00:00",
+  "ainextechllp|softwaredeveloperintern": "2026-12-13T10:02:53+00:00",
   "airbusindia|maintenanceengineeringintern": "2026-11-16T23:19:01+00:00",
   "aiventratechnologies|dataengineeringintern": "2026-12-05T15:00:20+00:00",
   "akiyamsolutionsprivatelimited|unrealenginedeveloperinterncblueprintslevelfx": "2026-12-11T05:33:38+00:00",
@@ -1535,10 +1536,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 34,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4407,7 +4404,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-13T09:44:12+00:00",
+   "last_seen": "2026-12-13T10:09:19+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4983,7 +4980,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T09:44:12+00:00",
+   "last_seen": "2026-12-13T10:09:19+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -19062,6 +19059,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499586645": {
+   "baseline": false,
+   "company": "AINexTech LLP",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T10:02:53+00:00",
+   "id": "li:4499586645",
+   "last_seen": "2026-12-13T10:02:53+00:00",
+   "location": "Navi Mumbai, Maharashtra, India",
+   "posted": "2026-12-13T09:47:56+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499586645",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499587588": {
    "baseline": false,
    "company": "Criclive.in",
@@ -19158,7 +19177,7 @@
    "elite": false,
    "first_seen": "2026-12-13T09:05:24+00:00",
    "id": "li:4499597461",
-   "last_seen": "2026-12-13T09:37:42+00:00",
+   "last_seen": "2026-12-13T10:02:53+00:00",
    "location": "India",
    "posted": "2026-12-13T08:59:25+00:00",
    "posted_kind": "posted",
@@ -22670,6 +22689,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500916178": {
+   "baseline": false,
+   "company": "ThinkNovaa Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T10:02:53+00:00",
+   "id": "li:4500916178",
+   "last_seen": "2026-12-13T10:02:53+00:00",
+   "location": "India",
+   "posted": "2026-12-13T10:00:56+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Machine Learning Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500916178",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4501038340": {
    "baseline": false,
    "company": "MilegiJob.com",
@@ -23343,7 +23384,7 @@
    "elite": false,
    "first_seen": "2026-12-13T09:37:42+00:00",
    "id": "li:4501767485",
-   "last_seen": "2026-12-13T09:37:42+00:00",
+   "last_seen": "2026-12-13T09:56:57+00:00",
    "location": "India",
    "posted": "2026-12-13T09:34:43+00:00",
    "posted_kind": "posted",
@@ -23365,7 +23406,7 @@
    "elite": false,
    "first_seen": "2026-12-13T09:37:42+00:00",
    "id": "li:4501772387",
-   "last_seen": "2026-12-13T09:37:42+00:00",
+   "last_seen": "2026-12-13T09:56:57+00:00",
    "location": "India",
    "posted": "2026-12-13T09:34:43+00:00",
    "posted_kind": "posted",
@@ -24901,6 +24942,7 @@
   "li:4500699503": "2026-12-10T11:17:22+00:00",
   "li:4500815322": "2026-12-10T11:37:22+00:00",
   "li:4500901485": "2026-12-13T04:39:32+00:00",
+  "li:4500906690": "2026-12-13T10:02:53+00:00",
   "li:4501033828": "2026-12-10T21:25:35+00:00",
   "li:4501323539": "2026-12-11T08:13:03+00:00",
   "li:4501575759": "2026-12-12T04:36:22+00:00",
@@ -24909,10 +24951,6 @@
   "li:4501746856": "2026-12-13T04:39:32+00:00"
  },
  "scan_log": [
-  "2026-12-12T16:28:06+00:00",
-  "2026-12-12T16:29:06+00:00",
-  "2026-12-12T16:30:06+00:00",
-  "2026-12-12T16:31:06+00:00",
   "2026-12-12T16:32:06+00:00",
   "2026-12-12T16:33:06+00:00",
   "2026-12-12T16:34:06+00:00",
@@ -25208,7 +25246,11 @@
   "2026-12-13T09:24:36+00:00",
   "2026-12-13T09:31:22+00:00",
   "2026-12-13T09:37:42+00:00",
-  "2026-12-13T09:44:12+00:00"
+  "2026-12-13T09:44:12+00:00",
+  "2026-12-13T09:50:48+00:00",
+  "2026-12-13T09:56:57+00:00",
+  "2026-12-13T10:02:53+00:00",
+  "2026-12-13T10:09:19+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -25418,7 +25460,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 4,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

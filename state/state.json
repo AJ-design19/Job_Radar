@@ -1523,6 +1523,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 20,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4391,7 +4395,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-13T02:04:56+00:00",
+   "last_seen": "2026-12-13T02:17:23+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4965,7 +4969,7 @@
    "elite": false,
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
-   "last_seen": "2026-12-13T02:04:56+00:00",
+   "last_seen": "2026-12-13T02:17:23+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -24287,8 +24291,6 @@
   "li:4501717887": "2026-12-12T17:25:12+00:00"
  },
  "scan_log": [
-  "2026-12-12T13:45:41+00:00",
-  "2026-12-12T13:46:41+00:00",
   "2026-12-12T13:47:41+00:00",
   "2026-12-12T13:48:41+00:00",
   "2026-12-12T13:49:41+00:00",
@@ -24586,7 +24588,9 @@
   "2026-12-13T01:46:12+00:00",
   "2026-12-13T01:52:25+00:00",
   "2026-12-13T01:58:55+00:00",
-  "2026-12-13T02:04:56+00:00"
+  "2026-12-13T02:04:56+00:00",
+  "2026-12-13T02:11:05+00:00",
+  "2026-12-13T02:17:23+00:00"
  ],
  "source_stats": {
   "ab:linear": {

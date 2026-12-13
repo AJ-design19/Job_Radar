@@ -4904,7 +4904,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T15:01:06+00:00",
+   "last_seen": "2026-12-13T15:26:17+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -19924,7 +19924,7 @@
    "elite": false,
    "first_seen": "2026-12-13T15:01:06+00:00",
    "id": "li:4499919030",
-   "last_seen": "2026-12-13T15:01:06+00:00",
+   "last_seen": "2026-12-13T15:26:17+00:00",
    "location": "Greater Delhi Area",
    "posted": "2026-12-13T14:54:07+00:00",
    "posted_kind": "posted",
@@ -24165,7 +24165,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -24483,7 +24483,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -24540,7 +24540,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -24657,7 +24657,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -25036,10 +25036,6 @@
   "li:4501767927": "2026-12-13T14:28:27+00:00"
  },
  "scan_log": [
-  "2026-12-12T21:46:49+00:00",
-  "2026-12-12T21:47:49+00:00",
-  "2026-12-12T21:48:49+00:00",
-  "2026-12-12T21:49:49+00:00",
   "2026-12-12T21:50:49+00:00",
   "2026-12-12T21:51:49+00:00",
   "2026-12-12T21:52:49+00:00",
@@ -25335,7 +25331,11 @@
   "2026-12-13T14:41:40+00:00",
   "2026-12-13T14:48:01+00:00",
   "2026-12-13T14:54:50+00:00",
-  "2026-12-13T15:01:06+00:00"
+  "2026-12-13T15:01:06+00:00",
+  "2026-12-13T15:07:12+00:00",
+  "2026-12-13T15:13:23+00:00",
+  "2026-12-13T15:19:51+00:00",
+  "2026-12-13T15:26:17+00:00"
  ],
  "source_stats": {
   "ab:linear": {

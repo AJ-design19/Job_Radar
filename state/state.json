@@ -228,6 +228,7 @@
   "freed|datascienceintern": "2026-12-07T10:57:54+00:00",
   "freelance|creativeandresearchintern": "2026-12-06T10:30:07+00:00",
   "fruitbowldigital|shopifydeveloperintern": "2026-12-04T13:07:57+00:00",
+  "fsssiglobalpvtltd|datascientistinternship": "2026-12-13T15:01:06+00:00",
   "fusecake|remotefullstackdeveloperinternunpaid3months4hoursday": "2026-12-04T09:19:09+00:00",
   "futureinterns|backendintern": "2026-12-12T15:43:06+00:00",
   "futureinterns|cybersecurityintern": "2026-12-09T14:44:26+00:00",
@@ -1539,10 +1540,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 45,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4907,7 +4904,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T14:35:15+00:00",
+   "last_seen": "2026-12-13T15:01:06+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -19919,6 +19916,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499919030": {
+   "baseline": false,
+   "company": "FSSSI GLOBAL PVT. LTD",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T15:01:06+00:00",
+   "id": "li:4499919030",
+   "last_seen": "2026-12-13T15:01:06+00:00",
+   "location": "Greater Delhi Area",
+   "posted": "2026-12-13T14:54:07+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Data scientist internship",
+   "url": "https://www.linkedin.com/jobs/view/4499919030",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4500011384": {
    "baseline": false,
    "company": "Baker Hughes",
@@ -24146,7 +24165,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -24464,7 +24483,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -24521,7 +24540,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -24565,7 +24584,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -24638,7 +24657,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -25017,10 +25036,6 @@
   "li:4501767927": "2026-12-13T14:28:27+00:00"
  },
  "scan_log": [
-  "2026-12-12T21:42:49+00:00",
-  "2026-12-12T21:43:49+00:00",
-  "2026-12-12T21:44:49+00:00",
-  "2026-12-12T21:45:49+00:00",
   "2026-12-12T21:46:49+00:00",
   "2026-12-12T21:47:49+00:00",
   "2026-12-12T21:48:49+00:00",
@@ -25316,7 +25331,11 @@
   "2026-12-13T14:15:47+00:00",
   "2026-12-13T14:22:07+00:00",
   "2026-12-13T14:28:27+00:00",
-  "2026-12-13T14:35:15+00:00"
+  "2026-12-13T14:35:15+00:00",
+  "2026-12-13T14:41:40+00:00",
+  "2026-12-13T14:48:01+00:00",
+  "2026-12-13T14:54:50+00:00",
+  "2026-12-13T15:01:06+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -25522,6 +25541,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

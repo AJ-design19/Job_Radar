@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 12 Dec 2026
-**382 companies** hiring interns · 652 open roles · 62 new in 24h · 0 closed in 24h
+# Job Radar daily report - 13 Dec 2026
+**403 companies** hiring interns · 694 open roles · 63 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 3 open
@@ -25,7 +25,10 @@
 - **Uber**: nothing open in India right now (radar keeps checking)
 - **Adobe**: 1 open
   - [SDE Intern](https://interndoor.com/jobs/adobe-apprentice-tech-4498377144) · Greater Kolkata Area · posted 10 Dec 2026, 12:13 PM IST
-- **Salesforce**: nothing open in India right now (radar keeps checking)
+- **Salesforce**: 3 open
+  - [Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501590198) · Bengaluru, Karnataka, India · posted 12 Dec 2026, 10:01 AM IST
+  - [Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501700523) · Bengaluru, Karnataka, India · posted 12 Dec 2026, 02:48 PM IST
+  - [Summer 2027 Intern- Technical Support](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) · India - Bangalore · posted 12 Dec 2026
 - **Goldman Sachs**: nothing open in India right now (radar keeps checking)
 - **Flipkart**: nothing open in India right now (radar keeps checking)
 - **Walmart**: 1 open
@@ -35,90 +38,93 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Interim Engineering Intern_2027_SW](https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com) - Qualcomm · Hyderabad, Telangāna, India · **7/10**
-  - 🕒 posted 10 Dec 2026 · detected 11 Dec 2026, 05:32 PM IST
-- [AI Research Internship](https://www.linkedin.com/jobs/view/4500513809) · ×2 listings - Lexsi Labs · Mumbai Metropolitan Region · **6/10**
-  - 🕒 posted 12 Dec 2026, 04:38 AM IST · detected 12 Dec 2026, 04:59 AM IST
-- [AI Researcher Intern](https://www.linkedin.com/jobs/view/4482505388) - HackerRank · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 11 Dec 2026, 04:38 PM IST · detected 11 Dec 2026, 04:42 PM IST · 🔔 alert sent 11 Dec 2026, 04:42 PM IST
-- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4500125251) · ×4 listings - ThinkNovaa Pvt. Ltd. · India · **6/10**
-  - 🕒 posted 11 Dec 2026, 02:42 PM IST · detected 11 Dec 2026, 03:11 PM IST
-- [Machine Learning Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4500137984) · ×4 listings - MediNex Workforce · India · **6/10**
-  - 🕒 posted 11 Dec 2026, 07:55 PM IST · detected 11 Dec 2026, 07:57 PM IST
-- [Firmware Intern in Ai Product](https://www.linkedin.com/jobs/view/4498369860) - Blockones · Bangalore Urban, Karnataka, India · **6/10**
-  - 🕒 posted 11 Dec 2026, 09:07 AM IST · detected 11 Dec 2026, 09:14 AM IST · 🔔 alert sent 11 Dec 2026, 09:14 AM IST
-- [UNPAID Internship: Founding Agentic AI Intern](https://www.linkedin.com/jobs/view/4498785874) - DNR Labs: Deployable & Reliable Legal AI · India · **6/10**
-  - 🕒 posted 11 Dec 2026, 08:11 PM IST · detected 11 Dec 2026, 08:14 PM IST · 🔔 alert sent 11 Dec 2026, 08:14 PM IST
-- [Intern – AI & Land Intelligence](https://www.linkedin.com/jobs/view/4498798870) - Regal Land Clinic · Nashik, Maharashtra, India · **6/10**
-  - 🕒 posted 11 Dec 2026, 08:51 AM IST · detected 11 Dec 2026, 08:55 AM IST · 🔔 alert sent 11 Dec 2026, 08:55 AM IST
-- [Full Stack Development Intern (AI First)](https://www.linkedin.com/jobs/view/4499169326) - Monsoonfish Inc. UX & UI Design agency · Pune Division, Maharashtra, India · **6/10**
-  - 🕒 posted 11 Dec 2026, 08:23 PM IST · detected 11 Dec 2026, 08:40 PM IST · 🔔 alert sent 11 Dec 2026, 08:40 PM IST
-- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4499187195) - Lashvae AI · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 12 Dec 2026, 12:19 AM IST · detected 12 Dec 2026, 12:21 AM IST · 🔔 alert sent 12 Dec 2026, 12:21 AM IST
-- [Artificial Intelligence And Machine Learning And Artificial Intelligence Automation Intern](https://www.linkedin.com/jobs/view/4499189499) - Animalslover · India · **6/10**
-  - 🕒 posted 12 Dec 2026, 12:49 AM IST · detected 12 Dec 2026, 12:52 AM IST · 🔔 alert sent 12 Dec 2026, 12:52 AM IST
-- [AI & Process Automation Intern](https://www.linkedin.com/jobs/view/4500138602) - Smith+Nephew · Pune District, Maharashtra, India · **6/10**
-  - 🕒 posted 11 Dec 2026, 05:45 PM IST · detected 11 Dec 2026, 05:49 PM IST · 🔔 alert sent 11 Dec 2026, 05:49 PM IST
-- [🚀 We're Hiring: GRC & Cloud Platform Engineering Intern](https://www.linkedin.com/jobs/view/4500144714) - Honest Cyber · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 11 Dec 2026, 08:31 PM IST · detected 11 Dec 2026, 08:40 PM IST · 🔔 alert sent 11 Dec 2026, 08:40 PM IST
-- [AI Automation Intern](https://www.linkedin.com/jobs/view/4501502458) - growthspree · Noida, Uttar Pradesh, India · **6/10**
-  - 🕒 posted 11 Dec 2026, 11:20 PM IST · detected 11 Dec 2026, 11:30 PM IST · 🔔 alert sent 11 Dec 2026, 11:30 PM IST
-- [Product Engineer Intern (Full-stack)Applied ML Intern: Model Evaluation and Fine-tuning](https://www.linkedin.com/jobs/view/4501514917) - Acadia · India · **6/10**
-  - 🕒 posted 12 Dec 2026, 02:18 AM IST · detected 12 Dec 2026, 02:27 AM IST · 🔔 alert sent 12 Dec 2026, 02:27 AM IST
-- [ML/AI Internship in Ahmedabad](https://www.linkedin.com/jobs/view/4501568075) - Maxgen technologies Pvt. Ltd. · Ahmedabad, Gujarat, India · **6/10**
-  - 🕒 posted 12 Dec 2026, 05:40 AM IST · detected 12 Dec 2026, 05:49 AM IST · 🔔 alert sent 12 Dec 2026, 05:49 AM IST
-- [Technology-Intern, BlackRock](https://careers.blackrock.com/job/-/-/45831/104433269184?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501326713) · ×2 listings - BlackRock · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 03:35 PM IST · detected 11 Dec 2026, 03:49 PM IST
-- [Technology-Intern, BlackRock](https://careers.blackrock.com/job/-/-/45831/104433269184?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501328722) · ×2 listings - BlackRock · Mumbai Metropolitan Region · **5/10**
-  - 🕒 posted 11 Dec 2026, 03:24 PM IST · detected 11 Dec 2026, 03:49 PM IST
-- [Technology-Intern, BlackRock](https://careers.blackrock.com/job/-/-/45831/104433269184?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501331679) · ×2 listings - BlackRock · Gurgaon, Haryana, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 03:23 PM IST · detected 11 Dec 2026, 03:49 PM IST
-- [Technical-Engineering Campus Intern](https://careers.synopsys.com/job/-/-/44408/104422362400?ref=interndoor) · [listing](https://interndoor.com/jobs/synopsys-inc-campus-intern-technical-engineering-4501350271) - Synopsys Inc · Pune Division, Maharashtra, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 05:09 PM IST · detected 11 Dec 2026, 06:29 PM IST
-- [Credit Risk Analytics Intern](https://www.linkedin.com/jobs/view/4499109885/) · [listing](https://interndoor.com/jobs/times-internet-credit-risk-and-analytics-intern-4499109885) - Times Internet · Noida, Uttar Pradesh, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 11:29 AM IST · detected 11 Dec 2026, 01:11 PM IST
-- [AI Forward Deployment Trainee](https://www.linkedin.com/jobs/view/4485579959) - Hiyaku Systems · Kolkata, West Bengal, India · **5/10**
-  - 🕒 posted 11 Dec 2026 · detected 11 Dec 2026, 10:17 AM IST
-- [Mobile App Developer Intern](https://www.linkedin.com/jobs/view/4499143719) · ×2 listings - kaushalsaathi · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 05:25 PM IST · detected 11 Dec 2026, 05:32 PM IST
-- [Cyber Security Intern](https://www.linkedin.com/jobs/view/4500123996) · ×2 listings - SunsysTechsol Pvt. Ltd. · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 05:21 PM IST · detected 11 Dec 2026, 05:49 PM IST
-- [Python Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4500148438) · ×4 listings - MediNex Workforce · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 07:32 PM IST · detected 11 Dec 2026, 07:38 PM IST
-- [Backend Developer Intern](https://www.linkedin.com/jobs/view/4498723330) - Jobiffi.com · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 02:10 PM IST · detected 11 Dec 2026, 02:14 PM IST
-- [Prompt Engineering Intern](https://www.linkedin.com/jobs/view/4499100877) - kaushalsaathi · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 09:35 AM IST · detected 11 Dec 2026, 10:02 AM IST
-- [Flutter Developer Intern (iOS)](https://www.linkedin.com/jobs/view/4499103826) · ×2 listings - WhiterApps · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 09:22 PM IST · detected 11 Dec 2026, 09:25 PM IST
-- [Fullstack Developer Intern](https://www.linkedin.com/jobs/view/4499124717) - Laneway · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 12 Dec 2026, 07:42 AM IST · detected 12 Dec 2026, 07:56 AM IST
-- [full stack interns](https://www.linkedin.com/jobs/view/4499131237) - Sushilaai Codeguru · Shirpur, Maharashtra, India · **5/10**
-  - 🕒 posted 12 Dec 2026, 07:37 AM IST · detected 12 Dec 2026, 07:41 AM IST
-- [Python Automation Intern](https://www.linkedin.com/jobs/view/4499142407) - Krunalkumar Shah · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 04:06 PM IST · detected 11 Dec 2026, 04:22 PM IST
-- [Data Engineer - Intern](https://www.linkedin.com/jobs/view/4499164398) - Buckspan Tech · Mumbai, Maharashtra, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 08:05 PM IST · detected 11 Dec 2026, 08:09 PM IST
-- [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4499171182) - Future Interns · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 08:01 PM IST · detected 11 Dec 2026, 08:09 PM IST
-- [Backend Developer Intern](https://www.linkedin.com/jobs/view/4499172428) - kaushalsaathi · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 09:37 PM IST · detected 11 Dec 2026, 09:46 PM IST
-- [Unreal Engine Developer Intern( C++/Blueprints/Level/FX)](https://www.linkedin.com/jobs/view/4500106398) - Akiyam Solutions Private Limited · Vadodara, Gujarat, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 11:00 AM IST · detected 11 Dec 2026, 11:03 AM IST
-- [Data Scientist Internship in Pune](https://www.linkedin.com/jobs/view/4500119283) - Maxgen technologies Pvt. Ltd. · Dhule, Maharashtra, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 01:35 PM IST · detected 11 Dec 2026, 01:43 PM IST
-- [Java Software Intern : Graduates only](https://www.linkedin.com/jobs/view/4500140429) - Ideactra · Greater Delhi Area · **5/10**
-  - 🕒 posted 11 Dec 2026, 05:53 PM IST · detected 11 Dec 2026, 05:59 PM IST
-- [Cloud Computing Internship](https://www.linkedin.com/jobs/view/4500148048) - Info Origin Inc. · Gondia, Maharashtra, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 05:29 PM IST · detected 11 Dec 2026, 05:32 PM IST
-- [Software Developer Intern](https://www.linkedin.com/jobs/view/4500148148) - Dophera Softwares · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 05:53 PM IST · detected 11 Dec 2026, 05:59 PM IST
-- [DevOps Intern](https://www.linkedin.com/jobs/view/4500183593) - SunsysTechsol Pvt. Ltd. · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 11:33 PM IST · detected 11 Dec 2026, 11:37 PM IST
+- [Commercial Data Science Intern](https://careers.amgen.com/job/-/-/87/104423997536?src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/amgen-undergrad-intern-commercial-data-science-ats-workday-amgen-wd1-careers-r-263911) - Amgen · Hyderabad, Telangana, India · **6/10**
+  - 🕒 posted 12 Dec 2026, 04:32 PM IST · detected 12 Dec 2026, 05:55 PM IST · 🔔 alert sent 12 Dec 2026, 05:55 PM IST
+- [AWS Cloud Intern](https://www.linkedin.com/jobs/view/4493870477) · ×2 listings - F13 Technologies · India · **6/10**
+  - 🕒 posted 12 Dec 2026, 11:04 AM IST · detected 12 Dec 2026, 11:06 AM IST
+- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4499555895) · ×2 listings - Weskill · India · **6/10**
+  - 🕒 posted 12 Dec 2026, 08:14 PM IST · detected 12 Dec 2026, 08:23 PM IST
+- [Software Engineering Intern](https://www.linkedin.com/jobs/view/4499541877) - JnanamAi · Hyderabad, Telangana, India · **6/10**
+  - 🕒 posted 12 Dec 2026, 04:09 PM IST · detected 12 Dec 2026, 04:19 PM IST · 🔔 alert sent 12 Dec 2026, 04:19 PM IST
+- [AI & Cloud Engineering Intern](https://www.linkedin.com/jobs/view/4499544993) - SYplat Labs Private Limited · India · **6/10**
+  - 🕒 posted 12 Dec 2026, 05:05 PM IST · detected 12 Dec 2026, 05:17 PM IST · 🔔 alert sent 12 Dec 2026, 05:17 PM IST
+- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4499569310) - Criclive.in · Patna, Bihar, India · **6/10**
+  - 🕒 posted 12 Dec 2026, 08:15 PM IST · detected 12 Dec 2026, 08:23 PM IST · 🔔 alert sent 12 Dec 2026, 08:23 PM IST
+- [Backend Intern](https://www.linkedin.com/jobs/view/4499571264) - Future Interns · India · **6/10**
+  - 🕒 posted 12 Dec 2026, 09:02 PM IST · detected 12 Dec 2026, 09:13 PM IST · 🔔 alert sent 12 Dec 2026, 09:13 PM IST
+- [Java Software Engineer Intern (Graduates only)](https://www.linkedin.com/jobs/view/4500563334) - Ideactra · Greater Delhi Area · **6/10**
+  - 🕒 posted 12 Dec 2026, 03:12 PM IST · detected 12 Dec 2026, 03:40 PM IST · 🔔 alert sent 12 Dec 2026, 03:40 PM IST
+- [Artificial Intelligence (AI) Internship in Mumbai](https://www.linkedin.com/jobs/view/4501744518) - Sanver India Private Limited · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 13 Dec 2026, 05:41 AM IST · detected 13 Dec 2026, 05:46 AM IST · 🔔 alert sent 13 Dec 2026, 05:46 AM IST
+- [Security Engineer Intern](https://o2intel.com/careers?ref=interndoor) · [listing](https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988) · ×2 listings - O2 Intel · Chennai, Tamil Nadu, India · **5/10**
+  - 🕒 posted 12 Dec 2026, 04:59 PM IST · detected 12 Dec 2026, 05:55 PM IST
+- [Backend Developer Intern](https://www.linkedin.com/jobs/view/4495839912) - NeoNeev AI · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 09:39 PM IST · detected 12 Dec 2026, 09:45 PM IST
+- [Java Developer Intern](https://www.linkedin.com/jobs/view/4500576199) · ×2 listings - MediNex Workforce · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 05:03 PM IST · detected 12 Dec 2026, 05:04 PM IST
+- [Backend Developer Intern](https://www.linkedin.com/jobs/view/4500563275) · ×4 listings - ThinkNovaa Pvt. Ltd. · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:33 PM IST · detected 12 Dec 2026, 02:40 PM IST
+- [Cloud Computing Intern](https://www.linkedin.com/jobs/view/4499155504) - Cttc Bhubaneswar · Bhubaneshwar, Odisha, India · **5/10**
+  - 🕒 posted 12 Dec 2026, 03:56 PM IST · detected 12 Dec 2026, 04:00 PM IST
+- [Software Engineer Intern](https://www.linkedin.com/jobs/view/4499532434) - Edvora Technologies · Maharashtra, India · **5/10**
+  - 🕒 posted 12 Dec 2026, 06:48 PM IST · detected 12 Dec 2026, 06:55 PM IST
+- [Product Engineer Intern](https://www.linkedin.com/jobs/view/4499535976) - Krunalkumar Shah · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:31 PM IST · detected 12 Dec 2026, 02:40 PM IST
+- [FPGA Engineering - Intern](https://www.linkedin.com/jobs/view/4499545223) - ChromoPIC · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 12 Dec 2026, 01:23 PM IST · detected 12 Dec 2026, 01:32 PM IST
+- [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4499556606) - Dhineu · Hyderabad, Telangana, India · **5/10**
+  - 🕒 posted 12 Dec 2026, 05:10 PM IST · detected 12 Dec 2026, 05:17 PM IST
+- [Research Intern](https://www.linkedin.com/jobs/view/4500132172) - Marshall AI and Research · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 08:28 AM IST · detected 12 Dec 2026, 08:34 AM IST
+- [Java Software Intern (Graduates only)](https://www.linkedin.com/jobs/view/4500547655) · ×2 listings - Ideactra · Greater Delhi Area · **5/10**
+  - 🕒 posted 12 Dec 2026, 12:09 PM IST · detected 12 Dec 2026, 12:16 PM IST
+- [Mobile app developer intern](https://www.linkedin.com/jobs/view/4500546840) - SkillNexGen · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:10 PM IST · detected 12 Dec 2026, 02:40 PM IST
+- [Data Science Intern](https://www.linkedin.com/jobs/view/4500563286) - ThinkNovaa · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:41 PM IST · detected 12 Dec 2026, 02:42 PM IST
+- [Software Development Intern](https://www.linkedin.com/jobs/view/4500570205) - Docstruct · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 04:34 PM IST · detected 12 Dec 2026, 04:44 PM IST
+- [Data Science Intern](https://www.linkedin.com/jobs/view/4500572233) - MediNex Workforce · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 04:45 PM IST · detected 12 Dec 2026, 05:04 PM IST
+- [🔥 Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501590198) - Salesforce · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 12 Dec 2026, 10:01 AM IST · detected 12 Dec 2026, 10:06 AM IST
+  - 🤝 [your connections at Salesforce](https://www.linkedin.com/search/results/people/?keywords=Salesforce&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Salesforce&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
+- [🔥 Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501700523) - SalesForce-ad · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:48 PM IST · detected 12 Dec 2026, 02:49 PM IST
+  - 🤝 [your connections at SalesForce-ad](https://www.linkedin.com/search/results/people/?keywords=SalesForce-ad&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=SalesForce-ad&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
+- [Undergrad Intern Commercial Data Science](https://www.linkedin.com/jobs/view/4501712258) - Amgen · Hyderabad, Telangana, India · **5/10**
+  - 🕒 posted 12 Dec 2026 · detected 12 Dec 2026, 04:31 PM IST
+- [AWS DevOps Engineer Internship in Delhi (Hybrid)](https://www.linkedin.com/jobs/view/4501729999) - Sankar Group · Delhi, India · **5/10**
+  - 🕒 posted 13 Dec 2026, 05:41 AM IST · detected 13 Dec 2026, 05:46 AM IST
+- [Cyber Security Internship in Surat, Mehsana, Ahmedabad](https://www.linkedin.com/jobs/view/4501741585) - Maxgen technologies Pvt. Ltd. · Mehsana, Gujarat, India · **5/10**
+  - 🕒 posted 13 Dec 2026, 05:41 AM IST · detected 13 Dec 2026, 05:58 AM IST
+- [🔥 Summer 2027 Intern- Technical Support](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) - Salesforce · India - Bangalore · **5/10**
+  - 🕒 posted 12 Dec 2026 · detected 12 Dec 2026, 10:19 AM IST
+  - 🤝 [your connections at Salesforce](https://www.linkedin.com/search/results/people/?keywords=Salesforce&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Salesforce&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
+- [Technology Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26014897?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
+  - 🕒 posted 12 Dec 2026, 05:30 AM IST · detected 12 Dec 2026, 03:28 PM IST
+- [Software Development Intern](https://www.linkedin.com/jobs/view/4477101779) · ×2 listings - Park Place Technologies · Hyderabad, Telangana, India · **4/10**
+  - 🕒 posted 13 Dec 2026, 12:00 AM IST · detected 13 Dec 2026, 12:05 AM IST
+- [DevOps Developer Intern](https://www.linkedin.com/jobs/view/4441507988) · ×3 listings - SunsysTechsol Pvt. Ltd. · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 09:28 PM IST · detected 12 Dec 2026, 09:45 PM IST
+- [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4499561783) · ×4 listings - SunsysTechsol Pvt. Ltd. · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 10:27 PM IST · detected 12 Dec 2026, 10:49 PM IST
+- [Application Software Developer Intern](https://www.linkedin.com/jobs/view/4500565440) · ×3 listings - MediNex Workforce · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 04:35 PM IST · detected 12 Dec 2026, 04:44 PM IST
+- [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4500537623) · ×6 listings - ThinkNovaa · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 09:42 AM IST · detected 12 Dec 2026, 10:06 AM IST
+- [Front End Developer Intern](https://www.linkedin.com/jobs/view/4500554955) · ×2 listings - MediNex Workforce · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 04:25 PM IST · detected 12 Dec 2026, 04:31 PM IST
+- [Application Developer Intern](https://www.linkedin.com/jobs/view/4500548903) · ×2 listings - ThinkNovaa · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 02:40 PM IST · detected 12 Dec 2026, 02:42 PM IST
+- [Flutter Developer Intern](https://www.linkedin.com/jobs/view/4499539841) · ×2 listings - Small Fare · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 03:03 PM IST · detected 12 Dec 2026, 03:08 PM IST
+- [Flutter Developer Intern (BLoC)](https://www.linkedin.com/jobs/view/4499543163) · ×2 listings - WhiterApps · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 07:19 PM IST · detected 12 Dec 2026, 07:26 PM IST
 
-## 🏢 Companies hiring interns right now (382)
+## 🏢 Companies hiring interns right now (403)
 
-<details><summary><b>College KakshA</b> (22)</summary>
+<details><summary><b>College KakshA</b> (27)</summary>
 
 - [AWS Cloud Infrastructure Intern](https://www.linkedin.com/jobs/view/4499314351) · ×2 listings - College KakshA · India · **6/10**
   - 🕒 posted 09 Dec 2026, 11:36 AM IST · detected 09 Dec 2026, 11:39 AM IST
@@ -140,11 +146,37 @@
   - 🕒 posted 10 Dec 2026, 11:47 AM IST · detected 10 Dec 2026, 11:48 AM IST
 - [MERN Stack Developer Intern – MongoDB, Express.js, React.js & Node.js](https://www.linkedin.com/jobs/view/4497537021) · ×3 listings - College KakshA · India · **4/10**
   - 🕒 posted 04 Dec 2026, 07:03 PM IST · detected 04 Dec 2026, 07:09 PM IST
-- _+12 more_
+- _+17 more_
 
 </details>
 
-<details><summary><b>Maxgen technologies Pvt. Ltd.</b> (22)</summary>
+<details><summary><b>MediNex Workforce</b> (24)</summary>
+
+- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4497305030) - MediNex Workforce · India · **6/10**
+  - 🕒 posted 03 Dec 2026, 08:26 PM IST · detected 03 Dec 2026, 08:45 PM IST · 🔔 alert sent 03 Dec 2026, 08:45 PM IST
+- [Machine Learning Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4500137984) · ×4 listings - MediNex Workforce · India · **6/10**
+  - 🕒 posted 11 Dec 2026, 07:55 PM IST · detected 11 Dec 2026, 07:57 PM IST
+- [Python Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4500148438) · ×4 listings - MediNex Workforce · India · **5/10**
+  - 🕒 posted 11 Dec 2026, 07:32 PM IST · detected 11 Dec 2026, 07:38 PM IST
+- [Backend Developer Intern](https://www.linkedin.com/jobs/view/4497302195) - MediNex Workforce · India · **5/10**
+  - 🕒 posted 03 Dec 2026, 08:22 PM IST · detected 03 Dec 2026, 08:25 PM IST
+- [Java Developer Intern](https://www.linkedin.com/jobs/view/4500576199) · ×2 listings - MediNex Workforce · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 05:03 PM IST · detected 12 Dec 2026, 05:04 PM IST
+- [Data Science Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4497794567) · ×2 listings - MediNex Workforce · India · **5/10**
+  - 🕒 posted 06 Dec 2026, 08:33 PM IST · detected 06 Dec 2026, 08:58 PM IST
+- [Backend Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4497765314) - MediNex Workforce · India · **5/10**
+  - 🕒 posted 05 Dec 2026, 11:56 PM IST · detected 06 Dec 2026, 12:09 AM IST
+- [Java Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4499003988) · ×2 listings - MediNex Workforce · India · **5/10**
+  - 🕒 posted 08 Dec 2026, 10:27 PM IST · detected 08 Dec 2026, 10:41 PM IST
+- [Data Science Intern](https://www.linkedin.com/jobs/view/4500572233) - MediNex Workforce · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 04:45 PM IST · detected 12 Dec 2026, 05:04 PM IST
+- [Application Software Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4500164009) · ×3 listings - MediNex Workforce · India · **4/10**
+  - 🕒 posted 11 Dec 2026, 08:04 PM IST · detected 11 Dec 2026, 08:09 PM IST
+- _+14 more_
+
+</details>
+
+<details><summary><b>Maxgen technologies Pvt. Ltd.</b> (23)</summary>
 
 - [Data Science Internship in Kolhapur, Pune, Solapur](https://www.linkedin.com/jobs/view/4498829622) - Maxgen technologies Pvt. Ltd. · Kolhapur, Maharashtra, India · **6/10**
   - 🕒 posted 05 Dec 2026, 05:41 AM IST · detected 05 Dec 2026, 06:07 AM IST
@@ -166,33 +198,7 @@
   - 🕒 posted 11 Dec 2026, 05:41 AM IST · detected 11 Dec 2026, 05:44 AM IST · 🔔 alert sent 11 Dec 2026, 05:44 AM IST
 - [ML/AI Internship in Ahmedabad](https://www.linkedin.com/jobs/view/4501568075) - Maxgen technologies Pvt. Ltd. · Ahmedabad, Gujarat, India · **6/10**
   - 🕒 posted 12 Dec 2026, 05:40 AM IST · detected 12 Dec 2026, 05:49 AM IST · 🔔 alert sent 12 Dec 2026, 05:49 AM IST
-- _+12 more_
-
-</details>
-
-<details><summary><b>MediNex Workforce</b> (21)</summary>
-
-- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4497305030) - MediNex Workforce · India · **6/10**
-  - 🕒 posted 03 Dec 2026, 08:26 PM IST · detected 03 Dec 2026, 08:45 PM IST · 🔔 alert sent 03 Dec 2026, 08:45 PM IST
-- [Machine Learning Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4500137984) · ×4 listings - MediNex Workforce · India · **6/10**
-  - 🕒 posted 11 Dec 2026, 07:55 PM IST · detected 11 Dec 2026, 07:57 PM IST
-- [Python Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4500148438) · ×4 listings - MediNex Workforce · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 07:32 PM IST · detected 11 Dec 2026, 07:38 PM IST
-- [Backend Developer Intern](https://www.linkedin.com/jobs/view/4497302195) - MediNex Workforce · India · **5/10**
-  - 🕒 posted 03 Dec 2026, 08:22 PM IST · detected 03 Dec 2026, 08:25 PM IST
-- [Java Developer Intern](https://www.linkedin.com/jobs/view/4497538406) - MediNex Workforce · India · **5/10**
-  - 🕒 posted 04 Dec 2026, 09:41 PM IST · detected 04 Dec 2026, 09:49 PM IST
-- [Data Science Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4497794567) · ×2 listings - MediNex Workforce · India · **5/10**
-  - 🕒 posted 06 Dec 2026, 08:33 PM IST · detected 06 Dec 2026, 08:58 PM IST
-- [Backend Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4497765314) - MediNex Workforce · India · **5/10**
-  - 🕒 posted 05 Dec 2026, 11:56 PM IST · detected 06 Dec 2026, 12:09 AM IST
-- [Java Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4499003988) · ×2 listings - MediNex Workforce · India · **5/10**
-  - 🕒 posted 08 Dec 2026, 10:27 PM IST · detected 08 Dec 2026, 10:41 PM IST
-- [Application Software Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4500164009) · ×3 listings - MediNex Workforce · India · **4/10**
-  - 🕒 posted 11 Dec 2026, 08:04 PM IST · detected 11 Dec 2026, 08:09 PM IST
-- [HTML, CSS & JavaScript Developer Intern | Entry-Level | Freshers Welcome](https://www.linkedin.com/jobs/view/4500137824) · ×4 listings - MediNex Workforce · India · **4/10**
-  - 🕒 posted 11 Dec 2026, 07:14 PM IST · detected 11 Dec 2026, 07:38 PM IST
-- _+11 more_
+- _+13 more_
 
 </details>
 
@@ -262,12 +268,12 @@
   - 🕒 posted 08 Dec 2026, 09:57 PM IST · detected 08 Dec 2026, 10:03 PM IST
 - [DevOps Intern](https://www.linkedin.com/jobs/view/4500183593) - SunsysTechsol Pvt. Ltd. · India · **5/10**
   - 🕒 posted 11 Dec 2026, 11:33 PM IST · detected 11 Dec 2026, 11:37 PM IST
-- [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4499850062) · ×3 listings - SunsysTechsol Pvt. Ltd. · India · **4/10**
-  - 🕒 posted 08 Dec 2026, 03:24 PM IST · detected 08 Dec 2026, 03:27 PM IST
+- [DevOps Developer Intern](https://www.linkedin.com/jobs/view/4441507988) · ×3 listings - SunsysTechsol Pvt. Ltd. · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 09:28 PM IST · detected 12 Dec 2026, 09:45 PM IST
+- [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4499561783) · ×4 listings - SunsysTechsol Pvt. Ltd. · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 10:27 PM IST · detected 12 Dec 2026, 10:49 PM IST
 - [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4497477424) · ×4 listings - SunsysTechsol Pvt. Ltd. · India · **4/10**
   - 🕒 posted 09 Dec 2026, 12:27 AM IST · detected 09 Dec 2026, 12:38 AM IST
-- [DevOps Developer Intern](https://www.linkedin.com/jobs/view/4499182078) · ×2 listings - SunsysTechsol Pvt. Ltd. · India · **4/10**
-  - 🕒 posted 11 Dec 2026, 09:26 PM IST · detected 11 Dec 2026, 09:46 PM IST
 - [Prompt Engineering Intern](https://www.linkedin.com/jobs/view/4499179756) - SunsysTechsol Pvt. Ltd. · India · **4/10**
   - 🕒 posted 11 Dec 2026, 11:29 PM IST · detected 11 Dec 2026, 11:31 PM IST
 
@@ -281,8 +287,8 @@
   - 🕒 posted 05 Dec 2026, 01:35 PM IST · detected 05 Dec 2026, 01:45 PM IST · 🔔 alert sent 05 Dec 2026, 01:45 PM IST
 - [Machine Learning Intern](https://www.linkedin.com/jobs/view/4497948803) - Weskill · Jharkhand, India · **6/10**
   - 🕒 posted 09 Dec 2026 · detected 09 Dec 2026, 04:27 PM IST
-- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4498873683) - Weskill · India · **6/10**
-  - 🕒 posted 05 Dec 2026, 11:28 AM IST · detected 05 Dec 2026, 11:33 AM IST · 🔔 alert sent 05 Dec 2026, 11:33 AM IST
+- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4499555895) · ×2 listings - Weskill · India · **6/10**
+  - 🕒 posted 12 Dec 2026, 08:14 PM IST · detected 12 Dec 2026, 08:23 PM IST
 - [Machine Learning Intern](https://www.linkedin.com/jobs/view/4498884407) - Weskill · Kolkata, West Bengal, India · **6/10**
   - 🕒 posted 05 Dec 2026 · detected 05 Dec 2026, 01:08 PM IST
 - [Android Developer Intern](https://www.linkedin.com/jobs/view/4495463472) - Weskill · India · **5/10**
@@ -295,6 +301,27 @@
   - 🕒 posted 06 Dec 2026, 12:08 PM IST · detected 06 Dec 2026, 12:22 PM IST
 - [Cyber security intern](https://www.linkedin.com/jobs/view/4499327346) - Weskill · Bengaluru, Karnataka, India · **4/10**
   - 🕒 posted 10 Dec 2026, 05:18 PM IST · detected 10 Dec 2026, 05:44 PM IST
+
+</details>
+
+<details><summary><b>Future Interns</b> (8)</summary>
+
+- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4496198863) - Future Interns · India · **6/10**
+  - 🕒 posted 06 Dec 2026, 08:38 PM IST · detected 06 Dec 2026, 08:58 PM IST · 🔔 alert sent 06 Dec 2026, 08:58 PM IST
+- [Backend Intern](https://www.linkedin.com/jobs/view/4499571264) - Future Interns · India · **6/10**
+  - 🕒 posted 12 Dec 2026, 09:02 PM IST · detected 12 Dec 2026, 09:13 PM IST · 🔔 alert sent 12 Dec 2026, 09:13 PM IST
+- [Prompt Engineering Intern](https://www.linkedin.com/jobs/view/4495488881) - Future Interns · India · **5/10**
+  - 🕒 posted 03 Dec 2026, 08:34 PM IST · detected 03 Dec 2026, 08:45 PM IST
+- [Web Developer Intern](https://www.linkedin.com/jobs/view/4496114555) - Future Interns · India · **5/10**
+  - 🕒 posted 04 Dec 2026, 08:31 PM IST · detected 04 Dec 2026, 08:34 PM IST
+- [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4499171182) - Future Interns · India · **5/10**
+  - 🕒 posted 11 Dec 2026, 08:01 PM IST · detected 11 Dec 2026, 08:09 PM IST
+- [Frontend Intern](https://www.linkedin.com/jobs/view/4500843102) - Future Interns · India · **5/10**
+  - 🕒 posted 10 Dec 2026, 08:47 PM IST · detected 10 Dec 2026, 08:50 PM IST
+- [Cyber Security Intern](https://www.linkedin.com/jobs/view/4497978433) - Future Interns · India · **4/10**
+  - 🕒 posted 09 Dec 2026, 08:00 PM IST · detected 09 Dec 2026, 08:14 PM IST
+- [Full Stack Web Development Intern](https://www.linkedin.com/jobs/view/4498745837) - Future Interns · India · **4/10**
+  - 🕒 posted 10 Dec 2026, 08:47 PM IST · detected 10 Dec 2026, 08:50 PM IST
 
 </details>
 
@@ -361,39 +388,22 @@
 
 </details>
 
-<details><summary><b>Future Interns</b> (7)</summary>
-
-- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4496198863) - Future Interns · India · **6/10**
-  - 🕒 posted 06 Dec 2026, 08:38 PM IST · detected 06 Dec 2026, 08:58 PM IST · 🔔 alert sent 06 Dec 2026, 08:58 PM IST
-- [Prompt Engineering Intern](https://www.linkedin.com/jobs/view/4495488881) - Future Interns · India · **5/10**
-  - 🕒 posted 03 Dec 2026, 08:34 PM IST · detected 03 Dec 2026, 08:45 PM IST
-- [Web Developer Intern](https://www.linkedin.com/jobs/view/4496114555) - Future Interns · India · **5/10**
-  - 🕒 posted 04 Dec 2026, 08:31 PM IST · detected 04 Dec 2026, 08:34 PM IST
-- [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4499171182) - Future Interns · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 08:01 PM IST · detected 11 Dec 2026, 08:09 PM IST
-- [Frontend Intern](https://www.linkedin.com/jobs/view/4500843102) - Future Interns · India · **5/10**
-  - 🕒 posted 10 Dec 2026, 08:47 PM IST · detected 10 Dec 2026, 08:50 PM IST
-- [Cyber Security Intern](https://www.linkedin.com/jobs/view/4497978433) - Future Interns · India · **4/10**
-  - 🕒 posted 09 Dec 2026, 08:00 PM IST · detected 09 Dec 2026, 08:14 PM IST
-- [Full Stack Web Development Intern](https://www.linkedin.com/jobs/view/4498745837) - Future Interns · India · **4/10**
-  - 🕒 posted 10 Dec 2026, 08:47 PM IST · detected 10 Dec 2026, 08:50 PM IST
-
-</details>
-
-<details><summary><b>ThinkNovaa</b> (6)</summary>
+<details><summary><b>ThinkNovaa</b> (7)</summary>
 
 - [Machine Learning Intern](https://www.linkedin.com/jobs/view/4497791343) · ×4 listings - ThinkNovaa · India · **6/10**
   - 🕒 posted 06 Dec 2026, 04:54 PM IST · detected 06 Dec 2026, 05:17 PM IST
 - [Backend Developer Intern](https://www.linkedin.com/jobs/view/4498004236) · ×3 listings - ThinkNovaa · India · **5/10**
   - 🕒 posted 06 Dec 2026, 09:27 PM IST · detected 06 Dec 2026, 09:32 PM IST
+- [Data Science Intern](https://www.linkedin.com/jobs/view/4500563286) - ThinkNovaa · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:41 PM IST · detected 12 Dec 2026, 02:42 PM IST
 - [cyber security intern](https://www.linkedin.com/jobs/view/4497371908) - ThinkNovaa · India · **4/10**
   - 🕒 posted 04 Dec 2026, 09:26 AM IST · detected 04 Dec 2026, 09:32 AM IST
-- [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4498707224) · ×5 listings - ThinkNovaa · India · **4/10**
-  - 🕒 posted 10 Dec 2026, 02:13 PM IST · detected 10 Dec 2026, 02:40 PM IST
+- [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4500537623) · ×6 listings - ThinkNovaa · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 09:42 AM IST · detected 12 Dec 2026, 10:06 AM IST
 - [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4497783625) · ×2 listings - ThinkNovaa · India · **4/10**
   - 🕒 posted 06 Dec 2026, 04:50 PM IST · detected 06 Dec 2026, 05:03 PM IST
-- [Application Developer Intern](https://www.linkedin.com/jobs/view/4498349752) - ThinkNovaa · India · **4/10**
-  - 🕒 posted 10 Dec 2026, 10:07 AM IST · detected 10 Dec 2026, 10:18 AM IST
+- [Application Developer Intern](https://www.linkedin.com/jobs/view/4500548903) · ×2 listings - ThinkNovaa · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 02:40 PM IST · detected 12 Dec 2026, 02:42 PM IST
 
 </details>
 
@@ -403,8 +413,8 @@
   - 🕒 posted 11 Dec 2026, 02:42 PM IST · detected 11 Dec 2026, 03:11 PM IST
 - [Data Science Intern](https://www.linkedin.com/jobs/view/4497534236) · ×2 listings - ThinkNovaa Pvt. Ltd. · India · **5/10**
   - 🕒 posted 04 Dec 2026, 07:10 PM IST · detected 04 Dec 2026, 07:15 PM IST
-- [Backend Developer Intern](https://www.linkedin.com/jobs/view/4498708159) · ×2 listings - ThinkNovaa Pvt. Ltd. · India · **5/10**
-  - 🕒 posted 10 Dec 2026, 02:11 PM IST · detected 10 Dec 2026, 02:40 PM IST
+- [Backend Developer Intern](https://www.linkedin.com/jobs/view/4500563275) · ×4 listings - ThinkNovaa Pvt. Ltd. · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:33 PM IST · detected 12 Dec 2026, 02:40 PM IST
 - [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4498351563) · ×3 listings - ThinkNovaa Pvt. Ltd. · India · **4/10**
   - 🕒 posted 10 Dec 2026, 10:06 AM IST · detected 10 Dec 2026, 10:18 AM IST
 - [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4497179298) - ThinkNovaa Pvt. Ltd. · India · **4/10**
@@ -500,6 +510,19 @@
 
 </details>
 
+<details><summary><b>Criclive.in</b> (4)</summary>
+
+- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4499569310) - Criclive.in · Patna, Bihar, India · **6/10**
+  - 🕒 posted 12 Dec 2026, 08:15 PM IST · detected 12 Dec 2026, 08:23 PM IST · 🔔 alert sent 12 Dec 2026, 08:23 PM IST
+- [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/4499555767) - Criclive.in · Patna, Bihar, India · **4/10**
+  - 🕒 posted 12 Dec 2026, 06:03 PM IST · detected 12 Dec 2026, 06:13 PM IST
+- [App Developer Intern](https://www.linkedin.com/jobs/view/4499563321) - Criclive.in · Patna, Bihar, India · **4/10**
+  - 🕒 posted 13 Dec 2026, 01:21 AM IST · detected 13 Dec 2026, 01:23 AM IST
+- [Web Developer Intern](https://www.linkedin.com/jobs/view/4499568237) - Criclive.in · Patna, Bihar, India · **4/10**
+  - 🕒 posted 12 Dec 2026, 06:36 PM IST · detected 12 Dec 2026, 06:55 PM IST
+
+</details>
+
 <details><summary><b>Crowe Capabilities Center – India</b> (4)</summary>
 
 - [MSFT AI Business Solutions Technical Intern](https://careers.crowe.com/job/CROCROUSR71046EXTERNALENUS/MSFT-AI-Business-Solutions-Technical-Intern?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor) · [listing](https://interndoor.com/jobs/crowe-capabilities-center-india-msft-ai-business-solutions-technical-intern-4491714626) - Crowe Capabilities Center – India · Noida, Uttar Pradesh, India · **6/10**
@@ -571,30 +594,6 @@
   - 🕒 posted 23 Nov 2026, 11:53 AM IST · detected 23 Nov 2026, 12:27 PM IST · 🔔 alert sent 23 Nov 2026, 12:27 PM IST
   - 🤝 [your connections at Microsoft](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
 - [🔥 Research Science Intern](https://apply.careers.microsoft.com/careers/job/1970393556638637?ref=interndoor) · [listing](https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637) - Microsoft · Bangalore, Karnataka, India · **7/10**
-  - 🕒 posted 02 Dec 2026, 03:30 PM IST · detected 02 Dec 2026, 04:41 PM IST · 🔔 alert sent 02 Dec 2026, 04:41 PM IST
-  - 🤝 [your connections at Microsoft](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
-- [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) - Microsoft · India, Multiple Locations, Multiple Locations · **6/10**
-  - 🕒 posted 26 Oct 2026 · detected 03 Nov 2026, 10:11 AM IST
-- [Security Research INTERN](https://apply.careers.microsoft.com/careers/job/1970393557043380) - Microsoft · India, Multiple Locations, Multiple Locations · **6/10**
-  - 🕒 posted 23 Oct 2026 · detected 03 Nov 2026, 10:11 AM IST
-
-</details>
-
-<details><summary><b>Neo Tech AI</b> (4)</summary>
-
-- [Artificial Intelligence and Machine Learning Intern Fresher](https://www.linkedin.com/jobs/view/4500668575) - Neo Tech AI · India · **6/10**
-  - 🕒 posted 10 Dec 2026, 12:16 PM IST · detected 10 Dec 2026, 12:35 PM IST · 🔔 alert sent 10 Dec 2026, 12:35 PM IST
-- [Data science Intern Fresher](https://www.linkedin.com/jobs/view/4500669293) - Neo Tech AI · India · **6/10**
-  - 🕒 posted 10 Dec 2026, 12:28 PM IST · detected 10 Dec 2026, 12:35 PM IST · 🔔 alert sent 10 Dec 2026, 12:35 PM IST
-- [Data Science Intern](https://www.linkedin.com/jobs/view/4500666133) - Neo Tech AI · India · **5/10**
-  - 🕒 posted 10 Dec 2026, 11:34 AM IST · detected 10 Dec 2026, 11:57 AM IST
-- [Full Stack Engineer Intern](https://www.linkedin.com/jobs/view/4500648887) - Neo Tech AI · India · **4/10**
-  - 🕒 posted 10 Dec 2026 · detected 10 Dec 2026, 11:48 AM IST
-
-</details>
-
-<details><summary><b>Philips</b> (4)</summary>
-
-- [AI Engineer Intern](https://philips.wd3.myworkdayjobs.co
+  - 🕒 posted 
 
 _(shortened for GitHub; full report in reports/latest.md)_

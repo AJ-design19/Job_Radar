@@ -1524,6 +1524,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 4,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 28,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4392,7 +4396,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-13T04:07:46+00:00",
+   "last_seen": "2026-12-13T04:33:13+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4968,7 +4972,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T04:07:46+00:00",
+   "last_seen": "2026-12-13T04:33:13+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -23471,7 +23475,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -23974,7 +23978,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -24336,10 +24340,6 @@
   "li:4501717887": "2026-12-12T17:25:12+00:00"
  },
  "scan_log": [
-  "2026-12-12T15:31:06+00:00",
-  "2026-12-12T15:32:06+00:00",
-  "2026-12-12T15:33:06+00:00",
-  "2026-12-12T15:34:06+00:00",
   "2026-12-12T15:35:06+00:00",
   "2026-12-12T15:36:06+00:00",
   "2026-12-12T15:37:06+00:00",
@@ -24635,7 +24635,11 @@
   "2026-12-13T03:48:26+00:00",
   "2026-12-13T03:54:48+00:00",
   "2026-12-13T04:01:11+00:00",
-  "2026-12-13T04:07:46+00:00"
+  "2026-12-13T04:07:46+00:00",
+  "2026-12-13T04:14:06+00:00",
+  "2026-12-13T04:20:22+00:00",
+  "2026-12-13T04:26:51+00:00",
+  "2026-12-13T04:33:13+00:00"
  ],
  "source_stats": {
   "ab:linear": {

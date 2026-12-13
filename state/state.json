@@ -136,6 +136,7 @@
   "creo|aiintern": "2026-12-07T22:44:21+00:00",
   "criclivein|appdeveloperintern": "2026-12-12T19:53:47+00:00",
   "criclivein|datascientistintern": "2026-12-13T04:07:46+00:00",
+  "criclivein|frontenddeveloperintern": "2026-12-13T05:36:54+00:00",
   "criclivein|fullstackdeveloperintern": "2026-12-12T12:43:58+00:00",
   "criclivein|machinelearningintern": "2026-12-12T14:53:06+00:00",
   "criclivein|webdeveloperintern": "2026-12-12T13:25:41+00:00",
@@ -1524,10 +1525,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 29,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4400,7 +4397,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-13T05:24:16+00:00",
+   "last_seen": "2026-12-13T05:49:35+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4976,7 +4973,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T05:24:16+00:00",
+   "last_seen": "2026-12-13T05:49:35+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -19055,6 +19052,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499587588": {
+   "baseline": false,
+   "company": "Criclive.in",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T05:36:54+00:00",
+   "id": "li:4499587588",
+   "last_seen": "2026-12-13T05:49:35+00:00",
+   "location": "Patna, Bihar, India",
+   "posted": "2026-12-13T05:24:55+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499587588",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499594195": {
    "baseline": false,
    "company": "Criclive.in",
@@ -23986,7 +24005,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -24481,10 +24500,6 @@
   "li:4501746856": "2026-12-13T04:39:32+00:00"
  },
  "scan_log": [
-  "2026-12-12T15:43:06+00:00",
-  "2026-12-12T15:44:06+00:00",
-  "2026-12-12T15:45:06+00:00",
-  "2026-12-12T15:46:06+00:00",
   "2026-12-12T15:47:06+00:00",
   "2026-12-12T15:48:06+00:00",
   "2026-12-12T15:49:06+00:00",
@@ -24780,7 +24795,11 @@
   "2026-12-13T05:05:12+00:00",
   "2026-12-13T05:11:39+00:00",
   "2026-12-13T05:18:06+00:00",
-  "2026-12-13T05:24:16+00:00"
+  "2026-12-13T05:24:16+00:00",
+  "2026-12-13T05:30:30+00:00",
+  "2026-12-13T05:36:54+00:00",
+  "2026-12-13T05:43:18+00:00",
+  "2026-12-13T05:49:35+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -24990,7 +25009,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 5,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

@@ -658,6 +658,7 @@
   "vaatun|productdesignengineerintern": "2026-12-08T06:21:32+00:00",
   "valeo|internrd1": "2026-11-18T19:33:45+00:00",
   "valoriatechnology|salesforcedeveloperintern": "2026-12-08T10:29:59+00:00",
+  "vcubemarketing|artificialintelligencemachinelearningintern": "2026-12-13T13:04:51+00:00",
   "vetifi|flutterappdeveloperintern": "2026-12-12T10:10:50+00:00",
   "vidyaa|ailearningintern": "2026-12-07T07:51:20+00:00",
   "vidyagxp|reactjsdeveloperintern": "2026-12-07T06:23:03+00:00",
@@ -1538,6 +1539,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 2,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 43,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4330,7 +4335,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-13T12:52:09+00:00",
+   "last_seen": "2026-12-13T13:16:50+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4906,7 +4911,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T12:52:09+00:00",
+   "last_seen": "2026-12-13T13:16:50+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -22638,6 +22643,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500910663": {
+   "alerted_at": "2026-12-13T13:04:51+00:00",
+   "baseline": false,
+   "company": "V Cube Marketing",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T13:04:51+00:00",
+   "id": "li:4500910663",
+   "last_seen": "2026-12-13T13:04:51+00:00",
+   "location": "India",
+   "posted": "2026-12-13",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Artificial Intelligence / Machine Learning Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500910663",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4500913229": {
    "baseline": false,
    "company": "Bidovate",
@@ -22734,7 +22762,7 @@
    "elite": false,
    "first_seen": "2026-12-13T12:45:52+00:00",
    "id": "li:4500927035",
-   "last_seen": "2026-12-13T12:52:09+00:00",
+   "last_seen": "2026-12-13T13:04:51+00:00",
    "location": "India",
    "posted": "2026-12-13T12:22:56+00:00",
    "posted_kind": "posted",
@@ -24992,10 +25020,6 @@
   "li:4501746856": "2026-12-13T04:39:32+00:00"
  },
  "scan_log": [
-  "2026-12-12T21:27:49+00:00",
-  "2026-12-12T21:28:49+00:00",
-  "2026-12-12T21:29:49+00:00",
-  "2026-12-12T21:30:49+00:00",
   "2026-12-12T21:31:49+00:00",
   "2026-12-12T21:32:49+00:00",
   "2026-12-12T21:33:49+00:00",
@@ -25291,7 +25315,11 @@
   "2026-12-13T12:33:03+00:00",
   "2026-12-13T12:39:16+00:00",
   "2026-12-13T12:45:52+00:00",
-  "2026-12-13T12:52:09+00:00"
+  "2026-12-13T12:52:09+00:00",
+  "2026-12-13T12:58:36+00:00",
+  "2026-12-13T13:04:51+00:00",
+  "2026-12-13T13:11:04+00:00",
+  "2026-12-13T13:16:50+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -25501,7 +25529,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 6,
+   "fetched": 19,
    "note": ""
   },
   "lv:cred": {

@@ -1541,7 +1541,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 4,
+   "count": 3,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -4908,7 +4908,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T16:17:03+00:00",
+   "last_seen": "2026-12-13T16:42:04+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -25041,10 +25041,6 @@
   "li:4501767927": "2026-12-13T14:28:27+00:00"
  },
  "scan_log": [
-  "2026-12-12T22:02:49+00:00",
-  "2026-12-12T22:03:49+00:00",
-  "2026-12-12T22:04:49+00:00",
-  "2026-12-12T22:05:49+00:00",
   "2026-12-12T22:06:49+00:00",
   "2026-12-12T22:07:49+00:00",
   "2026-12-12T22:08:49+00:00",
@@ -25340,7 +25336,11 @@
   "2026-12-13T16:05:01+00:00",
   "2026-12-13T16:06:01+00:00",
   "2026-12-13T16:10:36+00:00",
-  "2026-12-13T16:17:03+00:00"
+  "2026-12-13T16:17:03+00:00",
+  "2026-12-13T16:23:21+00:00",
+  "2026-12-13T16:29:55+00:00",
+  "2026-12-13T16:35:50+00:00",
+  "2026-12-13T16:42:04+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -25546,6 +25546,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

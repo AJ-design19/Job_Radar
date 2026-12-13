@@ -1524,10 +1524,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 4,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 28,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4396,7 +4392,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-13T04:33:13+00:00",
+   "last_seen": "2026-12-13T04:59:02+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4972,7 +4968,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T04:33:13+00:00",
+   "last_seen": "2026-12-13T04:59:02+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -19029,6 +19025,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499585618": {
+   "baseline": false,
+   "company": "SunsysTechsol Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T04:39:32+00:00",
+   "id": "li:4499585618",
+   "last_seen": "2026-12-13T04:52:37+00:00",
+   "location": "India",
+   "posted": "2026-12-13T04:15:34+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499585618",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499594195": {
    "baseline": false,
    "company": "Criclive.in",
@@ -19037,7 +19055,7 @@
    "elite": false,
    "first_seen": "2026-12-13T04:07:46+00:00",
    "id": "li:4499594195",
-   "last_seen": "2026-12-13T04:07:46+00:00",
+   "last_seen": "2026-12-13T04:59:02+00:00",
    "location": "Patna, Bihar, India",
    "posted": "2026-12-13T03:42:47+00:00",
    "posted_kind": "posted",
@@ -21287,6 +21305,50 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500591815": {
+   "baseline": false,
+   "company": "College KakshA",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T04:39:32+00:00",
+   "id": "li:4500591815",
+   "last_seen": "2026-12-13T04:59:02+00:00",
+   "location": "Maharashtra, India",
+   "posted": "2026-12-13T04:34:34+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "MERN Stack Developer Intern \u2013 React & Node.js",
+   "url": "https://www.linkedin.com/jobs/view/4500591815",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500594638": {
+   "baseline": false,
+   "company": "College KakshA",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T04:52:37+00:00",
+   "id": "li:4500594638",
+   "last_seen": "2026-12-13T04:59:02+00:00",
+   "location": "Maharashtra, India",
+   "posted": "2026-12-13T04:34:38+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer Intern \u2013 React.js & UI Development",
+   "url": "https://www.linkedin.com/jobs/view/4500594638",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4500601508": {
    "baseline": false,
    "company": "Maxgen technologies Pvt. Ltd.",
@@ -22148,6 +22210,72 @@
    "stipend_inr_month": null,
    "title": "FRONTEND DEVELOPMENT INTERN",
    "url": "https://www.linkedin.com/jobs/view/4500879353",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500902451": {
+   "baseline": false,
+   "company": "ThinkNovaa Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T04:39:32+00:00",
+   "id": "li:4500902451",
+   "last_seen": "2026-12-13T04:52:37+00:00",
+   "location": "India",
+   "posted": "2026-12-13T04:11:34+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500902451",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500906321": {
+   "baseline": false,
+   "company": "College KakshA",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T04:39:32+00:00",
+   "id": "li:4500906321",
+   "last_seen": "2026-12-13T04:59:02+00:00",
+   "location": "India",
+   "posted": "2026-12-13T04:34:34+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Developer Intern \u2013 MongoDB, Express & React",
+   "url": "https://www.linkedin.com/jobs/view/4500906321",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500907276": {
+   "baseline": false,
+   "company": "ThinkNovaa",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-13T04:39:32+00:00",
+   "id": "li:4500907276",
+   "last_seen": "2026-12-13T04:52:37+00:00",
+   "location": "India",
+   "posted": "2026-12-13T04:12:34+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Application Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500907276",
    "verifiable": false,
    "watch": ""
   },
@@ -23428,7 +23556,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -23475,7 +23603,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -24002,7 +24130,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -24327,6 +24455,8 @@
   "li:4500576163": "2026-12-12T11:21:51+00:00",
   "li:4500576426": "2026-12-12T12:43:58+00:00",
   "li:4500580050": "2026-12-12T11:34:57+00:00",
+  "li:4500591777": "2026-12-13T04:39:32+00:00",
+  "li:4500597549": "2026-12-13T04:39:32+00:00",
   "li:4500671907": "2026-12-10T12:14:22+00:00",
   "li:4500676596": "2026-12-10T09:48:36+00:00",
   "li:4500679008": "2026-12-10T07:55:36+00:00",
@@ -24334,16 +24464,15 @@
   "li:4500692338": "2026-12-10T09:48:36+00:00",
   "li:4500699503": "2026-12-10T11:17:22+00:00",
   "li:4500815322": "2026-12-10T11:37:22+00:00",
+  "li:4500901485": "2026-12-13T04:39:32+00:00",
   "li:4501033828": "2026-12-10T21:25:35+00:00",
   "li:4501323539": "2026-12-11T08:13:03+00:00",
   "li:4501575759": "2026-12-12T04:36:22+00:00",
-  "li:4501717887": "2026-12-12T17:25:12+00:00"
+  "li:4501717887": "2026-12-12T17:25:12+00:00",
+  "li:4501742936": "2026-12-13T04:39:32+00:00",
+  "li:4501746856": "2026-12-13T04:39:32+00:00"
  },
  "scan_log": [
-  "2026-12-12T15:35:06+00:00",
-  "2026-12-12T15:36:06+00:00",
-  "2026-12-12T15:37:06+00:00",
-  "2026-12-12T15:38:06+00:00",
   "2026-12-12T15:39:06+00:00",
   "2026-12-12T15:40:06+00:00",
   "2026-12-12T15:41:06+00:00",
@@ -24639,7 +24768,11 @@
   "2026-12-13T04:14:06+00:00",
   "2026-12-13T04:20:22+00:00",
   "2026-12-13T04:26:51+00:00",
-  "2026-12-13T04:33:13+00:00"
+  "2026-12-13T04:33:13+00:00",
+  "2026-12-13T04:39:32+00:00",
+  "2026-12-13T04:46:05+00:00",
+  "2026-12-13T04:52:37+00:00",
+  "2026-12-13T04:59:02+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -24849,7 +24982,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 1,
+   "fetched": 8,
    "note": ""
   },
   "lv:cred": {

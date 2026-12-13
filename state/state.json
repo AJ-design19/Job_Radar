@@ -1540,48 +1540,48 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 4,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
-   "count": 46,
+   "count": 47,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 12,
+   "count": 13,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 317,
+   "count": 318,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 56,
+   "count": 57,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 2,
+   "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 53,
+   "count": 54,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 1016,
+   "count": 1017,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 53,
+   "count": 54,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
-  "wd:uniphore/Uniphore": {
-   "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://uniphore.wd503.myworkdayjobs.com/wday/cxs/uniph"
-  },
   "wd:visa/Visa": {
-   "count": 41,
+   "count": 42,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
   },
   "wd:visa/Visa_Talent_Portal": {
-   "count": 40,
+   "count": 41,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
@@ -1598,7 +1598,7 @@
    "elite": false,
    "first_seen": "2026-11-18T08:37:08+00:00",
    "id": "ab:oaknorth:9bb335d1-9f05-4034-aee9-e62a9b3dcf97",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Gurugram",
    "posted": "2026-11-18T07:46:43.311+00:00",
    "posted_kind": "posted",
@@ -1644,7 +1644,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -1709,7 +1709,7 @@
    "elite": false,
    "first_seen": "2026-12-10T11:27:22+00:00",
    "id": "gh:zyngaearlycareers:6255119004",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bengaluru, India",
    "posted": "2026-12-01T08:22:29-05:00",
    "posted_kind": "updated",
@@ -1731,7 +1731,7 @@
    "elite": false,
    "first_seen": "2026-12-10T11:37:22+00:00",
    "id": "gh:zyngaearlycareers:6275160004",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bengaluru, India",
    "posted": "2026-12-10T06:34:54-05:00",
    "posted_kind": "updated",
@@ -4908,7 +4908,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-13T15:52:23+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -6508,7 +6508,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -6527,7 +6527,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393557043380",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-23",
    "reason": "",
@@ -6548,7 +6548,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -6569,7 +6569,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -6588,7 +6588,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -6609,7 +6609,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:02:21+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Hyderabad, Telang\u0101na, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -6630,7 +6630,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -6649,7 +6649,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/155175",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bangalore, India",
    "posted": "2026-08-06",
    "reason": "",
@@ -6668,7 +6668,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/164757",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bangalore, India",
    "posted": "2026-10-08",
    "reason": "",
@@ -6687,7 +6687,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -6770,7 +6770,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Onsite in Bangalore",
    "posted": "2026-10-30",
    "reason": "",
@@ -6792,7 +6792,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -6837,7 +6837,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -6882,7 +6882,7 @@
    "elite": true,
    "first_seen": "2026-12-10T10:19:52+00:00",
    "id": "is:https://www.google.com/about/careers/applications/jobs/results/139460656104383174",
-   "last_seen": "2026-12-13T15:39:27+00:00",
+   "last_seen": "2026-12-13T16:17:03+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -19928,7 +19928,7 @@
    "elite": false,
    "first_seen": "2026-12-13T15:01:06+00:00",
    "id": "li:4499919030",
-   "last_seen": "2026-12-13T15:52:23+00:00",
+   "last_seen": "2026-12-13T16:04:01+00:00",
    "location": "Greater Delhi Area",
    "posted": "2026-12-13T14:54:07+00:00",
    "posted_kind": "posted",
@@ -24184,7 +24184,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -24265,7 +24265,8 @@
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQnRtZG5IcGVKeE1OdEpRT0VCWnR4UnltdW4zdUhaT3dxWFlFVmtPSGlud2R2Rm1aWGNXZ2NHMEVlRHNDajRWTkZXYW40bWJleEExR1ZnMDU4VDdvQzl2dExtR3MxUXk0TThNVDk5eWhKRjVvcXRzeExOUENycThkMi03TmpoZll3RE5Mdk9QSVB6bHFnU2RCV0hRU1FCTGlhOFdZa3VqNFFIMmNIVWVLbVdIRjR3VGRfVUV1WVlwRTQ0eTBDTUdkVEJyWXQ3T25yWUg5T2JZRGpubUxkYV9pTURrSG9OVE9ZbFpz?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXNaX3pxSm9aYXdSZHkxQU9XSnNzZUlxMC1LeHYyR2RhTUxtNDNTdVE3UTROV3lkbUI5M195Q21qM0pEUXpDRXJMOEJvUTZQc0h6ZGtTMjJjbVNwNWR2d0tPVS01SkxCaFdsNVNuYlhHNWVxSi1tWkxwNkpDSmt3aWZwSXJTMS1qUTBNdm1BUE14cHFreEQweDlScEtyV21tSkpDdFpYUmFtVjVUU1FZbnQ5eVBfQQ?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VQkY5U3hONGRkUVJXazhrNXlpdVkyVml6S3JmSTVIaHkteTBpNkZDd2hmTnh5NjFIeVJYeWUxWlIyUjhVR2NMMldKd1YwMkpUc2dYM09UMXZqWGdJN0JFSF9ybmhBbVRHZGQ4QnRR?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckd1bzJLT2pCTzJwOFV6V2tTV256R3lDNXFvRXNURkc3bTF3YkhXTzRaRVdINjFlWTJBZ2t6aEpEX0RKRXo2OXNCQWxzeEJUcEJRMGxaOXpXTENyVDJzbkloaWoycy00cDJFZk9xN1M0T0xJLVNrNmtqcUZSMkpSdFNJWXVnbmhiSy1XMG9FdWtKXzRSMC1id29FYnk?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckd1bzJLT2pCTzJwOFV6V2tTV256R3lDNXFvRXNURkc3bTF3YkhXTzRaRVdINjFlWTJBZ2t6aEpEX0RKRXo2OXNCQWxzeEJUcEJRMGxaOXpXTENyVDJzbkloaWoycy00cDJFZk9xN1M0T0xJLVNrNmtqcUZSMkpSdFNJWXVnbmhiSy1XMG9FdWtKXzRSMC1id29FYnk?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4N2ZKY045Z3ctSGstRHNpbWY4X0N5SUJJaTgzTWF4ZHVTaW9CanpLZ3lqc1I5czdLU0JaRGNCSWZDTkhSSE1JeUx4Z3QxeFV1ckZqbk9RX1U1Ny1jVlBMc3JIRDlvQ1pGV1ZBYWliNA?oc=5"
    ],
    "pages": {}
   },
@@ -24655,7 +24656,7 @@
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -25040,14 +25041,6 @@
   "li:4501767927": "2026-12-13T14:28:27+00:00"
  },
  "scan_log": [
-  "2026-12-12T21:54:49+00:00",
-  "2026-12-12T21:55:49+00:00",
-  "2026-12-12T21:56:49+00:00",
-  "2026-12-12T21:57:49+00:00",
-  "2026-12-12T21:58:49+00:00",
-  "2026-12-12T21:59:49+00:00",
-  "2026-12-12T22:00:49+00:00",
-  "2026-12-12T22:01:49+00:00",
   "2026-12-12T22:02:49+00:00",
   "2026-12-12T22:03:49+00:00",
   "2026-12-12T22:04:49+00:00",
@@ -25339,7 +25332,15 @@
   "2026-12-13T15:33:00+00:00",
   "2026-12-13T15:39:27+00:00",
   "2026-12-13T15:46:14+00:00",
-  "2026-12-13T15:52:23+00:00"
+  "2026-12-13T15:52:23+00:00",
+  "2026-12-13T15:58:36+00:00",
+  "2026-12-13T16:02:01+00:00",
+  "2026-12-13T16:03:01+00:00",
+  "2026-12-13T16:04:01+00:00",
+  "2026-12-13T16:05:01+00:00",
+  "2026-12-13T16:06:01+00:00",
+  "2026-12-13T16:10:36+00:00",
+  "2026-12-13T16:17:03+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -25494,7 +25495,7 @@
   },
   "gh:robinhood": {
    "capped": false,
-   "fetched": 188,
+   "fetched": 187,
    "note": ""
   },
   "gh:rubrik": {
@@ -25547,11 +25548,6 @@
    "fetched": 20,
    "note": ""
   },
-  "linkedin": {
-   "capped": false,
-   "fetched": 3,
-   "note": ""
-  },
   "lv:cred": {
    "capped": false,
    "fetched": 6,
@@ -25569,7 +25565,7 @@
   },
   "lv:paytm": {
    "capped": false,
-   "fetched": 190,
+   "fetched": 191,
    "note": ""
   },
   "lv:spotify": {
@@ -25586,6 +25582,11 @@
    "capped": true,
    "fetched": 79,
    "note": "searches: 'intern india' 60, 'intern bangalore' 19"
+  },
+  "wd:uniphore/Uniphore": {
+   "capped": false,
+   "fetched": 1,
+   "note": "searches: 'intern india' 1, 'intern bangalore' 0"
   }
  },
  "sources_seen": [

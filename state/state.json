@@ -1583,6 +1583,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 4,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 72,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1699,7 +1703,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-14T14:08:22+00:00",
+   "last_seen": "2026-12-14T14:33:24+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3145,7 +3149,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/fanatics-intern-software-engineer-4500974754",
-   "last_seen": "2026-12-14T14:08:22+00:00",
+   "last_seen": "2026-12-14T14:33:24+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-14T11:03:21+00:00",
    "posted_kind": "listed",
@@ -3169,7 +3173,7 @@
    "elite": false,
    "first_seen": "2026-12-14T08:01:25+00:00",
    "id": "id:https://interndoor.com/jobs/first-citizens-india-intern-4501924419",
-   "last_seen": "2026-12-14T14:08:22+00:00",
+   "last_seen": "2026-12-14T14:33:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T06:43:28+00:00",
    "posted_kind": "listed",
@@ -4237,7 +4241,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499959862",
-   "last_seen": "2026-12-14T14:08:22+00:00",
+   "last_seen": "2026-12-14T14:33:24+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-14T11:27:40+00:00",
    "posted_kind": "listed",
@@ -4261,7 +4265,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499960921",
-   "last_seen": "2026-12-14T14:08:22+00:00",
+   "last_seen": "2026-12-14T14:33:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T11:27:31+00:00",
    "posted_kind": "listed",
@@ -4814,7 +4818,7 @@
    "first_seen": "2026-11-23T06:57:30+00:00",
    "id": "id:https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-14T14:08:22+00:00",
+   "last_seen": "2026-12-14T14:33:24+00:00",
    "location": "Multiple Locations, Multiple Locations, India",
    "posted": "2026-11-23T06:23:43+00:00",
    "posted_kind": "listed",
@@ -26548,10 +26552,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T11:19:49+00:00",
-  "2026-12-13T11:20:49+00:00",
-  "2026-12-13T11:21:49+00:00",
-  "2026-12-13T11:22:49+00:00",
   "2026-12-13T11:23:49+00:00",
   "2026-12-13T11:24:49+00:00",
   "2026-12-13T11:25:49+00:00",
@@ -26847,7 +26847,11 @@
   "2026-12-14T13:49:17+00:00",
   "2026-12-14T13:55:31+00:00",
   "2026-12-14T14:01:58+00:00",
-  "2026-12-14T14:08:22+00:00"
+  "2026-12-14T14:08:22+00:00",
+  "2026-12-14T14:14:56+00:00",
+  "2026-12-14T14:21:29+00:00",
+  "2026-12-14T14:27:39+00:00",
+  "2026-12-14T14:33:24+00:00"
  ],
  "source_stats": {
   "ab:linear": {

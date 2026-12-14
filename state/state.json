@@ -1548,7 +1548,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 5,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -4733,7 +4733,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T00:26:58+00:00",
+   "last_seen": "2026-12-14T00:52:27+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4915,7 +4915,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-14T00:26:58+00:00",
+   "last_seen": "2026-12-14T00:52:27+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -25281,10 +25281,6 @@
   "li:4501794507": "2026-12-13T18:51:41+00:00"
  },
  "scan_log": [
-  "2026-12-13T03:01:02+00:00",
-  "2026-12-13T03:02:02+00:00",
-  "2026-12-13T03:03:02+00:00",
-  "2026-12-13T03:04:02+00:00",
   "2026-12-13T03:05:02+00:00",
   "2026-12-13T03:06:02+00:00",
   "2026-12-13T03:07:02+00:00",
@@ -25580,7 +25576,11 @@
   "2026-12-14T00:07:23+00:00",
   "2026-12-14T00:14:09+00:00",
   "2026-12-14T00:20:44+00:00",
-  "2026-12-14T00:26:58+00:00"
+  "2026-12-14T00:26:58+00:00",
+  "2026-12-14T00:33:25+00:00",
+  "2026-12-14T00:40:00+00:00",
+  "2026-12-14T00:46:35+00:00",
+  "2026-12-14T00:52:27+00:00"
  ],
  "source_stats": {
   "ab:linear": {

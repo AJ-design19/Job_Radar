@@ -10,6 +10,7 @@
   "aftershoot|machinelearningintern": "2026-11-16T17:38:38+00:00",
   "agampath|frontendengineeringinternagampath": "2026-12-09T08:23:58+00:00",
   "agentropic|aiforwarddeployedengineerintern": "2026-12-06T08:44:22+00:00",
+  "agos|airesearchmachinelearningengineerintern": "2026-12-14T06:15:14+00:00",
   "ai2see|aimlengineerintern": "2026-12-10T07:43:17+00:00",
   "ainextechllp|softwaredeveloperintern": "2026-12-13T10:02:53+00:00",
   "airbusindia|maintenanceengineeringintern": "2026-11-16T23:19:01+00:00",
@@ -712,6 +713,7 @@
   "zebratechnologies|internii": "2026-11-19T10:10:32+00:00",
   "zebratechnologies|softwareengineeringinterncollegestudents": "2026-11-18T13:57:25+00:00",
   "zenarationstudio|unitydeveloperintern": "2026-12-10T14:39:03+00:00",
+  "zenlynxtechnology|aiengineerintern": "2026-12-14T06:21:53+00:00",
   "zenosphere|agenticaiassistantinternship": "2026-12-08T15:08:00+00:00",
   "zeta|softwareengineeringintern": "2026-11-26T07:58:51+00:00",
   "zyngaearlycareers|technicalartistintern": "2026-12-10T11:27:22+00:00",
@@ -4744,7 +4746,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T06:08:59+00:00",
+   "last_seen": "2026-12-14T06:34:55+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4926,7 +4928,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-14T06:08:59+00:00",
+   "last_seen": "2026-12-14T06:34:55+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -20036,6 +20038,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499932843": {
+   "alerted_at": "2026-12-14T06:15:14+00:00",
+   "baseline": false,
+   "company": "A-GOS",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T06:15:14+00:00",
+   "id": "li:4499932843",
+   "last_seen": "2026-12-14T06:28:06+00:00",
+   "location": "India",
+   "posted": "2026-12-14T06:03:15+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Research & Machine Learning Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499932843",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499934435": {
    "alerted_at": "2026-12-14T03:32:00+00:00",
    "baseline": false,
@@ -20103,6 +20128,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499943512": {
+   "alerted_at": "2026-12-14T06:21:53+00:00",
+   "baseline": false,
+   "company": "Zenlynx Technology",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T06:21:53+00:00",
+   "id": "li:4499943512",
+   "last_seen": "2026-12-14T06:21:53+00:00",
+   "location": "India",
+   "posted": "2026-12-14T06:17:55+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4499943512",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499945257": {
    "baseline": false,
    "company": "Coditing\u00ae",
@@ -20111,7 +20159,7 @@
    "elite": false,
    "first_seen": "2026-12-14T05:37:40+00:00",
    "id": "li:4499945257",
-   "last_seen": "2026-12-14T06:02:50+00:00",
+   "last_seen": "2026-12-14T06:15:14+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-14T05:35:45+00:00",
    "posted_kind": "posted",
@@ -23162,7 +23210,7 @@
    "elite": false,
    "first_seen": "2026-12-14T05:31:12+00:00",
    "id": "li:4500933991",
-   "last_seen": "2026-12-14T06:02:50+00:00",
+   "last_seen": "2026-12-14T06:21:53+00:00",
    "location": "India",
    "posted": "2026-12-14T05:17:13+00:00",
    "posted_kind": "posted",
@@ -23228,7 +23276,7 @@
    "elite": false,
    "first_seen": "2026-12-14T05:31:12+00:00",
    "id": "li:4500944674",
-   "last_seen": "2026-12-14T06:02:50+00:00",
+   "last_seen": "2026-12-14T06:21:53+00:00",
    "location": "India",
    "posted": "2026-12-14T05:15:13+00:00",
    "posted_kind": "posted",
@@ -24813,7 +24861,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-09T21:15:55+00:00",
    "news_seen": [
@@ -25576,10 +25624,6 @@
   "li:4501921159": "2026-12-14T04:02:51+00:00"
  },
  "scan_log": [
-  "2026-12-13T06:53:35+00:00",
-  "2026-12-13T06:59:56+00:00",
-  "2026-12-13T07:05:44+00:00",
-  "2026-12-13T07:12:08+00:00",
   "2026-12-13T07:18:44+00:00",
   "2026-12-13T07:25:19+00:00",
   "2026-12-13T07:31:21+00:00",
@@ -25875,7 +25919,11 @@
   "2026-12-14T05:50:23+00:00",
   "2026-12-14T05:56:41+00:00",
   "2026-12-14T06:02:50+00:00",
-  "2026-12-14T06:08:59+00:00"
+  "2026-12-14T06:08:59+00:00",
+  "2026-12-14T06:15:14+00:00",
+  "2026-12-14T06:21:53+00:00",
+  "2026-12-14T06:28:06+00:00",
+  "2026-12-14T06:34:55+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -26085,7 +26133,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 9,
    "note": ""
   },
   "lv:cred": {

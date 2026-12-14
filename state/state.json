@@ -1682,7 +1682,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-14T10:25:14+00:00",
+   "last_seen": "2026-12-14T10:50:45+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3104,7 +3104,7 @@
    "elite": false,
    "first_seen": "2026-12-14T08:01:25+00:00",
    "id": "id:https://interndoor.com/jobs/first-citizens-india-intern-4501924419",
-   "last_seen": "2026-12-14T10:25:14+00:00",
+   "last_seen": "2026-12-14T10:50:45+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T06:43:28+00:00",
    "posted_kind": "listed",
@@ -4677,7 +4677,7 @@
    "first_seen": "2026-11-23T06:57:30+00:00",
    "id": "id:https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-14T10:25:14+00:00",
+   "last_seen": "2026-12-14T10:50:45+00:00",
    "location": "Multiple Locations, Multiple Locations, India",
    "posted": "2026-11-23T06:23:43+00:00",
    "posted_kind": "listed",
@@ -4782,7 +4782,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T10:25:14+00:00",
+   "last_seen": "2026-12-14T10:50:45+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -8874,7 +8874,7 @@
    "elite": false,
    "first_seen": "2026-12-14T09:47:23+00:00",
    "id": "li:4496277516",
-   "last_seen": "2026-12-14T09:47:23+00:00",
+   "last_seen": "2026-12-14T10:37:57+00:00",
    "location": "Jaipur, Rajasthan, India",
    "posted": "2026-12-14T09:41:25+00:00",
    "posted_kind": "posted",
@@ -20330,7 +20330,7 @@
    "elite": false,
    "first_seen": "2026-12-14T10:12:26+00:00",
    "id": "li:4499955319",
-   "last_seen": "2026-12-14T10:25:14+00:00",
+   "last_seen": "2026-12-14T10:37:57+00:00",
    "location": "Ahmedabad, Gujarat, India",
    "posted": "2026-12-14T10:01:27+00:00",
    "posted_kind": "posted",
@@ -20353,7 +20353,7 @@
    "elite": false,
    "first_seen": "2026-12-14T09:47:23+00:00",
    "id": "li:4499963383",
-   "last_seen": "2026-12-14T09:47:23+00:00",
+   "last_seen": "2026-12-14T10:37:57+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-14T09:41:25+00:00",
    "posted_kind": "posted",
@@ -23668,7 +23668,7 @@
    "elite": false,
    "first_seen": "2026-12-14T10:12:26+00:00",
    "id": "li:4500971505",
-   "last_seen": "2026-12-14T10:25:14+00:00",
+   "last_seen": "2026-12-14T10:37:57+00:00",
    "location": "Noida, Uttar Pradesh, India",
    "posted": "2026-12-14T09:58:27+00:00",
    "posted_kind": "posted",
@@ -23691,7 +23691,7 @@
    "elite": false,
    "first_seen": "2026-12-14T09:47:23+00:00",
    "id": "li:4500984012",
-   "last_seen": "2026-12-14T09:47:23+00:00",
+   "last_seen": "2026-12-14T10:37:57+00:00",
    "location": "India",
    "posted": "2026-12-14T09:45:25+00:00",
    "posted_kind": "posted",
@@ -24490,7 +24490,7 @@
    "elite": false,
    "first_seen": "2026-12-14T10:12:26+00:00",
    "id": "li:4501943394",
-   "last_seen": "2026-12-14T10:25:14+00:00",
+   "last_seen": "2026-12-14T10:37:57+00:00",
    "location": "India",
    "posted": "2026-12-14T09:47:27+00:00",
    "posted_kind": "posted",
@@ -25699,7 +25699,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26086,10 +26086,6 @@
   "li:4501925688": "2026-12-14T08:27:03+00:00"
  },
  "scan_log": [
-  "2026-12-13T10:45:49+00:00",
-  "2026-12-13T10:46:49+00:00",
-  "2026-12-13T10:47:49+00:00",
-  "2026-12-13T10:48:49+00:00",
   "2026-12-13T10:49:49+00:00",
   "2026-12-13T10:50:49+00:00",
   "2026-12-13T10:51:49+00:00",
@@ -26385,7 +26381,11 @@
   "2026-12-14T10:06:27+00:00",
   "2026-12-14T10:12:26+00:00",
   "2026-12-14T10:18:43+00:00",
-  "2026-12-14T10:25:14+00:00"
+  "2026-12-14T10:25:14+00:00",
+  "2026-12-14T10:31:27+00:00",
+  "2026-12-14T10:37:57+00:00",
+  "2026-12-14T10:44:12+00:00",
+  "2026-12-14T10:50:45+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -26595,7 +26595,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 5,
    "note": ""
   },
   "lv:cred": {

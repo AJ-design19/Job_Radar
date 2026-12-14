@@ -1547,6 +1547,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 58,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4733,7 +4737,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T02:28:11+00:00",
+   "last_seen": "2026-12-14T02:53:30+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4915,7 +4919,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-14T02:28:11+00:00",
+   "last_seen": "2026-12-14T02:53:30+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -24793,7 +24797,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -25311,10 +25315,6 @@
   "li:4501794507": "2026-12-13T18:51:41+00:00"
  },
  "scan_log": [
-  "2026-12-13T03:20:02+00:00",
-  "2026-12-13T03:21:02+00:00",
-  "2026-12-13T03:22:02+00:00",
-  "2026-12-13T03:23:02+00:00",
   "2026-12-13T03:24:02+00:00",
   "2026-12-13T03:25:02+00:00",
   "2026-12-13T03:26:02+00:00",
@@ -25610,7 +25610,11 @@
   "2026-12-14T02:09:21+00:00",
   "2026-12-14T02:15:32+00:00",
   "2026-12-14T02:21:53+00:00",
-  "2026-12-14T02:28:11+00:00"
+  "2026-12-14T02:28:11+00:00",
+  "2026-12-14T02:34:41+00:00",
+  "2026-12-14T02:41:03+00:00",
+  "2026-12-14T02:47:02+00:00",
+  "2026-12-14T02:53:30+00:00"
  ],
  "source_stats": {
   "ab:linear": {

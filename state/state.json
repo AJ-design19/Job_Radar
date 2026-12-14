@@ -1697,7 +1697,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-14T18:47:50+00:00",
+   "last_seen": "2026-12-14T19:19:54+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3143,7 +3143,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/fanatics-intern-software-engineer-4500974754",
-   "last_seen": "2026-12-14T18:47:50+00:00",
+   "last_seen": "2026-12-14T19:19:54+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-14T11:03:21+00:00",
    "posted_kind": "listed",
@@ -4235,7 +4235,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499959862",
-   "last_seen": "2026-12-14T18:47:50+00:00",
+   "last_seen": "2026-12-14T19:19:54+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-14T11:27:40+00:00",
    "posted_kind": "listed",
@@ -4259,7 +4259,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499960921",
-   "last_seen": "2026-12-14T18:47:50+00:00",
+   "last_seen": "2026-12-14T19:19:54+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T11:27:31+00:00",
    "posted_kind": "listed",
@@ -24448,7 +24448,7 @@
    "elite": false,
    "first_seen": "2026-12-14T18:44:35+00:00",
    "id": "li:4501259630",
-   "last_seen": "2026-12-14T18:47:50+00:00",
+   "last_seen": "2026-12-14T19:19:54+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T18:26:46+00:00",
    "posted_kind": "posted",
@@ -25917,7 +25917,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26341,7 +26341,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -26529,7 +26529,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26869,6 +26869,7 @@
   "li:4500265748": "2026-12-09T12:22:54+00:00",
   "li:4500266749": "2026-12-09T11:50:30+00:00",
   "li:4500318089": "2026-12-14T16:40:23+00:00",
+  "li:4500336036": "2026-12-14T19:19:54+00:00",
   "li:4500421768": "2026-12-09T17:16:28+00:00",
   "li:4500424574": "2026-12-09T17:09:46+00:00",
   "li:4500455664": "2026-12-09T21:17:55+00:00",
@@ -26941,7 +26942,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T15:39:27+00:00",
   "2026-12-13T15:46:14+00:00",
   "2026-12-13T15:52:23+00:00",
   "2026-12-13T15:58:36+00:00",
@@ -27240,7 +27240,8 @@
   "2026-12-14T18:42:25+00:00",
   "2026-12-14T18:44:35+00:00",
   "2026-12-14T18:46:08+00:00",
-  "2026-12-14T18:47:50+00:00"
+  "2026-12-14T18:47:50+00:00",
+  "2026-12-14T19:19:54+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -27450,7 +27451,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 9,
+   "fetched": 11,
    "note": ""
   },
   "lv:cred": {

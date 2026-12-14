@@ -8,6 +8,7 @@
   "adobe|sdeintern": "2026-12-10T11:17:22+00:00",
   "adoraxe|softwareengineerassociateinternfresher": "2026-12-14T16:33:41+00:00",
   "adorebitstechnology|pythondeveloperintern": "2026-12-05T15:12:40+00:00",
+  "adridotechnologies|fullstackdeveloperintern": "2026-12-14T17:53:03+00:00",
   "aftershoot|machinelearningintern": "2026-11-16T17:38:38+00:00",
   "agampath|frontendengineeringinternagampath": "2026-12-09T08:23:58+00:00",
   "agentropic|aiforwarddeployedengineerintern": "2026-12-06T08:44:22+00:00",
@@ -35,6 +36,7 @@
   "anaxeedigitalrunnersprivatelimited|agenticaiengineerintern": "2026-12-03T16:43:34+00:00",
   "animalslover|artificialintelligenceandmachinelearningandartificialintelligenceautomationintern": "2026-12-11T19:22:08+00:00",
   "antarix|cloudcapabilityanalystintern": "2026-12-07T08:44:09+00:00",
+  "antylai|aiintern": "2026-12-14T17:53:03+00:00",
   "antylai|aiinterngenai": "2026-12-10T17:04:44+00:00",
   "antylai|aiinternllm": "2026-12-06T07:30:17+00:00",
   "antylai|aiinterns": "2026-12-05T15:25:48+00:00",
@@ -1699,7 +1701,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-14T17:46:50+00:00",
+   "last_seen": "2026-12-14T18:11:04+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3145,7 +3147,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/fanatics-intern-software-engineer-4500974754",
-   "last_seen": "2026-12-14T17:46:50+00:00",
+   "last_seen": "2026-12-14T18:11:04+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-14T11:03:21+00:00",
    "posted_kind": "listed",
@@ -4237,7 +4239,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499959862",
-   "last_seen": "2026-12-14T17:46:50+00:00",
+   "last_seen": "2026-12-14T18:11:04+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-14T11:27:40+00:00",
    "posted_kind": "listed",
@@ -4261,7 +4263,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499960921",
-   "last_seen": "2026-12-14T17:46:50+00:00",
+   "last_seen": "2026-12-14T18:11:04+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T11:27:31+00:00",
    "posted_kind": "listed",
@@ -21376,7 +21378,7 @@
    "elite": false,
    "first_seen": "2026-12-14T17:46:50+00:00",
    "id": "li:4500309932",
-   "last_seen": "2026-12-14T17:46:50+00:00",
+   "last_seen": "2026-12-14T17:53:03+00:00",
    "location": "India",
    "posted": "2026-12-14T17:44:53+00:00",
    "posted_kind": "posted",
@@ -21398,7 +21400,7 @@
    "elite": false,
    "first_seen": "2026-12-14T17:33:52+00:00",
    "id": "li:4500317453",
-   "last_seen": "2026-12-14T17:46:50+00:00",
+   "last_seen": "2026-12-14T18:11:04+00:00",
    "location": "Patna, Bihar, India",
    "posted": "2026-12-14T17:16:54+00:00",
    "posted_kind": "posted",
@@ -21412,6 +21414,51 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500319102": {
+   "alerted_at": "2026-12-14T17:53:03+00:00",
+   "baseline": false,
+   "company": "Antyl_AI",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T17:53:03+00:00",
+   "id": "li:4500319102",
+   "last_seen": "2026-12-14T17:53:03+00:00",
+   "location": "India",
+   "posted": "2026-12-14T17:44:04+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI intern",
+   "url": "https://www.linkedin.com/jobs/view/4500319102",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500322166": {
+   "baseline": false,
+   "company": "Adrido Technologies",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T17:53:03+00:00",
+   "id": "li:4500322166",
+   "last_seen": "2026-12-14T17:53:03+00:00",
+   "location": "Bhilai, Chhattisgarh, India",
+   "posted": "2026-12-14T17:50:04+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Developer (Intern)",
+   "url": "https://www.linkedin.com/jobs/view/4500322166",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4500327111": {
    "baseline": false,
    "company": "kaushalsaathi",
@@ -21420,7 +21467,7 @@
    "elite": false,
    "first_seen": "2026-12-14T17:46:50+00:00",
    "id": "li:4500327111",
-   "last_seen": "2026-12-14T17:46:50+00:00",
+   "last_seen": "2026-12-14T17:53:03+00:00",
    "location": "India",
    "posted": "2026-12-14T17:42:53+00:00",
    "posted_kind": "posted",
@@ -26232,7 +26279,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -26277,7 +26324,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -26814,10 +26861,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T14:48:01+00:00",
-  "2026-12-13T14:54:50+00:00",
-  "2026-12-13T15:01:06+00:00",
-  "2026-12-13T15:07:12+00:00",
   "2026-12-13T15:13:23+00:00",
   "2026-12-13T15:19:51+00:00",
   "2026-12-13T15:26:17+00:00",
@@ -27113,7 +27156,11 @@
   "2026-12-14T17:27:20+00:00",
   "2026-12-14T17:33:52+00:00",
   "2026-12-14T17:40:21+00:00",
-  "2026-12-14T17:46:50+00:00"
+  "2026-12-14T17:46:50+00:00",
+  "2026-12-14T17:53:03+00:00",
+  "2026-12-14T17:59:24+00:00",
+  "2026-12-14T18:04:47+00:00",
+  "2026-12-14T18:11:04+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -27323,7 +27370,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 14,
+   "fetched": 5,
    "note": ""
   },
   "lv:cred": {

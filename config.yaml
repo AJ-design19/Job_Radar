@@ -301,6 +301,47 @@ programs:
     must_match: ["women in stem"]
     also_match: ["google"]
     urls: []
+  - name: "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)"
+    news: '"Winter Hacks" AWS Amazon India students fast-track interview'
+    must_match: ["winter hacks", "winterhacks", "bharat builds"]
+    also_match: ["aws", "amazon", "wemakedevs"]
+    urls: ["https://wemakedevs.org/aws/winter"]
+  - name: "HackOn with Amazon"
+    news: '"HackOn with Amazon" season 7'
+    must_match: ["hackon"]
+    also_match: ["amazon"]
+    urls: []
+  - name: "Salesforce Futureforce internships (India)"
+    news: 'Salesforce Futureforce internship India 2027 apply'
+    must_match: ["futureforce"]
+    urls: []
+  - name: "Morgan Stanley Code to Give"
+    news: '"Code to Give" Morgan Stanley India students'
+    must_match: ["code to give"]
+    also_match: ["morgan stanley"]
+    urls: []
+  - name: "Infosys HackWithInfy"
+    news: 'HackWithInfy Infosys 2027 registration'
+    must_match: ["hackwithinfy", "hack with infy"]
+    urls: []
+  - name: "JPMorgan Code for Good (India)"
+    news: '"Code for Good" JPMorgan India students 2027'
+    must_match: ["code for good"]
+    also_match: ["jpmorgan", "jp morgan", "jpmc"]
+    urls: []
+  - name: "Adobe University Hackathon"
+    news: 'Adobe University Hackathon India 2027 students'
+    must_match: ["adobe"]
+    also_match: ["university hackathon", "india hackathon", "adobe hackathon"]
+    urls: []
+  - name: "TCS CodeVita"
+    news: 'TCS CodeVita 2027 registration'
+    must_match: ["codevita"]
+    urls: []
+  - name: "LinkedIn Wintathon / CoachIn (women)"
+    news: 'LinkedIn Wintathon OR CoachIn India women engineering students'
+    must_match: ["wintathon", "coachin"]
+    urls: []
   - name: "Goldman Sachs India Hackathon"
     news: '"Goldman Sachs" India Hackathon 2027'
     must_match: ["goldman sachs"]
@@ -365,6 +406,15 @@ opportunities:
   - {name: "Google India Women in STEM Scholarship", tier: Women, batch: "check edition", months: [9, 10, 11], confidence: reported, where: "Google India", note: "the 2026 edition was listed with a 6 Nov 2026 deadline on a third-party site (not confirmed on a Google page); the radar watches news for the next one"}
   - {name: "Microsoft Engage and Codess", tier: Women, batch: "Engage targets 2nd-year students", months: [2, 3, 4], confidence: reported, where: "Microsoft", note: "top Engage performers are interviewed for Codess or internships"}
   - {name: "Flipkart GRiD", tier: Program, batch: "8.0 accepted 2027 to 2030 batches", months: [6, 7], confidence: confirmed, where: "Flipkart Early Careers", url: "https://flipkartearlycareers.hirepro.in/", note: "8.0 registration ran about 19 Jun to 12 Jul 2026, so the next one is around Jun 2027"}
+  - {name: "AWS Winter Hacks (Bharat Builds Tour)", tier: Program, batch: "university students in India, 18+ (open to 2028)", months: [12], confidence: reported, where: "wemakedevs.org/aws/winter", note: "online, 17 to 20 Dec 2026, teams of 1 to 4, free; top 10 students get a fast-track Amazon interview. One tour signup covers all events"}
+  - {name: "HackOn with Amazon", tier: Program, batch: "2028 batch (per a summary; check CGPA rule)", months: [5], confidence: typical, where: "Amazon / Unstop", note: "season 7 expected around May 2027; leads to SDE internship / full-time PPIs. Team event from the same college"}
+  - {name: "Salesforce Futureforce internships (India)", tier: Program, batch: "3rd-year B.Tech", months: [12, 1], confidence: reported, where: "Salesforce careers", note: "a summary listed the Summer 2027 internship as open in Dec 2026 (Bengaluru/Hyderabad); check the Salesforce careers page"}
+  - {name: "Morgan Stanley Code to Give", tier: Program, batch: "check edition", months: [1, 2], confidence: typical, where: "Morgan Stanley", note: "virtual social-impact hackathon; expected Jan to Feb 2027; can lead to Summer Analyst interviews"}
+  - {name: "Infosys HackWithInfy", tier: Program, batch: "check edition", months: [2], confidence: typical, where: "HackerRank / Infosys", note: "expected Feb 2027; individual coding contest with pre-placement interviews"}
+  - {name: "JPMorgan Code for Good (India)", tier: Program, batch: "check edition", months: [8], confidence: typical, where: "JPMorgan", note: "expected Aug 2027; coding test then a 24 to 48 hour team build; main SWE internship funnel"}
+  - {name: "Adobe University Hackathon", tier: Program, batch: "teams of 2 to 3 from the same college", months: [8, 9], confidence: typical, where: "Adobe", note: "expected Aug to Sep 2027; leads to pre-placement internship interviews"}
+  - {name: "TCS CodeVita", tier: Program, batch: "check edition", months: [7, 8, 9], confidence: typical, where: "TCS", note: "expected Jul to Sep 2027; top coders get direct interviews for TCS Prime, Digital and Innovation Labs"}
+  - {name: "LinkedIn Wintathon / CoachIn", tier: Women, batch: "check edition", months: [1, 2, 3], confidence: typical, where: "LinkedIn India", note: "expected early 2027; diversity coding/ideation events feeding LinkedIn SWE internship pipelines"}
   - {name: "Goldman Sachs India Hackathon", tier: Program, batch: "2027 or 2028 graduates", months: [3, 4, 5], confidence: reported, where: "Unstop", note: "12-hour contest; winners get a pre-placement interview"}
   - {name: "The Big Code (Google)", tier: Program, batch: "check edition", months: [2, 3], confidence: reported, where: "Unstop", note: "2026 deadline was 12 Mar; Rs 6 lakh prize pool"}
   - {name: "Amazon Propel Program (APP)", tier: Program, batch: "pre-final year students", months: [], confidence: reported, where: "Amazon", note: "online challenge and learning modules, with a chance at an Amazon internship"}

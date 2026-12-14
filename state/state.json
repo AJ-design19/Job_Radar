@@ -1579,6 +1579,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 70,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1695,7 +1699,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-14T12:29:28+00:00",
+   "last_seen": "2026-12-14T12:35:14+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2484,7 +2488,7 @@
    "elite": false,
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
-   "last_seen": "2026-12-14T12:29:28+00:00",
+   "last_seen": "2026-12-14T12:35:14+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3141,7 +3145,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:17:14+00:00",
    "id": "id:https://interndoor.com/jobs/fanatics-intern-software-engineer-4500974754",
-   "last_seen": "2026-12-14T12:29:28+00:00",
+   "last_seen": "2026-12-14T12:35:14+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-14T11:03:21+00:00",
    "posted_kind": "listed",
@@ -3165,7 +3169,7 @@
    "elite": false,
    "first_seen": "2026-12-14T08:01:25+00:00",
    "id": "id:https://interndoor.com/jobs/first-citizens-india-intern-4501924419",
-   "last_seen": "2026-12-14T12:29:28+00:00",
+   "last_seen": "2026-12-14T12:35:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T06:43:28+00:00",
    "posted_kind": "listed",
@@ -3504,7 +3508,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:17:14+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-intern-4500977840",
-   "last_seen": "2026-12-14T12:29:28+00:00",
+   "last_seen": "2026-12-14T12:35:14+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-14T11:47:38+00:00",
    "posted_kind": "listed",
@@ -4233,7 +4237,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:17:14+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499959862",
-   "last_seen": "2026-12-14T12:29:28+00:00",
+   "last_seen": "2026-12-14T12:35:14+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-14T11:27:40+00:00",
    "posted_kind": "listed",
@@ -4257,7 +4261,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:17:14+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499960921",
-   "last_seen": "2026-12-14T12:29:28+00:00",
+   "last_seen": "2026-12-14T12:35:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T11:27:31+00:00",
    "posted_kind": "listed",
@@ -4810,7 +4814,7 @@
    "first_seen": "2026-11-23T06:57:30+00:00",
    "id": "id:https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-14T12:29:28+00:00",
+   "last_seen": "2026-12-14T12:35:14+00:00",
    "location": "Multiple Locations, Multiple Locations, India",
    "posted": "2026-11-23T06:23:43+00:00",
    "posted_kind": "listed",
@@ -4915,7 +4919,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T12:29:28+00:00",
+   "last_seen": "2026-12-14T12:35:14+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -25448,7 +25452,7 @@
  },
  "programs": {
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -25696,7 +25700,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -25889,13 +25893,13 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26031,13 +26035,13 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26055,7 +26059,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26432,7 +26436,6 @@
   "li:4501925688": "2026-12-14T08:27:03+00:00"
  },
  "scan_log": [
-  "2026-12-13T11:08:49+00:00",
   "2026-12-13T11:09:49+00:00",
   "2026-12-13T11:10:49+00:00",
   "2026-12-13T11:11:49+00:00",
@@ -26731,7 +26734,8 @@
   "2026-12-14T12:11:26+00:00",
   "2026-12-14T12:17:14+00:00",
   "2026-12-14T12:23:16+00:00",
-  "2026-12-14T12:29:28+00:00"
+  "2026-12-14T12:29:28+00:00",
+  "2026-12-14T12:35:14+00:00"
  ],
  "source_stats": {
   "ab:linear": {

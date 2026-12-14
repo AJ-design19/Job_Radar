@@ -385,6 +385,7 @@
   "marshallaiandresearch|researchintern": "2026-12-12T03:04:28+00:00",
   "maxeyetechnologies|softwareengineerintern": "2026-12-05T04:18:22+00:00",
   "maxgentechnologiespvtltd|cloudcomputinginternshipinrajkotahmedabad": "2026-12-10T00:34:43+00:00",
+  "maxgentechnologiespvtltd|cybersecurityinternshipinrajkotahmedabad": "2026-12-14T00:20:44+00:00",
   "maxgentechnologiespvtltd|cybersecurityinternshipinsuratmehsanaahmedabad": "2026-12-05T00:37:19+00:00",
   "maxgentechnologiespvtltd|datascienceinternshipinkolhapurpunesolapur": "2026-12-05T00:37:19+00:00",
   "maxgentechnologiespvtltd|datascientistinternshipinahmedabad": "2026-12-10T00:21:49+00:00",
@@ -1547,7 +1548,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 4,
+   "count": 1,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -4732,7 +4733,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T00:01:10+00:00",
+   "last_seen": "2026-12-14T00:26:58+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4914,7 +4915,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-14T00:01:10+00:00",
+   "last_seen": "2026-12-14T00:26:58+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -23709,6 +23710,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4501902441": {
+   "baseline": false,
+   "company": "Maxgen technologies Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T00:20:44+00:00",
+   "id": "li:4501902441",
+   "last_seen": "2026-12-14T00:20:44+00:00",
+   "location": "Ahmedabad, Gujarat, India",
+   "posted": "2026-12-14T00:11:48+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Cyber Security Internship in Rajkot, Ahmedabad",
+   "url": "https://www.linkedin.com/jobs/view/4501902441",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -24452,7 +24475,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -24752,7 +24775,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -24820,7 +24843,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -25258,10 +25281,6 @@
   "li:4501794507": "2026-12-13T18:51:41+00:00"
  },
  "scan_log": [
-  "2026-12-13T02:57:02+00:00",
-  "2026-12-13T02:58:02+00:00",
-  "2026-12-13T02:59:02+00:00",
-  "2026-12-13T03:00:02+00:00",
   "2026-12-13T03:01:02+00:00",
   "2026-12-13T03:02:02+00:00",
   "2026-12-13T03:03:02+00:00",
@@ -25557,7 +25576,11 @@
   "2026-12-13T23:47:40+00:00",
   "2026-12-13T23:48:40+00:00",
   "2026-12-13T23:54:33+00:00",
-  "2026-12-14T00:01:10+00:00"
+  "2026-12-14T00:01:10+00:00",
+  "2026-12-14T00:07:23+00:00",
+  "2026-12-14T00:14:09+00:00",
+  "2026-12-14T00:20:44+00:00",
+  "2026-12-14T00:26:58+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -25763,6 +25786,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

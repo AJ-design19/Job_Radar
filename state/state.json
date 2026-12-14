@@ -331,6 +331,7 @@
   "jobifficom|backenddeveloperintern": "2026-12-11T08:44:23+00:00",
   "jobs4panindia|backenddeveloperintern": "2026-12-10T09:54:38+00:00",
   "jobsphere|cloudcomputinganalystintern": "2026-12-04T17:48:52+00:00",
+  "jobsphere|cybersecurityintern": "2026-12-14T03:44:13+00:00",
   "jobsphere|frontenddeveloperintern": "2026-12-04T17:48:52+00:00",
   "jobsphere|meanstackdeveloperintern": "2026-12-04T04:02:14+00:00",
   "jobsphere|mernstackdeveloperintern": "2026-12-04T08:18:51+00:00",
@@ -355,6 +356,7 @@
   "kodebinarytechnologies|fullstackdeveloperintern": "2026-12-10T13:32:28+00:00",
   "konecranes|diplomaengineertrainee": "2026-12-09T15:41:43+00:00",
   "kookfresh|mobileappdeveloperintern": "2026-12-04T11:53:05+00:00",
+  "kovaan|softwareengineeringinternaifullstackremote": "2026-12-14T03:32:00+00:00",
   "krunalkumarshah|productengineerintern": "2026-12-12T09:10:13+00:00",
   "krunalkumarshah|pythonautomationintern": "2026-12-11T10:52:51+00:00",
   "krunalkumarshah|pythondeveloperintern": "2026-12-06T07:30:17+00:00",
@@ -523,6 +525,7 @@
   "qualcomm|interimengineeringintern2027sw": "2026-12-10T17:04:44+00:00",
   "qualcomm|softwareengineeringintern": "2026-12-10T17:19:44+00:00",
   "questglobal|softwareengineerintern": "2026-12-08T06:09:32+00:00",
+  "quickhyreai|sdeintern2months": "2026-12-14T03:32:00+00:00",
   "quickshelf|webdeveloperinternship": "2026-12-05T17:43:13+00:00",
   "qurinomsolutions|flutterdeveloperinternshiplocationecilhyderabad": "2026-12-08T05:21:04+00:00",
   "qurinomsolutions|mernstackdeveloperinternshiplocationecilhyderabad": "2026-12-07T15:20:57+00:00",
@@ -1547,10 +1550,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 3,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 59,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4733,7 +4732,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T03:17:59+00:00",
+   "last_seen": "2026-12-14T03:44:13+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4915,7 +4914,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-14T03:17:59+00:00",
+   "last_seen": "2026-12-14T03:44:13+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -19957,6 +19956,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499917364": {
+   "alerted_at": "2026-12-14T03:32:00+00:00",
+   "baseline": false,
+   "company": "Kovaan",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T03:32:00+00:00",
+   "id": "li:4499917364",
+   "last_seen": "2026-12-14T03:32:00+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-14T03:10:01+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineering Intern (AI & Full-Stack) \u2013 Remote",
+   "url": "https://www.linkedin.com/jobs/view/4499917364",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499918868": {
    "alerted_at": "2026-12-13T23:26:58+00:00",
    "baseline": false,
@@ -19999,6 +20021,29 @@
    "stipend_inr_month": null,
    "title": "Data scientist internship",
    "url": "https://www.linkedin.com/jobs/view/4499919030",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4499934435": {
+   "alerted_at": "2026-12-14T03:32:00+00:00",
+   "baseline": false,
+   "company": "Quickhyre AI",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T03:32:00+00:00",
+   "id": "li:4499934435",
+   "last_seen": "2026-12-14T03:32:00+00:00",
+   "location": "India",
+   "posted": "2026-12-14T03:12:01+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "SDE intern 2 months",
+   "url": "https://www.linkedin.com/jobs/view/4499934435",
    "verifiable": false,
    "watch": ""
   },
@@ -23031,6 +23076,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500942264": {
+   "baseline": false,
+   "company": "JobSPhere",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T03:44:13+00:00",
+   "id": "li:4500942264",
+   "last_seen": "2026-12-14T03:44:13+00:00",
+   "location": "India",
+   "posted": "2026-12-14T03:41:17+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Cyber Security Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500942264",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4501038340": {
    "baseline": false,
    "company": "MilegiJob.com",
@@ -24799,7 +24866,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -25311,12 +25378,6 @@
   "li:4501794507": "2026-12-13T18:51:41+00:00"
  },
  "scan_log": [
-  "2026-12-13T03:28:02+00:00",
-  "2026-12-13T03:29:02+00:00",
-  "2026-12-13T03:35:10+00:00",
-  "2026-12-13T03:41:46+00:00",
-  "2026-12-13T03:48:26+00:00",
-  "2026-12-13T03:54:48+00:00",
   "2026-12-13T04:01:11+00:00",
   "2026-12-13T04:07:46+00:00",
   "2026-12-13T04:14:06+00:00",
@@ -25610,7 +25671,13 @@
   "2026-12-14T02:59:39+00:00",
   "2026-12-14T03:05:35+00:00",
   "2026-12-14T03:11:38+00:00",
-  "2026-12-14T03:17:59+00:00"
+  "2026-12-14T03:17:59+00:00",
+  "2026-12-14T03:24:34+00:00",
+  "2026-12-14T03:25:34+00:00",
+  "2026-12-14T03:26:34+00:00",
+  "2026-12-14T03:32:00+00:00",
+  "2026-12-14T03:38:08+00:00",
+  "2026-12-14T03:44:13+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -25816,6 +25883,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 5,
    "note": ""
   },
   "lv:cred": {

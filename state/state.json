@@ -622,6 +622,7 @@
   "talenttojob|frontenddevelopmentintern": "2026-12-10T18:05:44+00:00",
   "talenttojob|fullstackwebdevelopmentintern": "2026-12-10T18:05:44+00:00",
   "talesbydora|fullstackintern": "2026-12-07T08:44:09+00:00",
+  "tatiailabspvtlimited|fullstackdevelopmentinternship": "2026-12-14T04:21:11+00:00",
   "tealviolet|aideveloperintern": "2026-12-10T02:10:59+00:00",
   "technobuzzsystems|aiintern": "2026-12-08T16:11:47+00:00",
   "techolution|aipythonfullstackintern": "2026-12-10T15:20:03+00:00",
@@ -1550,10 +1551,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 60,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -4736,7 +4733,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T04:09:10+00:00",
+   "last_seen": "2026-12-14T04:33:49+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -4918,7 +4915,7 @@
    "first_seen": "2026-12-12T12:25:16+00:00",
    "id": "id:https://interndoor.com/jobs/o2-intel-security-engineer-intern-4500553988",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-14T04:09:10+00:00",
+   "last_seen": "2026-12-14T04:33:49+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-12T11:29:40+00:00",
    "posted_kind": "listed",
@@ -19969,7 +19966,7 @@
    "elite": false,
    "first_seen": "2026-12-14T03:32:00+00:00",
    "id": "li:4499917364",
-   "last_seen": "2026-12-14T03:50:26+00:00",
+   "last_seen": "2026-12-14T04:27:34+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T03:10:01+00:00",
    "posted_kind": "posted",
@@ -20037,7 +20034,7 @@
    "elite": false,
    "first_seen": "2026-12-14T03:32:00+00:00",
    "id": "li:4499934435",
-   "last_seen": "2026-12-14T03:50:26+00:00",
+   "last_seen": "2026-12-14T04:27:34+00:00",
    "location": "India",
    "posted": "2026-12-14T03:12:01+00:00",
    "posted_kind": "posted",
@@ -20059,7 +20056,7 @@
    "elite": false,
    "first_seen": "2026-12-14T04:02:51+00:00",
    "id": "li:4499939356",
-   "last_seen": "2026-12-14T04:02:51+00:00",
+   "last_seen": "2026-12-14T04:33:49+00:00",
    "location": "India",
    "posted": "2026-12-14T03:53:52+00:00",
    "posted_kind": "posted",
@@ -20070,6 +20067,28 @@
    "stipend_inr_month": null,
    "title": "SDE intern 2 months",
    "url": "https://www.linkedin.com/jobs/view/4499939356",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4499940162": {
+   "baseline": false,
+   "company": "Tati ai labs pvt limited",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T04:21:11+00:00",
+   "id": "li:4499940162",
+   "last_seen": "2026-12-14T04:21:11+00:00",
+   "location": "Andhra Pradesh, India",
+   "posted": "2026-12-14T04:17:13+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full stack development internship",
+   "url": "https://www.linkedin.com/jobs/view/4499940162",
    "verifiable": false,
    "watch": ""
   },
@@ -23124,6 +23143,50 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500955176": {
+   "baseline": false,
+   "company": "ThinkNovaa Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T04:21:11+00:00",
+   "id": "li:4500955176",
+   "last_seen": "2026-12-14T04:21:11+00:00",
+   "location": "India",
+   "posted": "2026-12-14T04:19:13+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Backend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500955176",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500958106": {
+   "baseline": false,
+   "company": "ThinkNovaa",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T04:21:11+00:00",
+   "id": "li:4500958106",
+   "last_seen": "2026-12-14T04:21:11+00:00",
+   "location": "India",
+   "posted": "2026-12-14T04:20:13+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500958106",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4501038340": {
    "baseline": false,
    "company": "MilegiJob.com",
@@ -24515,7 +24578,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -24948,7 +25011,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -25393,6 +25456,7 @@
   "li:4500930217": "2026-12-13T17:13:47+00:00",
   "li:4500932169": "2026-12-13T17:13:47+00:00",
   "li:4500933153": "2026-12-13T17:01:02+00:00",
+  "li:4500935883": "2026-12-14T04:21:11+00:00",
   "li:4501033828": "2026-12-10T21:25:35+00:00",
   "li:4501323539": "2026-12-11T08:13:03+00:00",
   "li:4501575759": "2026-12-12T04:36:22+00:00",
@@ -25406,10 +25470,6 @@
   "li:4501921159": "2026-12-14T04:02:51+00:00"
  },
  "scan_log": [
-  "2026-12-13T04:26:51+00:00",
-  "2026-12-13T04:33:13+00:00",
-  "2026-12-13T04:39:32+00:00",
-  "2026-12-13T04:46:05+00:00",
   "2026-12-13T04:52:37+00:00",
   "2026-12-13T04:59:02+00:00",
   "2026-12-13T05:05:12+00:00",
@@ -25705,7 +25765,11 @@
   "2026-12-14T03:50:26+00:00",
   "2026-12-14T03:56:48+00:00",
   "2026-12-14T04:02:51+00:00",
-  "2026-12-14T04:09:10+00:00"
+  "2026-12-14T04:09:10+00:00",
+  "2026-12-14T04:15:06+00:00",
+  "2026-12-14T04:21:11+00:00",
+  "2026-12-14T04:27:34+00:00",
+  "2026-12-14T04:33:49+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -25915,7 +25979,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 12,
+   "fetched": 5,
    "note": ""
   },
   "lv:cred": {

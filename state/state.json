@@ -1589,10 +1589,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 7,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 78,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1693,7 +1689,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-14T21:27:21+00:00",
+   "last_seen": "2026-12-14T21:58:25+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3139,7 +3135,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/fanatics-intern-software-engineer-4500974754",
-   "last_seen": "2026-12-14T21:27:21+00:00",
+   "last_seen": "2026-12-14T21:58:25+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-14T11:03:21+00:00",
    "posted_kind": "listed",
@@ -4231,7 +4227,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499959862",
-   "last_seen": "2026-12-14T21:27:21+00:00",
+   "last_seen": "2026-12-14T21:58:25+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-14T11:27:40+00:00",
    "posted_kind": "listed",
@@ -4255,7 +4251,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499960921",
-   "last_seen": "2026-12-14T21:27:21+00:00",
+   "last_seen": "2026-12-14T21:58:25+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T11:27:31+00:00",
    "posted_kind": "listed",
@@ -25990,7 +25986,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26382,7 +26378,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -26537,7 +26533,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26938,7 +26934,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T16:06:01+00:00",
   "2026-12-13T16:10:36+00:00",
   "2026-12-13T16:17:03+00:00",
   "2026-12-13T16:23:21+00:00",
@@ -27237,7 +27232,8 @@
   "2026-12-14T20:51:03+00:00",
   "2026-12-14T20:52:48+00:00",
   "2026-12-14T20:54:16+00:00",
-  "2026-12-14T21:27:21+00:00"
+  "2026-12-14T21:27:21+00:00",
+  "2026-12-14T21:58:25+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -27443,6 +27439,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 3,
    "note": ""
   },
   "lv:cred": {

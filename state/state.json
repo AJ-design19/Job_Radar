@@ -78,6 +78,7 @@
   "brickbolt|internfullstackdevelopment": "2026-12-07T09:09:48+00:00",
   "bubblebitx|aifullstackengineeringinternvoiceaillms": "2026-12-05T12:53:44+00:00",
   "buckspantech|dataengineerintern": "2026-12-11T14:39:42+00:00",
+  "buildrushtech|flutterdeveloperintern": "2026-12-14T10:12:26+00:00",
   "builtbygsv|fullstackdeveloperintern": "2026-12-07T07:32:46+00:00",
   "builtbygsv|softwaredeveloperintern": "2026-12-07T07:32:46+00:00",
   "butlerai|softwareengineerintern": "2026-12-09T18:13:34+00:00",
@@ -586,6 +587,7 @@
   "smallfare|pernstackdeveloperintern": "2026-12-04T13:07:57+00:00",
   "smartdatasolutions|internaiengineer": "2026-12-07T12:07:08+00:00",
   "smartnode|automationengineerinternonsitevadodaragujarat": "2026-12-12T05:36:08+00:00",
+  "smartways|shopifydeveloperintern": "2026-12-14T10:12:26+00:00",
   "smithnephew|aiprocessautomationintern": "2026-12-11T12:19:58+00:00",
   "snapdesk|uiuxfrontendintern": "2026-12-10T18:05:44+00:00",
   "snapmint|motiongraphicsinteractiondesignintern": "2026-11-06T19:40:22+00:00",
@@ -709,6 +711,7 @@
   "weskill|dataengineeringintern": "2026-12-09T12:23:54+00:00",
   "weskill|datascienceintern": "2026-12-08T10:29:59+00:00",
   "weskill|machinelearningintern": "2026-12-05T06:03:11+00:00",
+  "weskill|machinelearninginternship": "2026-12-14T10:12:26+00:00",
   "westpharmaceuticalservices|aisolutionsgraduateintern": "2026-12-02T17:05:22+00:00",
   "westpharmaceuticalservices|graduateinterndtsaptechnical": "2026-12-02T17:05:22+00:00",
   "westpharmaceuticalservices|sapfunctionalintern": "2026-12-02T17:54:30+00:00",
@@ -1679,7 +1682,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-14T10:00:35+00:00",
+   "last_seen": "2026-12-14T10:25:14+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3101,7 +3104,7 @@
    "elite": false,
    "first_seen": "2026-12-14T08:01:25+00:00",
    "id": "id:https://interndoor.com/jobs/first-citizens-india-intern-4501924419",
-   "last_seen": "2026-12-14T10:00:35+00:00",
+   "last_seen": "2026-12-14T10:25:14+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T06:43:28+00:00",
    "posted_kind": "listed",
@@ -4674,7 +4677,7 @@
    "first_seen": "2026-11-23T06:57:30+00:00",
    "id": "id:https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-14T10:00:35+00:00",
+   "last_seen": "2026-12-14T10:25:14+00:00",
    "location": "Multiple Locations, Multiple Locations, India",
    "posted": "2026-11-23T06:23:43+00:00",
    "posted_kind": "listed",
@@ -4779,7 +4782,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T10:00:35+00:00",
+   "last_seen": "2026-12-14T10:25:14+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -20319,6 +20322,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499955319": {
+   "baseline": false,
+   "company": "BuildRush.Tech",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T10:12:26+00:00",
+   "id": "li:4499955319",
+   "last_seen": "2026-12-14T10:25:14+00:00",
+   "location": "Ahmedabad, Gujarat, India",
+   "posted": "2026-12-14T10:01:27+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Flutter Developer intern",
+   "url": "https://www.linkedin.com/jobs/view/4499955319",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499963383": {
    "alerted_at": "2026-12-14T09:47:23+00:00",
    "baseline": false,
@@ -23577,7 +23602,7 @@
    "elite": false,
    "first_seen": "2026-12-14T09:23:30+00:00",
    "id": "li:4500963200",
-   "last_seen": "2026-12-14T10:00:35+00:00",
+   "last_seen": "2026-12-14T10:25:14+00:00",
    "location": "Ghaziabad, Uttar Pradesh, India",
    "posted": "2026-12-14T09:19:31+00:00",
    "posted_kind": "posted",
@@ -23632,6 +23657,28 @@
    "stipend_inr_month": null,
    "title": "Software Engineer Intern",
    "url": "https://www.linkedin.com/jobs/view/4500968408",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4500971505": {
+   "baseline": false,
+   "company": "Smartways",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T10:12:26+00:00",
+   "id": "li:4500971505",
+   "last_seen": "2026-12-14T10:25:14+00:00",
+   "location": "Noida, Uttar Pradesh, India",
+   "posted": "2026-12-14T09:58:27+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Shopify Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500971505",
    "verifiable": false,
    "watch": ""
   },
@@ -24398,7 +24445,7 @@
    "elite": false,
    "first_seen": "2026-12-14T09:23:30+00:00",
    "id": "li:4501937435",
-   "last_seen": "2026-12-14T10:00:35+00:00",
+   "last_seen": "2026-12-14T10:25:14+00:00",
    "location": "Mandsaur, Madhya Pradesh, India",
    "posted": "2026-12-14T09:20:31+00:00",
    "posted_kind": "posted",
@@ -24431,6 +24478,29 @@
    "stipend_inr_month": null,
    "title": "FULLSTACK WEB DEVELOPMENT INTERN",
    "url": "https://www.linkedin.com/jobs/view/4501942183",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4501943394": {
+   "alerted_at": "2026-12-14T10:12:26+00:00",
+   "baseline": false,
+   "company": "Weskill",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T10:12:26+00:00",
+   "id": "li:4501943394",
+   "last_seen": "2026-12-14T10:25:14+00:00",
+   "location": "India",
+   "posted": "2026-12-14T09:47:27+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Machine Learning Internship",
+   "url": "https://www.linkedin.com/jobs/view/4501943394",
    "verifiable": false,
    "watch": ""
   },
@@ -25066,7 +25136,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -25191,7 +25261,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -25244,7 +25314,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-09T21:15:55+00:00",
    "news_seen": [
@@ -25540,7 +25610,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26016,10 +26086,6 @@
   "li:4501925688": "2026-12-14T08:27:03+00:00"
  },
  "scan_log": [
-  "2026-12-13T10:41:49+00:00",
-  "2026-12-13T10:42:49+00:00",
-  "2026-12-13T10:43:49+00:00",
-  "2026-12-13T10:44:49+00:00",
   "2026-12-13T10:45:49+00:00",
   "2026-12-13T10:46:49+00:00",
   "2026-12-13T10:47:49+00:00",
@@ -26315,7 +26381,11 @@
   "2026-12-14T09:40:48+00:00",
   "2026-12-14T09:47:23+00:00",
   "2026-12-14T09:53:54+00:00",
-  "2026-12-14T10:00:35+00:00"
+  "2026-12-14T10:00:35+00:00",
+  "2026-12-14T10:06:27+00:00",
+  "2026-12-14T10:12:26+00:00",
+  "2026-12-14T10:18:43+00:00",
+  "2026-12-14T10:25:14+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -26525,7 +26595,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 3,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

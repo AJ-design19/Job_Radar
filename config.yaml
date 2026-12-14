@@ -98,18 +98,23 @@ linkedin:
     - {keywords: "software engineer intern", location: "India"}
     - {keywords: "software development engineer intern", location: "India"}
     - {keywords: "machine learning intern", location: "India"}
-    - {keywords: "summer intern 2027", location: "India"}
+    # big tech / FAANG and other top companies by name (LinkedIn search accepts AND / OR / quotes)
+    - {keywords: 'intern AND (Amazon OR Google OR Microsoft OR Meta OR Apple OR Netflix OR Uber OR Adobe OR Atlassian OR Salesforce OR Oracle OR NVIDIA)', location: "India", internship_only: false}
+    - {keywords: 'intern AND ("Goldman Sachs" OR "Morgan Stanley" OR JPMorgan OR Visa OR Mastercard OR PayPal OR Intuit OR Cisco OR Qualcomm OR "Texas Instruments" OR Walmart OR Flipkart)', location: "India", internship_only: false}
+    # women-specific hiring and 3rd-year / 2028 batch
+    - {keywords: '(women OR girls OR "women in tech") AND intern', location: "India", internship_only: false}
+    - {keywords: '"2028 batch" OR "pre-final year" OR "third year" OR "summer intern 2027"', location: "India", internship_only: false}
     - {keywords: "intern", company_id: 1337, location: "India", internship_only: false}   # LinkedIn's own openings
-    - {keywords: "software engineering intern", location: "India", internship_only: false}
-    - {keywords: "women in tech intern", location: "India", internship_only: false}      # women-specific hiring
-    - {keywords: "women engineers internship", location: "India", internship_only: false}
-    - {keywords: "2028 batch intern", location: "India", internship_only: false}          # 3rd-year / 2028 batch
-    - {keywords: "pre-final year intern", location: "India", internship_only: false}
+    # simple fallbacks (in case a boolean search returns nothing), every 3rd round
+    - {keywords: "women in tech intern", location: "India", internship_only: false, every_n: 3}
+    - {keywords: "2028 batch intern", location: "India", internship_only: false, every_n: 3}
+    - {keywords: "summer intern 2027", location: "India", every_n: 3}
 
 # Amazon: reads amazon.jobs directly (their qualifications text is used to check the batch, e.g. "graduating in 2027").
 amazon:
   enabled: true
   query: intern
+  queries: [intern, internship, "software development engineer", "SDE", "university graduate 2027", "applied scientist"]
   pages: 3
 
 # Atlassian: reads their careers listing feed (best effort; a wrong address shows under Source problems).

@@ -1,8 +1,12 @@
 """Fetch jobs from public ATS APIs / search APIs, extract pay, check whether a URL is still open."""
 import html
 import os
+import random
 import re
+import threading
+import time
 import xml.etree.ElementTree as ET
+from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -19,8 +23,41 @@ CLOSED_PHRASES = [
 ]
 
 
+_HOST_LOCKS, _HOST_LAST, _REG = {}, {}, threading.Lock()
+
+
+def _throttle(url, gap):
+    """Space requests to the same host so a burst of boards/searches is not read as an attack (HTTP 429/503)."""
+    host = urlparse(url).netloc
+    with _REG:
+        lock = _HOST_LOCKS.setdefault(host, threading.Lock())
+    with lock:
+        wait = _HOST_LAST.get(host, 0) + gap - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _HOST_LAST[host] = time.time()
+
+
+def polite(method, url, tries=3, gap=0.7, **kw):
+    """requests with per-host spacing, and a short backoff (honouring Retry-After) when the site says slow down."""
+    kw.setdefault("timeout", TIMEOUT)
+    r = None
+    for i in range(tries):
+        _throttle(url, gap)
+        r = requests.request(method, url, **kw)
+        if r.status_code in (429, 503) and i < tries - 1:
+            try:
+                wait = float(r.headers.get("Retry-After", ""))
+            except ValueError:
+                wait = 0
+            time.sleep(min(max(wait, 3 * (i + 1)) + random.random(), 20))
+            continue
+        break
+    return r
+
+
 def _get(url, **kw):
-    r = requests.get(url, headers=UA, timeout=TIMEOUT, **kw)
+    r = polite("GET", url, headers=UA, **kw)
     r.raise_for_status()
     return r
 
@@ -230,9 +267,9 @@ def workday(entry):
     for term in e.get("searches", WD_SEARCHES):
         got = 0
         for page in range(pages):
-            r = requests.post(f"{base}/wday/cxs/{tenant}/{site}/jobs", timeout=TIMEOUT,
-                              headers={**UA, "Content-Type": "application/json", "Accept": "application/json"},
-                              json={"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": term})
+            r = polite("POST", f"{base}/wday/cxs/{tenant}/{site}/jobs",
+                       headers={**UA, "Content-Type": "application/json", "Accept": "application/json"},
+                       json={"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": term})
             r.raise_for_status()
             posts = r.json().get("jobPostings") or []
             for p in posts:
@@ -272,44 +309,53 @@ def _amazon_date(s):
 
 def amazon(cfg):
     """amazon.jobs search endpoint behind the careers site. Qualifications text is included, so the batch check works.
-    Tries several query forms (the site changes them) and uses the first that returns jobs."""
-    base_q = cfg.get("query", "intern")
-    variants = [
-        {"base_query": base_q, "loc_query": "India", "country": "IND"},
-        {"base_query": base_q, "normalized_country_code[]": "IND"},
-        {"base_query": base_q + " india"},
-        {"base_query": base_q, "loc_query": "India"},
-    ]
-    pages, notes = int(cfg.get("pages", 3)), []
-    for v in variants:
-        out = []
-        for page in range(pages):
-            try:
-                data = _get("https://www.amazon.jobs/en/search.json",
-                            params={**v, "sort": "recent", "result_limit": 100, "offset": page * 100}).json()
-            except Exception as e:
-                notes.append(f"{type(e).__name__}")
+    Runs every query in `queries` (default: just `query`) and merges the results, newest first. For each query it tries
+    several query forms (the site changes them) and uses the first that returns jobs."""
+    queries = cfg.get("queries") or [cfg.get("query", "intern")]
+    pages, notes, merged, seen = int(cfg.get("pages", 3)), [], [], set()
+    worked = []
+    for base_q in queries:
+        variants = [
+            {"base_query": base_q, "loc_query": "India", "country": "IND"},
+            {"base_query": base_q, "normalized_country_code[]": "IND"},
+            {"base_query": base_q + " india"},
+            {"base_query": base_q, "loc_query": "India"},
+        ]
+        for v in variants:
+            out = []
+            for page in range(pages):
+                try:
+                    data = _get("https://www.amazon.jobs/en/search.json",
+                                params={**v, "sort": "recent", "result_limit": 100, "offset": page * 100}).json()
+                except Exception as e:
+                    notes.append(f"{type(e).__name__}")
+                    break
+                jobs = data.get("jobs") or []
+                if not jobs and page == 0:
+                    notes.append(f"0 jobs (keys {list(data)[:5]}, hits {data.get('hits')})")
+                for j in jobs:
+                    path = j.get("job_path") or ""
+                    if not path:
+                        continue
+                    text = " ".join(str(j.get(k) or "") for k in ("basic_qualifications", "description_short", "preferred_qualifications"))
+                    out.append(_job(f"am:{j.get('id_icims') or path}", j.get("title"), "Amazon",
+                                    j.get("normalized_location") or j.get("location"), "https://www.amazon.jobs" + path,
+                                    _amazon_date(j.get("posted_date")), re.sub(r"<[^>]+>", " ", html.unescape(text)),
+                                    kind="posted"))
+                if len(jobs) < 100:
+                    break
+            if out:
+                worked.append(f"'{base_q}' form {variants.index(v) + 1}: {len(out)}")
+                capped = len(out) >= pages * 100
+                for j in out:
+                    j["capped"] = capped
+                    if j["id"] not in seen:
+                        seen.add(j["id"])
+                        merged.append(j)
                 break
-            jobs = data.get("jobs") or []
-            if not jobs and page == 0:
-                notes.append(f"0 jobs (keys {list(data)[:5]}, hits {data.get('hits')})")
-            for j in jobs:
-                path = j.get("job_path") or ""
-                if not path:
-                    continue
-                text = " ".join(str(j.get(k) or "") for k in ("basic_qualifications", "description_short", "preferred_qualifications"))
-                out.append(_job(f"am:{j.get('id_icims') or path}", j.get("title"), "Amazon",
-                                j.get("normalized_location") or j.get("location"), "https://www.amazon.jobs" + path,
-                                _amazon_date(j.get("posted_date")), re.sub(r"<[^>]+>", " ", html.unescape(text)),
-                                kind="posted"))
-            if len(jobs) < 100:
-                break
-        if out:
-            LAST_NOTES["amazon"] = f"query form {variants.index(v) + 1} worked"
-            capped = len(out) >= pages * 100
-            for j in out:
-                j["capped"] = capped
-            return out
+    if merged:
+        LAST_NOTES["amazon"] = "; ".join(worked)
+        return merged
     raise ValueError("no results from any query form: " + "; ".join(notes)[:200])
 
 
@@ -386,6 +432,7 @@ def interndoor(cfg):
 
 
 # ---------------- LinkedIn (public "guest" job search: no login, newest first) ----------------
+_LI_ROUND = 0
 LI_SEARCH = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
 LI_DETAIL = "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{}"
 LI_HEADERS = {
@@ -445,7 +492,11 @@ def linkedin(cfg):
     import time as _time
     age = int(cfg.get("max_age_seconds", 1800))
     out, seen, errors = [], set(), []
+    global _LI_ROUND
+    _LI_ROUND += 1
     for q in cfg.get("queries") or []:
+        if _LI_ROUND % int(q.get("every_n", 1)) != 0 and _LI_ROUND != 1:
+            continue  # lighter fallback searches run every Nth round to stay under LinkedIn's rate limit
         params = {"keywords": q["keywords"], "location": q.get("location", "India"), "f_TPR": f"r{age}",
                   "sortBy": "DD", "start": 0}
         if q.get("company_id"):

@@ -16,7 +16,7 @@ from email.utils import parsedate_to_datetime
 
 import requests
 
-from collectors import TIMEOUT, UA
+from collectors import TIMEOUT, UA, polite
 from scoring import _has, batch_years
 
 try:  # turns a Google News redirect into the real article address; optional, the news link is kept if it is missing
@@ -41,7 +41,7 @@ PAGE_CLOSED = re.compile(r"(?:registrations?|applications?)\s+(?:are\s+|is\s+|ha
 def news_items(query, days=3):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": f"{query} when:{days}d", "hl": "en-IN", "gl": "IN", "ceid": "IN:en"})
-    r = requests.get(url, headers=UA, timeout=TIMEOUT)
+    r = polite("GET", url, headers=UA, gap=1.2)  # Google News answers 503 to fast repeated searches
     r.raise_for_status()
     out = []
     for it in ET.fromstring(r.content).iter("item"):

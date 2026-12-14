@@ -1702,7 +1702,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-14T16:33:41+00:00",
+   "last_seen": "2026-12-14T17:00:12+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3148,7 +3148,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/fanatics-intern-software-engineer-4500974754",
-   "last_seen": "2026-12-14T16:33:41+00:00",
+   "last_seen": "2026-12-14T17:00:12+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-14T11:03:21+00:00",
    "posted_kind": "listed",
@@ -4240,7 +4240,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499959862",
-   "last_seen": "2026-12-14T16:33:41+00:00",
+   "last_seen": "2026-12-14T17:00:12+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-14T11:27:40+00:00",
    "posted_kind": "listed",
@@ -4264,7 +4264,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499960921",
-   "last_seen": "2026-12-14T16:33:41+00:00",
+   "last_seen": "2026-12-14T17:00:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T11:27:31+00:00",
    "posted_kind": "listed",
@@ -21335,7 +21335,7 @@
    "elite": false,
    "first_seen": "2026-12-14T16:33:41+00:00",
    "id": "li:4500309202",
-   "last_seen": "2026-12-14T16:33:41+00:00",
+   "last_seen": "2026-12-14T17:00:12+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-14T16:27:43+00:00",
    "posted_kind": "posted",
@@ -25698,7 +25698,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -25876,7 +25876,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-09T21:15:55+00:00",
    "news_seen": [
@@ -26197,7 +26197,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -26275,7 +26275,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26590,6 +26590,7 @@
   "li:4500242629": "2026-12-09T08:36:43+00:00",
   "li:4500265748": "2026-12-09T12:22:54+00:00",
   "li:4500266749": "2026-12-09T11:50:30+00:00",
+  "li:4500318089": "2026-12-14T16:40:23+00:00",
   "li:4500421768": "2026-12-09T17:16:28+00:00",
   "li:4500424574": "2026-12-09T17:09:46+00:00",
   "li:4500455664": "2026-12-09T21:17:55+00:00",
@@ -26662,10 +26663,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T13:11:04+00:00",
-  "2026-12-13T13:16:50+00:00",
-  "2026-12-13T13:54:34+00:00",
-  "2026-12-13T13:55:34+00:00",
   "2026-12-13T13:56:34+00:00",
   "2026-12-13T13:57:34+00:00",
   "2026-12-13T13:58:34+00:00",
@@ -26961,7 +26958,11 @@
   "2026-12-14T16:14:04+00:00",
   "2026-12-14T16:20:31+00:00",
   "2026-12-14T16:26:51+00:00",
-  "2026-12-14T16:33:41+00:00"
+  "2026-12-14T16:33:41+00:00",
+  "2026-12-14T16:40:23+00:00",
+  "2026-12-14T16:47:13+00:00",
+  "2026-12-14T16:53:31+00:00",
+  "2026-12-14T17:00:12+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -27171,7 +27172,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 6,
+   "fetched": 9,
    "note": ""
   },
   "lv:meesho": {

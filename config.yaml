@@ -287,6 +287,20 @@ programs:
     news: '"Microsoft Codess" OR "Codess" women engineering students India'
     must_match: ["codess"]
     urls: []
+  - name: "Grace Hopper Celebration India (AnitaB.org India scholarships)"
+    news: '"Grace Hopper Celebration India" scholarship OR "Advancing Inclusion" AnitaB.org India'
+    must_match: ["grace hopper celebration india", "ghci", "advancing inclusion", "anitab"]
+    urls: []
+  - name: "Google WE Program (TalentSprint, women engineers)"
+    news: '"Women Engineers" TalentSprint Google program applications'
+    must_match: ["women engineers", "talentsprint"]
+    also_match: ["google", "we program", "cohort"]
+    urls: ["https://we.talentsprint.com/"]
+  - name: "Google India Women in STEM Scholarship"
+    news: '"Women in STEM" scholarship Google India'
+    must_match: ["women in stem"]
+    also_match: ["google"]
+    urls: []
   - name: "Goldman Sachs India Hackathon"
     news: '"Goldman Sachs" India Hackathon 2027'
     must_match: ["goldman sachs"]
@@ -346,6 +360,9 @@ opportunities:
   - {name: "Amazon WoW", tier: Women, batch: "women engineering students", months: [], confidence: reported, where: "Amazon", note: "mentorship and networking with Amazon leaders and recruiters, with internship pathways"}
   - {name: "Uber She++ / UberSTAR", tier: Women, batch: "check edition", months: [], confidence: reported, where: "Uber", note: "mentorship and learning programme for women and underrepresented students"}
   - {name: "Walmart CodeHers", tier: Women, batch: "check edition", months: [], confidence: typical, where: "Unstop", note: "dates not found; radar watches news"}
+  - {name: "Grace Hopper Celebration India (AnitaB.org India)", tier: Women, batch: "women STEM students; Advancing Inclusion scholarships", months: [6, 7, 8, 9, 10], confidence: reported, where: "AnitaB.org India", note: "GHCI 2027 is 20 to 22 Jan 2027 in Bengaluru; scholarship applications for it were reported open in June. Check the AnitaB.org India page for the current status"}
+  - {name: "Google WE Program (TalentSprint)", tier: Women, batch: "women engineering students; 2-year programme", months: [], confidence: reported, where: "we.talentsprint.com", note: "supported by Google; Cohort 7 applications were listed as open. Check the page for the current deadline and eligible years"}
+  - {name: "Google India Women in STEM Scholarship", tier: Women, batch: "check edition", months: [9, 10, 11], confidence: reported, where: "Google India", note: "the 2026 edition was listed with a 6 Nov 2026 deadline on a third-party site (not confirmed on a Google page); the radar watches news for the next one"}
   - {name: "Microsoft Engage and Codess", tier: Women, batch: "Engage targets 2nd-year students", months: [2, 3, 4], confidence: reported, where: "Microsoft", note: "top Engage performers are interviewed for Codess or internships"}
   - {name: "Flipkart GRiD", tier: Program, batch: "8.0 accepted 2027 to 2030 batches", months: [6, 7], confidence: confirmed, where: "Flipkart Early Careers", url: "https://flipkartearlycareers.hirepro.in/", note: "8.0 registration ran about 19 Jun to 12 Jul 2026, so the next one is around Jun 2027"}
   - {name: "Goldman Sachs India Hackathon", tier: Program, batch: "2027 or 2028 graduates", months: [3, 4, 5], confidence: reported, where: "Unstop", note: "12-hour contest; winners get a pre-placement interview"}

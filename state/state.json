@@ -19,6 +19,7 @@
   "akiyamsolutionsprivatelimited|unrealenginedeveloperinterncblueprintslevelfx": "2026-12-11T05:33:38+00:00",
   "alcon|designcontrolapprentice": "2026-12-07T13:49:44+00:00",
   "alcon|productsecurityapprenticeengineer": "2026-12-07T10:12:45+00:00",
+  "aliansoftware|internaimlandbusinessdevelopment": "2026-12-14T08:27:03+00:00",
   "allstateindia|softwareengineeringintern": "2026-11-10T19:11:49+00:00",
   "alvarezmarsal|technologyintern": "2026-12-10T04:23:28+00:00",
   "amazon|dataengineerintern": "2026-11-05T10:19:00+00:00",
@@ -211,6 +212,7 @@
   "eveconsultancy|researchandpromotionsintern": "2026-12-05T13:18:27+00:00",
   "eveconsultancy|researchpromotionsintern": "2026-12-04T17:37:37+00:00",
   "evepaper|researchandpromotionintern": "2026-12-12T05:02:12+00:00",
+  "exilarasolutions|softwareengineerintern": "2026-12-14T08:45:57+00:00",
   "ezeecontrols|electronicsengineeringintern": "2026-12-13T10:23:49+00:00",
   "f13technologies|awscloudintern": "2026-12-05T04:50:04+00:00",
   "f5|technicalintern": "2026-11-30T06:33:33+00:00",
@@ -1559,10 +1561,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 66,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -3075,7 +3073,7 @@
    "elite": false,
    "first_seen": "2026-12-14T08:01:25+00:00",
    "id": "id:https://interndoor.com/jobs/first-citizens-india-intern-4501924419",
-   "last_seen": "2026-12-14T08:20:23+00:00",
+   "last_seen": "2026-12-14T08:45:57+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T06:43:28+00:00",
    "posted_kind": "listed",
@@ -4676,7 +4674,7 @@
    "first_seen": "2026-11-23T06:57:30+00:00",
    "id": "id:https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-14T08:20:23+00:00",
+   "last_seen": "2026-12-14T08:45:57+00:00",
    "location": "Multiple Locations, Multiple Locations, India",
    "posted": "2026-11-23T06:23:43+00:00",
    "posted_kind": "listed",
@@ -4781,7 +4779,7 @@
    "first_seen": "2026-11-16T13:33:57+00:00",
    "id": "id:https://interndoor.com/jobs/mondel-z-international-taste-the-future-technical-intern-mds-4489762050",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-14T08:20:23+00:00",
+   "last_seen": "2026-12-14T08:45:57+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-16T12:29:39+00:00",
    "posted_kind": "listed",
@@ -5199,7 +5197,7 @@
    "elite": false,
    "first_seen": "2026-12-14T07:05:44+00:00",
    "id": "id:https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590165",
-   "last_seen": "2026-12-14T08:20:23+00:00",
+   "last_seen": "2026-12-14T08:45:57+00:00",
    "location": "Bangalore",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -17232,6 +17230,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4499114239": {
+   "alerted_at": "2026-12-14T08:27:03+00:00",
+   "baseline": false,
+   "company": "Alian Software",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T08:27:03+00:00",
+   "id": "li:4499114239",
+   "last_seen": "2026-12-14T08:45:57+00:00",
+   "location": "Anand, Gujarat, India",
+   "posted": "2026-12-14T08:25:04+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Intern - AI ML and Business Development",
+   "url": "https://www.linkedin.com/jobs/view/4499114239",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4499124717": {
    "baseline": false,
    "company": "Laneway",
@@ -23481,6 +23502,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500968408": {
+   "baseline": false,
+   "company": "Exilara Solutions",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T08:45:57+00:00",
+   "id": "li:4500968408",
+   "last_seen": "2026-12-14T08:45:57+00:00",
+   "location": "Greater Bengaluru Area",
+   "posted": "2026-12-14T08:40:59+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500968408",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4501038340": {
    "baseline": false,
    "company": "MilegiJob.com",
@@ -24212,6 +24255,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4501942183": {
+   "baseline": false,
+   "company": "Talent to Job",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-14T08:27:03+00:00",
+   "id": "li:4501942183",
+   "last_seen": "2026-12-14T08:45:57+00:00",
+   "location": "India",
+   "posted": "2026-12-14T08:12:04+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "FULLSTACK WEB DEVELOPMENT INTERN",
+   "url": "https://www.linkedin.com/jobs/view/4501942183",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -24890,7 +24955,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -25785,13 +25850,10 @@
   "li:4501790570": "2026-12-13T18:51:41+00:00",
   "li:4501794507": "2026-12-13T18:51:41+00:00",
   "li:4501915368": "2026-12-14T04:02:51+00:00",
-  "li:4501921159": "2026-12-14T04:02:51+00:00"
+  "li:4501921159": "2026-12-14T04:02:51+00:00",
+  "li:4501925688": "2026-12-14T08:27:03+00:00"
  },
  "scan_log": [
-  "2026-12-13T10:22:27+00:00",
-  "2026-12-13T10:23:49+00:00",
-  "2026-12-13T10:24:49+00:00",
-  "2026-12-13T10:25:49+00:00",
   "2026-12-13T10:26:49+00:00",
   "2026-12-13T10:27:49+00:00",
   "2026-12-13T10:28:49+00:00",
@@ -26087,7 +26149,11 @@
   "2026-12-14T08:01:25+00:00",
   "2026-12-14T08:06:56+00:00",
   "2026-12-14T08:13:42+00:00",
-  "2026-12-14T08:20:23+00:00"
+  "2026-12-14T08:20:23+00:00",
+  "2026-12-14T08:27:03+00:00",
+  "2026-12-14T08:32:59+00:00",
+  "2026-12-14T08:39:30+00:00",
+  "2026-12-14T08:45:57+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -26297,7 +26363,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 9,
    "note": ""
   },
   "lv:cred": {

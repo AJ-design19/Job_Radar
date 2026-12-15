@@ -33,6 +33,7 @@
   "americanexpress|dataanalystintern": "2026-11-18T08:47:08+00:00",
   "amgen|commercialdatascienceintern": "2026-12-12T12:25:16+00:00",
   "amgen|undergradinterncommercialdatascience": "2026-12-12T11:01:55+00:00",
+  "analogdevices|designevaluationintern": "2026-12-15T14:00:35+00:00",
   "anaxeedigitalrunnersprivatelimited|agenticaiengineerintern": "2026-12-03T16:43:34+00:00",
   "animalslover|artificialintelligenceandmachinelearningandartificialintelligenceautomationintern": "2026-12-11T19:22:08+00:00",
   "antarix|cloudcapabilityanalystintern": "2026-12-07T08:44:09+00:00",
@@ -513,6 +514,7 @@
   "oaknorth|aiintern": "2026-11-18T08:29:08+00:00",
   "oaknorth|interngenai": "2026-11-18T08:37:08+00:00",
   "ofpeoplefoundation|aidigitalinnovationinternremoteopenworldwide": "2026-12-06T14:05:59+00:00",
+  "olaelectric|vehicleengineeringintern": "2026-12-15T14:00:35+00:00",
   "olentratechnologies|softwareengineerintern": "2026-12-07T10:57:54+00:00",
   "onespotai|aithreatintelligenceinternagentsandllms": "2026-12-10T17:04:44+00:00",
   "onespotai|securityresearchinternagenticai": "2026-12-07T00:57:52+00:00",
@@ -1605,10 +1607,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 79,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1709,7 +1707,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-15T13:29:24+00:00",
+   "last_seen": "2026-12-15T14:00:35+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2068,6 +2066,30 @@
    "stipend_inr_month": null,
    "title": "Commercial Data Science Intern",
    "url": "https://interndoor.com/jobs/amgen-undergrad-intern-commercial-data-science-ats-workday-amgen-wd1-careers-r-263911",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/analog-devices-design-evaluation-intern-4500722232": {
+   "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Analog Devices",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T14:00:35+00:00",
+   "id": "id:https://interndoor.com/jobs/analog-devices-design-evaluation-intern-4500722232",
+   "last_seen": "2026-12-15T14:00:35+00:00",
+   "location": "Greater Bengaluru Area",
+   "posted": "2026-12-15T12:23:03+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Design Evaluation Intern",
+   "url": "https://interndoor.com/jobs/analog-devices-design-evaluation-intern-4500722232",
    "verifiable": false,
    "watch": ""
   },
@@ -3602,7 +3624,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5057853",
-   "last_seen": "2026-12-15T13:29:24+00:00",
+   "last_seen": "2026-12-15T14:00:35+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-15T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3759,7 +3781,7 @@
    "first_seen": "2026-11-05T17:37:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-4476659326",
    "last_checked": "2026-11-28T02:31:12+00:00",
-   "last_seen": "2026-12-15T13:29:24+00:00",
+   "last_seen": "2026-12-15T14:00:35+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-05T11:46:40+00:00",
    "posted_kind": "listed",
@@ -4462,7 +4484,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/kodo-data-science-ai-intern-4501451604",
-   "last_seen": "2026-12-15T13:29:24+00:00",
+   "last_seen": "2026-12-15T14:00:35+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-15T08:09:40+00:00",
    "posted_kind": "listed",
@@ -4674,7 +4696,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/magna-international-intern-it-infrastructure-and-engineering-4502632080",
-   "last_seen": "2026-12-15T13:29:24+00:00",
+   "last_seen": "2026-12-15T14:00:35+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T06:28:36+00:00",
    "posted_kind": "listed",
@@ -5264,6 +5286,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4500714968/",
+   "baseline": false,
+   "company": "Ola Electric",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T14:00:35+00:00",
+   "id": "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
+   "last_seen": "2026-12-15T14:00:35+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15T13:42:38+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Vehicle Engineering Intern",
+   "url": "https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/park-place-technologies-software-development-intern-4477101779": {
    "apply_url": "https://recruiting.ultipro.com/PAR1035PPTL/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13/OpportunityDetail?opportunityId=bade43a3-270f-49fa-b9c5-e2dd8d17c8d7&source=interndoor&ref=interndoor",
    "baseline": false,
@@ -5773,7 +5819,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/red-hat-apprentice-associate-software-engineer-4501459677",
-   "last_seen": "2026-12-15T13:29:24+00:00",
+   "last_seen": "2026-12-15T14:00:35+00:00",
    "location": "Pune - Tower 6",
    "posted": "2026-12-15T00:00:00+00:00",
    "posted_kind": "listed",
@@ -23238,7 +23284,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:26:14+00:00",
    "id": "li:4500707377",
-   "last_seen": "2026-12-15T13:26:14+00:00",
+   "last_seen": "2026-12-15T14:00:35+00:00",
    "location": "Tiruvallur, Tamil Nadu, India",
    "posted": "2026-12-15T12:58:28+00:00",
    "posted_kind": "posted",
@@ -26072,6 +26118,10 @@
    {
     "name": "GE Vernova",
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
+   },
+   {
+    "name": "Analog Devices",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External"
    }
   ]
  },
@@ -26169,7 +26219,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26190,7 +26240,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27147,7 +27197,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T17:13:47+00:00",
   "2026-12-13T17:20:13+00:00",
   "2026-12-13T17:26:42+00:00",
   "2026-12-13T17:32:57+00:00",
@@ -27446,7 +27495,8 @@
   "2026-12-15T13:23:35+00:00",
   "2026-12-15T13:26:14+00:00",
   "2026-12-15T13:27:52+00:00",
-  "2026-12-15T13:29:24+00:00"
+  "2026-12-15T13:29:24+00:00",
+  "2026-12-15T14:00:35+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -27491,8 +27541,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 526,
-   "note": "'intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 208; 'SDE' form 1: 102; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 69"
+   "fetched": 527,
+   "note": "'intern' form 1: 4; 'internship' form 1: 278; 'software development engineer' form 1: 209; 'SDE' form 1: 102; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 69"
   },
   "atlassian": {
    "capped": false,

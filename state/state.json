@@ -1636,7 +1636,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 1,
+   "count": 2,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -1756,7 +1756,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-15T21:32:32+00:00",
+   "last_seen": "2026-12-15T22:04:10+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3751,7 +3751,7 @@
    "elite": false,
    "first_seen": "2026-12-15T15:33:49+00:00",
    "id": "id:https://interndoor.com/jobs/gokwik-intern-ai-ats-keka-gokwik-163424",
-   "last_seen": "2026-12-15T21:32:32+00:00",
+   "last_seen": "2026-12-15T22:04:10+00:00",
    "location": "Bangalore, KA, India",
    "posted": "2026-12-15T13:42:19+00:00",
    "posted_kind": "listed",
@@ -5134,7 +5134,7 @@
    "elite": false,
    "first_seen": "2026-12-15T17:18:41+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-ai-automation-intern-4502693909",
-   "last_seen": "2026-12-15T21:32:32+00:00",
+   "last_seen": "2026-12-15T22:04:10+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:36:04+00:00",
    "posted_kind": "listed",
@@ -5158,7 +5158,7 @@
    "elite": false,
    "first_seen": "2026-12-15T17:18:41+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-genai-and-machine-learning-intern-4502702606",
-   "last_seen": "2026-12-15T21:32:32+00:00",
+   "last_seen": "2026-12-15T22:04:10+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:35:39+00:00",
    "posted_kind": "listed",
@@ -5206,7 +5206,7 @@
    "elite": false,
    "first_seen": "2026-12-15T19:19:08+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652",
-   "last_seen": "2026-12-15T21:32:32+00:00",
+   "last_seen": "2026-12-15T22:04:10+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:39:09+00:00",
    "posted_kind": "listed",
@@ -5465,7 +5465,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
-   "last_seen": "2026-12-15T21:32:32+00:00",
+   "last_seen": "2026-12-15T22:04:10+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T13:42:38+00:00",
    "posted_kind": "listed",
@@ -27696,7 +27696,6 @@
   "li:4502715608": "2026-12-15T17:48:26+00:00"
  },
  "scan_log": [
-  "2026-12-13T19:39:46+00:00",
   "2026-12-13T19:45:42+00:00",
   "2026-12-13T19:52:01+00:00",
   "2026-12-13T19:58:27+00:00",
@@ -27995,7 +27994,8 @@
   "2026-12-15T21:26:28+00:00",
   "2026-12-15T21:28:11+00:00",
   "2026-12-15T21:29:40+00:00",
-  "2026-12-15T21:32:32+00:00"
+  "2026-12-15T21:32:32+00:00",
+  "2026-12-15T22:04:10+00:00"
  ],
  "source_stats": {
   "ab:linear": {

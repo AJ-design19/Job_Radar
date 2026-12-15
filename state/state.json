@@ -1738,7 +1738,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2109,7 +2109,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/analog-devices-design-evaluation-intern-4500722232",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-15T12:23:03+00:00",
    "posted_kind": "listed",
@@ -3733,7 +3733,7 @@
    "elite": false,
    "first_seen": "2026-12-15T15:33:49+00:00",
    "id": "id:https://interndoor.com/jobs/gokwik-intern-ai-ats-keka-gokwik-163424",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "Bangalore, KA, India",
    "posted": "2026-12-15T13:42:19+00:00",
    "posted_kind": "listed",
@@ -4540,7 +4540,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/kodo-data-science-ai-intern-4501451604",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-15T08:09:40+00:00",
    "posted_kind": "listed",
@@ -4752,7 +4752,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/magna-international-intern-it-infrastructure-and-engineering-4502632080",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T06:28:36+00:00",
    "posted_kind": "listed",
@@ -5107,6 +5107,54 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/motorola-solutions-ai-automation-intern-4502693909": {
+   "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/AI-Automation---Intern_R71000/apply/autofillWithResume?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Motorola Solutions",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T17:18:41+00:00",
+   "id": "id:https://interndoor.com/jobs/motorola-solutions-ai-automation-intern-4502693909",
+   "last_seen": "2026-12-15T17:18:41+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15T16:36:04+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 6,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Automation Intern",
+   "url": "https://interndoor.com/jobs/motorola-solutions-ai-automation-intern-4502693909",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/motorola-solutions-genai-and-machine-learning-intern-4502702606": {
+   "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256/apply/autofillWithResume?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Motorola Solutions",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T17:18:41+00:00",
+   "id": "id:https://interndoor.com/jobs/motorola-solutions-genai-and-machine-learning-intern-4502702606",
+   "last_seen": "2026-12-15T17:18:41+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15T16:35:39+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 6,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "GenAI & Machine Learning Intern",
+   "url": "https://interndoor.com/jobs/motorola-solutions-genai-and-machine-learning-intern-4502702606",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/msd-digital-human-health-intern-4491704088": {
    "apply_url": "https://jobs.msd.com/gb/en/job/MSD1GBR427220ENGB/Digital-Human-Health-Intern?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor",
    "baseline": false,
@@ -5351,7 +5399,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T13:42:38+00:00",
    "posted_kind": "listed",
@@ -23410,7 +23458,7 @@
    "elite": false,
    "first_seen": "2026-12-15T16:46:42+00:00",
    "id": "li:4500732942",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "India",
    "posted": "2026-12-15T16:36:00+00:00",
    "posted_kind": "posted",
@@ -25113,7 +25161,7 @@
    "elite": false,
    "first_seen": "2026-12-15T16:46:42+00:00",
    "id": "li:4501499454",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "India",
    "posted": "2026-12-15T16:23:00+00:00",
    "posted_kind": "posted",
@@ -25692,7 +25740,7 @@
    "elite": false,
    "first_seen": "2026-12-15T16:46:42+00:00",
    "id": "li:4502693909",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:35:00+00:00",
    "posted_kind": "posted",
@@ -25715,7 +25763,7 @@
    "elite": false,
    "first_seen": "2026-12-15T16:46:42+00:00",
    "id": "li:4502702606",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:35:00+00:00",
    "posted_kind": "posted",
@@ -25737,7 +25785,7 @@
    "elite": false,
    "first_seen": "2026-12-15T16:46:42+00:00",
    "id": "li:4502708571",
-   "last_seen": "2026-12-15T16:46:42+00:00",
+   "last_seen": "2026-12-15T17:18:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:44:00+00:00",
    "posted_kind": "posted",
@@ -26406,6 +26454,10 @@
    {
     "name": "Analog Devices",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External"
+   },
+   {
+    "name": "Motorola Solutions",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers"
    }
   ]
  },
@@ -26438,7 +26490,7 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26464,7 +26516,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -27484,7 +27536,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T18:09:29+00:00",
   "2026-12-13T18:10:29+00:00",
   "2026-12-13T18:11:29+00:00",
   "2026-12-13T18:12:29+00:00",
@@ -27783,7 +27834,8 @@
   "2026-12-15T15:37:05+00:00",
   "2026-12-15T15:42:14+00:00",
   "2026-12-15T16:14:20+00:00",
-  "2026-12-15T16:46:42+00:00"
+  "2026-12-15T16:46:42+00:00",
+  "2026-12-15T17:18:41+00:00"
  ],
  "source_stats": {
   "ab:linear": {

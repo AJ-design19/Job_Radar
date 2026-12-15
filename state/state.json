@@ -756,7 +756,7 @@
  },
  "discovery": {
   "count": 0,
-  "day": "2026-12-14",
+  "day": "2026-12-15",
   "init": true,
   "seen": [
    "https://news.google.com/rss/articles/CBMickFVX3lxTFA5RVJtZTFwd2JJcy1JMmVqYnE3WFZCdkpoS1l2czhRMFF5QjdBMVFnUmRBQkcyZnN1YVRQMkxTVngtQ2hsek1Tdldnd1k1UmZ3WEh3MXRiU3A3WmctYlpiMmE0ZHo5VGFPY09oSTNWV25hdw?oc=5",
@@ -1589,6 +1589,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 78,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1689,7 +1693,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-14T23:03:37+00:00",
+   "last_seen": "2026-12-14T23:36:20+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3135,7 +3139,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/fanatics-intern-software-engineer-4500974754",
-   "last_seen": "2026-12-14T23:03:37+00:00",
+   "last_seen": "2026-12-14T23:36:20+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-14T11:03:21+00:00",
    "posted_kind": "listed",
@@ -4227,7 +4231,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499959862",
-   "last_seen": "2026-12-14T23:03:37+00:00",
+   "last_seen": "2026-12-14T23:36:20+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-14T11:27:40+00:00",
    "posted_kind": "listed",
@@ -4251,7 +4255,7 @@
    "elite": false,
    "first_seen": "2026-12-14T12:56:45+00:00",
    "id": "id:https://interndoor.com/jobs/ibm-software-engineer-intern-4499960921",
-   "last_seen": "2026-12-14T23:03:37+00:00",
+   "last_seen": "2026-12-14T23:36:20+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-14T11:27:31+00:00",
    "posted_kind": "listed",
@@ -26333,7 +26337,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -26934,7 +26938,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T16:42:04+00:00",
   "2026-12-13T16:48:24+00:00",
   "2026-12-13T16:54:41+00:00",
   "2026-12-13T17:01:02+00:00",
@@ -27233,7 +27236,8 @@
   "2026-12-14T22:56:57+00:00",
   "2026-12-14T22:58:22+00:00",
   "2026-12-14T22:59:51+00:00",
-  "2026-12-14T23:03:37+00:00"
+  "2026-12-14T23:03:37+00:00",
+  "2026-12-14T23:36:20+00:00"
  ],
  "source_stats": {
   "ab:linear": {

@@ -162,6 +162,7 @@
   "criclivein|frontenddeveloperintern": "2026-12-13T05:36:54+00:00",
   "criclivein|fullstackdeveloperintern": "2026-12-12T12:43:58+00:00",
   "criclivein|machinelearningintern": "2026-12-12T14:53:06+00:00",
+  "criclivein|reactnativedeveloperintern": "2026-12-15T14:31:34+00:00",
   "criclivein|softwaredeveloperinternship": "2026-12-14T15:24:19+00:00",
   "criclivein|webdeveloperintern": "2026-12-12T13:25:41+00:00",
   "crizacltd|businessdevelopmentandmarketresearchintern": "2026-12-04T04:39:19+00:00",
@@ -1707,7 +1708,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-15T14:00:35+00:00",
+   "last_seen": "2026-12-15T14:31:34+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2078,7 +2079,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/analog-devices-design-evaluation-intern-4500722232",
-   "last_seen": "2026-12-15T14:00:35+00:00",
+   "last_seen": "2026-12-15T14:31:34+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-15T12:23:03+00:00",
    "posted_kind": "listed",
@@ -3624,7 +3625,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5057853",
-   "last_seen": "2026-12-15T14:00:35+00:00",
+   "last_seen": "2026-12-15T14:31:34+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-15T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3781,7 +3782,7 @@
    "first_seen": "2026-11-05T17:37:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-4476659326",
    "last_checked": "2026-11-28T02:31:12+00:00",
-   "last_seen": "2026-12-15T14:00:35+00:00",
+   "last_seen": "2026-12-15T14:31:34+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-05T11:46:40+00:00",
    "posted_kind": "listed",
@@ -4484,7 +4485,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/kodo-data-science-ai-intern-4501451604",
-   "last_seen": "2026-12-15T14:00:35+00:00",
+   "last_seen": "2026-12-15T14:31:34+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-15T08:09:40+00:00",
    "posted_kind": "listed",
@@ -4696,7 +4697,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/magna-international-intern-it-infrastructure-and-engineering-4502632080",
-   "last_seen": "2026-12-15T14:00:35+00:00",
+   "last_seen": "2026-12-15T14:31:34+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T06:28:36+00:00",
    "posted_kind": "listed",
@@ -5295,7 +5296,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
-   "last_seen": "2026-12-15T14:00:35+00:00",
+   "last_seen": "2026-12-15T14:31:34+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T13:42:38+00:00",
    "posted_kind": "listed",
@@ -5819,7 +5820,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/red-hat-apprentice-associate-software-engineer-4501459677",
-   "last_seen": "2026-12-15T14:00:35+00:00",
+   "last_seen": "2026-12-15T14:31:34+00:00",
    "location": "Pune - Tower 6",
    "posted": "2026-12-15T00:00:00+00:00",
    "posted_kind": "listed",
@@ -23298,6 +23299,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500721918": {
+   "baseline": false,
+   "company": "Criclive.in",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T14:31:34+00:00",
+   "id": "li:4500721918",
+   "last_seen": "2026-12-15T14:31:34+00:00",
+   "location": "Patna, Bihar, India",
+   "posted": "2026-12-15T14:04:50+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "React Native Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500721918",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4500803396": {
    "baseline": false,
    "company": "Stellar Forensic",
@@ -26127,7 +26150,7 @@
  },
  "programs": {
   "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TUjRzR0tzSVdPWlpTUW56ZWlrYV9VdlRRN0dIbktnYU82bXhKQ1RGNTBJTXp3WmxzLWxj?oc=5"
@@ -26219,7 +26242,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26240,7 +26263,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26327,7 +26350,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -26610,7 +26633,7 @@
    "pages": {}
   },
   "Meta internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QjZnX2VzaGMzMWR6T19jOFp6dkhaRHd5eTZHdndDWElKSVE3djVYYkRlaTZwRWhRSXQxMktfZmF6UmZHeVJsN3llejNFVHN6NVRHTGhvUFI4c2lCOHdsRUVvV3lEeDVvdFQ0?oc=5",
@@ -26783,7 +26806,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27197,7 +27220,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T17:20:13+00:00",
   "2026-12-13T17:26:42+00:00",
   "2026-12-13T17:32:57+00:00",
   "2026-12-13T17:39:40+00:00",
@@ -27496,7 +27518,8 @@
   "2026-12-15T13:26:14+00:00",
   "2026-12-15T13:27:52+00:00",
   "2026-12-15T13:29:24+00:00",
-  "2026-12-15T14:00:35+00:00"
+  "2026-12-15T14:00:35+00:00",
+  "2026-12-15T14:31:34+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -27706,7 +27729,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 4,
+   "fetched": 1,
    "note": ""
   },
   "lv:cred": {

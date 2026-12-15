@@ -485,6 +485,8 @@
   "mondelzinternational|tastethefuturetechinternmds": "2026-11-25T12:51:59+00:00",
   "mondelzinternational|technicalintern": "2026-11-16T13:33:57+00:00",
   "monsoonfishincuxuidesignagency|fullstackdevelopmentinternaifirst": "2026-12-11T15:10:29+00:00",
+  "motorolasolutions|aiautomationintern": "2026-12-15T16:46:42+00:00",
+  "motorolasolutions|genaimachinelearningintern": "2026-12-15T16:46:42+00:00",
   "msd|digitalhumanhealthintern": "2026-11-17T17:23:58+00:00",
   "mysiviycw22|aiautomationintern": "2026-12-08T07:10:05+00:00",
   "myyuno|aiagentsengineerintern": "2026-12-09T13:10:54+00:00",
@@ -753,6 +755,7 @@
   "whiterapps|flutterdeveloperintern": "2026-12-06T11:15:34+00:00",
   "whiterapps|flutterdeveloperinternbloc": "2026-12-07T14:48:58+00:00",
   "whiterapps|flutterdeveloperinternios": "2026-12-11T03:12:31+00:00",
+  "xandercontinentalllp|frontenddeveloperintern": "2026-12-15T16:46:42+00:00",
   "xandercontinentalllp|uiuxintern": "2026-12-15T13:23:35+00:00",
   "yellowsensetechnologies|aimlinternindorecitybasedonly": "2026-12-07T06:23:03+00:00",
   "zaldern|aimlinternagenticaiautomation": "2026-12-13T23:26:58+00:00",
@@ -1735,7 +1738,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-15T16:14:20+00:00",
+   "last_seen": "2026-12-15T16:46:42+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2106,7 +2109,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/analog-devices-design-evaluation-intern-4500722232",
-   "last_seen": "2026-12-15T16:14:20+00:00",
+   "last_seen": "2026-12-15T16:46:42+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-15T12:23:03+00:00",
    "posted_kind": "listed",
@@ -3730,7 +3733,7 @@
    "elite": false,
    "first_seen": "2026-12-15T15:33:49+00:00",
    "id": "id:https://interndoor.com/jobs/gokwik-intern-ai-ats-keka-gokwik-163424",
-   "last_seen": "2026-12-15T16:14:20+00:00",
+   "last_seen": "2026-12-15T16:46:42+00:00",
    "location": "Bangalore, KA, India",
    "posted": "2026-12-15T13:42:19+00:00",
    "posted_kind": "listed",
@@ -3834,7 +3837,7 @@
    "first_seen": "2026-11-05T17:37:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-4476659326",
    "last_checked": "2026-11-28T02:31:12+00:00",
-   "last_seen": "2026-12-15T16:14:20+00:00",
+   "last_seen": "2026-12-15T16:46:42+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-05T11:46:40+00:00",
    "posted_kind": "listed",
@@ -4537,7 +4540,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/kodo-data-science-ai-intern-4501451604",
-   "last_seen": "2026-12-15T16:14:20+00:00",
+   "last_seen": "2026-12-15T16:46:42+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-15T08:09:40+00:00",
    "posted_kind": "listed",
@@ -4749,7 +4752,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/magna-international-intern-it-infrastructure-and-engineering-4502632080",
-   "last_seen": "2026-12-15T16:14:20+00:00",
+   "last_seen": "2026-12-15T16:46:42+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T06:28:36+00:00",
    "posted_kind": "listed",
@@ -5348,7 +5351,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
-   "last_seen": "2026-12-15T16:14:20+00:00",
+   "last_seen": "2026-12-15T16:46:42+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T13:42:38+00:00",
    "posted_kind": "listed",
@@ -23399,6 +23402,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4500732942": {
+   "baseline": false,
+   "company": "SunsysTechsol Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T16:46:42+00:00",
+   "id": "li:4500732942",
+   "last_seen": "2026-12-15T16:46:42+00:00",
+   "location": "India",
+   "posted": "2026-12-15T16:36:00+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "DevOps Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4500732942",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4500742243": {
    "baseline": false,
    "company": "Rooftop",
@@ -25080,6 +25105,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4501499454": {
+   "baseline": false,
+   "company": "Xander Continental LLP",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T16:46:42+00:00",
+   "id": "li:4501499454",
+   "last_seen": "2026-12-15T16:46:42+00:00",
+   "location": "India",
+   "posted": "2026-12-15T16:23:00+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Frontend Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4501499454",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4501502458": {
    "alerted_at": "2026-12-11T18:00:44+00:00",
    "baseline": false,
@@ -25633,6 +25680,74 @@
    "stipend_inr_month": null,
    "title": "FULLSTACK WEB DEVELOPMENT INTERN",
    "url": "https://www.linkedin.com/jobs/view/4501993714",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4502693909": {
+   "alerted_at": "2026-12-15T16:46:42+00:00",
+   "baseline": false,
+   "company": "Motorola Solutions",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T16:46:42+00:00",
+   "id": "li:4502693909",
+   "last_seen": "2026-12-15T16:46:42+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15T16:35:00+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Automation - Intern",
+   "url": "https://www.linkedin.com/jobs/view/4502693909",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4502702606": {
+   "alerted_at": "2026-12-15T16:46:42+00:00",
+   "baseline": false,
+   "company": "Motorola Solutions",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T16:46:42+00:00",
+   "id": "li:4502702606",
+   "last_seen": "2026-12-15T16:46:42+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15T16:35:00+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "GenAI & Machine Learning Intern",
+   "url": "https://www.linkedin.com/jobs/view/4502702606",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4502708571": {
+   "baseline": false,
+   "company": "Antyl_AI",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T16:46:42+00:00",
+   "id": "li:4502708571",
+   "last_seen": "2026-12-15T16:46:42+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15T16:44:00+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "LLM_AI Intern",
+   "url": "https://www.linkedin.com/jobs/view/4502708571",
    "verifiable": false,
    "watch": ""
   },
@@ -26323,7 +26438,7 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26349,7 +26464,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -26388,7 +26503,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26715,7 +26830,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27369,7 +27484,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T18:04:52+00:00",
   "2026-12-13T18:09:29+00:00",
   "2026-12-13T18:10:29+00:00",
   "2026-12-13T18:11:29+00:00",
@@ -27668,7 +27782,8 @@
   "2026-12-15T15:35:26+00:00",
   "2026-12-15T15:37:05+00:00",
   "2026-12-15T15:42:14+00:00",
-  "2026-12-15T16:14:20+00:00"
+  "2026-12-15T16:14:20+00:00",
+  "2026-12-15T16:46:42+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -27878,7 +27993,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 10,
    "note": ""
   },
   "lv:cred": {

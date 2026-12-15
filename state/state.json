@@ -1735,7 +1735,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-15T15:42:14+00:00",
+   "last_seen": "2026-12-15T16:14:20+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2106,7 +2106,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/analog-devices-design-evaluation-intern-4500722232",
-   "last_seen": "2026-12-15T15:42:14+00:00",
+   "last_seen": "2026-12-15T16:14:20+00:00",
    "location": "Greater Bengaluru Area",
    "posted": "2026-12-15T12:23:03+00:00",
    "posted_kind": "listed",
@@ -3730,7 +3730,7 @@
    "elite": false,
    "first_seen": "2026-12-15T15:33:49+00:00",
    "id": "id:https://interndoor.com/jobs/gokwik-intern-ai-ats-keka-gokwik-163424",
-   "last_seen": "2026-12-15T15:42:14+00:00",
+   "last_seen": "2026-12-15T16:14:20+00:00",
    "location": "Bangalore, KA, India",
    "posted": "2026-12-15T13:42:19+00:00",
    "posted_kind": "listed",
@@ -3834,7 +3834,7 @@
    "first_seen": "2026-11-05T17:37:01+00:00",
    "id": "id:https://interndoor.com/jobs/harman-india-intern-4476659326",
    "last_checked": "2026-11-28T02:31:12+00:00",
-   "last_seen": "2026-12-15T15:42:14+00:00",
+   "last_seen": "2026-12-15T16:14:20+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-05T11:46:40+00:00",
    "posted_kind": "listed",
@@ -4537,7 +4537,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/kodo-data-science-ai-intern-4501451604",
-   "last_seen": "2026-12-15T15:42:14+00:00",
+   "last_seen": "2026-12-15T16:14:20+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-15T08:09:40+00:00",
    "posted_kind": "listed",
@@ -4749,7 +4749,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/magna-international-intern-it-infrastructure-and-engineering-4502632080",
-   "last_seen": "2026-12-15T15:42:14+00:00",
+   "last_seen": "2026-12-15T16:14:20+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T06:28:36+00:00",
    "posted_kind": "listed",
@@ -5348,7 +5348,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
-   "last_seen": "2026-12-15T15:42:14+00:00",
+   "last_seen": "2026-12-15T16:14:20+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T13:42:38+00:00",
    "posted_kind": "listed",
@@ -26388,7 +26388,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26715,7 +26715,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26761,7 +26761,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -27369,7 +27369,6 @@
   "li:4501950843": "2026-12-14T12:56:45+00:00"
  },
  "scan_log": [
-  "2026-12-13T17:58:29+00:00",
   "2026-12-13T18:04:52+00:00",
   "2026-12-13T18:09:29+00:00",
   "2026-12-13T18:10:29+00:00",
@@ -27668,7 +27667,8 @@
   "2026-12-15T15:33:49+00:00",
   "2026-12-15T15:35:26+00:00",
   "2026-12-15T15:37:05+00:00",
-  "2026-12-15T15:42:14+00:00"
+  "2026-12-15T15:42:14+00:00",
+  "2026-12-15T16:14:20+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -27713,8 +27713,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 527,
-   "note": "'intern' form 1: 4; 'internship' form 1: 278; 'software development engineer' form 1: 209; 'SDE' form 1: 102; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 69"
+   "fetched": 528,
+   "note": "'intern' form 1: 4; 'internship' form 1: 279; 'software development engineer' form 1: 210; 'SDE' form 1: 102; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 69"
   },
   "atlassian": {
    "capped": false,
@@ -27878,7 +27878,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 3,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

@@ -1,4 +1,4 @@
-# Internship opportunity tracker - 14 Dec 2026
+# Internship opportunity tracker - 15 Dec 2026
 Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical' = usual pattern, check the official page.
 
 ## Check / apply now
@@ -30,8 +30,12 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 - **NVIDIA, Qualcomm, Texas Instruments, Samsung R&D** [B] check posting · usually Aug, Sep, Oct, Nov, Dec - NVIDIA is read directly; Qualcomm comes via InternScan _(typical)_ · where: each careers page
   - 🔗 [System Software Engineering Intern - Spring 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineering-Intern---Spring-2027_JR2030374-1) · India, Bengaluru
   - 🔗 [Software Engineering Intern](https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453) · Greater Hyderabad Area
-  - 🔗 [Interim Engineering Intern_2027_SW](https://www.linkedin.com/jobs/view/4499713453) · Greater Hyderabad Area
+  - 🔗 [Interim Engineering Intern_2027_HW](https://www.linkedin.com/jobs/view/4440743863) · Bengaluru, Karnataka, India
 - **Product startups: Razorpay, CRED, Meesho, Swiggy, Zomato, Groww, PhonePe** [B] check posting · usually Sep, Oct, Nov, Dec - CRED and Meesho are read directly _(typical)_ · where: each careers page
+- **AWS Winter Hacks (Bharat Builds Tour)** [Program] university students in India, 18+ (open to 2028) · usually Dec - online, 17 to 20 Dec 2026, teams of 1 to 4, free; top 10 students get a fast-track Amazon interview. One tour signup covers all events _(reported)_ · where: wemakedevs.org/aws/winter
+- **Salesforce Futureforce internships (India)** [Program] 3rd-year B.Tech · usually Dec, Jan - a summary listed the Summer 2027 internship as open in Dec 2026 (Bengaluru/Hyderabad); check the Salesforce careers page _(reported)_ · where: Salesforce careers
+- **Morgan Stanley Code to Give** [Program] check edition · usually Jan, Feb - virtual social-impact hackathon; expected Jan to Feb 2027; can lead to Summer Analyst interviews _(typical)_ · where: Morgan Stanley
+- **Infosys HackWithInfy** [Program] check edition · usually Feb - expected Feb 2027; individual coding contest with pre-placement interviews _(typical)_ · where: HackerRank / Infosys
 - **Goldman Sachs India Hackathon** [Program] 2027 or 2028 graduates · usually Mar, Apr, May - 12-hour contest; winners get a pre-placement interview _(reported)_ · where: Unstop
 - **The Big Code (Google)** [Program] check edition · usually Feb, Mar - 2026 deadline was 12 Mar; Rs 6 lakh prize pool _(reported)_ · where: Unstop
 - **Uber HackTag** [Program] check edition · usually Feb, Mar - past editions ran Feb to Mar; radar watches news _(typical)_ · where: Unstop
@@ -40,6 +44,7 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 
 ## Later in the year
 - **Amazon SDE Intern (India)** [A] current round: 2027 graduates, NOT your batch · usually Aug, Sep, Oct - 6-month internship; radar reads amazon.jobs and flags a 2028-batch round _(confirmed)_ · where: amazon.jobs
+  - 🔗 [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) · Bengaluru, Karnataka, IND
   - 🔗 [Data Scientist I Intern](https://interndoor.com/jobs/amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572) · Chennai, Tamil Nadu, IND
 - **Google Software Engineering Intern, Summer 2027** [A] 2027 and 2028 penultimate · usually May, Jun - applications closed around 28 Jun 2026; you are already in this process, so prepare. Next cycle opens around Jun 2027 _(reported)_ · where: Google careers
   - 🔗 [Forward Deployed Engineer Intern](https://interndoor.com/jobs/google-forward-deployed-engineer-intern-2027-4489727942) · Bengaluru, Karnataka, India
@@ -48,6 +53,10 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 - **Walmart Global Tech summer intern** [A] check posting · usually Aug, Sep, Oct - InternScan covers Walmart Global Tech _(typical)_ · where: Walmart careers
   - 🔗 [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) · IN KA BANGALORE Home Office Building 10
 - **[Flipkart GRiD](https://flipkartearlycareers.hirepro.in/)** [Program] 8.0 accepted 2027 to 2030 batches · usually Jun, Jul - 8.0 registration ran about 19 Jun to 12 Jul 2026, so the next one is around Jun 2027 _(confirmed)_ · where: Flipkart Early Careers
+- **HackOn with Amazon** [Program] 2028 batch (per a summary; check CGPA rule) · usually May - season 7 expected around May 2027; leads to SDE internship / full-time PPIs. Team event from the same college _(typical)_ · where: Amazon / Unstop
+- **JPMorgan Code for Good (India)** [Program] check edition · usually Aug - expected Aug 2027; coding test then a 24 to 48 hour team build; main SWE internship funnel _(typical)_ · where: JPMorgan
+- **Adobe University Hackathon** [Program] teams of 2 to 3 from the same college · usually Aug, Sep - expected Aug to Sep 2027; leads to pre-placement internship interviews _(typical)_ · where: Adobe
+- **TCS CodeVita** [Program] check edition · usually Jul, Aug, Sep - expected Jul to Sep 2027; top coders get direct interviews for TCS Prime, Digital and Innovation Labs _(typical)_ · where: TCS
 - **Amazon Propel Program (APP)** [Program] pre-final year students - online challenge and learning modules, with a chance at an Amazon internship _(reported)_ · where: Amazon
 - **Walmart Sparkathon** [Program] check edition · usually Aug, Sep, Oct - radar watches news _(typical)_ · where: Unstop
 - **Amazon ML Challenge and HackOn** [Program] check edition · usually Aug, Sep, Oct - contest-based route to Amazon interviews _(typical)_ · where: Unstop
@@ -67,3 +76,4 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 - **Google WE Program (TalentSprint)** [Women] women engineering students; 2-year programme - supported by Google; Cohort 7 applications were listed as open. Check the page for the current deadline and eligible years _(reported)_ · where: we.talentsprint.com
 - **Google India Women in STEM Scholarship** [Women] check edition · usually Sep, Oct, Nov - the 2026 edition was listed with a 6 Nov 2026 deadline on a third-party site (not confirmed on a Google page); the radar watches news for the next one _(reported)_ · where: Google India
 - **Microsoft Engage and Codess** [Women] Engage targets 2nd-year students · usually Feb, Mar, Apr - top Engage performers are interviewed for Codess or internships _(reported)_ · where: Microsoft
+- **LinkedIn Wintathon / CoachIn** [Women] check edition · usually Jan, Feb, Mar - expected early 2027; diversity coding/ideation events feeding LinkedIn SWE internship pipelines _(typical)_ · where: LinkedIn India

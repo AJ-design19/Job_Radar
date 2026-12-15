@@ -486,7 +486,9 @@
   "mondelzinternational|technicalintern": "2026-11-16T13:33:57+00:00",
   "monsoonfishincuxuidesignagency|fullstackdevelopmentinternaifirst": "2026-12-11T15:10:29+00:00",
   "motorolasolutions|aiautomationintern": "2026-12-15T16:46:42+00:00",
+  "motorolasolutions|datainfrastructureintern": "2026-12-15T18:22:26+00:00",
   "motorolasolutions|genaimachinelearningintern": "2026-12-15T16:46:42+00:00",
+  "motorolasolutions|incentivecompensationtrainee": "2026-12-15T18:22:26+00:00",
   "msd|digitalhumanhealthintern": "2026-11-17T17:23:58+00:00",
   "mysiviycw22|aiautomationintern": "2026-12-08T07:10:05+00:00",
   "myyuno|aiagentsengineerintern": "2026-12-09T13:10:54+00:00",
@@ -1632,6 +1634,10 @@
   ]
  },
  "failures": {
+  "linkedin": {
+   "count": 1,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
    "count": 80,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1740,7 +1746,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-15T17:50:15+00:00",
+   "last_seen": "2026-12-15T18:22:26+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3735,7 +3741,7 @@
    "elite": false,
    "first_seen": "2026-12-15T15:33:49+00:00",
    "id": "id:https://interndoor.com/jobs/gokwik-intern-ai-ats-keka-gokwik-163424",
-   "last_seen": "2026-12-15T17:50:15+00:00",
+   "last_seen": "2026-12-15T18:22:26+00:00",
    "location": "Bangalore, KA, India",
    "posted": "2026-12-15T13:42:19+00:00",
    "posted_kind": "listed",
@@ -4542,7 +4548,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/kodo-data-science-ai-intern-4501451604",
-   "last_seen": "2026-12-15T17:50:15+00:00",
+   "last_seen": "2026-12-15T18:22:26+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-15T08:09:40+00:00",
    "posted_kind": "listed",
@@ -4754,7 +4760,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/magna-international-intern-it-infrastructure-and-engineering-4502632080",
-   "last_seen": "2026-12-15T17:50:15+00:00",
+   "last_seen": "2026-12-15T18:22:26+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T06:28:36+00:00",
    "posted_kind": "listed",
@@ -5118,7 +5124,7 @@
    "elite": false,
    "first_seen": "2026-12-15T17:18:41+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-ai-automation-intern-4502693909",
-   "last_seen": "2026-12-15T17:50:15+00:00",
+   "last_seen": "2026-12-15T18:22:26+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:36:04+00:00",
    "posted_kind": "listed",
@@ -5142,7 +5148,7 @@
    "elite": false,
    "first_seen": "2026-12-15T17:18:41+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-genai-and-machine-learning-intern-4502702606",
-   "last_seen": "2026-12-15T17:50:15+00:00",
+   "last_seen": "2026-12-15T18:22:26+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:35:39+00:00",
    "posted_kind": "listed",
@@ -5154,6 +5160,54 @@
    "stipend_inr_month": null,
    "title": "GenAI & Machine Learning Intern",
    "url": "https://interndoor.com/jobs/motorola-solutions-genai-and-machine-learning-intern-4502702606",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/motorola-solutions-internship-trainee-data-infrastructure-4502696654": {
+   "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295/apply/autofillWithResume?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Motorola Solutions",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T18:22:26+00:00",
+   "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-trainee-data-infrastructure-4502696654",
+   "last_seen": "2026-12-15T18:22:26+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15T16:36:58+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Data Infrastructure Intern",
+   "url": "https://interndoor.com/jobs/motorola-solutions-internship-trainee-data-infrastructure-4502696654",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4502696652/",
+   "baseline": false,
+   "company": "Motorola Solutions",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-15T18:22:26+00:00",
+   "id": "id:https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652",
+   "last_seen": "2026-12-15T18:22:26+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15T16:39:09+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Incentive compensation Trainee",
+   "url": "https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652",
    "verifiable": false,
    "watch": ""
   },
@@ -5401,7 +5455,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
-   "last_seen": "2026-12-15T17:50:15+00:00",
+   "last_seen": "2026-12-15T18:22:26+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T13:42:38+00:00",
    "posted_kind": "listed",
@@ -26625,7 +26679,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27246,6 +27300,7 @@
   "id:https://interndoor.com/jobs/fox-corporation-intern-video-engineer-4496597973": "2026-12-01T11:34:40+00:00",
   "id:https://interndoor.com/jobs/fox-corporation-intern-video-engineering-4496713290": "2026-12-01T11:34:40+00:00",
   "id:https://interndoor.com/jobs/ge-healthcare-graduate-engineer-trainee-4484971840": "2026-12-08T19:08:35+00:00",
+  "id:https://interndoor.com/jobs/harman-india-dsp-embedded-intern-4500744897": "2026-12-15T18:22:26+00:00",
   "id:https://interndoor.com/jobs/harman-india-embedded-intern-4492699807": "2026-11-24T13:08:56+00:00",
   "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-embedded-eng-4479817557": "2026-12-10T14:43:03+00:00",
   "id:https://interndoor.com/jobs/impact-analytics-production-support-engineer-intern-ats-keka-impactanalytics-95511": "2026-11-16T16:25:57+00:00",
@@ -27608,7 +27663,6 @@
   "li:4502715608": "2026-12-15T17:48:26+00:00"
  },
  "scan_log": [
-  "2026-12-13T18:19:55+00:00",
   "2026-12-13T18:26:09+00:00",
   "2026-12-13T18:32:22+00:00",
   "2026-12-13T18:38:59+00:00",
@@ -27907,7 +27961,8 @@
   "2026-12-15T17:45:20+00:00",
   "2026-12-15T17:46:55+00:00",
   "2026-12-15T17:48:26+00:00",
-  "2026-12-15T17:50:15+00:00"
+  "2026-12-15T17:50:15+00:00",
+  "2026-12-15T18:22:26+00:00"
  ],
  "source_stats": {
   "ab:linear": {

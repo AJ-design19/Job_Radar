@@ -1635,10 +1635,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 81,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1764,7 +1760,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-15T19:49:34+00:00",
+   "last_seen": "2026-12-15T20:21:24+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3759,7 +3755,7 @@
    "elite": false,
    "first_seen": "2026-12-15T15:33:49+00:00",
    "id": "id:https://interndoor.com/jobs/gokwik-intern-ai-ats-keka-gokwik-163424",
-   "last_seen": "2026-12-15T19:49:34+00:00",
+   "last_seen": "2026-12-15T20:21:24+00:00",
    "location": "Bangalore, KA, India",
    "posted": "2026-12-15T13:42:19+00:00",
    "posted_kind": "listed",
@@ -4566,7 +4562,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/kodo-data-science-ai-intern-4501451604",
-   "last_seen": "2026-12-15T19:49:34+00:00",
+   "last_seen": "2026-12-15T20:21:24+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-15T08:09:40+00:00",
    "posted_kind": "listed",
@@ -4778,7 +4774,7 @@
    "elite": false,
    "first_seen": "2026-12-15T13:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/magna-international-intern-it-infrastructure-and-engineering-4502632080",
-   "last_seen": "2026-12-15T19:49:34+00:00",
+   "last_seen": "2026-12-15T20:21:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T06:28:36+00:00",
    "posted_kind": "listed",
@@ -5142,7 +5138,7 @@
    "elite": false,
    "first_seen": "2026-12-15T17:18:41+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-ai-automation-intern-4502693909",
-   "last_seen": "2026-12-15T19:49:34+00:00",
+   "last_seen": "2026-12-15T20:21:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:36:04+00:00",
    "posted_kind": "listed",
@@ -5166,7 +5162,7 @@
    "elite": false,
    "first_seen": "2026-12-15T17:18:41+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-genai-and-machine-learning-intern-4502702606",
-   "last_seen": "2026-12-15T19:49:34+00:00",
+   "last_seen": "2026-12-15T20:21:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:35:39+00:00",
    "posted_kind": "listed",
@@ -5190,7 +5186,7 @@
    "elite": false,
    "first_seen": "2026-12-15T19:19:08+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-trainee-data-infrastructure-4502696654",
-   "last_seen": "2026-12-15T19:49:34+00:00",
+   "last_seen": "2026-12-15T20:21:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:36:58+00:00",
    "posted_kind": "listed",
@@ -5214,7 +5210,7 @@
    "elite": false,
    "first_seen": "2026-12-15T19:19:08+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652",
-   "last_seen": "2026-12-15T19:49:34+00:00",
+   "last_seen": "2026-12-15T20:21:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:39:09+00:00",
    "posted_kind": "listed",
@@ -5473,7 +5469,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
-   "last_seen": "2026-12-15T19:49:34+00:00",
+   "last_seen": "2026-12-15T20:21:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T13:42:38+00:00",
    "posted_kind": "listed",
@@ -26641,7 +26637,7 @@
    }
   },
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27287,7 +27283,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27658,6 +27654,7 @@
   "li:4500689396": "2026-12-10T09:54:38+00:00",
   "li:4500692338": "2026-12-10T09:48:36+00:00",
   "li:4500699503": "2026-12-10T11:17:22+00:00",
+  "li:4500776517": "2026-12-15T20:21:24+00:00",
   "li:4500815322": "2026-12-10T11:37:22+00:00",
   "li:4500901485": "2026-12-13T04:39:32+00:00",
   "li:4500903812": "2026-12-13T10:23:49+00:00",
@@ -27703,7 +27700,6 @@
   "li:4502715608": "2026-12-15T17:48:26+00:00"
  },
  "scan_log": [
-  "2026-12-13T18:51:41+00:00",
   "2026-12-13T18:58:13+00:00",
   "2026-12-13T19:04:06+00:00",
   "2026-12-13T19:10:40+00:00",
@@ -28002,7 +27998,8 @@
   "2026-12-15T19:21:34+00:00",
   "2026-12-15T19:23:03+00:00",
   "2026-12-15T19:24:35+00:00",
-  "2026-12-15T19:49:34+00:00"
+  "2026-12-15T19:49:34+00:00",
+  "2026-12-15T20:21:24+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -28212,7 +28209,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 1,
+   "fetched": 6,
    "note": ""
   },
   "lv:cred": {

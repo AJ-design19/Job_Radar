@@ -1791,7 +1791,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-16T19:39:51+00:00",
+   "last_seen": "2026-12-16T20:11:36+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1926,7 +1926,7 @@
    "elite": false,
    "first_seen": "2026-12-16T13:13:13+00:00",
    "id": "id:https://interndoor.com/jobs/abhi-loans-software-engineering-intern-4502140001",
-   "last_seen": "2026-12-16T19:39:51+00:00",
+   "last_seen": "2026-12-16T20:11:36+00:00",
    "location": "Delhi, India",
    "posted": "2026-12-16T12:52:59+00:00",
    "posted_kind": "listed",
@@ -3548,7 +3548,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503010083",
-   "last_seen": "2026-12-16T19:39:51+00:00",
+   "last_seen": "2026-12-16T20:11:36+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-16T00:46:05+00:00",
    "posted_kind": "listed",
@@ -4081,33 +4081,6 @@
    "stipend_inr_month": null,
    "title": "Android HMI Development Internship",
    "url": "https://interndoor.com/jobs/harman-india-internship-android-hmi-development-4492605365",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/hewlett-packard-enterprise-ph-d-research-intern-ai-research-lab-4490602573": {
-   "alerted_at": "2026-11-16T15:56:58+00:00",
-   "apply_url": "https://careers.hpe.com/us/en/job/1191423/Ph-D-Research-Intern---AI-Research-Lab?utm_source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Hewlett Packard Enterprise",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-16T15:56:58+00:00",
-   "id": "id:https://interndoor.com/jobs/hewlett-packard-enterprise-ph-d-research-intern-ai-research-lab-4490602573",
-   "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-11-16T19:48:38+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-16T12:43:50+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 6,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Ph D/Research Intern - AI Research Lab",
-   "url": "https://interndoor.com/jobs/hewlett-packard-enterprise-ph-d-research-intern-ai-research-lab-4490602573",
    "verifiable": false,
    "watch": ""
   },
@@ -5298,7 +5271,7 @@
    "elite": false,
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-for-oracle-cpq-cloud-4503211836",
-   "last_seen": "2026-12-16T19:39:51+00:00",
+   "last_seen": "2026-12-16T20:11:36+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:38:03+00:00",
    "posted_kind": "listed",
@@ -6294,7 +6267,7 @@
    "elite": true,
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971",
-   "last_seen": "2026-12-16T19:39:51+00:00",
+   "last_seen": "2026-12-16T20:11:36+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-16T16:02:51+00:00",
    "posted_kind": "listed",
@@ -28062,7 +28035,7 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28280,7 +28253,7 @@
    "pages": {}
   },
   "TCS CodeVita": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28723,7 +28696,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T01:18:37+00:00",
   "2026-12-14T01:19:37+00:00",
   "2026-12-14T01:20:37+00:00",
   "2026-12-14T01:21:37+00:00",
@@ -29022,7 +28994,8 @@
   "2026-12-16T18:36:24+00:00",
   "2026-12-16T18:37:50+00:00",
   "2026-12-16T19:07:38+00:00",
-  "2026-12-16T19:39:51+00:00"
+  "2026-12-16T19:39:51+00:00",
+  "2026-12-16T20:11:36+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29072,8 +29045,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 528,
-   "note": "'intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 209; 'SDE' form 1: 102; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 69"
+   "fetched": 529,
+   "note": "'intern' form 1: 4; 'internship' form 1: 278; 'software development engineer' form 1: 210; 'SDE' form 1: 102; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 69"
   },
   "atlassian": {
    "capped": false,

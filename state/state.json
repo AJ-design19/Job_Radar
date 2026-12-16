@@ -1779,7 +1779,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-16T22:52:03+00:00",
+   "last_seen": "2026-12-16T23:24:32+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1914,7 +1914,7 @@
    "elite": false,
    "first_seen": "2026-12-16T13:13:13+00:00",
    "id": "id:https://interndoor.com/jobs/abhi-loans-software-engineering-intern-4502140001",
-   "last_seen": "2026-12-16T22:52:03+00:00",
+   "last_seen": "2026-12-16T23:24:32+00:00",
    "location": "Delhi, India",
    "posted": "2026-12-16T12:52:59+00:00",
    "posted_kind": "listed",
@@ -5259,7 +5259,7 @@
    "elite": false,
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-for-oracle-cpq-cloud-4503211836",
-   "last_seen": "2026-12-16T22:52:03+00:00",
+   "last_seen": "2026-12-16T23:24:32+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:38:03+00:00",
    "posted_kind": "listed",
@@ -6255,7 +6255,7 @@
    "elite": true,
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971",
-   "last_seen": "2026-12-16T22:52:03+00:00",
+   "last_seen": "2026-12-16T23:24:32+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-16T16:02:51+00:00",
    "posted_kind": "listed",
@@ -27622,7 +27622,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27684,7 +27684,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27865,7 +27865,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -28082,7 +28082,7 @@
    "pages": {}
   },
   "Meta internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QjZnX2VzaGMzMWR6T19jOFp6dkhaRHd5eTZHdndDWElKSVE3djVYYkRlaTZwRWhRSXQxMktfZmF6UmZHeVJsN3llejNFVHN6NVRHTGhvUFI4c2lCOHdsRUVvV3lEeDVvdFQ0?oc=5",
@@ -28686,7 +28686,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T02:21:53+00:00",
   "2026-12-14T02:28:11+00:00",
   "2026-12-14T02:34:41+00:00",
   "2026-12-14T02:41:03+00:00",
@@ -28985,7 +28984,8 @@
   "2026-12-16T22:47:29+00:00",
   "2026-12-16T22:48:55+00:00",
   "2026-12-16T22:50:21+00:00",
-  "2026-12-16T22:52:03+00:00"
+  "2026-12-16T22:52:03+00:00",
+  "2026-12-16T23:24:32+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

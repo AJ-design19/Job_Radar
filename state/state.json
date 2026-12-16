@@ -428,6 +428,7 @@
   "maxgentechnologiespvtltd|machinelearninginternshipinahmedabad": "2026-12-07T00:19:02+00:00",
   "maxgentechnologiespvtltd|mlaiinternshipinahmedabad": "2026-12-12T00:19:53+00:00",
   "maxgentechnologiespvtltd|mlaiinternshipinahmedabadrajkot": "2026-12-09T00:16:02+00:00",
+  "maxgentechnologiespvtltd|mlaiinternshipinahmedabadrajkotanand": "2026-12-16T00:14:12+00:00",
   "maxgentechnologiespvtltd|pythondeveloperinternshipinahmedabad": "2026-12-06T00:13:11+00:00",
   "maxgentechnologiespvtltd|pythondjangointernshipinahmedabadrajkot": "2026-12-10T00:34:43+00:00",
   "mazelprimetechnologiespvtltd|frontenddeveloperintern": "2026-12-08T07:48:09+00:00",
@@ -693,6 +694,7 @@
   "thelayeredstudio|marketresearchintern": "2026-12-05T08:22:31+00:00",
   "thermofisherscientific|itintern": "2026-11-19T05:38:13+00:00",
   "thetesttribe|foundersofficeinternaigeneralist": "2026-12-09T14:12:10+00:00",
+  "think41|fullstackdevelopmentinternshipinbangalore": "2026-12-16T00:14:12+00:00",
   "thinknovaapvtltd|applicationdeveloperintern": "2026-12-03T16:17:00+00:00",
   "thinknovaapvtltd|backenddeveloperintern": "2026-12-10T04:48:26+00:00",
   "thinknovaapvtltd|datascienceintern": "2026-12-03T12:56:28+00:00",
@@ -1760,7 +1762,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-15T23:41:24+00:00",
+   "last_seen": "2026-12-16T00:14:12+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3755,7 +3757,7 @@
    "elite": false,
    "first_seen": "2026-12-15T15:33:49+00:00",
    "id": "id:https://interndoor.com/jobs/gokwik-intern-ai-ats-keka-gokwik-163424",
-   "last_seen": "2026-12-15T23:41:24+00:00",
+   "last_seen": "2026-12-16T00:14:12+00:00",
    "location": "Bangalore, KA, India",
    "posted": "2026-12-15T13:42:19+00:00",
    "posted_kind": "listed",
@@ -5138,7 +5140,7 @@
    "elite": false,
    "first_seen": "2026-12-15T17:18:41+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-ai-automation-intern-4502693909",
-   "last_seen": "2026-12-15T23:41:24+00:00",
+   "last_seen": "2026-12-16T00:14:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:36:04+00:00",
    "posted_kind": "listed",
@@ -5162,7 +5164,7 @@
    "elite": false,
    "first_seen": "2026-12-15T17:18:41+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-genai-and-machine-learning-intern-4502702606",
-   "last_seen": "2026-12-15T23:41:24+00:00",
+   "last_seen": "2026-12-16T00:14:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:35:39+00:00",
    "posted_kind": "listed",
@@ -5210,7 +5212,7 @@
    "elite": false,
    "first_seen": "2026-12-15T19:19:08+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652",
-   "last_seen": "2026-12-15T23:41:24+00:00",
+   "last_seen": "2026-12-16T00:14:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:39:09+00:00",
    "posted_kind": "listed",
@@ -5469,7 +5471,7 @@
    "elite": false,
    "first_seen": "2026-12-15T14:00:35+00:00",
    "id": "id:https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
-   "last_seen": "2026-12-15T23:41:24+00:00",
+   "last_seen": "2026-12-16T00:14:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T13:42:38+00:00",
    "posted_kind": "listed",
@@ -25958,6 +25960,51 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4503005233": {
+   "baseline": false,
+   "company": "Think41",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-16T00:14:12+00:00",
+   "id": "li:4503005233",
+   "last_seen": "2026-12-16T00:14:12+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-16T00:11:26+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Full Stack Development Internship in Bangalore",
+   "url": "https://www.linkedin.com/jobs/view/4503005233",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4503005248": {
+   "alerted_at": "2026-12-16T00:14:12+00:00",
+   "baseline": false,
+   "company": "Maxgen technologies Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-16T00:14:12+00:00",
+   "id": "li:4503005248",
+   "last_seen": "2026-12-16T00:14:12+00:00",
+   "location": "Ahmedabad, Gujarat, India",
+   "posted": "2026-12-16T00:13:26+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "ML/AI Internship in Ahmedabad, Rajkot, Anand",
+   "url": "https://www.linkedin.com/jobs/view/4503005248",
+   "verifiable": false,
+   "watch": ""
+  },
   "lv:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
    "alerted_at": "2026-11-19T08:58:32+00:00",
    "baseline": false,
@@ -26836,7 +26883,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -27054,7 +27101,7 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27180,7 +27227,7 @@
    "pages": {}
   },
   "Morgan Stanley Code to Give": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27700,7 +27747,6 @@
   "li:4502715608": "2026-12-15T17:48:26+00:00"
  },
  "scan_log": [
-  "2026-12-13T20:36:19+00:00",
   "2026-12-13T20:42:22+00:00",
   "2026-12-13T20:48:40+00:00",
   "2026-12-13T20:55:22+00:00",
@@ -27999,7 +28045,8 @@
   "2026-12-15T23:36:50+00:00",
   "2026-12-15T23:38:17+00:00",
   "2026-12-15T23:39:46+00:00",
-  "2026-12-15T23:41:24+00:00"
+  "2026-12-15T23:41:24+00:00",
+  "2026-12-16T00:14:12+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -28209,7 +28256,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 1,
+   "fetched": 13,
    "note": ""
   },
   "lv:cred": {

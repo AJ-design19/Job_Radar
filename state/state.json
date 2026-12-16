@@ -1779,7 +1779,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-16T21:39:29+00:00",
+   "last_seen": "2026-12-16T22:12:01+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1914,7 +1914,7 @@
    "elite": false,
    "first_seen": "2026-12-16T13:13:13+00:00",
    "id": "id:https://interndoor.com/jobs/abhi-loans-software-engineering-intern-4502140001",
-   "last_seen": "2026-12-16T21:39:29+00:00",
+   "last_seen": "2026-12-16T22:12:01+00:00",
    "location": "Delhi, India",
    "posted": "2026-12-16T12:52:59+00:00",
    "posted_kind": "listed",
@@ -5259,7 +5259,7 @@
    "elite": false,
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-for-oracle-cpq-cloud-4503211836",
-   "last_seen": "2026-12-16T21:39:29+00:00",
+   "last_seen": "2026-12-16T22:12:01+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:38:03+00:00",
    "posted_kind": "listed",
@@ -6255,7 +6255,7 @@
    "elite": true,
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971",
-   "last_seen": "2026-12-16T21:39:29+00:00",
+   "last_seen": "2026-12-16T22:12:01+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-16T16:02:51+00:00",
    "posted_kind": "listed",
@@ -28248,7 +28248,7 @@
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28685,7 +28685,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T01:43:49+00:00",
   "2026-12-14T01:50:05+00:00",
   "2026-12-14T01:56:31+00:00",
   "2026-12-14T02:02:43+00:00",
@@ -28984,7 +28983,8 @@
   "2026-12-16T20:43:04+00:00",
   "2026-12-16T20:44:31+00:00",
   "2026-12-16T21:07:29+00:00",
-  "2026-12-16T21:39:29+00:00"
+  "2026-12-16T21:39:29+00:00",
+  "2026-12-16T22:12:01+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

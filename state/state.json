@@ -1645,7 +1645,7 @@
  },
  "failures": {
   "linkedin": {
-   "count": 3,
+   "count": 4,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -1769,7 +1769,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-16T11:13:06+00:00",
+   "last_seen": "2026-12-16T11:46:06+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3429,7 +3429,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4502793798",
-   "last_seen": "2026-12-16T11:13:06+00:00",
+   "last_seen": "2026-12-16T11:46:06+00:00",
    "location": "Panvel, Maharashtra, India",
    "posted": "2026-12-16T00:43:34+00:00",
    "posted_kind": "listed",
@@ -3453,7 +3453,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503009101",
-   "last_seen": "2026-12-16T11:13:06+00:00",
+   "last_seen": "2026-12-16T11:46:06+00:00",
    "location": "Thane, Maharashtra, India",
    "posted": "2026-12-16T00:40:26+00:00",
    "posted_kind": "listed",
@@ -3477,7 +3477,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503010083",
-   "last_seen": "2026-12-16T11:13:06+00:00",
+   "last_seen": "2026-12-16T11:46:06+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-16T00:46:05+00:00",
    "posted_kind": "listed",
@@ -6595,7 +6595,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/think41-full-stack-development-internship-in-bangalore-4503005233",
-   "last_seen": "2026-12-16T11:13:06+00:00",
+   "last_seen": "2026-12-16T11:46:06+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T00:39:30+00:00",
    "posted_kind": "listed",
@@ -27427,7 +27427,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28091,7 +28091,6 @@
   "li:4502715608": "2026-12-15T17:48:26+00:00"
  },
  "scan_log": [
-  "2026-12-13T22:35:08+00:00",
   "2026-12-13T22:41:38+00:00",
   "2026-12-13T22:48:15+00:00",
   "2026-12-13T22:54:57+00:00",
@@ -28390,7 +28389,8 @@
   "2026-12-16T11:04:08+00:00",
   "2026-12-16T11:05:44+00:00",
   "2026-12-16T11:07:35+00:00",
-  "2026-12-16T11:13:06+00:00"
+  "2026-12-16T11:13:06+00:00",
+  "2026-12-16T11:46:06+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -28435,8 +28435,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 526,
-   "note": "'intern' form 1: 4; 'internship' form 1: 276; 'software development engineer' form 1: 208; 'SDE' form 1: 102; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 69"
+   "fetched": 527,
+   "note": "'intern' form 1: 4; 'internship' form 1: 276; 'software development engineer' form 1: 208; 'SDE' form 1: 102; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 70"
   },
   "atlassian": {
    "capped": false,

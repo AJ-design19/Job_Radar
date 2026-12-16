@@ -426,6 +426,7 @@
   "maxgentechnologiespvtltd|fullstackdevelopmentinternshipinahmedabadanandgandhinagar": "2026-12-09T00:16:02+00:00",
   "maxgentechnologiespvtltd|generativeaiinternshipinahmedabad": "2026-12-07T00:19:02+00:00",
   "maxgentechnologiespvtltd|generativeaiinternshipinrajkotahmedabad": "2026-12-11T00:14:14+00:00",
+  "maxgentechnologiespvtltd|javadveloperinternshipinpune": "2026-12-16T08:23:17+00:00",
   "maxgentechnologiespvtltd|machinelearninginternshipinahmedabad": "2026-12-07T00:19:02+00:00",
   "maxgentechnologiespvtltd|mlaiinternshipinahmedabad": "2026-12-12T00:19:53+00:00",
   "maxgentechnologiespvtltd|mlaiinternshipinahmedabadrajkot": "2026-12-09T00:16:02+00:00",
@@ -785,10 +786,6 @@
   "day": "2026-12-16",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TbExob1JfZS1XeVFrTm44VVEzcGEwUVpfUmFXT24zLUVocFEwREhxdU9IakowMVVnNlVBWXZHa2EtVHMyTkxKaGxNbHFVRndVVkc3UXZTUE13NHZzWHV0UzB3X3dPMzdlTUdMRUVGNkVVOENIbHc?oc=5",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WSnNIS2E4el96Nm9JeTFOazBsOXA1eUhNZGVWdlByeUtDNmZ3VjlxaHhZcmZzTUtIdG5LaE1CS19DVFZzWVBPRjJTTXBHMzJDaTJHaXV6NlpTNjJEeWlRWU9ZVE1HWjJHQ2RlRjhEVlMzekE?oc=5",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE93VmdHNnRsdVJHbG1HbktTMnlPRkJUM2FCTU0tUDExUGxrSDhNWndTVkZnRGNlNlBpc1ZoUGQ1Yzl6cEJBQlRXWGhEXzhNME50aXgyc0lVc2F6RXNRM0NFdmF5aHFLUDJ1S2JV?oc=5",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSzliNVhTYnJYM2cwRmpYNkxVakpSN1FRLVBkQ0RIVFpCS3lIU3NTVDIxenZmZ1oyMk1KSndGNzIwRlZDMklOR3k5TUpuOHVzSTFaUzlRYm5jWjJ0aDk5SkQ5MlVuemFSR0dvRnprZk9vNUtGTy1yQm1Ka1JDYzhTdkFGRzNZY2dlQm1jYzdnZ09UTE5OaFZacTc5NmNFWFJWOXNqaDhfVDF0dWR6cEE?oc=5",
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnajhvNlRYRC1aWTBsQXh1cmVRRHFTc0YyRjZsS2g2WXlYQXl6bzRlTTJPWWpkcGVzUG1iWDVSZmpvUjR1UXpHSjR1RkJHT1AwYUhPcS1USDdhTXFDdFJoalM4SVp1Ym9q?oc=5",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1VkhGaHU2MzBNdkE4a1RyS2NpdDFzZzdmNjFKUk90RG9hcDhpcGphajFOS005TkxfOUFIa3JHU1VlUHo4aFFkZUJ5Q0xuNVhlV1ltREVPVUhBS050eFN0TV9obHhOaWUtOGxmM1RR?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CQUVRems0N1ZTVnduNXFqTGVFbVVMTmk4S1RQYkJtN0ZuV3B5VlNhQnpud1Q4TFNCZGltN2FVZks0NDdKLUVxMlZrVmdoelZoYUY2T2IzTkhaaWtNc0RjSXQ0ZThTai03RjRJ?oc=5",
@@ -1384,7 +1381,11 @@
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSko5UGxuc3BwRnVBZmRraWhkY0Q5RThKWWxLZ2pkNi1FT1VHSkNRS3ZVS2hQZzNtanFvRnJUSkJsVTV2MVNOdmotOWVTakVJVmlHbHRtUHZRSy12ejBPcE52NFJHSFN5OTVkbk5SUGlpY2JuY3hDZFN4QTVESnIyWmw1SXkzZ2tmbk5HSmVoNnloRDBDWXFuenlybE5IRWUxMWxFa1lvMzU2RDJFU2hUY2d1VU9yZjA4bUJqUk1sLXpvVUZFbDhr0gHMAUFVX3lxTFAtdW9tT2l6UFlianV0d1l2V1d3d2VaaFNSV2hvRlRPWFh3ZFBQdWNFbXVaR2h5QXhOcGxidnJmQ19JQ2xSREZpZVd5MUo3NnVnM1hDZ1RHWWpGQ2RveDFFeFUxdkJHeExEVS1OT1VqcUgxTDJfMUlOdUlwcGhhdDVBMVVtYVVRSkdkQXZxdEdCTE1TV3R1YmdBSTlCSUVRcGpKQ1E2YTJRczVETXNkLXlzaUw2Zk1DVDhMU3FRSko3RTRrblIzVEFEdHdCUw?oc=5",
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcEg4bks5Rm0tdDJla2pneXhoYk9BdUp4anZlUGc2Y1pyTVNaWGN4WmdRWmFKTnBETUdSYVdXNEFEcmFudUdKV3NJUVRnSFY0SmpxRTVnZzB4OVdZc21ORHlUV2NNbzVZTnBtNjlURU1ScGRYc25KbmNQR0dJUjYtZkFFVzNxeF93VDc2c2JLSnJ6cUJqVzBnX0FialBFQlA3bDBDa3VXX3RnU2U2dVQ2amxwMWxtdGpwS1ZqOEt5a2RCRVXSAcgBQVVfeXFMTzRxVFBNOEFJRUw3RUVBYjBURTBvS1U3bTRNLVZhS1BxdHdXXzlOS1R6R3lOeWloLTVkTjB3VHh2UGNDMU5VWGxITWVZTWJ4Y00tQ0RucEJxWF9nZ2tudDZYVU1YVDFtb0pNWVFKQWhSaGJtR3d6eE9fQ0VBUUJFZ2p0Vml3MWw2bENjVTYzQ0hzSlFSUjFoZElDRU9tVkZpWTlTc2dLMm5sMXZVd2xqaG9ZU25kUTF3dTNReG15cW5oM1NxbFBfVng?oc=5",
    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5SXNnYzF0Yjd5cUJyNFkyVXNDSFlYbGFsbEdYMUdxUXBxeWRxejMzRWZBXzRmeWtlUjNlSFNPZmhVSGJmc3JQMTE3eUktUlU?oc=5",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRE5QOFdmcFdIbUN3eHZhY2lPa0hYWDNrWG8yQ1NOSHFTcWNHODdkRmVxXzZMQ0RBTGVaZU8tc0tqQXpWdnZwLXo1MXQwRkF3RFdiU29wRkJ4NzFjdGZqZWk0VEtEX2RyZUVpRmJ2dWFBS05nREU3SmNMZFU5T1BXX0pWQU4zWmZyOXRnV2lmZ1hmR2s0UWRTSkJBV0dXWmhUVHB5Q1FQbkNCNnpJ?oc=5"
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRE5QOFdmcFdIbUN3eHZhY2lPa0hYWDNrWG8yQ1NOSHFTcWNHODdkRmVxXzZMQ0RBTGVaZU8tc0tqQXpWdnZwLXo1MXQwRkF3RFdiU29wRkJ4NzFjdGZqZWk0VEtEX2RyZUVpRmJ2dWFBS05nREU3SmNMZFU5T1BXX0pWQU4zWmZyOXRnV2lmZ1hmR2s0UWRTSkJBV0dXWmhUVHB5Q1FQbkNCNnpJ?oc=5",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkZFQU9ZUTZBemR6bXlBa2JRRHRZSUtwM3l4STA0Q3Z1MnFuaTNOMmo4ZlJFbnp5Tm1iV3BlN1ZmS1dVZk9zbEg0REVPdngtc05jUEc2R1JnZEpSZWNCLXZ0NWpkdlNLTXdrdUpxcjhZVGNjRnhiZkpyMXJlcmw0TF9OSUU?oc=5",
+   "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNW9hcVdKZ0pkQ1dBM1IwUWgwM3RhZ1ZXYy1MNFF6a1pOc3BwVTNzYXpyaXlXOUszZy02Ujl2YTEtVWdueE14QWNYTlFWWWpaRm9vNXZxdzh2OG53YXp3R1FpemhES2RyS0dNZzFTUXRkcGoyU3lJczk3NmQ2YzByWV9NV2FHbWhLNUtCa0V6U2ZTNFEtczlscy1qSGNyOGJDb1dDX2thbm5ha0h3LTBHYTZBVTBEaTRsTkl3TlIxcEFFMFhmVG80bGNiT21nbGtmeTBleHZESjg5dlRRLUVETjNYVVNTbGotTThLaHZmZTd1azlBWDlTY3JkV1NwT1h3VFJDcVhfMHVfcm9GQlRoOXo3MklOSFJzYmFISjJ3UWxReknSAagCQVVfeXFMUGJDLWpTbHlReHB0c2h3MUdCbGZsaDhTcWNYaFdxZGlFUlhsaDhLTk5vSVAwR0JFWV9sUEpmc1g2My11TDQ5U2tCMTJwTGJDRHVmVGFlWXBwcEF5WHA3ZTVrQ0RaZ3AzemYwbGdoMHVoUVREZVc5eGNvbWM4RW1SUEV3eDM1d0s5ZENxaHpBby02Y1hYNHp2OGpyczlBVnM2Q0VEOHBWakxFMVZONmQyQkpGalZicjV4Vjh1YVg1S0hjcVU3azNBVV9NUEUxM2psUkhjeTBlSXNRS0N0bS1YRWlUZjFUM1VzY1FPbGZ4clFKdkVna1doRGNMM2R2Y1ZEa2tkeDN6RmhTTU84X1RCaWtOczJwMTZWbHFodFBEN0xCM0NmRFJEeTM?oc=5",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1JfdWlVWEdxRlZ1eXVXSkU0bnlXUXVieWUzVllITGV4RVg0RjFweDRkLWkzak9LZVZ2eDBJOGRweUtiNFM0aF9tc041ZjRpeC0tb1ZkNFMyeXR4a3p4WHcyU01Cbjl1ejMxN2dBbmJJTFh0NHUxX1Z5V2VyZjV2cWhqWU9vdmF5VDVHNW1GQUlmaEtwQ2JzcUpzU1J1Yk9xU0lRYXlwb0RLTms?oc=5",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSko5UGxuc3BwRnVBZmRraWhkY0Q5RThKWWxLZ2pkNi1FT1VHSkNRS3ZVS2hQZzNtanFvRnJUSkJsVTV2MVNOdmotOWVTakVJVmlHbHRtUHZRSy12ejBPcE52NFJHSFN5OTVkbk5SUGlpY2JuY3hDZFN4QTVESnIyWmw1SXkzZ2tmbk5HSmVoNnloRDBDWXFuenlybE5IRWUxMWxFa1lvMzU2RDJFU2hUY2d1VU9yZjA4bUJqUk1sLXpvVUZFbDhr?oc=5"
   ],
   "titles": [
    {
@@ -1639,10 +1640,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 84,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -1768,7 +1765,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-16T07:51:20+00:00",
+   "last_seen": "2026-12-16T08:23:17+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3426,7 +3423,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4502793798",
-   "last_seen": "2026-12-16T07:51:20+00:00",
+   "last_seen": "2026-12-16T08:23:17+00:00",
    "location": "Panvel, Maharashtra, India",
    "posted": "2026-12-16T00:43:34+00:00",
    "posted_kind": "listed",
@@ -3450,7 +3447,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503009101",
-   "last_seen": "2026-12-16T07:51:20+00:00",
+   "last_seen": "2026-12-16T08:23:17+00:00",
    "location": "Thane, Maharashtra, India",
    "posted": "2026-12-16T00:40:26+00:00",
    "posted_kind": "listed",
@@ -3474,7 +3471,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503010083",
-   "last_seen": "2026-12-16T07:51:20+00:00",
+   "last_seen": "2026-12-16T08:23:17+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-16T00:46:05+00:00",
    "posted_kind": "listed",
@@ -5308,7 +5305,7 @@
    "first_seen": "2026-12-15T19:19:08+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652",
    "last_checked": "2026-12-16T06:44:27+00:00",
-   "last_seen": "2026-12-16T07:51:20+00:00",
+   "last_seen": "2026-12-16T08:23:17+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:39:09+00:00",
    "posted_kind": "listed",
@@ -6592,7 +6589,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/think41-full-stack-development-internship-in-bangalore-4503005233",
-   "last_seen": "2026-12-16T07:51:20+00:00",
+   "last_seen": "2026-12-16T08:23:17+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T00:39:30+00:00",
    "posted_kind": "listed",
@@ -25801,6 +25798,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4501892696": {
+   "baseline": false,
+   "company": "Maxgen technologies Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-16T08:23:17+00:00",
+   "id": "li:4501892696",
+   "last_seen": "2026-12-16T08:23:17+00:00",
+   "location": "Dhule, Maharashtra, India",
+   "posted": "2026-12-16T07:59:31+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "JAVA DVELOPER INTERNSHIP IN PUNE",
+   "url": "https://www.linkedin.com/jobs/view/4501892696",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4501902441": {
    "baseline": false,
    "company": "Maxgen technologies Pvt. Ltd.",
@@ -26001,6 +26020,28 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4502103122": {
+   "baseline": false,
+   "company": "Maxgen technologies Pvt. Ltd.",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-16T08:23:17+00:00",
+   "id": "li:4502103122",
+   "last_seen": "2026-12-16T08:23:17+00:00",
+   "location": "Pune Division, Maharashtra, India",
+   "posted": "2026-12-16T07:59:31+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "JAVA DVELOPER INTERNSHIP IN PUNE",
+   "url": "https://www.linkedin.com/jobs/view/4502103122",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4502693909": {
    "alerted_at": "2026-12-15T16:46:42+00:00",
    "baseline": false,
@@ -26156,6 +26197,50 @@
    "stipend_inr_month": null,
    "title": "ML/AI Internship in Ahmedabad, Rajkot, Anand",
    "url": "https://www.linkedin.com/jobs/view/4503005248",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4503048771": {
+   "baseline": false,
+   "company": "Talent to Job",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-16T08:23:17+00:00",
+   "id": "li:4503048771",
+   "last_seen": "2026-12-16T08:23:17+00:00",
+   "location": "India",
+   "posted": "2026-12-16T08:03:31+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "FULLSTACK WEB DEVELOPMENT INTERN",
+   "url": "https://www.linkedin.com/jobs/view/4503048771",
+   "verifiable": false,
+   "watch": ""
+  },
+  "li:4503059335": {
+   "baseline": false,
+   "company": "Talent to Job",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-16T08:23:17+00:00",
+   "id": "li:4503059335",
+   "last_seen": "2026-12-16T08:23:17+00:00",
+   "location": "India",
+   "posted": "2026-12-16T08:15:31+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 4,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "FRONTEND DEVELOPMENT INTERN",
+   "url": "https://www.linkedin.com/jobs/view/4503059335",
    "verifiable": false,
    "watch": ""
   },
@@ -26870,7 +26955,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0E0Rnp4TmxBZnIxYXpjRWJPTTc1ZjY0N3dKa21RdXVueEpUbjF3U0xjZ0xudmljaFYxTmxudkpSaVpjZmEzX3hpQ3RtSzYxbmIybXZra0ZzcGtkTzN1a2hHSFpMRDFlWDNNSTNkWEQ2a3AtQWpld2RCdFp2bThfMDFJblZIWXVEY1JKRUFvQVlKMGZZcUdBMnJNSVgyOGdaR0pDbVJpU2JnYm4xTFZEWUZqN2c0dDJRbVZlcE01dEJ0bnlFY3JBdTBnYUxQelBmQjBpZW1TUEJvS1RhTFBna01iZXFRSjZpZC1kMk1pVDVBVGNNdWfSAfsBQVVfeXFMUC01dzhPZEpQVGtobm5aODNPMWpNSzMxQlBFRjBHNDZkaWticGQ3V1lDZFpiWTItM3FHYVRsdzZ5RTNIQTJ2bm9OdGJ2Z3FoemU4TUh6MVZ0bDFVR19LRlJGbF9IQXRTNGNEQzhmMVNtT05wSENnTEF2c2o0dmZOUWRqa3d3OWtwNmJYM1hxc3JTQ0xrek1aR2wtcHdCWlJMTlgwUjEzNEIzSktlQ3VkLVdkc1pDTDFHeXRyZkxFV0JuM3doM0ZOcGdNSEtRWVRyTGtlVXByekdyTlVIQVJhNnJRRXhOc2o4TXpxUHM3TVpKZW42cDNuV21XcHM?oc=5"
@@ -27492,7 +27577,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27504,7 +27589,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27906,7 +27991,6 @@
   "li:4502715608": "2026-12-15T17:48:26+00:00"
  },
  "scan_log": [
-  "2026-12-13T21:20:58+00:00",
   "2026-12-13T21:27:17+00:00",
   "2026-12-13T21:33:50+00:00",
   "2026-12-13T21:40:21+00:00",
@@ -28205,7 +28289,8 @@
   "2026-12-16T06:46:06+00:00",
   "2026-12-16T06:47:42+00:00",
   "2026-12-16T07:19:23+00:00",
-  "2026-12-16T07:51:20+00:00"
+  "2026-12-16T07:51:20+00:00",
+  "2026-12-16T08:23:17+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -28415,7 +28500,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 7,
    "note": ""
   },
   "lv:cred": {

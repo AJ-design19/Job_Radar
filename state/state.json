@@ -320,6 +320,7 @@
   "hertzworkz|fullstackdeveloperintern": "2026-12-09T04:42:03+00:00",
   "hewlettpackardenterprise|intern": "2026-11-18T12:17:25+00:00",
   "hewlettpackardenterprise|phdresearchinternairesearchlab": "2026-11-16T15:56:58+00:00",
+  "himaapp|aideveloperintern": "2026-12-16T17:29:13+00:00",
   "hitachienergy|cybersecurityaiindustrialresilienceresearchintern": "2026-12-10T12:29:40+00:00",
   "hiyakusystems|aiforwarddeploymenttrainee": "2026-12-11T04:47:38+00:00",
   "honestcyber|werehiringgrccloudplatformengineeringintern": "2026-12-11T15:10:29+00:00",
@@ -1661,10 +1662,6 @@
   ]
  },
  "failures": {
-  "linkedin": {
-   "count": 3,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "lv:zeta": {
    "count": 1,
    "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)"
@@ -1786,7 +1783,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-16T16:58:16+00:00",
+   "last_seen": "2026-12-16T17:29:13+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1921,7 +1918,7 @@
    "elite": false,
    "first_seen": "2026-12-16T13:13:13+00:00",
    "id": "id:https://interndoor.com/jobs/abhi-loans-software-engineering-intern-4502140001",
-   "last_seen": "2026-12-16T16:58:16+00:00",
+   "last_seen": "2026-12-16T17:29:13+00:00",
    "location": "Delhi, India",
    "posted": "2026-12-16T12:52:59+00:00",
    "posted_kind": "listed",
@@ -3495,7 +3492,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4502793798",
-   "last_seen": "2026-12-16T16:58:16+00:00",
+   "last_seen": "2026-12-16T17:29:13+00:00",
    "location": "Panvel, Maharashtra, India",
    "posted": "2026-12-16T00:43:34+00:00",
    "posted_kind": "listed",
@@ -3543,7 +3540,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503010083",
-   "last_seen": "2026-12-16T16:58:16+00:00",
+   "last_seen": "2026-12-16T17:29:13+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-16T00:46:05+00:00",
    "posted_kind": "listed",
@@ -5293,7 +5290,7 @@
    "elite": false,
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-for-oracle-cpq-cloud-4503211836",
-   "last_seen": "2026-12-16T16:58:16+00:00",
+   "last_seen": "2026-12-16T17:29:13+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:38:03+00:00",
    "posted_kind": "listed",
@@ -6289,7 +6286,7 @@
    "elite": true,
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971",
-   "last_seen": "2026-12-16T16:58:16+00:00",
+   "last_seen": "2026-12-16T17:29:13+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-16T16:02:51+00:00",
    "posted_kind": "listed",
@@ -7606,30 +7603,6 @@
    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
    "verifiable": true,
    "watch": ""
-  },
-  "is:https://stripe.com/jobs/search?gh_jid=8031833": {
-   "baseline": false,
-   "closed_at": "2026-11-16T17:38:38+00:00",
-   "company": "Stripe",
-   "deadline": "",
-   "desc": "",
-   "elite": true,
-   "first_seen": "2026-11-16T17:10:16+00:00",
-   "id": "is:https://stripe.com/jobs/search?gh_jid=8031833",
-   "last_seen": "2026-11-16T17:10:16+00:00",
-   "location": "Bengaluru",
-   "posted": "2026-10-29",
-   "posted_kind": "posted",
-   "reason": "",
-   "score": 8,
-   "src": "internscan",
-   "status": "closed",
-   "stipend_inr_month": null,
-   "tech_checked": true,
-   "title": "Software Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8031833",
-   "verifiable": true,
-   "watch": "Stripe"
   },
   "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935": {
    "company": "Walmart Global Tech",
@@ -26687,6 +26660,29 @@
    "verifiable": false,
    "watch": ""
   },
+  "li:4502146643": {
+   "alerted_at": "2026-12-16T17:29:13+00:00",
+   "baseline": false,
+   "company": "Hima App",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-16T17:29:13+00:00",
+   "id": "li:4502146643",
+   "last_seen": "2026-12-16T17:29:13+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-16T17:11:31+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "linkedin",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4502146643",
+   "verifiable": false,
+   "watch": ""
+  },
   "li:4502149695": {
    "baseline": false,
    "company": "Verde Labs",
@@ -26695,7 +26691,7 @@
    "elite": false,
    "first_seen": "2026-12-16T16:38:53+00:00",
    "id": "li:4502149695",
-   "last_seen": "2026-12-16T16:53:25+00:00",
+   "last_seen": "2026-12-16T17:29:13+00:00",
    "location": "Kozhikode, Kerala, India",
    "posted": "2026-12-16T16:35:10+00:00",
    "posted_kind": "posted",
@@ -26941,7 +26937,7 @@
    "elite": false,
    "first_seen": "2026-12-16T16:38:53+00:00",
    "id": "li:4503211836",
-   "last_seen": "2026-12-16T16:53:25+00:00",
+   "last_seen": "2026-12-16T17:29:13+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:37:10+00:00",
    "posted_kind": "posted",
@@ -27663,7 +27659,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -27802,7 +27798,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -27827,6 +27823,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27855,7 +27852,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-09T21:15:55+00:00",
    "news_seen": [
@@ -28221,7 +28218,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -28712,12 +28709,12 @@
   "li:4501925688": "2026-12-14T08:27:03+00:00",
   "li:4501950843": "2026-12-14T12:56:45+00:00",
   "li:4502156261": "2026-12-16T16:38:53+00:00",
+  "li:4502160504": "2026-12-16T17:29:13+00:00",
   "li:4502715608": "2026-12-15T17:48:26+00:00",
   "li:4503080388": "2026-12-16T12:37:30+00:00",
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T00:20:44+00:00",
   "2026-12-14T00:26:58+00:00",
   "2026-12-14T00:33:25+00:00",
   "2026-12-14T00:40:00+00:00",
@@ -29016,7 +29013,8 @@
   "2026-12-16T16:53:25+00:00",
   "2026-12-16T16:54:56+00:00",
   "2026-12-16T16:56:44+00:00",
-  "2026-12-16T16:58:16+00:00"
+  "2026-12-16T16:58:16+00:00",
+  "2026-12-16T17:29:13+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29231,7 +29229,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 8,
+   "fetched": 14,
    "note": ""
   },
   "lv:cred": {

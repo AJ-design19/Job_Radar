@@ -1764,7 +1764,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-16T06:47:42+00:00",
+   "last_seen": "2026-12-16T07:19:23+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3422,7 +3422,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4502793798",
-   "last_seen": "2026-12-16T06:47:42+00:00",
+   "last_seen": "2026-12-16T07:19:23+00:00",
    "location": "Panvel, Maharashtra, India",
    "posted": "2026-12-16T00:43:34+00:00",
    "posted_kind": "listed",
@@ -3446,7 +3446,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503009101",
-   "last_seen": "2026-12-16T06:47:42+00:00",
+   "last_seen": "2026-12-16T07:19:23+00:00",
    "location": "Thane, Maharashtra, India",
    "posted": "2026-12-16T00:40:26+00:00",
    "posted_kind": "listed",
@@ -3470,7 +3470,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503010083",
-   "last_seen": "2026-12-16T06:47:42+00:00",
+   "last_seen": "2026-12-16T07:19:23+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-16T00:46:05+00:00",
    "posted_kind": "listed",
@@ -5304,7 +5304,7 @@
    "first_seen": "2026-12-15T19:19:08+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652",
    "last_checked": "2026-12-16T06:44:27+00:00",
-   "last_seen": "2026-12-16T06:47:42+00:00",
+   "last_seen": "2026-12-16T07:19:23+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-15T16:39:09+00:00",
    "posted_kind": "listed",
@@ -6588,7 +6588,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:42:05+00:00",
    "id": "id:https://interndoor.com/jobs/think41-full-stack-development-internship-in-bangalore-4503005233",
-   "last_seen": "2026-12-16T06:47:42+00:00",
+   "last_seen": "2026-12-16T07:19:23+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T00:39:30+00:00",
    "posted_kind": "listed",
@@ -25009,7 +25009,7 @@
    "elite": false,
    "first_seen": "2026-12-16T06:46:06+00:00",
    "id": "li:4501113928",
-   "last_seen": "2026-12-16T06:47:42+00:00",
+   "last_seen": "2026-12-16T07:19:23+00:00",
    "location": "India",
    "posted": "2026-12-16T06:33:21+00:00",
    "posted_kind": "posted",
@@ -26858,7 +26858,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -27287,7 +27287,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -27902,7 +27902,6 @@
   "li:4502715608": "2026-12-15T17:48:26+00:00"
  },
  "scan_log": [
-  "2026-12-13T21:07:49+00:00",
   "2026-12-13T21:14:22+00:00",
   "2026-12-13T21:20:58+00:00",
   "2026-12-13T21:27:17+00:00",
@@ -28201,7 +28200,8 @@
   "2026-12-16T06:42:05+00:00",
   "2026-12-16T06:44:35+00:00",
   "2026-12-16T06:46:06+00:00",
-  "2026-12-16T06:47:42+00:00"
+  "2026-12-16T06:47:42+00:00",
+  "2026-12-16T07:19:23+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -28411,7 +28411,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 1,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {

@@ -1779,7 +1779,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T06:57:16+00:00",
+   "last_seen": "2026-12-17T07:29:29+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1916,7 +1916,7 @@
    "first_seen": "2026-12-16T13:13:13+00:00",
    "id": "id:https://interndoor.com/jobs/abhi-loans-software-engineering-intern-4502140001",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T06:57:16+00:00",
+   "last_seen": "2026-12-17T07:29:29+00:00",
    "location": "Delhi, India",
    "posted": "2026-12-16T12:52:59+00:00",
    "posted_kind": "listed",
@@ -5246,7 +5246,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-for-oracle-cpq-cloud-4503211836",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T06:57:16+00:00",
+   "last_seen": "2026-12-17T07:29:29+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:38:03+00:00",
    "posted_kind": "listed",
@@ -6244,7 +6244,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T06:57:16+00:00",
+   "last_seen": "2026-12-17T07:29:29+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-16T16:02:51+00:00",
    "posted_kind": "listed",
@@ -27584,7 +27584,7 @@
  },
  "programs": {
   "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TUjRzR0tzSVdPWlpTUW56ZWlrYV9VdlRRN0dIbktnYU82bXhKQ1RGNTBJTXp3WmxzLWxj?oc=5"
@@ -27849,7 +27849,7 @@
    "suppressed": 1
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28161,7 +28161,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28683,7 +28683,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T03:50:26+00:00",
   "2026-12-14T03:56:48+00:00",
   "2026-12-14T04:02:51+00:00",
   "2026-12-14T04:09:10+00:00",
@@ -28982,7 +28981,8 @@
   "2026-12-17T06:25:40+00:00",
   "2026-12-17T06:27:05+00:00",
   "2026-12-17T06:28:31+00:00",
-  "2026-12-17T06:57:16+00:00"
+  "2026-12-17T06:57:16+00:00",
+  "2026-12-17T07:29:29+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

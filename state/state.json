@@ -808,7 +808,6 @@
   "day": "2026-12-17",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZenJWdjlJbmJuTGlQUHpsV1ZkV3Z0X2t4bmJ4R0JaRUpKYnRibXhKa1Q3WXdtb05VT1lfeVdUZVZZRUZyVGZpMzJvVi1pZEpJcWhwNktnRVpRX1hJRGhsdDU2ZkhMQ1B6X2R1ZlFoeHBFOVlxMVI4ZVluZG01QQ?oc=5",
    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmYVNHUllFMzV5Nl80ZDVpblF1MDk1OTJjM0g2TE4yTmNsd3ZnS1YwWXhWYnd3YlZaajhSbTJ5cVk3OWh3NTZ0U3NiNFZGWUE5d000QlhfR2U1T0Y1eHVTeTQ3R0VNazhYNkJsaWRUc3dJWUk?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CMFJwRlFyZ290WkpiLS1QRUFHOXpKTlJYbkVjeUZWaGN6dnFBWmpZMnB4SEdGUTZsX2dMeEJMV0kyb0laV1JMZmt6Z203OTFlRlROa3N4LXl0eVJuOHZFLURnUkJHQnFDbms4?oc=5",
    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObkhoY1V5UF9VX29xaGhYcWlJS3RMQjdUQUZjNE9pZjYxS0t2bHdyaTRHUXVzUzh4cDh3WFU1bTUxdEdidUJTQzNuU0lYeW82N3p6aWp5Q3g4aGZkVDk4S3FzS3hCdmxnbDlibFUydFdrRnFWeUdOYkZReTZnczF3cEpFVi1OaFpEdWpBcEhCVDJYVHVNaDJKM0hqV1Z0WlN4NzFUWU5nSnB5S2x4WTJxSXhwQnBMY05nTGZBdWd4amRVSWtHZ3p0UlVibnRTSHBnbGxNZHJKaW5haEJkcmZPSFlqSTVMU3UzMnFJ?oc=5",
@@ -1407,7 +1406,8 @@
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ2RKUE5BVjk3bkxPd1BTeWlxWkFjbkQ0X0ZBSGM0RTF1QU95REZJZG82WHlETU9BeVB0S2t0bU5jZWJPajRwdS1WSzJ6M25XY2NOOG84MnlPbS05RmNXTERWWlMzeE4tQXVRY0lZQjdiZ1cxTXZaUEVONFkxRDIxX0ZmSzh4NTQ1SWVn?oc=5",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWUGRTc0ZjVXJlZGIyV3pub0hzTlRmRExMeG85S2xuQWZ3dWhweDhYLS0zcWlDcWN0RFBZbmUzenVjZ0hNUEIzRHo0QVlvbGZqQnBoNVV4bXN6OEVkN1UzWVJZRzNfczFvdWZzOXNBdmxWWDVqb2lDSC1B?oc=5",
    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUmRCUHZsZ1RzdmNnR053UVNUS203aFhQODQtRFRmU01KellSbmJoVFA1WDFBOEtWVU94TXQ5bTJJZ3V5bGVYdG5JenVQM2s3UFZ5SXlibm85QmxDcVdFeWdTN3NEemlRZC05TW9WX0NmTEZVbWJhc0g3MzBna1VydkJtckloRGhDQnlUNnhMSnBWUlNWQ3ZabGk2LUlJXy05X0lUQlh2OWowU3NjZlNrd1pfSHFhWkRMVzFCNHM0Q2xhVkdXQ2cwb1FYMml3VmIxajZHUDJ5RUkzZDk3YU9odHFUbHdMUnZmakVpQ004ekE1TWFVbFFBWnhB?oc=5",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wVTVTNEJpWHlpZF8ybjJ3dHk3Nzk1bTV4OUlUVFhuWkxhbXBKRFRMZUhGUmJNN2ZFVGFxM3dzTTVSdy1QZ1BlQ1FaVVRFWjlMQ0pPWXFDbFNibWJKSXNwU0tsc0Y0YlRqb3R3WEEwSEFoN25fZVFUa29B?oc=5"
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wVTVTNEJpWHlpZF8ybjJ3dHk3Nzk1bTV4OUlUVFhuWkxhbXBKRFRMZUhGUmJNN2ZFVGFxM3dzTTVSdy1QZ1BlQ1FaVVRFWjlMQ0pPWXFDbFNibWJKSXNwU0tsc0Y0YlRqb3R3WEEwSEFoN25fZVFUa29B?oc=5",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXVJSTJLTUs3S1o3MWNnMS01YjZ6b3NCWDZJRm16VFd2LVJYM1ByTjJxczVYUU9yb19rZndHUjBfZ3czdGRmWXdfQU9SRDhhTWYwdjQ2b1ptd0Q0NlVVMDQyTHhnMklSSzVTNUhDRTFXNkNNZUJpNENuNWRqYzA5clltUEhyNDdpLVotMWNia2w2MnNuNnFvcnRIUlcxM0dWMkVpdzZxd21QWENjVmVrbEhQVTdwX2VyQ09waC1hX21xUQ?oc=5"
   ],
   "titles": [
    {
@@ -1779,7 +1779,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T07:29:29+00:00",
+   "last_seen": "2026-12-17T08:00:27+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1916,7 +1916,7 @@
    "first_seen": "2026-12-16T13:13:13+00:00",
    "id": "id:https://interndoor.com/jobs/abhi-loans-software-engineering-intern-4502140001",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T07:29:29+00:00",
+   "last_seen": "2026-12-17T08:00:27+00:00",
    "location": "Delhi, India",
    "posted": "2026-12-16T12:52:59+00:00",
    "posted_kind": "listed",
@@ -5246,7 +5246,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-for-oracle-cpq-cloud-4503211836",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T07:29:29+00:00",
+   "last_seen": "2026-12-17T08:00:27+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:38:03+00:00",
    "posted_kind": "listed",
@@ -6244,7 +6244,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T07:29:29+00:00",
+   "last_seen": "2026-12-17T08:00:27+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-16T16:02:51+00:00",
    "posted_kind": "listed",
@@ -27584,7 +27584,7 @@
  },
  "programs": {
   "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TUjRzR0tzSVdPWlpTUW56ZWlrYV9VdlRRN0dIbktnYU82bXhKQ1RGNTBJTXp3WmxzLWxj?oc=5"
@@ -27789,7 +27789,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27802,7 +27802,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -27849,7 +27849,7 @@
    "suppressed": 1
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28161,13 +28161,13 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -28683,7 +28683,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T03:56:48+00:00",
   "2026-12-14T04:02:51+00:00",
   "2026-12-14T04:09:10+00:00",
   "2026-12-14T04:15:06+00:00",
@@ -28982,7 +28981,8 @@
   "2026-12-17T06:27:05+00:00",
   "2026-12-17T06:28:31+00:00",
   "2026-12-17T06:57:16+00:00",
-  "2026-12-17T07:29:29+00:00"
+  "2026-12-17T07:29:29+00:00",
+  "2026-12-17T08:00:27+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

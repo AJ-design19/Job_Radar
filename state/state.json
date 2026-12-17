@@ -1777,7 +1777,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T12:24:03+00:00",
+   "last_seen": "2026-12-17T12:54:12+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2071,7 +2071,7 @@
    "elite": false,
    "first_seen": "2026-12-17T12:18:42+00:00",
    "id": "id:https://interndoor.com/jobs/american-express-apprentice-ats-oraclecloud-egug-fa-us2-oraclecloud-com-26016647",
-   "last_seen": "2026-12-17T12:24:03+00:00",
+   "last_seen": "2026-12-17T12:54:12+00:00",
    "location": "Bengaluru, KA, India",
    "posted": "2026-12-17T00:00:00+00:00",
    "posted_kind": "listed",
@@ -6398,7 +6398,7 @@
    "elite": false,
    "first_seen": "2026-12-17T12:18:42+00:00",
    "id": "id:https://interndoor.com/jobs/slice-sde-intern-4503444775",
-   "last_seen": "2026-12-17T12:24:03+00:00",
+   "last_seen": "2026-12-17T12:54:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-17T07:32:31+00:00",
    "posted_kind": "listed",
@@ -27626,7 +27626,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27652,7 +27652,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0E0Rnp4TmxBZnIxYXpjRWJPTTc1ZjY0N3dKa21RdXVueEpUbjF3U0xjZ0xudmljaFYxTmxudkpSaVpjZmEzX3hpQ3RtSzYxbmIybXZra0ZzcGtkTzN1a2hHSFpMRDFlWDNNSTNkWEQ2a3AtQWpld2RCdFp2bThfMDFJblZIWXVEY1JKRUFvQVlKMGZZcUdBMnJNSVgyOGdaR0pDbVJpU2JnYm4xTFZEWUZqN2c0dDJRbVZlcE01dEJ0bnlFY3JBdTBnYUxQelBmQjBpZW1TUEJvS1RhTFBna01iZXFRSjZpZC1kMk1pVDVBVGNNdWfSAfsBQVVfeXFMUC01dzhPZEpQVGtobm5aODNPMWpNSzMxQlBFRjBHNDZkaWticGQ3V1lDZFpiWTItM3FHYVRsdzZ5RTNIQTJ2bm9OdGJ2Z3FoemU4TUh6MVZ0bDFVR19LRlJGbF9IQXRTNGNEQzhmMVNtT05wSENnTEF2c2o0dmZOUWRqa3d3OWtwNmJYM1hxc3JTQ0xrek1aR2wtcHdCWlJMTlgwUjEzNEIzSktlQ3VkLVdkc1pDTDFHeXRyZkxFV0JuM3doM0ZOcGdNSEtRWVRyTGtlVXByekdyTlVIQVJhNnJRRXhOc2o4TXpxUHM3TVpKZW42cDNuV21XcHM?oc=5"
@@ -27706,6 +27706,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27720,6 +27721,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27809,6 +27811,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27881,7 +27884,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -28064,7 +28067,7 @@
    "pages": {}
   },
   "LinkedIn Wintathon / CoachIn (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUlNmNGdUN1o2M0VoMHVydFk2cFd0NnhIUTQ4LTdLZmpscURkVG1OSVpQbWw4ajI1NnV4U0pPN2VfWE9ha2ZObmxEOFZHVzhlQ3o5T0hnRHhmdURDQVZpYWdLUHFsd0dPcmdLS0lURXBLQWhjcjItZUtsaDFaUHFjS3ctWVJsanVORjhxUG9jM0l6Wnh5ZFJLUERLMUxJaHFqdzdOdnVTUExoZlZ1bkhsV0d1eGhkMHNzUFk5YWh5U1VKUlFRdG0tWjA0NXZ1bGI0dTk0?oc=5",
@@ -28111,7 +28114,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28181,7 +28184,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28296,7 +28299,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28360,7 +28363,6 @@
   "id:https://interndoor.com/jobs/tracelink-qa-intern-4495455509": "2026-12-03T07:14:54+00:00",
   "id:https://interndoor.com/jobs/tractebel-post-graduate-engineer-trainee-4501354829": "2026-12-11T12:59:46+00:00",
   "id:https://interndoor.com/jobs/volody-qa-intern-mumbai-based-only-4498895000": "2026-12-05T08:03:18+00:00",
-  "id:https://interndoor.com/jobs/volody-software-tester-intern-4490435985": "2026-11-17T12:51:27+00:00",
   "id:https://interndoor.com/jobs/volody-software-tester-intern-mumbai-based-only-4493728984": "2026-11-23T09:45:44+00:00",
   "id:https://interndoor.com/jobs/wabtec-software-development-trainee-ats-smartrecruiters-wabtec-3743990016895925": "2026-12-07T06:10:27+00:00",
   "id:https://interndoor.com/jobs/wex-software-development-trainee-1-4498534647": "2026-12-04T15:11:26+00:00",
@@ -28703,7 +28705,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T05:17:38+00:00",
   "2026-12-14T05:24:01+00:00",
   "2026-12-14T05:27:12+00:00",
   "2026-12-14T05:28:12+00:00",
@@ -29002,7 +29003,8 @@
   "2026-12-17T12:18:42+00:00",
   "2026-12-17T12:21:05+00:00",
   "2026-12-17T12:22:38+00:00",
-  "2026-12-17T12:24:03+00:00"
+  "2026-12-17T12:24:03+00:00",
+  "2026-12-17T12:54:12+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29052,8 +29054,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 524,
-   "note": "'intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 209; 'SDE' form 1: 99; 'university graduate 2027' form 4: 168; 'applied scientist' form 1: 66"
+   "fetched": 527,
+   "note": "'intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 211; 'SDE' form 1: 99; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 66"
   },
   "atlassian": {
    "capped": false,

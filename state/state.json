@@ -810,7 +810,6 @@
   "day": "2026-12-17",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxc05BR2t2d1czT3VoeGpLSF9DSExoZXJwb2JrYWRDNE9sNF9JcG1zUE56OGlFU0R3WWhhQXRHSUNSN0lKbGRKOWdNM05CMjNEVGt2N2Z2QVVaZzdXa3ZCVXpsUDJxakYtR0QyWTFXYw?oc=5",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE94QmR6dDlHbXp5ay14MTZwQndUbjRtNDB3dDY5QW0wUkFyb2JjM004dVpYVlpJZXozNHphSFFQdFNKRVVUMHMtTUsxMkF4T2h4X3YtQTVYdmpOWTVoU1I1eVUtUlB1T3Zwd0dhc3ByWQ?oc=5",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6YUF4YlR6VnBPTWlBUGVOTUEyVkV3aDU1dk43UGhsUGYwNDdqWTc5TzBGbl9CN1RaTVo3TjhlOEtKb01waHdRcElzM2hyODNqbUFwa0JQSFUzR2ZVa1BRNVlvMEVwazJSNEpUa25B?oc=5",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVYwT1dlRGR4YXBVUW5MR2taRFdKdlJnTjg0TFVCYVg2bkZwSXpoNUVJX2o4TUNmdGZncVg4U0FYbnAyMzRwTXgydUlSX0R4bGpVLVRuZDJaZVBnRDBQeGZhMzlUNFY2LWJrc29QZXkwRGwwTVRZQUVub3lUcnFGaUs3ZzJkVHJuT3VEMlBoR29CNmFiZjBIUkRiZkhVWGczOWVWYk5Mc1VaRmxMOEY0?oc=5",
@@ -1409,7 +1408,8 @@
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDFLZVBwM3ZzWWVJcjFmQm5aZ3dNV1gxMmZTMndLaWMwMTAyQUlGdER2Mk4waTNxMDBSZ1pzNC1qaUVjZEI0Rk94T1JxajBjbHpBczhkUGh4c01DU2ZHaTh6b0xsSElLaUN0S3FuQm9RMUM5ZVU0bmY1VXVlS0o5VUNNMXc1RVJUQWh6dU9TVm1WamZYRFI4Q2gyTklsNF81MnVuZi1MSmNndE90Rk56OThmWHI2SEpMbVVFTjlWOU1SVUppa3Y2T1I0a9IBywFBVV95cUxPeDFLZVBwM3ZzWWVJcjFmQm5aZ3dNV1gxMmZTMndLaWMwMTAyQUlGdER2Mk4waTNxMDBSZ1pzNC1qaUVjZEI0Rk94T1JxajBjbHpBczhkUGh4c01DU2ZHaTh6b0xsSElLaUN0S3FuQm9RMUM5ZVU0bmY1VXVlS0o5VUNNMXc1RVJUQWh6dU9TVm1WamZYRFI4Q2gyTklsNF81MnVuZi1MSmNndE90Rk56OThmWHI2SEpMbVVFTjlWOU1SVUppa3Y2T1I0aw?oc=5",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2E2RmZIT1NJY2JoU1BwZ1A2a2tCNjZGdFhpaHUzc09JWWM0ZWU4UW1tMGZiV2RqYXdDTFk4WklsdmVoMlduTXh3Z282c1ZRMXNoOFU2Zmp3ZzEzNVZIZ2RMN0VWWHpfRC1RMUpOYlV3bFNnVDF0WmtTWVhNWlZVbUlTYTlXdnVHeHRHYnRGUmpkVVN1NXUzZDl1dUltcHIxQmtWMUNPSFVNUQ?oc=5",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFb0FWTFFLU0x5QXFHaUdBR1lmUktCNjNkNWNUWGdleUVIQUpiNlJnc1hUbWNmODl4MzBOVmhQUXNSQUo4TEZWanE5S1gtRTZIcjBWR3pxTjZ3c2lFZjlvbm1RSERvZ050bTE4ZnJ3Z0pkd0xna3c?oc=5",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5V2s1N285VEN6d1Z3dnVHVUdOZXBiQWI0YWs5LVdKcWlfdENNYzZPY0NESXBPcnItX3lzLXpsZUVVSlhicExUeTAwaGxFUTN1ZzBhTTBERVhBX0FMN3pBa3FDUGxXcTRTQWxqUVhGTTZBazlIc2JpV2hBQQ?oc=5"
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5V2s1N285VEN6d1Z3dnVHVUdOZXBiQWI0YWs5LVdKcWlfdENNYzZPY0NESXBPcnItX3lzLXpsZUVVSlhicExUeTAwaGxFUTN1ZzBhTTBERVhBX0FMN3pBa3FDUGxXcTRTQWxqUVhGTTZBazlIc2JpV2hBQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2l5dlFSUllsLXRaNmNkcEowa3VKV0xneW5LWk1Yb0ZEdXhKN255bl9JeXpZRDR1ajk2cHVGMTJINm41R1NBT3Y5Wk1FbnEzVUVFb25MTUZfd2dpZ2pFQjR3V0gtT2VLVEk2VllJUGZjQVZrMkZ0eHlqU1dNQ1FuQnNtbTNlRWs1SzYxRWQxYW1ualFINVVEUnFhaWs?oc=5"
   ],
   "titles": [
    {
@@ -1777,7 +1777,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T13:24:56+00:00",
+   "last_seen": "2026-12-17T13:57:08+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2071,7 +2071,7 @@
    "elite": false,
    "first_seen": "2026-12-17T12:18:42+00:00",
    "id": "id:https://interndoor.com/jobs/american-express-apprentice-ats-oraclecloud-egug-fa-us2-oraclecloud-com-26016647",
-   "last_seen": "2026-12-17T13:24:56+00:00",
+   "last_seen": "2026-12-17T13:57:08+00:00",
    "location": "Bengaluru, KA, India",
    "posted": "2026-12-17T00:00:00+00:00",
    "posted_kind": "listed",
@@ -6398,7 +6398,7 @@
    "elite": false,
    "first_seen": "2026-12-17T12:18:42+00:00",
    "id": "id:https://interndoor.com/jobs/slice-sde-intern-4503444775",
-   "last_seen": "2026-12-17T13:24:56+00:00",
+   "last_seen": "2026-12-17T13:57:08+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-17T07:32:31+00:00",
    "posted_kind": "listed",
@@ -27706,7 +27706,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28054,7 +28054,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -28209,7 +28209,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -28341,7 +28341,6 @@
   "id:https://interndoor.com/jobs/jungleworks-software-testing-internship-in-kharar-mohali-chandigarh-landran-4502790920": "2026-12-16T06:42:05+00:00",
   "id:https://interndoor.com/jobs/jungleworks-software-testing-internship-in-kharar-mohali-chandigarh-landran-4502791832": "2026-12-16T06:42:05+00:00",
   "id:https://interndoor.com/jobs/jungleworks-software-testing-internship-in-kharar-mohali-chandigarh-landran-4503007118": "2026-12-16T06:42:05+00:00",
-  "id:https://interndoor.com/jobs/juspay-quality-engineer-intern-ats-juspay-juspay-qe05": "2026-11-17T13:43:27+00:00",
   "id:https://interndoor.com/jobs/marbles-health-embedded-systems-r-and-d-intern-4496728559": "2026-12-01T15:38:23+00:00",
   "id:https://interndoor.com/jobs/mastek-engineering-apprentice-4492369849": "2026-11-23T10:41:44+00:00",
   "id:https://interndoor.com/jobs/nected-qa-intern-4500661597": "2026-12-10T08:33:25+00:00",
@@ -28705,7 +28704,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T05:27:12+00:00",
   "2026-12-14T05:28:12+00:00",
   "2026-12-14T05:29:12+00:00",
   "2026-12-14T05:30:12+00:00",
@@ -29004,7 +29002,8 @@
   "2026-12-17T12:22:38+00:00",
   "2026-12-17T12:24:03+00:00",
   "2026-12-17T12:54:12+00:00",
-  "2026-12-17T13:24:56+00:00"
+  "2026-12-17T13:24:56+00:00",
+  "2026-12-17T13:57:08+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

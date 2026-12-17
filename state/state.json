@@ -605,6 +605,7 @@
   "regallandclinic|internailandintelligence": "2026-12-11T03:25:24+00:00",
   "regexbytetechsolutions|engineerintern": "2026-12-06T06:38:54+00:00",
   "rekin|fullstackdeveloperintern": "2026-12-12T02:52:25+00:00",
+  "rocketsoftware|softwareengineeringintern": "2026-12-17T19:23:35+00:00",
   "rollsroyce|interncomputationalmethodologyproject": "2026-12-01T15:14:23+00:00",
   "rooftop|artresearchintern": "2026-12-15T15:35:26+00:00",
   "rovaai|aiengineeringintern": "2026-12-09T10:00:44+00:00",
@@ -1782,7 +1783,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T18:51:30+00:00",
+   "last_seen": "2026-12-17T19:23:35+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6128,6 +6129,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/rocket-software-software-engineering-intern-nextgen-4503732739": {
+   "apply_url": "https://rocket.wd5.myworkdayjobs.com/rocket_careers/job/Pune-India/Software-Engineering-Intern---NextGen_R2026-6895?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Rocket Software",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-17T19:23:35+00:00",
+   "id": "id:https://interndoor.com/jobs/rocket-software-software-engineering-intern-nextgen-4503732739",
+   "last_seen": "2026-12-17T19:23:35+00:00",
+   "location": "Pune Division, Maharashtra, India",
+   "posted": "2026-12-17T17:27:30+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineering Intern",
+   "url": "https://interndoor.com/jobs/rocket-software-software-engineering-intern-nextgen-4503732739",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/rolls-royce-intern-computational-methodology-project-4496606580": {
    "apply_url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Computational-Methodology-Project_JR6163329?source=APPLICANT_SOURCE-3-1194&utm_source=interndoor&utm_medium=paid&ref=interndoor",
    "baseline": false,
@@ -6324,7 +6349,7 @@
    "elite": false,
    "first_seen": "2026-12-17T16:14:12+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-application-development-4501668931",
-   "last_seen": "2026-12-17T18:51:30+00:00",
+   "last_seen": "2026-12-17T19:23:35+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-17T11:15:42+00:00",
    "posted_kind": "listed",
@@ -27652,6 +27677,10 @@
    {
     "name": "Salesforce",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+   },
+   {
+    "name": "Rocket Software",
+    "url": "https://rocket.wd5.myworkdayjobs.com/rocket_careers"
    }
   ]
  },
@@ -28094,7 +28123,7 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28321,7 +28350,7 @@
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28756,7 +28785,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T07:00:44+00:00",
   "2026-12-14T07:01:44+00:00",
   "2026-12-14T07:02:44+00:00",
   "2026-12-14T07:03:44+00:00",
@@ -29055,7 +29083,8 @@
   "2026-12-17T18:16:36+00:00",
   "2026-12-17T18:18:03+00:00",
   "2026-12-17T18:19:30+00:00",
-  "2026-12-17T18:51:30+00:00"
+  "2026-12-17T18:51:30+00:00",
+  "2026-12-17T19:23:35+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

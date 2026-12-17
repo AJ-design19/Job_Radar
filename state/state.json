@@ -1753,7 +1753,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T15:09:40+00:00",
+   "last_seen": "2026-12-17T15:42:19+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2047,7 +2047,7 @@
    "elite": false,
    "first_seen": "2026-12-17T12:18:42+00:00",
    "id": "id:https://interndoor.com/jobs/american-express-apprentice-ats-oraclecloud-egug-fa-us2-oraclecloud-com-26016647",
-   "last_seen": "2026-12-17T15:09:40+00:00",
+   "last_seen": "2026-12-17T15:42:19+00:00",
    "location": "Bengaluru, KA, India",
    "posted": "2026-12-17T00:00:00+00:00",
    "posted_kind": "listed",
@@ -6374,7 +6374,7 @@
    "elite": false,
    "first_seen": "2026-12-17T12:18:42+00:00",
    "id": "id:https://interndoor.com/jobs/slice-sde-intern-4503444775",
-   "last_seen": "2026-12-17T15:09:40+00:00",
+   "last_seen": "2026-12-17T15:42:19+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-17T07:32:31+00:00",
    "posted_kind": "listed",
@@ -28041,19 +28041,19 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "JPMorgan Code for Good (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -28703,7 +28703,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T05:50:23+00:00",
   "2026-12-14T05:56:41+00:00",
   "2026-12-14T06:02:50+00:00",
   "2026-12-14T06:08:59+00:00",
@@ -29002,7 +29001,8 @@
   "2026-12-17T14:28:06+00:00",
   "2026-12-17T14:29:36+00:00",
   "2026-12-17T14:37:44+00:00",
-  "2026-12-17T15:09:40+00:00"
+  "2026-12-17T15:09:40+00:00",
+  "2026-12-17T15:42:19+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

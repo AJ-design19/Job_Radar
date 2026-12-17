@@ -1787,7 +1787,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T21:00:01+00:00",
+   "last_seen": "2026-12-17T21:31:47+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6142,7 +6142,7 @@
    "elite": false,
    "first_seen": "2026-12-17T19:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/rocket-software-software-engineering-intern-nextgen-4503732739",
-   "last_seen": "2026-12-17T21:00:01+00:00",
+   "last_seen": "2026-12-17T21:31:47+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-17T17:27:30+00:00",
    "posted_kind": "listed",
@@ -6353,7 +6353,7 @@
    "elite": false,
    "first_seen": "2026-12-17T16:14:12+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-application-development-4501668931",
-   "last_seen": "2026-12-17T21:00:01+00:00",
+   "last_seen": "2026-12-17T21:31:47+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-17T11:15:42+00:00",
    "posted_kind": "listed",
@@ -27734,7 +27734,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28397,7 +28397,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28814,7 +28814,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T07:08:44+00:00",
   "2026-12-14T07:09:44+00:00",
   "2026-12-14T07:10:44+00:00",
   "2026-12-14T07:11:44+00:00",
@@ -29113,7 +29112,8 @@
   "2026-12-17T20:24:53+00:00",
   "2026-12-17T20:26:24+00:00",
   "2026-12-17T20:28:34+00:00",
-  "2026-12-17T21:00:01+00:00"
+  "2026-12-17T21:00:01+00:00",
+  "2026-12-17T21:31:47+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

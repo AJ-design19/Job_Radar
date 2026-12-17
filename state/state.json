@@ -1781,7 +1781,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T10:45:42+00:00",
+   "last_seen": "2026-12-17T11:17:18+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2101,7 +2101,7 @@
    "elite": false,
    "first_seen": "2026-12-17T10:10:19+00:00",
    "id": "id:https://interndoor.com/jobs/american-express-apprentice-ats-oraclecloud-egug-fa-us2-oraclecloud-com-26016647",
-   "last_seen": "2026-12-17T10:45:42+00:00",
+   "last_seen": "2026-12-17T11:17:18+00:00",
    "location": "Bengaluru, KA, India",
    "posted": "2026-12-17T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5273,7 +5273,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-for-oracle-cpq-cloud-4503211836",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T10:45:42+00:00",
+   "last_seen": "2026-12-17T11:17:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:38:03+00:00",
    "posted_kind": "listed",
@@ -6271,7 +6271,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T10:44:17+00:00",
+   "last_seen": "2026-12-17T11:17:18+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-16T16:02:51+00:00",
    "posted_kind": "listed",
@@ -6428,7 +6428,7 @@
    "elite": false,
    "first_seen": "2026-12-17T10:10:19+00:00",
    "id": "id:https://interndoor.com/jobs/slice-sde-intern-4503444775",
-   "last_seen": "2026-12-17T10:45:42+00:00",
+   "last_seen": "2026-12-17T11:17:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-17T07:32:31+00:00",
    "posted_kind": "listed",
@@ -28060,7 +28060,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28144,7 +28144,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28736,7 +28736,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T05:27:12+00:00",
   "2026-12-14T05:28:12+00:00",
   "2026-12-14T05:29:12+00:00",
   "2026-12-14T05:30:12+00:00",
@@ -29035,7 +29034,8 @@
   "2026-12-17T10:41:24+00:00",
   "2026-12-17T10:42:53+00:00",
   "2026-12-17T10:44:17+00:00",
-  "2026-12-17T10:45:42+00:00"
+  "2026-12-17T10:45:42+00:00",
+  "2026-12-17T11:17:18+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29085,8 +29085,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 522,
-   "note": "'intern' form 1: 4; 'internship' form 1: 274; 'software development engineer' form 1: 208; 'SDE' form 1: 99; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 66"
+   "fetched": 523,
+   "note": "'intern' form 1: 4; 'internship' form 1: 274; 'software development engineer' form 1: 208; 'SDE' form 1: 99; 'university graduate 2027' form 4: 168; 'applied scientist' form 1: 66"
   },
   "atlassian": {
    "capped": false,

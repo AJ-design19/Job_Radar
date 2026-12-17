@@ -1779,7 +1779,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T06:28:31+00:00",
+   "last_seen": "2026-12-17T06:57:16+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1916,7 +1916,7 @@
    "first_seen": "2026-12-16T13:13:13+00:00",
    "id": "id:https://interndoor.com/jobs/abhi-loans-software-engineering-intern-4502140001",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T06:28:31+00:00",
+   "last_seen": "2026-12-17T06:57:16+00:00",
    "location": "Delhi, India",
    "posted": "2026-12-16T12:52:59+00:00",
    "posted_kind": "listed",
@@ -5246,7 +5246,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-for-oracle-cpq-cloud-4503211836",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T06:28:31+00:00",
+   "last_seen": "2026-12-17T06:57:16+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:38:03+00:00",
    "posted_kind": "listed",
@@ -6244,7 +6244,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T06:28:31+00:00",
+   "last_seen": "2026-12-17T06:57:16+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-16T16:02:51+00:00",
    "posted_kind": "listed",
@@ -27685,6 +27685,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27699,6 +27700,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27762,6 +27764,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -27786,6 +27789,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28157,7 +28161,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28182,6 +28186,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -28241,12 +28246,13 @@
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Uber HackTag": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28264,6 +28270,7 @@
    "pages": {}
   },
   "Walmart CodeHers": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28676,7 +28683,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T03:44:13+00:00",
   "2026-12-14T03:50:26+00:00",
   "2026-12-14T03:56:48+00:00",
   "2026-12-14T04:02:51+00:00",
@@ -28975,7 +28981,8 @@
   "2026-12-17T06:23:24+00:00",
   "2026-12-17T06:25:40+00:00",
   "2026-12-17T06:27:05+00:00",
-  "2026-12-17T06:28:31+00:00"
+  "2026-12-17T06:28:31+00:00",
+  "2026-12-17T06:57:16+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29025,8 +29032,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 529,
-   "note": "'intern' form 1: 4; 'internship' form 1: 278; 'software development engineer' form 1: 211; 'SDE' form 1: 102; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 69"
+   "fetched": 528,
+   "note": "'intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 210; 'SDE' form 1: 102; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 69"
   },
   "atlassian": {
    "capped": false,

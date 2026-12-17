@@ -1782,7 +1782,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T18:19:30+00:00",
+   "last_seen": "2026-12-17T18:51:30+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6324,7 +6324,7 @@
    "elite": false,
    "first_seen": "2026-12-17T16:14:12+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-application-development-4501668931",
-   "last_seen": "2026-12-17T18:19:30+00:00",
+   "last_seen": "2026-12-17T18:51:30+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-17T11:15:42+00:00",
    "posted_kind": "listed",
@@ -28094,7 +28094,7 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28756,7 +28756,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T06:34:55+00:00",
   "2026-12-14T07:00:44+00:00",
   "2026-12-14T07:01:44+00:00",
   "2026-12-14T07:02:44+00:00",
@@ -29055,7 +29054,8 @@
   "2026-12-17T18:14:07+00:00",
   "2026-12-17T18:16:36+00:00",
   "2026-12-17T18:18:03+00:00",
-  "2026-12-17T18:19:30+00:00"
+  "2026-12-17T18:19:30+00:00",
+  "2026-12-17T18:51:30+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29105,8 +29105,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 526,
-   "note": "'intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 209; 'SDE' form 1: 101; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 66"
+   "fetched": 525,
+   "note": "'intern' form 1: 4; 'internship' form 1: 276; 'software development engineer' form 1: 208; 'SDE' form 1: 101; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 66"
   },
   "gh:airbnb": {
    "capped": false,

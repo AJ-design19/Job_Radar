@@ -1777,7 +1777,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T12:54:12+00:00",
+   "last_seen": "2026-12-17T13:24:56+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2071,7 +2071,7 @@
    "elite": false,
    "first_seen": "2026-12-17T12:18:42+00:00",
    "id": "id:https://interndoor.com/jobs/american-express-apprentice-ats-oraclecloud-egug-fa-us2-oraclecloud-com-26016647",
-   "last_seen": "2026-12-17T12:54:12+00:00",
+   "last_seen": "2026-12-17T13:24:56+00:00",
    "location": "Bengaluru, KA, India",
    "posted": "2026-12-17T00:00:00+00:00",
    "posted_kind": "listed",
@@ -6398,7 +6398,7 @@
    "elite": false,
    "first_seen": "2026-12-17T12:18:42+00:00",
    "id": "id:https://interndoor.com/jobs/slice-sde-intern-4503444775",
-   "last_seen": "2026-12-17T12:54:12+00:00",
+   "last_seen": "2026-12-17T13:24:56+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-17T07:32:31+00:00",
    "posted_kind": "listed",
@@ -27626,7 +27626,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27706,7 +27706,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27884,7 +27884,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -28054,7 +28054,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -28067,7 +28067,7 @@
    "pages": {}
   },
   "LinkedIn Wintathon / CoachIn (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUlNmNGdUN1o2M0VoMHVydFk2cFd0NnhIUTQ4LTdLZmpscURkVG1OSVpQbWw4ajI1NnV4U0pPN2VfWE9ha2ZObmxEOFZHVzhlQ3o5T0hnRHhmdURDQVZpYWdLUHFsd0dPcmdLS0lURXBLQWhjcjItZUtsaDFaUHFjS3ctWVJsanVORjhxUG9jM0l6Wnh5ZFJLUERLMUxJaHFqdzdOdnVTUExoZlZ1bkhsV0d1eGhkMHNzUFk5YWh5U1VKUlFRdG0tWjA0NXZ1bGI0dTk0?oc=5",
@@ -28184,7 +28184,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28209,7 +28209,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -28299,7 +28299,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28705,7 +28705,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T05:24:01+00:00",
   "2026-12-14T05:27:12+00:00",
   "2026-12-14T05:28:12+00:00",
   "2026-12-14T05:29:12+00:00",
@@ -29004,7 +29003,8 @@
   "2026-12-17T12:21:05+00:00",
   "2026-12-17T12:22:38+00:00",
   "2026-12-17T12:24:03+00:00",
-  "2026-12-17T12:54:12+00:00"
+  "2026-12-17T12:54:12+00:00",
+  "2026-12-17T13:24:56+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29054,8 +29054,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 527,
-   "note": "'intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 211; 'SDE' form 1: 99; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 66"
+   "fetched": 526,
+   "note": "'intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 211; 'SDE' form 1: 99; 'university graduate 2027' form 4: 168; 'applied scientist' form 1: 66"
   },
   "atlassian": {
    "capped": false,

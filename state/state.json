@@ -808,7 +808,6 @@
   "day": "2026-12-17",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTFBiUUMwTEFPR2FQZFlLTXQ0OG5UZV90OHE2WjBWMVZNQ25wX2hnYlNTNGpxN2Rxd3RmbjNaZkE5RVZLcHZKUWxFdVdHRUZVQkxxSmV5eGtFZll4SDFvU2IyMmtZR252V2ZMaGg3bkZnaE5mcjI1WDltSm4xdDU2VHFnV3BkNmt5b0JWMW5DaHRqNmQybmRLVEpnMHFXRDBuekh0VGdqSDhuRllKRUlsX0E2UUp1QWhGZlZKWXZJb3BsaEdzUFhFX1ZBV0JNeDIwOVZ2WGhMNUtBWk9XczJWbnQ1eHZqLU5JcW1qQTdtOXlnM0JZ?oc=5",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZenJWdjlJbmJuTGlQUHpsV1ZkV3Z0X2t4bmJ4R0JaRUpKYnRibXhKa1Q3WXdtb05VT1lfeVdUZVZZRUZyVGZpMzJvVi1pZEpJcWhwNktnRVpRX1hJRGhsdDU2ZkhMQ1B6X2R1ZlFoeHBFOVlxMVI4ZVluZG01QQ?oc=5",
    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmYVNHUllFMzV5Nl80ZDVpblF1MDk1OTJjM0g2TE4yTmNsd3ZnS1YwWXhWYnd3YlZaajhSbTJ5cVk3OWh3NTZ0U3NiNFZGWUE5d000QlhfR2U1T0Y1eHVTeTQ3R0VNazhYNkJsaWRUc3dJWUk?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CMFJwRlFyZ290WkpiLS1QRUFHOXpKTlJYbkVjeUZWaGN6dnFBWmpZMnB4SEdGUTZsX2dMeEJMV0kyb0laV1JMZmt6Z203OTFlRlROa3N4LXl0eVJuOHZFLURnUkJHQnFDbms4?oc=5",
@@ -1407,7 +1406,8 @@
    "https://news.google.com/rss/articles/CBMickFVX3lxTE9XT3lwOEJmdF9fOG5YSTlfOHhHNjJVYUNiZmVfcTd2bnRNaVZ0NEh0Zk1KeTJTOG53YXNZRkoyWGtHcGVsODg5U1VLTUpUUDJQVkZiVi1TTEFiZ2lqN0ZHOXVXLXExSFdzM05ra1hYNEhHdw?oc=5",
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ2RKUE5BVjk3bkxPd1BTeWlxWkFjbkQ0X0ZBSGM0RTF1QU95REZJZG82WHlETU9BeVB0S2t0bU5jZWJPajRwdS1WSzJ6M25XY2NOOG84MnlPbS05RmNXTERWWlMzeE4tQXVRY0lZQjdiZ1cxTXZaUEVONFkxRDIxX0ZmSzh4NTQ1SWVn?oc=5",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWUGRTc0ZjVXJlZGIyV3pub0hzTlRmRExMeG85S2xuQWZ3dWhweDhYLS0zcWlDcWN0RFBZbmUzenVjZ0hNUEIzRHo0QVlvbGZqQnBoNVV4bXN6OEVkN1UzWVJZRzNfczFvdWZzOXNBdmxWWDVqb2lDSC1B?oc=5",
-   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUmRCUHZsZ1RzdmNnR053UVNUS203aFhQODQtRFRmU01KellSbmJoVFA1WDFBOEtWVU94TXQ5bTJJZ3V5bGVYdG5JenVQM2s3UFZ5SXlibm85QmxDcVdFeWdTN3NEemlRZC05TW9WX0NmTEZVbWJhc0g3MzBna1VydkJtckloRGhDQnlUNnhMSnBWUlNWQ3ZabGk2LUlJXy05X0lUQlh2OWowU3NjZlNrd1pfSHFhWkRMVzFCNHM0Q2xhVkdXQ2cwb1FYMml3VmIxajZHUDJ5RUkzZDk3YU9odHFUbHdMUnZmakVpQ004ekE1TWFVbFFBWnhB?oc=5"
+   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUmRCUHZsZ1RzdmNnR053UVNUS203aFhQODQtRFRmU01KellSbmJoVFA1WDFBOEtWVU94TXQ5bTJJZ3V5bGVYdG5JenVQM2s3UFZ5SXlibm85QmxDcVdFeWdTN3NEemlRZC05TW9WX0NmTEZVbWJhc0g3MzBna1VydkJtckloRGhDQnlUNnhMSnBWUlNWQ3ZabGk2LUlJXy05X0lUQlh2OWowU3NjZlNrd1pfSHFhWkRMVzFCNHM0Q2xhVkdXQ2cwb1FYMml3VmIxajZHUDJ5RUkzZDk3YU9odHFUbHdMUnZmakVpQ004ekE1TWFVbFFBWnhB?oc=5",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wVTVTNEJpWHlpZF8ybjJ3dHk3Nzk1bTV4OUlUVFhuWkxhbXBKRFRMZUhGUmJNN2ZFVGFxM3dzTTVSdy1QZ1BlQ1FaVVRFWjlMQ0pPWXFDbFNibWJKSXNwU0tsc0Y0YlRqb3R3WEEwSEFoN25fZVFUa29B?oc=5"
   ],
   "titles": [
    {
@@ -1763,7 +1763,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-17T04:16:23+00:00",
+   "last_seen": "2026-12-17T04:48:33+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1900,7 +1900,7 @@
    "first_seen": "2026-12-16T13:13:13+00:00",
    "id": "id:https://interndoor.com/jobs/abhi-loans-software-engineering-intern-4502140001",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T04:16:23+00:00",
+   "last_seen": "2026-12-17T04:48:33+00:00",
    "location": "Delhi, India",
    "posted": "2026-12-16T12:52:59+00:00",
    "posted_kind": "listed",
@@ -1941,33 +1941,6 @@
    "url": "https://interndoor.com/jobs/adobe-apprentice-tech-4498377144",
    "verifiable": false,
    "watch": "Adobe"
-  },
-  "id:https://interndoor.com/jobs/aftershoot-machine-learning-intern-ats-recruitee-aftershoot-2584084": {
-   "alerted_at": "2026-11-16T17:38:38+00:00",
-   "apply_url": "https://careers.aftershoot.com/o/machine-learning-intern?ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Aftershoot",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-16T17:38:38+00:00",
-   "id": "id:https://interndoor.com/jobs/aftershoot-machine-learning-intern-ats-recruitee-aftershoot-2584084",
-   "last_checked": "2026-11-30T02:31:17+00:00",
-   "last_seen": "2026-11-17T04:47:01+00:00",
-   "location": "Delhi, India",
-   "posted": "2026-11-16T16:57:06+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 6,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Machine Learning Intern",
-   "url": "https://interndoor.com/jobs/aftershoot-machine-learning-intern-ats-recruitee-aftershoot-2584084",
-   "verifiable": false,
-   "watch": ""
   },
   "id:https://interndoor.com/jobs/airbus-india-intern-maintenance-engineering-and-services-ats-workday-ag-wd3-airbus-jr10449517": {
    "apply_url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517?ref=interndoor",
@@ -5257,7 +5230,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/motorola-solutions-internship-for-oracle-cpq-cloud-4503211836",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T04:16:23+00:00",
+   "last_seen": "2026-12-17T04:48:33+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-16T16:38:03+00:00",
    "posted_kind": "listed",
@@ -6255,7 +6228,7 @@
    "first_seen": "2026-12-16T16:58:16+00:00",
    "id": "id:https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971",
    "last_checked": "2026-12-17T02:35:08+00:00",
-   "last_seen": "2026-12-17T04:16:23+00:00",
+   "last_seen": "2026-12-17T04:48:33+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-16T16:02:51+00:00",
    "posted_kind": "listed",
@@ -27616,7 +27589,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27634,7 +27607,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -28102,7 +28075,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28693,11 +28666,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T03:38:08+00:00",
-  "2026-12-14T03:44:13+00:00",
-  "2026-12-14T03:50:26+00:00",
-  "2026-12-14T03:56:48+00:00",
-  "2026-12-14T04:02:51+00:00",
   "2026-12-14T04:09:10+00:00",
   "2026-12-14T04:15:06+00:00",
   "2026-12-14T04:21:11+00:00",
@@ -28992,7 +28960,12 @@
   "2026-12-17T02:39:46+00:00",
   "2026-12-17T03:12:31+00:00",
   "2026-12-17T03:44:45+00:00",
-  "2026-12-17T04:16:23+00:00"
+  "2026-12-17T04:16:23+00:00",
+  "2026-12-17T04:42:26+00:00",
+  "2026-12-17T04:43:52+00:00",
+  "2026-12-17T04:45:18+00:00",
+  "2026-12-17T04:47:04+00:00",
+  "2026-12-17T04:48:33+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

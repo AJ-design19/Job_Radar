@@ -1775,7 +1775,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-18T00:46:09+00:00",
+   "last_seen": "2026-12-18T01:17:18+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -5282,58 +5282,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/msd-digital-human-health-intern-4491704088": {
-   "apply_url": "https://jobs.msd.com/gb/en/job/MSD1GBR427220ENGB/Digital-Human-Health-Intern?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "MSD",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-17T17:23:58+00:00",
-   "id": "id:https://interndoor.com/jobs/msd-digital-human-health-intern-4491704088",
-   "last_checked": "2026-11-28T02:31:12+00:00",
-   "last_seen": "2026-11-18T00:54:53+00:00",
-   "location": "Hyderabad, Telangana, India",
-   "posted": "2026-11-17T17:10:28+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Digital Human Health Intern",
-   "url": "https://interndoor.com/jobs/msd-digital-human-health-intern-4491704088",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/msd-digital-human-health-intern-4491706308": {
-   "apply_url": "https://jobs.msd.com/gb/en/job/MSD1GBR427217ENGB/Digital-Human-Health-Intern?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "MSD",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-17T17:45:58+00:00",
-   "id": "id:https://interndoor.com/jobs/msd-digital-human-health-intern-4491706308",
-   "last_checked": "2026-11-28T02:31:12+00:00",
-   "last_seen": "2026-11-18T00:54:53+00:00",
-   "location": "Pune City, Maharashtra, India",
-   "posted": "2026-11-17T17:19:34+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Digital Human Health Intern",
-   "url": "https://interndoor.com/jobs/msd-digital-human-health-intern-4491706308",
-   "verifiable": false,
-   "watch": ""
-  },
   "id:https://interndoor.com/jobs/netcore-cybersecurity-intern-4500140135": {
    "apply_url": "https://forms.gle/5hTsucnaNNUoeQxe6?ref=interndoor",
    "baseline": false,
@@ -6104,7 +6052,7 @@
    "elite": false,
    "first_seen": "2026-12-17T19:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/rocket-software-software-engineering-intern-nextgen-4503732739",
-   "last_seen": "2026-12-18T00:46:09+00:00",
+   "last_seen": "2026-12-18T01:17:18+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-17T17:27:30+00:00",
    "posted_kind": "listed",
@@ -6315,7 +6263,7 @@
    "elite": false,
    "first_seen": "2026-12-17T16:14:12+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-application-development-4501668931",
-   "last_seen": "2026-12-18T00:46:09+00:00",
+   "last_seen": "2026-12-18T01:17:18+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-17T11:15:42+00:00",
    "posted_kind": "listed",
@@ -27702,7 +27650,7 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27761,7 +27709,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -27943,7 +27891,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28186,7 +28134,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28353,7 +28301,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28371,7 +28319,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28775,7 +28723,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T07:21:44+00:00",
   "2026-12-14T07:22:44+00:00",
   "2026-12-14T07:23:44+00:00",
   "2026-12-14T07:30:12+00:00",
@@ -29074,7 +29021,8 @@
   "2026-12-18T00:12:05+00:00",
   "2026-12-18T00:13:33+00:00",
   "2026-12-18T00:15:04+00:00",
-  "2026-12-18T00:46:09+00:00"
+  "2026-12-18T00:46:09+00:00",
+  "2026-12-18T01:17:18+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29124,8 +29072,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 531,
-   "note": "'intern' form 1: 4; 'internship' form 1: 280; 'software development engineer' form 1: 214; 'SDE' form 1: 102; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 66"
+   "fetched": 532,
+   "note": "'intern' form 1: 4; 'internship' form 1: 281; 'software development engineer' form 1: 214; 'SDE' form 1: 103; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 66"
   },
   "gh:airbnb": {
    "capped": false,

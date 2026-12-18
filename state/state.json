@@ -1783,7 +1783,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-18T06:54:04+00:00",
+   "last_seen": "2026-12-18T07:26:09+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2906,32 +2906,6 @@
    "stipend_inr_month": null,
    "title": "MSFT AI Business Solutions Technical Intern",
    "url": "https://interndoor.com/jobs/crowe-capabilities-center-india-msft-ai-business-solutions-technical-intern-4491725188",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/crowe-capabilities-center-india-netsuite-technical-intern-4491704717": {
-   "apply_url": "https://careers.crowe.com/job/CROCROUSR71049EXTERNALENUS/NetSuite-Technical-Intern?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Crowe Capabilities Center \u2013 India",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-17T18:45:58+00:00",
-   "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-netsuite-technical-intern-4491704717",
-   "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-11-18T07:05:08+00:00",
-   "location": "Noida, Uttar Pradesh, India",
-   "posted": "2026-11-17T18:06:06+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "NetSuite Technical Intern",
-   "url": "https://interndoor.com/jobs/crowe-capabilities-center-india-netsuite-technical-intern-4491704717",
    "verifiable": false,
    "watch": ""
   },
@@ -27726,7 +27700,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0E0Rnp4TmxBZnIxYXpjRWJPTTc1ZjY0N3dKa21RdXVueEpUbjF3U0xjZ0xudmljaFYxTmxudkpSaVpjZmEzX3hpQ3RtSzYxbmIybXZra0ZzcGtkTzN1a2hHSFpMRDFlWDNNSTNkWEQ2a3AtQWpld2RCdFp2bThfMDFJblZIWXVEY1JKRUFvQVlKMGZZcUdBMnJNSVgyOGdaR0pDbVJpU2JnYm4xTFZEWUZqN2c0dDJRbVZlcE01dEJ0bnlFY3JBdTBnYUxQelBmQjBpZW1TUEJvS1RhTFBna01iZXFRSjZpZC1kMk1pVDVBVGNNdWfSAfsBQVVfeXFMUC01dzhPZEpQVGtobm5aODNPMWpNSzMxQlBFRjBHNDZkaWticGQ3V1lDZFpiWTItM3FHYVRsdzZ5RTNIQTJ2bm9OdGJ2Z3FoemU4TUh6MVZ0bDFVR19LRlJGbF9IQXRTNGNEQzhmMVNtT05wSENnTEF2c2o0dmZOUWRqa3d3OWtwNmJYM1hxc3JTQ0xrek1aR2wtcHdCWlJMTlgwUjEzNEIzSktlQ3VkLVdkc1pDTDFHeXRyZkxFV0JuM3doM0ZOcGdNSEtRWVRyTGtlVXByekdyTlVIQVJhNnJRRXhOc2o4TXpxUHM3TVpKZW42cDNuV21XcHM?oc=5"
@@ -28364,7 +28338,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28440,6 +28414,7 @@
   "id:https://interndoor.com/jobs/tractebel-post-graduate-engineer-trainee-4501354829": "2026-12-11T12:59:46+00:00",
   "id:https://interndoor.com/jobs/volody-qa-intern-mumbai-based-only-4498895000": "2026-12-05T08:03:18+00:00",
   "id:https://interndoor.com/jobs/volody-software-tester-intern-mumbai-based-only-4493728984": "2026-11-23T09:45:44+00:00",
+  "id:https://interndoor.com/jobs/wabtec-graduate-engineer-trainee-ats-smartrecruiters-wabtec-3743990017527036": "2026-12-18T07:26:09+00:00",
   "id:https://interndoor.com/jobs/wabtec-software-development-trainee-ats-smartrecruiters-wabtec-3743990016895925": "2026-12-07T06:10:27+00:00",
   "id:https://interndoor.com/jobs/wex-software-development-trainee-1-4498534647": "2026-12-04T15:11:26+00:00",
   "id:https://interndoor.com/jobs/wex-software-development-trainee-4498514932": "2026-12-04T12:16:21+00:00",
@@ -28780,7 +28755,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T09:34:15+00:00",
   "2026-12-14T09:40:48+00:00",
   "2026-12-14T09:47:23+00:00",
   "2026-12-14T09:53:54+00:00",
@@ -29079,7 +29053,8 @@
   "2026-12-18T06:17:39+00:00",
   "2026-12-18T06:19:25+00:00",
   "2026-12-18T06:20:56+00:00",
-  "2026-12-18T06:54:04+00:00"
+  "2026-12-18T06:54:04+00:00",
+  "2026-12-18T07:26:09+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29129,8 +29104,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 533,
-   "note": "'intern' form 1: 4; 'internship' form 1: 284; 'software development engineer' form 1: 216; 'SDE' form 1: 103; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 65"
+   "fetched": 532,
+   "note": "'intern' form 1: 4; 'internship' form 1: 283; 'software development engineer' form 1: 215; 'SDE' form 1: 103; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 65"
   },
   "gh:airbnb": {
    "capped": false,

@@ -1775,7 +1775,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-18T00:15:04+00:00",
+   "last_seen": "2026-12-18T00:46:09+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6104,7 +6104,7 @@
    "elite": false,
    "first_seen": "2026-12-17T19:23:35+00:00",
    "id": "id:https://interndoor.com/jobs/rocket-software-software-engineering-intern-nextgen-4503732739",
-   "last_seen": "2026-12-18T00:15:04+00:00",
+   "last_seen": "2026-12-18T00:46:09+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-17T17:27:30+00:00",
    "posted_kind": "listed",
@@ -6315,7 +6315,7 @@
    "elite": false,
    "first_seen": "2026-12-17T16:14:12+00:00",
    "id": "id:https://interndoor.com/jobs/seagate-technology-intern-application-development-4501668931",
-   "last_seen": "2026-12-18T00:15:04+00:00",
+   "last_seen": "2026-12-18T00:46:09+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-17T11:15:42+00:00",
    "posted_kind": "listed",
@@ -27675,7 +27675,7 @@
  },
  "programs": {
   "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TUjRzR0tzSVdPWlpTUW56ZWlrYV9VdlRRN0dIbktnYU82bXhKQ1RGNTBJTXp3WmxzLWxj?oc=5"
@@ -27702,7 +27702,7 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27761,7 +27761,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -27882,6 +27882,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28185,7 +28186,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28437,7 +28438,6 @@
   "id:https://interndoor.com/jobs/wabtec-software-development-trainee-ats-smartrecruiters-wabtec-3743990016895925": "2026-12-07T06:10:27+00:00",
   "id:https://interndoor.com/jobs/wex-software-development-trainee-1-4498534647": "2026-12-04T15:11:26+00:00",
   "id:https://interndoor.com/jobs/wex-software-development-trainee-4498514932": "2026-12-04T12:16:21+00:00",
-  "id:https://interndoor.com/jobs/wsa-wonderful-sound-for-all-technical-support-intern-product-engineering-4491756625": "2026-11-18T00:36:53+00:00",
   "id:https://interndoor.com/jobs/xander-continental-llp-cyber-security-intern-4501448089": "2026-12-15T13:23:35+00:00",
   "id:https://interndoor.com/jobs/xander-continental-llp-frontend-developer-intern-4501428838": "2026-12-15T13:23:35+00:00",
   "li:4448882727": "2026-12-11T13:37:13+00:00",
@@ -28775,7 +28775,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T07:20:44+00:00",
   "2026-12-14T07:21:44+00:00",
   "2026-12-14T07:22:44+00:00",
   "2026-12-14T07:23:44+00:00",
@@ -29074,7 +29073,8 @@
   "2026-12-18T00:09:31+00:00",
   "2026-12-18T00:12:05+00:00",
   "2026-12-18T00:13:33+00:00",
-  "2026-12-18T00:15:04+00:00"
+  "2026-12-18T00:15:04+00:00",
+  "2026-12-18T00:46:09+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

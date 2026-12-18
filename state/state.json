@@ -1787,7 +1787,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-18T09:03:10+00:00",
+   "last_seen": "2026-12-18T09:33:37+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2857,33 +2857,6 @@
    "stipend_inr_month": null,
    "title": "Data Engineer Intern",
    "url": "https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/crowe-capabilities-center-india-msft-ai-business-solutions-technical-intern-4491725188": {
-   "alerted_at": "2026-11-17T18:45:58+00:00",
-   "apply_url": "https://careers.crowe.com/job/CROCROUSR71046EXTERNALENUS/MSFT-AI-Business-Solutions-Technical-Intern?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Crowe Capabilities Center \u2013 India",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-17T18:45:58+00:00",
-   "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-msft-ai-business-solutions-technical-intern-4491725188",
-   "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-11-18T09:09:08+00:00",
-   "location": "Greater Hyderabad Area",
-   "posted": "2026-11-17T18:16:16+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 6,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "MSFT AI Business Solutions Technical Intern",
-   "url": "https://interndoor.com/jobs/crowe-capabilities-center-india-msft-ai-business-solutions-technical-intern-4491725188",
    "verifiable": false,
    "watch": ""
   },
@@ -27646,7 +27619,7 @@
    }
   },
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27658,7 +27631,7 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27732,6 +27705,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27746,6 +27720,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27836,6 +27811,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27896,7 +27872,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28301,6 +28277,7 @@
    "pages": {}
   },
   "Uber HackTag": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28318,6 +28295,7 @@
    "pages": {}
   },
   "Walmart CodeHers": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28728,7 +28706,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T12:57:45+00:00",
   "2026-12-14T12:58:45+00:00",
   "2026-12-14T12:59:45+00:00",
   "2026-12-14T13:04:12+00:00",
@@ -29027,7 +29004,8 @@
   "2026-12-18T08:57:58+00:00",
   "2026-12-18T08:59:24+00:00",
   "2026-12-18T09:01:01+00:00",
-  "2026-12-18T09:03:10+00:00"
+  "2026-12-18T09:03:10+00:00",
+  "2026-12-18T09:33:37+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29078,7 +29056,7 @@
   "amazon": {
    "capped": false,
    "fetched": 528,
-   "note": "'intern' form 1: 4; 'internship' form 1: 279; 'software development engineer' form 1: 214; 'SDE' form 1: 101; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 66"
+   "note": "'intern' form 1: 4; 'internship' form 1: 279; 'software development engineer' form 1: 214; 'SDE' form 1: 102; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 66"
   },
   "gh:airbnb": {
    "capped": false,

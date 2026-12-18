@@ -1789,7 +1789,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-18T15:08:04+00:00",
+   "last_seen": "2026-12-18T15:40:10+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2554,7 +2554,7 @@
    "elite": false,
    "first_seen": "2026-12-18T11:52:19+00:00",
    "id": "id:https://interndoor.com/jobs/bugsmirror-mobile-application-developer-intern-4502515033",
-   "last_seen": "2026-12-18T15:08:04+00:00",
+   "last_seen": "2026-12-18T15:40:10+00:00",
    "location": "Indore, Madhya Pradesh, India",
    "posted": "2026-12-18T10:10:22+00:00",
    "posted_kind": "listed",
@@ -3107,7 +3107,7 @@
    "first_seen": "2026-12-12T09:58:45+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-18T15:08:04+00:00",
+   "last_seen": "2026-12-18T15:40:10+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-12T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4541,7 +4541,7 @@
    "elite": false,
    "first_seen": "2026-12-18T13:01:41+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-trainee-ai-and-plm-development-ats-smartrecruiters-konecranes-744000156291609",
-   "last_seen": "2026-12-18T15:08:04+00:00",
+   "last_seen": "2026-12-18T15:40:10+00:00",
    "location": "Pune, in",
    "posted": "2026-12-18T11:07:40+00:00",
    "posted_kind": "listed",
@@ -6775,7 +6775,7 @@
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-18T15:08:04+00:00",
+   "last_seen": "2026-12-18T15:40:10+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -27648,7 +27648,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27674,7 +27674,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0E0Rnp4TmxBZnIxYXpjRWJPTTc1ZjY0N3dKa21RdXVueEpUbjF3U0xjZ0xudmljaFYxTmxudkpSaVpjZmEzX3hpQ3RtSzYxbmIybXZra0ZzcGtkTzN1a2hHSFpMRDFlWDNNSTNkWEQ2a3AtQWpld2RCdFp2bThfMDFJblZIWXVEY1JKRUFvQVlKMGZZcUdBMnJNSVgyOGdaR0pDbVJpU2JnYm4xTFZEWUZqN2c0dDJRbVZlcE01dEJ0bnlFY3JBdTBnYUxQelBmQjBpZW1TUEJvS1RhTFBna01iZXFRSjZpZC1kMk1pVDVBVGNNdWfSAfsBQVVfeXFMUC01dzhPZEpQVGtobm5aODNPMWpNSzMxQlBFRjBHNDZkaWticGQ3V1lDZFpiWTItM3FHYVRsdzZ5RTNIQTJ2bm9OdGJ2Z3FoemU4TUh6MVZ0bDFVR19LRlJGbF9IQXRTNGNEQzhmMVNtT05wSENnTEF2c2o0dmZOUWRqa3d3OWtwNmJYM1hxc3JTQ0xrek1aR2wtcHdCWlJMTlgwUjEzNEIzSktlQ3VkLVdkc1pDTDFHeXRyZkxFV0JuM3doM0ZOcGdNSEtRWVRyTGtlVXByekdyTlVIQVJhNnJRRXhOc2o4TXpxUHM3TVpKZW42cDNuV21XcHM?oc=5"
@@ -28234,7 +28234,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -28330,7 +28330,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28728,7 +28728,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T14:33:24+00:00",
   "2026-12-14T14:40:09+00:00",
   "2026-12-14T14:46:29+00:00",
   "2026-12-14T14:53:11+00:00",
@@ -29027,7 +29026,8 @@
   "2026-12-18T14:05:37+00:00",
   "2026-12-18T14:07:54+00:00",
   "2026-12-18T14:35:57+00:00",
-  "2026-12-18T15:08:04+00:00"
+  "2026-12-18T15:08:04+00:00",
+  "2026-12-18T15:40:10+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29077,8 +29077,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 528,
-   "note": "'intern' form 1: 4; 'internship' form 1: 281; 'software development engineer' form 1: 211; 'SDE' form 1: 101; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 65"
+   "fetched": 529,
+   "note": "'intern' form 1: 4; 'internship' form 1: 282; 'software development engineer' form 1: 211; 'SDE' form 1: 101; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 65"
   },
   "gh:airbnb": {
    "capped": false,

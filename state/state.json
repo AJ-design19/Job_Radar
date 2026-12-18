@@ -1787,7 +1787,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-18T09:33:37+00:00",
+   "last_seen": "2026-12-18T10:05:57+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -27619,7 +27619,7 @@
    }
   },
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27872,7 +27872,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28328,7 +28328,6 @@
   "id:https://interndoor.com/jobs/calix-india-graduate-trainee-4501331862": "2026-12-11T12:59:46+00:00",
   "id:https://interndoor.com/jobs/certinal-quality-control-intern-software-testing-4495203157": "2026-11-25T21:26:14+00:00",
   "id:https://interndoor.com/jobs/cloudsek-customer-threat-advisor-intern-offensive-ats-greenhouse-cloudsek-6272366004": "2026-11-27T11:40:11+00:00",
-  "id:https://interndoor.com/jobs/cropin-quality-assurance-intern-4492003252": "2026-11-18T10:05:25+00:00",
   "id:https://interndoor.com/jobs/crowe-capabilities-center-india-net-developer-apprentice-4488467064": "2026-12-03T13:32:01+00:00",
   "id:https://interndoor.com/jobs/ericsson-graduate-engineer-trainee-4498425406": "2026-12-07T13:49:44+00:00",
   "id:https://interndoor.com/jobs/esec-forte-technologies-soc-trainee-4498098180": "2026-12-07T08:10:33+00:00",
@@ -28706,7 +28705,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T12:58:45+00:00",
   "2026-12-14T12:59:45+00:00",
   "2026-12-14T13:04:12+00:00",
   "2026-12-14T13:10:27+00:00",
@@ -29005,7 +29003,8 @@
   "2026-12-18T08:59:24+00:00",
   "2026-12-18T09:01:01+00:00",
   "2026-12-18T09:03:10+00:00",
-  "2026-12-18T09:33:37+00:00"
+  "2026-12-18T09:33:37+00:00",
+  "2026-12-18T10:05:57+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

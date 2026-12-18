@@ -1782,7 +1782,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-18T22:14:15+00:00",
+   "last_seen": "2026-12-18T22:47:39+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6450,7 +6450,7 @@
    "elite": false,
    "first_seen": "2026-12-18T18:58:07+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
-   "last_seen": "2026-12-18T22:14:15+00:00",
+   "last_seen": "2026-12-18T22:47:39+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -6658,7 +6658,7 @@
    "elite": false,
    "first_seen": "2026-12-18T17:48:04+00:00",
    "id": "id:https://interndoor.com/jobs/united-airlines-india-knowledge-center-intern-data-analytics-4487265103",
-   "last_seen": "2026-12-18T22:14:15+00:00",
+   "last_seen": "2026-12-18T22:47:39+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-18T12:01:29+00:00",
    "posted_kind": "listed",
@@ -27627,7 +27627,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -28690,7 +28690,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T16:26:51+00:00",
   "2026-12-14T16:33:41+00:00",
   "2026-12-14T16:40:23+00:00",
   "2026-12-14T16:47:13+00:00",
@@ -28989,7 +28988,8 @@
   "2026-12-18T22:05:52+00:00",
   "2026-12-18T22:07:29+00:00",
   "2026-12-18T22:08:57+00:00",
-  "2026-12-18T22:14:15+00:00"
+  "2026-12-18T22:14:15+00:00",
+  "2026-12-18T22:47:39+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

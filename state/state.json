@@ -1790,7 +1790,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-18T16:13:27+00:00",
+   "last_seen": "2026-12-18T16:45:55+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2555,7 +2555,7 @@
    "elite": false,
    "first_seen": "2026-12-18T11:52:19+00:00",
    "id": "id:https://interndoor.com/jobs/bugsmirror-mobile-application-developer-intern-4502515033",
-   "last_seen": "2026-12-18T16:13:27+00:00",
+   "last_seen": "2026-12-18T16:45:55+00:00",
    "location": "Indore, Madhya Pradesh, India",
    "posted": "2026-12-18T10:10:22+00:00",
    "posted_kind": "listed",
@@ -4542,7 +4542,7 @@
    "elite": false,
    "first_seen": "2026-12-18T13:01:41+00:00",
    "id": "id:https://interndoor.com/jobs/konecranes-trainee-ai-and-plm-development-ats-smartrecruiters-konecranes-744000156291609",
-   "last_seen": "2026-12-18T16:13:27+00:00",
+   "last_seen": "2026-12-18T16:45:55+00:00",
    "location": "Pune, in",
    "posted": "2026-12-18T11:07:40+00:00",
    "posted_kind": "listed",
@@ -6696,7 +6696,7 @@
    "elite": false,
    "first_seen": "2026-12-18T16:08:44+00:00",
    "id": "id:https://interndoor.com/jobs/united-airlines-india-knowledge-center-intern-data-analytics-4487265103",
-   "last_seen": "2026-12-18T16:13:27+00:00",
+   "last_seen": "2026-12-18T16:45:55+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-18T12:01:29+00:00",
    "posted_kind": "listed",
@@ -6800,7 +6800,7 @@
    "first_seen": "2026-12-03T14:55:30+00:00",
    "id": "id:https://interndoor.com/jobs/wabtec-corporation-technician-apprentice-4498172455",
    "last_checked": "2026-12-04T02:31:25+00:00",
-   "last_seen": "2026-12-18T16:13:27+00:00",
+   "last_seen": "2026-12-18T16:45:55+00:00",
    "location": "Greater Kolkata Area",
    "posted": "2026-12-03T14:04:28+00:00",
    "posted_kind": "listed",
@@ -28080,7 +28080,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28164,7 +28164,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28337,7 +28337,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28753,7 +28753,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-14T15:02:02+00:00",
   "2026-12-14T15:03:02+00:00",
   "2026-12-14T15:04:02+00:00",
   "2026-12-14T15:05:02+00:00",
@@ -29052,7 +29051,8 @@
   "2026-12-18T16:08:44+00:00",
   "2026-12-18T16:10:11+00:00",
   "2026-12-18T16:11:53+00:00",
-  "2026-12-18T16:13:27+00:00"
+  "2026-12-18T16:13:27+00:00",
+  "2026-12-18T16:45:55+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

@@ -1786,7 +1786,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-19T07:27:53+00:00",
+   "last_seen": "2026-12-19T07:59:33+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6355,7 +6355,7 @@
    "first_seen": "2026-12-18T18:58:07+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-19T05:41:12+00:00",
-   "last_seen": "2026-12-19T07:27:53+00:00",
+   "last_seen": "2026-12-19T07:59:33+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -6866,33 +6866,6 @@
    "stipend_inr_month": null,
    "title": "Ui/Ux intern",
    "url": "https://interndoor.com/jobs/xander-continental-llp-ui-ux-intern-4501444269",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/zebra-technologies-2027-6-month-internship-bengaluru-software-engineering-4490877313": {
-   "alerted_at": "2026-11-18T10:05:25+00:00",
-   "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103671?source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Zebra Technologies",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-18T10:05:25+00:00",
-   "id": "id:https://interndoor.com/jobs/zebra-technologies-2027-6-month-internship-bengaluru-software-engineering-4490877313",
-   "last_checked": "2026-11-29T02:30:10+00:00",
-   "last_seen": "2026-11-19T07:32:13+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-18T09:51:51+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 6,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "url": "https://interndoor.com/jobs/zebra-technologies-2027-6-month-internship-bengaluru-software-engineering-4490877313",
    "verifiable": false,
    "watch": ""
   },
@@ -27612,7 +27585,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28125,7 +28098,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -28191,7 +28164,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28621,7 +28594,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-15T14:00:35+00:00",
   "2026-12-15T14:31:34+00:00",
   "2026-12-15T15:03:21+00:00",
   "2026-12-15T15:33:49+00:00",
@@ -28920,7 +28892,8 @@
   "2026-12-19T06:22:56+00:00",
   "2026-12-19T06:24:22+00:00",
   "2026-12-19T06:55:31+00:00",
-  "2026-12-19T07:27:53+00:00"
+  "2026-12-19T07:27:53+00:00",
+  "2026-12-19T07:59:33+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

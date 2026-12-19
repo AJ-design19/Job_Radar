@@ -1,7 +1,7 @@
 @AJ-design19
 
 # Job Radar daily report - 19 Dec 2026
-**461 companies** hiring interns · 805 open roles · 4 new in 24h · 0 closed in 24h
+**459 companies** hiring interns · 803 open roles · 4 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -47,7 +47,7 @@
 - [Intern - Data Analytics](https://careers.united.com/us/en/job/UAIUADUSGGN00002711EXTERNALENUS/Intern-Data-Analytics?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor) · [listing](https://interndoor.com/jobs/united-airlines-india-knowledge-center-intern-data-analytics-4487265103) - United Airlines India Knowledge Center · Gurugram, Haryana, India · **4/10**
   - 🕒 posted 18 Dec 2026, 05:31 PM IST · detected 18 Dec 2026, 11:18 PM IST
 
-## 🏢 Companies hiring interns right now (461)
+## 🏢 Companies hiring interns right now (459)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 

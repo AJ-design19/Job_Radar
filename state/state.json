@@ -1790,7 +1790,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-19T09:39:16+00:00",
+   "last_seen": "2026-12-19T10:10:47+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6359,7 +6359,7 @@
    "first_seen": "2026-12-18T18:58:07+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-19T05:41:12+00:00",
-   "last_seen": "2026-12-19T09:39:16+00:00",
+   "last_seen": "2026-12-19T10:10:47+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -6607,32 +6607,6 @@
    "stipend_inr_month": null,
    "title": "UAV Systems Engineering Intern",
    "url": "https://interndoor.com/jobs/unmannd-uav-systems-engineering-intern-4494520146",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/valeo-intern-r-and-d-1-4492073598": {
-   "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---R-D-1_REQ2026079629/apply?ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Valeo",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-18T19:33:45+00:00",
-   "id": "id:https://interndoor.com/jobs/valeo-intern-r-and-d-1-4492073598",
-   "last_checked": "2026-11-29T02:30:10+00:00",
-   "last_seen": "2026-11-19T10:08:32+00:00",
-   "location": "Chennai, Tamil Nadu, India",
-   "posted": "2026-11-18T18:21:03+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Intern - R&D 1",
-   "url": "https://interndoor.com/jobs/valeo-intern-r-and-d-1-4492073598",
    "verifiable": false,
    "watch": ""
   },
@@ -27589,7 +27563,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27616,7 +27590,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27765,7 +27739,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28159,7 +28133,7 @@
    "pages": {}
   },
   "TCS CodeVita": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28601,7 +28575,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-15T19:21:34+00:00",
   "2026-12-15T19:23:03+00:00",
   "2026-12-15T19:24:35+00:00",
   "2026-12-15T19:49:34+00:00",
@@ -28900,7 +28873,8 @@
   "2026-12-19T08:41:10+00:00",
   "2026-12-19T08:42:35+00:00",
   "2026-12-19T09:06:49+00:00",
-  "2026-12-19T09:39:16+00:00"
+  "2026-12-19T09:39:16+00:00",
+  "2026-12-19T10:10:47+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

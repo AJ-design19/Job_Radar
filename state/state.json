@@ -815,7 +815,6 @@
   "day": "2026-12-19",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUU43Nkc4d1BwR09LV2R3UW9XUVE3ZFVQR21qYjZtMkFtWlFrZkt4cmVFbnJmNXo3M2lUdHRneGpVNlRBY3J3V0ZfOHlzZkV5Sk1iLW5XazdlbEN6bHBmc1dkaDFFSWtBS2hobzBOM3MwZkVNNmNrXzlnTkVXWnRxQlp0NGxmcUQtZGZ2MUdPbWdlOUFHdEw0QmhiV3ZVYm56TThjbDRmMjc2WDlKVjNOOXptamVDQUpRUzdENndWMXpnU0dNWmdKYkN3dWx6R3djY041QXVsaVFqWllyc3JSV1Z5U2NvSkU?oc=5",
    "https://news.google.com/rss/articles/CBMijgJBVV95cUxOaFBDVjNYRUVPTERTQ1VmcGZ5WkpoMDFLTXFxZE9faTdDWjlZdDZXTjEyNVJYU0poN3pWem9VaTMzLWFmTHhXRGxQcnhVUWVuX2Y4RGR3aTM3ZWZjUGxOYlVvUmJyUU5Ub21fVkdObTB4NWVJdWJwbXRSTGJvV2hEeDJNSDZFRUJPeW9hTjg5UWpzTDVOVXNFMHZaNHhjV3llLWlMbk9fOUtuVnFxVm03a25mYkdDWmsxejBCMm1BU0xFUmVKUDYzQVF2eUp4VzhPaEVUVXJ5Znp0Y0trOGVDMC1uUW9Qc2NVdGJNWTZSeVdUU3JFRml3UFdaWTRDN21ZRWduYWc2VE5PYVZJWkE?oc=5",
    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRXlkRjVnYmhRdjRiZzVSQ2RNdmdkRTZjT3NBMUlYMGpVUGlFZjRRU1RyVi02c3hDaEliWjdKQjZXRDR5LUZIS1o0NzRlZ3c4ZmxIMFFLUjh3TEFzNjlBN0h5N2VMZnNxOGZrN2M4S3VnbWNCYkJ3S2htUFl1djJ4YV80amdRR0dHSVlvUGMxck50UzVNSHlmYTUtbWlrN2p3d3ZUc2hjRUlWTEZSYk5QdS1uekViQ3NNX2MxN0d2SUpEU3pCQy1MRF9VY2Q4MGZkeFFOVHlXNlZIVk1aOUJj?oc=5",
    "https://news.google.com/rss/articles/CBMikwJBVV95cUxOM3ZiMkZJenZzWGJzZzBGOURlZlo0enNEZGNLZTFZbG5wSkd1d1gtVXE3OFZyc1Z2dmpzYkhjcjFBNnE3MzBmVGw0YUFZXzBKUmUtSXBnWDA0U1g2RG03czNrdEloVTBaOFlkaTRHRk1nQ1RJd29WNTNJSDFjd0JieVBvcF8yUlhZcGV6eDRtWmM4Qi1feDJidFBHSGpYMkxaajVpMDA5TDFvNDhreU1WRWozTmNud0p2SzdBbjBXS2g3VlRtbnV4Q0lTYUFlSWZuTDcyRVV6b0NsQ0tTaHJVWnFiS2FoR3VLZEdIZWxDek1iRXVXanJsRUdIQlF3NExuLVFVdk44SDl6RUQ0TUYwdUQyWQ?oc=5",
@@ -1414,7 +1413,8 @@
    "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQklmNmkwblhHR1ZPUmlQbHd3Z1NucTBvRWN3dGNLb0duaVdRSlNYVXpzSEY4eHZhVnNBR0J4LTVDSFAwUnphZlFHNWFnVlNkaGlGcUJJd1U0MWxjUkNhYkQxVGpCdUdod2JPWEZTTjJ3NWNZZWhiMUUwZFZpQVAtdDBHcnVLOUpuNmZsUHUyVk40Y2lPWW9SRVBrMmRaeTlEVURaX0F6ZUc4Y1VXbjdxUzl5bGNkRzl0Y05sWi1obHBpR0UzM2h1SWVRVlMzOFVoa3NldTNVSldxUnNFNHh2bS0xaDZsVFV2NlhDNV9CdGZNdjIwNTRlalF3NXVJNXlFaWFqbVZ5WQ?oc=5",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pdjVBM1lVQ2FJd1ZWTzhIVm5hZ2pQOGgzRFpUczVzNnpfWlJJVmRhUnJSeWpmMmhsU2xjdWhpYWNBRERsMkhCcERKcEhNUmhuVG5yN0JOQV9lREd6YzBJZnJCdk1qZU5TTUw5RXEwTl9QUTFLbDdET2Z1bw?oc=5",
    "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2SVNNVEVsYU5fR01BWmplRnBPR2t4dUx1Sl9jUFdiN25oRldYRWxCb1J1dExtTVMySk8xQ25OUzRrcDZ0Q3FveU5EVkx5TnRXaTBHVGttSlVsQjlWYVU2SHBMWkJZbTRkLVJGUXBYdGw?oc=5",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OSFBSampqRERGSjdYUW85a0d5UFFtanN3ZjEtNXVrczI2U1VjWjVvUjhFeGpKVlZYSGFCV2pacjZPempkSjRTbnYwQjNDdEdENE5xZzdEV0M1ZGgxY0x2NGpyeUtKMTNKUU9HeA?oc=5"
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OSFBSampqRERGSjdYUW85a0d5UFFtanN3ZjEtNXVrczI2U1VjWjVvUjhFeGpKVlZYSGFCV2pacjZPempkSjRTbnYwQjNDdEdENE5xZzdEV0M1ZGgxY0x2NGpyeUtKMTNKUU9HeA?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE16YkV4LVBKaUwyelRMZ2pJcTVxRFZqeEJDYzFQWkVnT3VsR3g4TlU1Vl9XckhlcHFwT3NvM2NIOS1CNW05UWF6a3ZaYnc5RktMUlV4WElpdHBvWjBJYnZUTGpNVDh4dTdVTUdzSEdQSktfUmF1RHc?oc=5"
   ],
   "titles": [
    {
@@ -1774,7 +1774,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-19T21:18:01+00:00",
+   "last_seen": "2026-12-19T21:54:24+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6315,7 +6315,7 @@
    "first_seen": "2026-12-18T18:58:07+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-19T05:41:12+00:00",
-   "last_seen": "2026-12-19T21:18:01+00:00",
+   "last_seen": "2026-12-19T21:54:24+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -27610,7 +27610,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -27741,7 +27741,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28261,10 +28261,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-16T07:51:20+00:00",
-  "2026-12-16T08:23:17+00:00",
-  "2026-12-16T08:51:10+00:00",
-  "2026-12-16T08:52:39+00:00",
   "2026-12-16T08:54:12+00:00",
   "2026-12-16T08:55:42+00:00",
   "2026-12-16T09:28:25+00:00",
@@ -28560,7 +28556,11 @@
   "2026-12-19T19:40:16+00:00",
   "2026-12-19T20:13:28+00:00",
   "2026-12-19T20:45:42+00:00",
-  "2026-12-19T21:18:01+00:00"
+  "2026-12-19T21:18:01+00:00",
+  "2026-12-19T21:43:20+00:00",
+  "2026-12-19T21:44:45+00:00",
+  "2026-12-19T21:46:15+00:00",
+  "2026-12-19T21:54:24+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

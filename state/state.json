@@ -1782,7 +1782,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T17:50:51+00:00",
+   "last_seen": "2026-12-20T18:22:14+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -27670,7 +27670,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -27854,7 +27854,7 @@
    "pages": {}
   },
   "Salesforce Futureforce internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28301,7 +28301,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-17T06:27:05+00:00",
   "2026-12-17T06:28:31+00:00",
   "2026-12-17T06:57:16+00:00",
   "2026-12-17T07:29:29+00:00",
@@ -28600,7 +28599,8 @@
   "2026-12-20T16:46:47+00:00",
   "2026-12-20T16:48:12+00:00",
   "2026-12-20T17:19:23+00:00",
-  "2026-12-20T17:50:51+00:00"
+  "2026-12-20T17:50:51+00:00",
+  "2026-12-20T18:22:14+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

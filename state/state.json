@@ -1786,7 +1786,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T07:22:05+00:00",
+   "last_seen": "2026-12-20T07:54:46+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6327,7 +6327,7 @@
    "first_seen": "2026-12-18T18:58:07+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-19T05:41:12+00:00",
-   "last_seen": "2026-12-20T07:22:05+00:00",
+   "last_seen": "2026-12-20T07:54:46+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -27291,7 +27291,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27858,7 +27858,7 @@
    "pages": {}
   },
   "Salesforce Futureforce internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28305,7 +28305,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-16T16:56:44+00:00",
   "2026-12-16T16:58:16+00:00",
   "2026-12-16T18:32:43+00:00",
   "2026-12-16T18:34:54+00:00",
@@ -28604,7 +28603,8 @@
   "2026-12-20T07:13:56+00:00",
   "2026-12-20T07:18:47+00:00",
   "2026-12-20T07:20:16+00:00",
-  "2026-12-20T07:22:05+00:00"
+  "2026-12-20T07:22:05+00:00",
+  "2026-12-20T07:54:46+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

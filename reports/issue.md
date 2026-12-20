@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 19 Dec 2026
-**459 companies** hiring interns · 803 open roles · 4 new in 24h · 0 closed in 24h
+# Job Radar daily report - 20 Dec 2026
+**458 companies** hiring interns · 801 open roles · 0 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -38,16 +38,9 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Mobile Application Developer intern](https://www.linkedin.com/jobs/view/4502515033/) · [listing](https://interndoor.com/jobs/bugsmirror-mobile-application-developer-intern-4502515033) - Bugsmirror · Indore, Madhya Pradesh, India · **5/10**
-  - 🕒 posted 18 Dec 2026, 03:40 PM IST · detected 18 Dec 2026, 05:22 PM IST
-- [AI Trainee](https://jobs.smartrecruiters.com/Konecranes/744000167858339?ref=interndoor) · [listing](https://interndoor.com/jobs/konecranes-trainee-ai-and-plm-development-ats-smartrecruiters-konecranes-744000156291609) - Konecranes · Pune, in · **5/10**
-  - 🕒 posted 18 Dec 2026, 04:37 PM IST · detected 18 Dec 2026, 06:31 PM IST
-- [Innovation and Automation Intern](https://www.linkedin.com/jobs/view/4502968415/) · [listing](https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415) - Teradata · Hyderabad, Telangana, India · **5/10**
-  - 🕒 posted 18 Dec 2026, 11:28 PM IST · detected 19 Dec 2026, 12:28 AM IST
-- [Intern - Data Analytics](https://careers.united.com/us/en/job/UAIUADUSGGN00002711EXTERNALENUS/Intern-Data-Analytics?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor) · [listing](https://interndoor.com/jobs/united-airlines-india-knowledge-center-intern-data-analytics-4487265103) - United Airlines India Knowledge Center · Gurugram, Haryana, India · **4/10**
-  - 🕒 posted 18 Dec 2026, 05:31 PM IST · detected 18 Dec 2026, 11:18 PM IST
+_Nothing new._
 
-## 🏢 Companies hiring interns right now (459)
+## 🏢 Companies hiring interns right now (458)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -613,6 +606,23 @@
 
 </details>
 
-<details><summary><b>PayPal</b> (4)</summa
+<details><summary><b>PayPal</b> (4)</summary>
+
+- [Software Engineer Intern](https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-software-engineer-intern-ats-eightfold-paypal-eightfold-ai-274923210258) - PayPal · Bangalore, Karnataka, India · **7/10**
+  - 🕒 posted 04 Dec 2026, 05:30 AM IST · detected 04 Dec 2026, 05:46 PM IST
+- [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) - PayPal · 2 Locations, Bangalore Karnataka India · **7/10**
+  - 🕒 posted 10 Nov 2026 · detected 14 Nov 2026, 08:45 AM IST · 🔔 alert sent 14 Nov 2026, 08:45 AM IST
+- [Software Engineer Intern](https://www.linkedin.com/jobs/view/4498535352) - PayPal · Bengaluru, Karnataka, India · **7/10**
+  - 🕒 posted 04 Dec 2026, 06:11 PM IST · detected 04 Dec 2026, 06:37 PM IST
+- [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) · ×2 listings - PayPal · Chennai, Tamil Nadu, India · **7/10**
+  - 🕒 posted 15 Dec 2026 · detected 17 Dec 2026, 07:59 PM IST
+
+</details>
+
+<details><summary><b>SkillNexGen</b> (4)</summary>
+
+- [Mobile app developer intern](https://www.linkedin.com/jobs/view/4500546840) - SkillNexGen · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:10 PM IST · detected 12 Dec 2026, 02:40 PM IST
+- [Software Developer Intern](
 
 _(shortened for GitHub; full report in reports/latest.md)_

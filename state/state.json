@@ -815,9 +815,6 @@
   "day": "2026-12-20",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1RjTmZkZmZhR2tEOVc1RVVhUFlVQkE5dEJwOUFlMG9nWEI3aU9PMnp6NHc4T0VlS0ZCcDBTblNDSUxoY2VaYm82VlJucEdtYXBFYWtjZVNfcVZFUEk0Z3RQVXJhNkN6SEFrX2haY21fc0ZCWlhsd2N4Mks1YUlKeEFmQzJ5czM5aW1jak5CVlBXQQ?oc=5",
-   "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWRZdVdxN3dfb3RPT2FZZlU0VC1XWVU2dFBmX2FmbUp1cHRSbmp6aTZSVWNGT2tCU2hXSmNQcVBFSGhWYTBYT0lBUDBBa1FyQU9TR25zOHg2TjI4Mm9fWVcwSDVOM3ZkMC0xMTI4bGc0Y0ozdEI1X0VVOTBCSlczczJSZFlQVW9kMGdqdExyaG1WRVFQbHh5YTRlaGxza1k5OWFBelNkX2tJdVItaTFjRDBFUXRQZkdYdUJ1a2RFb294eDJmelRkWHhtYkFtd9IBzgFBVV95cUxOcWRZdVdxN3dfb3RPT2FZZlU0VC1XWVU2dFBmX2FmbUp1cHRSbmp6aTZSVWNGT2tCU2hXSmNQcVBFSGhWYTBYT0lBUDBBa1FyQU9TR25zOHg2TjI4Mm9fWVcwSDVOM3ZkMC0xMTI4bGc0Y0ozdEI1X0VVOTBCSlczczJSZFlQVW9kMGdqdExyaG1WRVFQbHh5YTRlaGxza1k5OWFBelNkX2tJdVItaTFjRDBFUXRQZkdYdUJ1a2RFb294eDJmelRkWHhtYkFtdw?oc=5",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSE5RQ0NMdFlvSnlWRnQzUEFXOEtvUW9CWkhvMzRFT0lfMERCOURpTFRMZjl2REMyaHhxb0dHUG5ZWmMwUmdqZmpQQ2FNa2tYVFF1cWVNUldvV2VpT2xJS2FfWVd5YjNDeVNhckQzTGEyWEpVb08xQVl1TWQ3d1h3ajRMZ3p4bzRaTzFWV2oyUUozdDRTLVBPVGlKRnk1M3NMWnJ4VTdTc04yN3Exd3hlb2dSU0ttNDE1bWxDSVY0WQ?oc=5",
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ1VlT0RsMDRNV2M4elhYNlEzZVIzT0hEVFNDTU5NSFVWY3lkd21GdFMxdGRoUVZYMDcwZ1RFR1UwTnZjeWY3UXlyckY3Nl9BVnVuSFduUzlCeWxpOEp3OHpiUDhBWk1Qd0N3WkJZUFN0am5OSnJtNU9rdkVjZjJCbjl2UEIyZHZnQXB1UjM5aTNJdnVlZ1lRYWdIVWl3blkxcUs3NHEtdnFMaEpQemNLNXZwRHBzazNuLTQ2ZVNSYlNuU0FnMTlqVXh30gHKAUFVX3lxTE1nVWVPRGwwNE1XYzh6WFg2UTNlUjNPSERUU0NNTk1IVVZjeWR3bUZ0UzF0ZGhRVlgwNzBnVEVHVTBOdmN5ZjdReXJyRjc2X0FWdW5IV25TOUJ5bGk4Snc4emJQOEFaTVB3Q3daQllQU3Rqbk5Kcm01T2t2RWNmMkJuOXZQQjJkdmdBcHVSMzlpM0l2dWVnWVFhZ0hVaXduWTFxSzc0cS12cUxoSlB6Y0s1dnBEcHNrM24tNDZlU1JiU25TQWcxOWpVeHc?oc=5",
    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXZFYkJwZUt2dTE3cXZQMXRXQ3NTMkhFbG0wdmdodktaNnlQal8wWjUzWFE1X196YWk3WkRwV05GRzlwQlN1ZTlIYTIyc2ZoZ1ptVjlheE9FWUtMUENTamtma0RvOWYwSkJmRGl1SHFLQmhLNnIyLXBCbmFvd2FYbk1HamFZSm9BNmZSbnVRMmtrc1piRURMRmdBZnpnZ0QycDZaa0t6dXlaeXFMWGxVdUJMTURLSkJ3UEFQY2xvTGlNd3FmVGc0RXRzN1loV3lvNHhJN3ZDU2d6NWJNcGk00gHfAUFVX3lxTFA1dkViQnBlS3Z1MTdxdlAxdFdDc1MySEVsbTB2Z2h2S1o2eVBqXzBaNTNYUTVfX3phaTdaRHBXTkZHOXBCU3VlOUhhMjJzZmhnWm1WOWF4T0VZS0xQQ1Nqa2ZrRG85ZjBKQmZEaXVIcUtCaEs2cjItcEJuYW93YVhuTUdqYVlKb0E2ZlJudVEya2tzWmJFRExGZ0FmemdnRDJwNlprS3p1eVp5cUxYbFV1QkxNREtKQndQQVBjbG9MaU13cWZUZzRFdHM3WWhXeW80eEk3dkNTZ3o1Yk1waTQ?oc=5",
    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWVadnpmRXVrZjN0ZWNScW1FVTdNOElTRDJVeEZ6MV9IRnFYVDJwY0xEQXgzVlR5ZEE5T2lVcWtwQlAtVnlWWmNkRy1rdGpFTFNHbThtUURmcm5tMmZrLUwwVEIwemJJMlBkb0FTcGpjS2hsbHg0SG5HZ3ZPR0d6ZkZDeVVuSC10NURBQVRNNk9WMllya2lnMXhORmtaU0xUQXdCSWpYbUZ2ZWZST2lacHl3MGxBM2laUEZtZjRDa3ZvMHJldHZTWmZXTTdSbnhYelRIYkJkOV9xRjlFM0ItNkkwVFVaNHfSAewBQVVfeXFMTnBRN3RzdldMZ0hvNkhlc0xxRjhCY203SnZUMU9FR2N5RDBhcy1MM09OTjlnWVJOemlDakFKckgtdGdEUUUzak91SlhHVHlGNEFKZHNmVlFDa1BTUU1CcHpIaFhSV3d0RWN4YVZOOG52a1k2TTZVeV8xYzRNcktQVy1xRUhjZWx5Z0pmZGpVMGVmZDBPNk5JZU1UTHFHUVh4UURCU2RGQ1V1UjNOSEJ6VV9JYkVyZUdITnVpZjYzXzZEaTg5MTkzOVVZc1A5NExRdDNLMXZSb052bWxoRURFcGVxLXRsUmhnSWF1cmM?oc=5",
@@ -1414,7 +1411,10 @@
    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MbllBV3FrVUZqdUJLQmIwRmQ4NWVWeDNtVTN3WVJXc1M1UE5XWFpJX3NXSUVEVVZvMFNLU1pwQ3pJZFdYYjIyUV9VRzBVR1BsQWUwQk5RUGFfcWhuV283Tk1CTjlGSEk?oc=5",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuWUV0TFEzU2ZDLUJMY2tObjdObGN6LWZHcGpzWjY0OWtXcGZBNUdGV0N4a3RDMzV0Qy1vUFVnazdlS1pRdmp1WVFMZVl2N3hwT3c4ZDV4bk5UNEcybXM2MXVXNU9lNlpaQkxWanp3?oc=5",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xSFgzRTVqMWMta1JXbHNUMndCWFBRb09wTFJUb2JPOEZ1X3FMUkNyd0EzclpuUEQyUXRhbVFyME4ta1hVbVh3cGRaN3VaZ0Q0RUJKQXR6ejFITVhwM3FqeWU5MlY0SVJlRTRsLUxoYw?oc=5",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DcURFMnNONW5zaHdFQWg2aWZmSWhUZWlBQlFINjhLRnlWcllIWGlHMjhwV0o4UExyTWJYalNUZ2ZIcUlDOGYzQUY1c0FtbThpU1IxVC1RSF9RaEdPRlZtUjdCblBzZHJ4dnNiV0tn?oc=5"
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DcURFMnNONW5zaHdFQWg2aWZmSWhUZWlBQlFINjhLRnlWcllIWGlHMjhwV0o4UExyTWJYalNUZ2ZIcUlDOGYzQUY1c0FtbThpU1IxVC1RSF9RaEdPRlZtUjdCblBzZHJ4dnNiV0tn?oc=5",
+   "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYk1EazNIN2hYcHhESEJjcFJiUXNJZkxEeTlHSXN6elpWRUJIUk55UXkxano5bW5YN3V1a2dINlQ5YXJycTZ0Q1pFcXljV0dfaGZ0dDdiS2pvWnVJM2VOSU41dU9iWEgzd3RtYTczYmRwdTZLV0hxNGhjVWNvMGVJcDBHZ3Q4LUs0VkQ1bm5IWjlJcnRSX1k2d3VxUmQ2Mzg3ZmVmZGJIeFhNbWNqcWQ1ZVg4MGcxVHlFdmY4RThmb1FDYUpJU1NQYklzOGFrYUxZSnE0dXpYdE9sRGZvaXRBOXQ2S2ZLN3hh0gHvAUFVX3lxTFBvWnJueWREZ0J6MUszbms1RGxrMjZNYl9NTkNzZk0wZmc2RXhFWlRHeTlJVWdITnhHWXBDamtld1dfNFlOLWZnVXdvejJtNk5PQnh3Z2NMM2kyaHN3dE1nZjdvM3BVYVVXU3JCMGxoY0lKd0RWX05KYV9SYmp5aFVMUGVEVWNtbmN0UXMyUFdZc1htSk4yN1RlU0NybE1oc2NYR3BjSVRoY0luYWg0YVZieVI0dENpRXlIR3VIeFZWT3dqU1pzTGJRU1IwU3NkZVR6RDF4UkRKUU5nWmFWU1VUMnRYYWtPTmZ6YUcxQTY4?oc=5",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aaG9SdHBKRFA0cWY4TEVNZzVvTUswV3c2eHRnblI4SUY4U3Nrd2RhODFaaE5uSFR6YzU4NW5wQXpLY0YtaHRlSGtNVzFXLUY2bXJzZmR2ajJiS0lscERPam02dXRRNE50?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zUVU1RVBfSkozR09KUjFTRTZkdzF1VThjaGpkX3UxVWIyUE14YnBtTl9PWmcwYVV4N09nbDVpeVNvcE9kRWRqVjJxTlEwQlpCOXBfTnotMnc5TWNrVmt6VHh4czdfV3dDU2tz?oc=5"
   ],
   "titles": [
    {
@@ -1786,7 +1786,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T14:27:57+00:00",
+   "last_seen": "2026-12-20T14:59:59+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6327,7 +6327,7 @@
    "first_seen": "2026-12-18T18:58:07+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-19T05:41:12+00:00",
-   "last_seen": "2026-12-20T14:27:57+00:00",
+   "last_seen": "2026-12-20T14:59:59+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -27223,7 +27223,6 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27297,7 +27296,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27312,19 +27311,17 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Goldman Sachs India Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNGh1ZWlLR1lWMkNWalZpQS1PWFNTYkdTb0t1NUo0SEtMMkNmLUQ3UHZwMlk1T05RV3Fnby1OUlpBeFJvc25GQ0ZTaXVXNTFHRkItU1dqWnotdDJSbWZybW1zZjlsMGJ6TTM5eTZiLUFpV1E4am5JM1JnRWNlSFdyV0FRR2VKZm8zNUJIS3JvdEk3aFM0NTNxR0pnQUpxcTFnM2xyNjhhaWZKNHBLODFBX1BvWlk2YkJzNVpjU01rNUNxQUZNMEZkclhR0gHPAUFVX3lxTE1VY0xya0VxczdNbE9feWtEZC01OGxvR1VSNlNDeFVQNXllX3VQQUMwMWZNc2x4dGgxYUZ5Xy1IMm1Ya3N0ZXdael9kY2VkUW5BbkRzU3pYOG5KMFRHSDRmakJTWTVQb2Znb2JDam5DcENBVXlMVFU4UktuMFVDU1QzQm5mYWRpV3l4WTZST2dMVTlaZ0piblhuWnBhWGQ2R1AwZ1hHUldFQS1uczdDSUJFaGczUm9USFRvaFVmOURpaU9KaDVFOHYtdUw4MUlLUQ?oc=5",
@@ -27668,7 +27665,6 @@
    "pages": {}
   },
   "LinkedIn Wintathon / CoachIn (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUlNmNGdUN1o2M0VoMHVydFk2cFd0NnhIUTQ4LTdLZmpscURkVG1OSVpQbWw4ajI1NnV4U0pPN2VfWE9ha2ZObmxEOFZHVzhlQ3o5T0hnRHhmdURDQVZpYWdLUHFsd0dPcmdLS0lURXBLQWhjcjItZUtsaDFaUHFjS3ctWVJsanVORjhxUG9jM0l6Wnh5ZFJLUERLMUxJaHFqdzdOdnVTUExoZlZ1bkhsV0d1eGhkMHNzUFk5YWh5U1VKUlFRdG0tWjA0NXZ1bGI0dTk0?oc=5",
@@ -27677,7 +27673,6 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -27812,7 +27807,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -27860,19 +27855,17 @@
    "pages": {}
   },
   "Salesforce Futureforce internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "TCS CodeVita": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28307,7 +28300,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-17T00:28:07+00:00",
   "2026-12-17T00:30:25+00:00",
   "2026-12-17T00:32:40+00:00",
   "2026-12-17T00:34:13+00:00",
@@ -28606,7 +28598,8 @@
   "2026-12-20T13:12:00+00:00",
   "2026-12-20T13:23:51+00:00",
   "2026-12-20T13:56:12+00:00",
-  "2026-12-20T14:27:57+00:00"
+  "2026-12-20T14:27:57+00:00",
+  "2026-12-20T14:59:59+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

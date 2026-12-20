@@ -815,8 +815,6 @@
   "day": "2026-12-20",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNT3NaSGppQk5SZUw3WDRmV2dDSmJlRGhITWNzTWtfbUxJNGJzaVo1V1lsYjdKM2UwT0JYZmZFN1UtbGF4VGtrYWYxeVk3V3h1WHhQUE5ncDBuV1prRkZpM001OWZYeDZWdjdDSFVMeDZKdlJvd0Y3YTFKOWxkY1hXbUpSMU5KRTQ3LTlBc0h2Sy1kM29QbHVyUmR1UTNtUlItSUExd2hkR2g5VExQdVJkS1pYOWFVcHVObEV4N1RMODc4QjNDS0xkenNEbmh3Vm9xTjBHc3RMa0EzRl9VR3NzVEN5aThPWE9HcDJHdVJKQdIB7wFBVV95cUxNT3NaSGppQk5SZUw3WDRmV2dDSmJlRGhITWNzTWtfbUxJNGJzaVo1V1lsYjdKM2UwT0JYZmZFN1UtbGF4VGtrYWYxeVk3V3h1WHhQUE5ncDBuV1prRkZpM001OWZYeDZWdjdDSFVMeDZKdlJvd0Y3YTFKOWxkY1hXbUpSMU5KRTQ3LTlBc0h2Sy1kM29QbHVyUmR1UTNtUlItSUExd2hkR2g5VExQdVJkS1pYOWFVcHVObEV4N1RMODc4QjNDS0xkenNEbmh3Vm9xTjBHc3RMa0EzRl9VR3NzVEN5aThPWE9HcDJHdVJKQQ?oc=5",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZDF4bmswNkJETy1aUDRDSlZWck5YTVBvN0F4d01vaXlrUlp6RjRoa0puVlpzSTU5UGtwUVkzTk0tdDRJZDZSZTRvTHM5anRvejVlLUtLeGp0aHUxUW5xbkNiTW1jR29XUFlXQUZDaFN2SWVac1hqR0xTVzlwS01ON1dLQzlxOFdiaWRoQW0tZnlhb0RlSW5F?oc=5",
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNjZZS2ZFMkxkbnVGQjlkMXF4ZXBkbkFGTW83b25FSlBjQWEwdHRnZk1ZSV9OWGpaMHpUc2t0N0xfMjl5MGVDelZXZzJ1RHRkVzNpSF9rRWlPendvS2gzWllMeFkzYmV1eEZaZVh3Q0I3dm1xQnJVdGl1djhJOWdGNllvWGZFaEhfM3ZnMmE0aGdDSjl5OGFNcm9NeERCUzZMeW0zamZWa2J3TzY2WXk5c08yMkFTVkY3YXcwNHBmNHNVZWk0djVKaEZxQS1XMjJVZUp3?oc=5",
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX2Zab3FKLVBEMFplVUlrRjNhcTFTeHd6ODB2a1JXUl9VLUlYRzhTdU1vdk5PUTdaRFJGMlJ6LWtxMWlNQWdzOE5zR1hQQzU2RnNTaTJUOFgxT0c2cjROejBVcVF0b1pTRzR5U0tlODNYclVWRnVwb2NwOEQwQmV0eFpCYkE3Ty1vV2ZxWXllN3VfbXUzbmVLWmJjOGp0dkxUeWh5UVFWbkJURnd3N3BnQlhDVnZWQXQxUXlhaGpoMmFsUWp1T21jb9IBzgFBVV95cUxOcWRZdVdxN3dfb3RPT2FZZlU0VC1XWVU2dFBmX2FmbUp1cHRSbmp6aTZSVWNGT2tCU2hXSmNQcVBFSGhWYTBYT0lBUDBBa1FyQU9TR25zOHg2TjI4Mm9fWVcwSDVOM3ZkMC0xMTI4bGc0Y0ozdEI1X0VVOTBCSlczczJSZFlQVW9kMGdqdExyaG1WRVFQbHh5YTRlaGxza1k5OWFBelNkX2tJdVItaTFjRDBFUXRQZkdYdUJ1a2RFb294eDJmelRkWHhtYkFtdw?oc=5",
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1RjTmZkZmZhR2tEOVc1RVVhUFlVQkE5dEJwOUFlMG9nWEI3aU9PMnp6NHc4T0VlS0ZCcDBTblNDSUxoY2VaYm82VlJucEdtYXBFYWtjZVNfcVZFUEk0Z3RQVXJhNkN6SEFrX2haY21fc0ZCWlhsd2N4Mks1YUlKeEFmQzJ5czM5aW1jak5CVlBXQQ?oc=5",
@@ -1414,7 +1412,9 @@
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yZ3hUMXQtdTNHclFYcVZpTXhSNHZOYUtjVFZHY0llTUNQLWEtVFFnMUp2Vmg5QkhxSXZlM3FMdE1CbXFBWnRGVHVWUklQMTJzdGNPV1FRd2hfbE1VNkV6ZUwyVlU1bXpPdjVDSGdwbw?oc=5",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNblFfdU5EQTBLRlNMNDNEZGtkRDVkc3A2d0NBQ3FrRzNUNXZOOVROS0NRUUhTTUdkbzRQbW1MOEVHNjQzUE1KYW5BUFZTWnhpeDZrNlZvdTBFZ1JkckVKYVJfMENNQ1NUV0hncE8yMGR0QXZZT3QwTW9FSWRrTVpleFdVcXgxOXZKelc5RnZpN29oMk1DZWx0ZE9SSUhIWGZHb2gwN2V6R0c0ZVJz?oc=5",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Udjh5RVlqZVJ1ZjktZXdiRnVxRTRRNlIySWM4YmxQRnZmallOdE43VUpPY3dzUWlzcE53TWhNY3V6WE56bUxBR1oxT0N5TThmTE1FY1FPblFCalZGdDFRcTlFXzltSUs5aEhhaVROaw?oc=5",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE04T21PbUVhUm15elQ5eHVJNXQ3NmNBamhTcmpPUkZLcnduUGwySHpOdFRFTUU4cmh1eWl1UkZpRV9jak9uckR1SUdSWlZDQ2pSbGVBQWlUTGVMYk93LTFXSktEUkZaYWYzejhpTW9vNy1wdw?oc=5"
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE04T21PbUVhUm15elQ5eHVJNXQ3NmNBamhTcmpPUkZLcnduUGwySHpOdFRFTUU4cmh1eWl1UkZpRV9jak9uckR1SUdSWlZDQ2pSbGVBQWlUTGVMYk93LTFXSktEUkZaYWYzejhpTW9vNy1wdw?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MbllBV3FrVUZqdUJLQmIwRmQ4NWVWeDNtVTN3WVJXc1M1UE5XWFpJX3NXSUVEVVZvMFNLU1pwQ3pJZFdYYjIyUV9VRzBVR1BsQWUwQk5RUGFfcWhuV283Tk1CTjlGSEk?oc=5",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuWUV0TFEzU2ZDLUJMY2tObjdObGN6LWZHcGpzWjY0OWtXcGZBNUdGV0N4a3RDMzV0Qy1vUFVnazdlS1pRdmp1WVFMZVl2N3hwT3c4ZDV4bk5UNEcybXM2MXVXNU9lNlpaQkxWanp3?oc=5"
   ],
   "titles": [
    {
@@ -1786,7 +1786,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T12:09:20+00:00",
+   "last_seen": "2026-12-20T12:41:31+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6327,7 +6327,7 @@
    "first_seen": "2026-12-18T18:58:07+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-19T05:41:12+00:00",
-   "last_seen": "2026-12-20T12:09:20+00:00",
+   "last_seen": "2026-12-20T12:41:31+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -27641,7 +27641,7 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28307,7 +28307,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-16T21:39:29+00:00",
   "2026-12-16T22:12:01+00:00",
   "2026-12-16T22:44:07+00:00",
   "2026-12-16T22:47:29+00:00",
@@ -28606,7 +28605,8 @@
   "2026-12-20T11:04:56+00:00",
   "2026-12-20T11:06:25+00:00",
   "2026-12-20T11:38:03+00:00",
-  "2026-12-20T12:09:20+00:00"
+  "2026-12-20T12:09:20+00:00",
+  "2026-12-20T12:41:31+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

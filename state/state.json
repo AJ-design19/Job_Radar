@@ -812,7 +812,7 @@
  },
  "discovery": {
   "count": 0,
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "init": true,
   "seen": [
    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRE1YcjNDY29VQVZ0OGVJQkZocjZhTEY2NmZ0NEdaUG1Lbk1vZmMwOHNHdFZXNmpYV1hrem1rR0o3YThRT3dsQmpEMlNBTjdPX25JeTVTSzlXOTNPZnlEYzYxajdqekprOFZwYk5QbFl2alhwaDJxc2ZaSWo5U05wYWRkNE13SXlUTlpUZkYtdjNIWXRuTWFBNUE1MVFGUmp1RGl5NF9jcFd4NmxlbWtMaHAtTEdJTGdWODNMZDI4XzFCZUpf?oc=5",
@@ -1778,7 +1778,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-19T23:25:04+00:00",
+   "last_seen": "2026-12-19T23:56:34+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -6319,7 +6319,7 @@
    "first_seen": "2026-12-18T18:58:07+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-19T05:41:12+00:00",
-   "last_seen": "2026-12-19T23:25:04+00:00",
+   "last_seen": "2026-12-19T23:56:34+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -27366,6 +27366,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27860,7 +27861,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28265,7 +28266,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-16T10:32:05+00:00",
   "2026-12-16T10:58:38+00:00",
   "2026-12-16T11:00:12+00:00",
   "2026-12-16T11:02:35+00:00",
@@ -28564,7 +28564,8 @@
   "2026-12-19T23:19:55+00:00",
   "2026-12-19T23:22:13+00:00",
   "2026-12-19T23:23:38+00:00",
-  "2026-12-19T23:25:04+00:00"
+  "2026-12-19T23:25:04+00:00",
+  "2026-12-19T23:56:34+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

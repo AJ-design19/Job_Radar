@@ -1,6 +1,6 @@
 @AJ-design19
 
-# Job Radar daily report - 20 Dec 2026
+# Job Radar daily report - 21 Dec 2026
 **458 companies** hiring interns · 801 open roles · 0 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)

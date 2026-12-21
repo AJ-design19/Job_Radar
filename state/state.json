@@ -1812,7 +1812,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-21T16:42:23+00:00",
+   "last_seen": "2026-12-21T17:14:33+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2782,7 +2782,7 @@
    "elite": false,
    "first_seen": "2026-12-21T09:14:17+00:00",
    "id": "id:https://interndoor.com/jobs/cloudsek-security-researcher-intern-ats-greenhouse-cloudsek-6251277004",
-   "last_seen": "2026-12-21T16:42:23+00:00",
+   "last_seen": "2026-12-21T17:14:33+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T08:17:41+00:00",
    "posted_kind": "listed",
@@ -27878,7 +27878,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27938,7 +27938,7 @@
    "pages": {}
   },
   "Morgan Stanley Code to Give": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28465,7 +28465,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T01:49:18+00:00",
   "2026-12-18T02:16:03+00:00",
   "2026-12-18T02:17:42+00:00",
   "2026-12-18T02:19:11+00:00",
@@ -28764,7 +28763,8 @@
   "2026-12-21T16:08:42+00:00",
   "2026-12-21T16:10:25+00:00",
   "2026-12-21T16:11:54+00:00",
-  "2026-12-21T16:42:23+00:00"
+  "2026-12-21T16:42:23+00:00",
+  "2026-12-21T17:14:33+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28814,8 +28814,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 541,
-   "note": "'intern' form 1: 4; 'internship' form 1: 290; 'software development engineer' form 1: 219; 'SDE' form 1: 100; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 66"
+   "fetched": 540,
+   "note": "'intern' form 1: 4; 'internship' form 1: 290; 'software development engineer' form 1: 219; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 66"
   },
   "gh:airbnb": {
    "capped": false,

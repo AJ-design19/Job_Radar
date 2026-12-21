@@ -109,6 +109,7 @@
   "cloudsek|cybersecurityinternoffensivesecurity": "2026-11-26T08:32:51+00:00",
   "cloudsek|sdeinternfrontend": "2026-11-27T11:48:11+00:00",
   "cloudsek|securityconsultantintern": "2026-11-27T11:48:11+00:00",
+  "cloudsek|securityresearcherintern": "2026-12-21T09:14:17+00:00",
   "clovirtualfashion|softwaredevelopmentengineerintern": "2026-12-09T10:50:47+00:00",
   "cmegroup|securityengineerintern": "2026-11-23T07:51:30+00:00",
   "cmegroup|softwareengineerintern": "2026-11-23T06:55:30+00:00",
@@ -2735,6 +2736,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/cloudsek-security-researcher-intern-ats-greenhouse-cloudsek-6251277004": {
+   "apply_url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004?ref=interndoor",
+   "baseline": false,
+   "company": "CloudSEK",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T09:14:17+00:00",
+   "id": "id:https://interndoor.com/jobs/cloudsek-security-researcher-intern-ats-greenhouse-cloudsek-6251277004",
+   "last_seen": "2026-12-21T09:14:17+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-21T08:17:41+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Security Researcher Intern",
+   "url": "https://interndoor.com/jobs/cloudsek-security-researcher-intern-ats-greenhouse-cloudsek-6251277004",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/cme-group-software-engineer-intern-4493607841": {
    "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35038?source=interndoor&ref=interndoor",
    "baseline": false,
@@ -3689,7 +3714,7 @@
    "elite": false,
    "first_seen": "2026-12-21T06:02:08+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
-   "last_seen": "2026-12-21T08:42:24+00:00",
+   "last_seen": "2026-12-21T09:14:17+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-21T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27260,7 +27285,7 @@
  },
  "programs": {
   "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TUjRzR0tzSVdPWlpTUW56ZWlrYV9VdlRRN0dIbktnYU82bXhKQ1RGNTBJTXp3WmxzLWxj?oc=5"
@@ -27482,7 +27507,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -27713,7 +27738,7 @@
    "pages": {}
   },
   "JPMorgan Code for Good (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27794,7 +27819,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -27848,7 +27873,7 @@
    "pages": {}
   },
   "Morgan Stanley Code to Give": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28375,7 +28400,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-17T22:33:50+00:00",
   "2026-12-17T22:35:25+00:00",
   "2026-12-17T22:36:58+00:00",
   "2026-12-17T23:09:14+00:00",
@@ -28674,7 +28698,8 @@
   "2026-12-21T08:16:54+00:00",
   "2026-12-21T08:39:09+00:00",
   "2026-12-21T08:40:46+00:00",
-  "2026-12-21T08:42:24+00:00"
+  "2026-12-21T08:42:24+00:00",
+  "2026-12-21T09:14:17+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28724,8 +28749,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 536,
-   "note": "'intern' form 1: 3; 'internship' form 1: 286; 'software development engineer' form 1: 216; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 66"
+   "fetched": 535,
+   "note": "'intern' form 1: 3; 'internship' form 1: 285; 'software development engineer' form 1: 215; 'SDE' form 1: 99; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 66"
   },
   "gh:airbnb": {
    "capped": false,

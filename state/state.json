@@ -3689,7 +3689,7 @@
    "elite": false,
    "first_seen": "2026-12-21T06:02:08+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
-   "last_seen": "2026-12-21T07:11:49+00:00",
+   "last_seen": "2026-12-21T07:44:54+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-21T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27533,7 +27533,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27787,7 +27787,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28374,7 +28374,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-17T21:00:01+00:00",
   "2026-12-17T21:31:47+00:00",
   "2026-12-17T22:03:58+00:00",
   "2026-12-17T22:30:15+00:00",
@@ -28673,7 +28672,8 @@
   "2026-12-21T06:32:20+00:00",
   "2026-12-21T06:33:45+00:00",
   "2026-12-21T06:40:16+00:00",
-  "2026-12-21T07:11:49+00:00"
+  "2026-12-21T07:11:49+00:00",
+  "2026-12-21T07:44:54+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

@@ -1813,7 +1813,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-21T19:59:43+00:00",
+   "last_seen": "2026-12-21T20:41:10+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -27496,7 +27496,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27601,7 +27601,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -27967,7 +27967,7 @@
    "pages": {}
   },
   "Morgan Stanley Code to Give": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28053,7 +28053,7 @@
    "pages": {}
   },
   "TCS CodeVita": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28494,10 +28494,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T04:25:11+00:00",
-  "2026-12-18T04:26:40+00:00",
-  "2026-12-18T04:28:08+00:00",
-  "2026-12-18T05:00:11+00:00",
   "2026-12-18T06:04:13+00:00",
   "2026-12-18T06:06:40+00:00",
   "2026-12-18T06:08:22+00:00",
@@ -28793,7 +28789,11 @@
   "2026-12-21T18:23:03+00:00",
   "2026-12-21T18:56:23+00:00",
   "2026-12-21T19:28:27+00:00",
-  "2026-12-21T19:59:43+00:00"
+  "2026-12-21T19:59:43+00:00",
+  "2026-12-21T20:30:23+00:00",
+  "2026-12-21T20:32:14+00:00",
+  "2026-12-21T20:33:40+00:00",
+  "2026-12-21T20:41:10+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

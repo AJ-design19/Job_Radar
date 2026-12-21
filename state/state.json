@@ -2767,7 +2767,7 @@
    "elite": false,
    "first_seen": "2026-12-21T09:14:17+00:00",
    "id": "id:https://interndoor.com/jobs/cloudsek-security-researcher-intern-ats-greenhouse-cloudsek-6251277004",
-   "last_seen": "2026-12-21T11:52:47+00:00",
+   "last_seen": "2026-12-21T12:23:43+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T08:17:41+00:00",
    "posted_kind": "listed",
@@ -3736,7 +3736,7 @@
    "elite": false,
    "first_seen": "2026-12-21T06:02:08+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
-   "last_seen": "2026-12-21T11:52:47+00:00",
+   "last_seen": "2026-12-21T12:23:43+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-21T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4860,7 +4860,7 @@
    "elite": false,
    "first_seen": "2026-12-21T10:48:51+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412",
-   "last_seen": "2026-12-21T11:52:47+00:00",
+   "last_seen": "2026-12-21T12:23:43+00:00",
    "location": "Sanand - 303A - AT/SSD/MOD, India",
    "posted": "2026-12-21T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27458,7 +27458,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28003,7 +28003,7 @@
    "pages": {}
   },
   "Salesforce Futureforce internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28450,7 +28450,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-17T22:32:21+00:00",
   "2026-12-17T22:33:50+00:00",
   "2026-12-17T22:35:25+00:00",
   "2026-12-17T22:36:58+00:00",
@@ -28749,7 +28748,8 @@
   "2026-12-21T10:15:56+00:00",
   "2026-12-21T10:48:51+00:00",
   "2026-12-21T11:20:42+00:00",
-  "2026-12-21T11:52:47+00:00"
+  "2026-12-21T11:52:47+00:00",
+  "2026-12-21T12:23:43+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

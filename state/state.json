@@ -811,8 +811,8 @@
   "zyppelectric|searchengineoptimizationintern": "2026-11-30T14:27:49+00:00"
  },
  "discovery": {
-  "count": 1,
-  "day": "2026-12-20",
+  "count": 0,
+  "day": "2026-12-21",
   "init": true,
   "seen": [
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd2hPVmZDR3J1STFLY0xJMXRqaWM1eUptSmlwVm1MS2Z0b3lNaEJPMlU0dUdwSXpwa0pHS2tjUGhBbnpXYU0tRU5mbkVuV3gtck5oRTl6TzFqSEZIR01mTlJjTmw1eGlYdnpaVFBzSVdkbmE0aThLTFZUV2pmbTJhV0FRR1JJeXl2ZzNfcXIwb1ZpU1h2cndqVnBWUnlfU1dFem0tdGpDcnhudF9JS3pRTkFub09PUQ?oc=5",
@@ -1770,7 +1770,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T23:16:16+00:00",
+   "last_seen": "2026-12-20T23:48:29+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -27866,7 +27866,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28289,7 +28289,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-17T12:54:12+00:00",
   "2026-12-17T13:24:56+00:00",
   "2026-12-17T13:57:08+00:00",
   "2026-12-17T14:25:02+00:00",
@@ -28588,7 +28587,8 @@
   "2026-12-20T22:40:52+00:00",
   "2026-12-20T22:42:21+00:00",
   "2026-12-20T22:43:47+00:00",
-  "2026-12-20T23:16:16+00:00"
+  "2026-12-20T23:16:16+00:00",
+  "2026-12-20T23:48:29+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

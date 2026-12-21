@@ -1790,7 +1790,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-21T04:25:38+00:00",
+   "last_seen": "2026-12-21T04:58:08+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -27247,7 +27247,7 @@
    "pages": {}
   },
   "Adobe India Women-in-Technology Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27259,7 +27259,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28339,7 +28339,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-17T19:23:35+00:00",
   "2026-12-17T19:55:18+00:00",
   "2026-12-17T20:21:57+00:00",
   "2026-12-17T20:23:24+00:00",
@@ -28638,7 +28637,8 @@
   "2026-12-21T04:20:18+00:00",
   "2026-12-21T04:22:30+00:00",
   "2026-12-21T04:24:11+00:00",
-  "2026-12-21T04:25:38+00:00"
+  "2026-12-21T04:25:38+00:00",
+  "2026-12-21T04:58:08+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28688,8 +28688,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 533,
-   "note": "'intern' form 1: 4; 'internship' form 1: 284; 'software development engineer' form 1: 213; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65"
+   "fetched": 534,
+   "note": "'intern' form 1: 4; 'internship' form 1: 285; 'software development engineer' form 1: 214; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65"
   },
   "gh:airbnb": {
    "capped": false,

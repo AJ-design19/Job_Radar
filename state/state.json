@@ -818,7 +818,6 @@
   "day": "2026-12-22",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVUNnakQ0UmF1eHNoazhoNTRWTUJPLXFkQXRYel93Zk9RU2dzd1EwSHlmeHF3QmEtUDBoYkYzeHA4RlduOUhNMkhPdll4eUYyOU12cm1wZTZ5OHZhZEdjZjBqUENxT3psRVVsamd6NDlhdHM5c1lvZ2xGX0RuSkZBb1RQZUw1RDVleGlPbzBTcXc3SzdFbFZxRDFhcXMxTFh0Mm1ucGp2M2c4VG9xNjF3NHBocnlPbXlSVUFvbV9kSjRUckVESUlWODFUOGRCVGM0TjFWalFhY3lkYWlhaEV6UmY1MA?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YY0RaUzYxVktwT0tMUGp3N3BvZ2xPcGpMSC1WVnZkTTNIU0k2dXcyVmphcTlfZVBsR2JpTGcxNkkweU1qelpCcFdubXdEaUV3YkhGdEFpRGlPa3pyVERWSXU5bmJvYmtnSXZN?oc=5",
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSE1JbUlpQjdKV3VwcWdkZ0VObS1jYjhkVm15dEQ1RnN6SDBtdmRzbHAyNURYSWxfcWRsclR5Z1h5emhCZVYzRW9WRFdXSmVxNEM1ZC04d25Fa0hJSFBtb0t0WEtuZ0Fab3FjdHFqYjN2RF83Z0MzeVprbVJmcC1xMXc1ckszc0dXNnN1V3hEalMyNWU2SDF5TFZLVmpHWEMxb1NKaHcyRzVoeno4NTh5WWpQWVhYanhx0gG-AUFVX3lxTFBCYmZ6cTFMQ1lBVEc4ZUM4Y1Z1M3VPcTcwSlhaSHczWlN0ZkRhSUtGak9ZNXRKb2Y1cVp5bFBCYXJqZXF1SFVWelpabi1wZlR3ZmQ5VVB4QmxQbzhLWVdlTi1QNVgyU3R6eVBQZ0pvNERBTTUtQUQwdmZ6Y0RCb09GSDNoSi01QjFNSngzOU9ueThrRVBQaEVKN3ZZOUdpeDFTcGFvYTR1a2lReGdjZmswSDMxVWlobnZhSmlEc2c?oc=5",
    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMzQ5ZTlRMjltMzAweTdRUGctM2R1a3RKdWpGcldBS1I1Q3ZuYjVEczZzOTBCYlJDWUNnaDV3NFM3Snpqb2lqUUxBZWJqTVFrOFhjallpdVZmekZwSTU3QmNzRDE5aFUydmhHd2JOdC1OM3Y2Z255NW14WEVJMVh6LVhVMXBiZkZMcW41MVpveGlfa3ZGbjQzb3U4SG9GS3prNkUySk42b04zX3doTVJpRVJoYzB4M1I1X3lUbWlSSGtEdjduRmJ6Yy1UcldaRkxNbUJhQzkyU3lCSS1jUDNLeGw2aHNGcFV6aGtmMmhqSFBHUi1fdlhaV1duT1hpQdIBgwJBVV95cUxOcVlheXhRV1hEOW5aUEFHbG9kRmZDQWVyUS00Vlo2TXQtSFBIQ1JSOE9Weng2TzBBRjdFV0xjdTdlOWd0QUtPeWczUVdtWnlWNkxTN1BqX1hoV0JENW45aE5HakJOd1hMRzRqLUhyZkVnVENQRGUwU2tIUFkyVXpSRkpmQThUOWlOTjdBSmFLTlNVS2puQV9tY1psbURVbG4zY1BvTHRfbVJHYVY4b1pDaWdIamdxN1V0WGtaeEFCWU9vdjhCczluYmFCWDJCR0hkbE5mSmZLcjdkOGFWTWxYb2EtS0Q1VDZXLTN3T2x3NGFyY0Z4alRGbEd0TGo5Sktjai04?oc=5",
@@ -1417,7 +1416,8 @@
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWmp6Z0hRZ0NHTElXTnpZTXRWd3hTQzBta3dzeFRPazJKRDFVR09vbmpKNGpGclFodUp1M3NxWEIwX2Z2aGJ1M2hoVm4zaWZMQlhubnl5ME1ZMmx4d2ZWaUI4NHdNYS1vdE9uOEE1eUN4QlR6Q05MOGVBZXNQaDBJS3o2OFR3cGVuWWs4UEF1SlhyUk1UZm1POWViZjJUZTh6aUd6aXBveEFHVGRmMDJBXzR3?oc=5",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHJobW13dnp6eGRFU2VNelJZLXV2X18tdEtvRWRnM3ZxeVhmX0VmSDRPQ0dCcTh5YW1UbkJUUk9DR204c2RIRjNEOGFmVWw2LUJiRjZSYlJTS2ExMkc3blZoQUdQcTg1UFVNVmc4TVFSQjl4eWd5TklKeml2bVlpTzZRa1hGYkxzeHBKbUFNZXN4NXdhX1BIaklqb2dpXzBIakI2cFZ2WkljYWx6OGRpZG5teS0?oc=5",
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NUXlwejFSeC0tcHliRC1fWTJpVGl4b0RsYzliSG1FVVc0Z2ZpNnI5MTVYUVhJVFdidkVRN0c4MTBCTnhEMVJFRTREcnROdE8za1pZbnBrLTJEdw?oc=5",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUMxM2taZWI2TVY4N01tV1RqLVEtUnNmdjBuaXp4SzBObFFTMnFueFdiSVZWTmdRM1k3Z1VQTVA2SHQ2SFlCZ3hjeEhVSnhDVXFMQ2xlYnFMbHpDWkJxUWt4Ql8wTmdweTZXWU1oY1pkM2MtalhTNXhpNVN5TXRvZHpfb2RTVHBlVEZacWdlWkNpNWpMRmVPbHlLVkhqUWs3bUI2OGRabnE1cUhfakE0RjNDZGl0amFFRUtWOS1R?oc=5"
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUMxM2taZWI2TVY4N01tV1RqLVEtUnNmdjBuaXp4SzBObFFTMnFueFdiSVZWTmdRM1k3Z1VQTVA2SHQ2SFlCZ3hjeEhVSnhDVXFMQ2xlYnFMbHpDWkJxUWt4Ql8wTmdweTZXWU1oY1pkM2MtalhTNXhpNVN5TXRvZHpfb2RTVHBlVEZacWdlWkNpNWpMRmVPbHlLVkhqUWs3bUI2OGRabnE1cUhfakE0RjNDZGl0amFFRUtWOS1R?oc=5",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CZEl2VUY1dElJejN3OEJVbG1WYlBoOGZjTVFZTzltbTROM0FwOVZwQkJEcTU4OUhoRngzbTBRU18yZ0tPYjA2NDlXeFhtYmpJalhpdmRYMEhHX1RZOHBn?oc=5"
   ],
   "titles": [
    {
@@ -1817,7 +1817,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T01:22:41+00:00",
+   "last_seen": "2026-12-22T01:54:24+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2658,7 +2658,7 @@
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-15T13:26:03+00:00",
-   "last_seen": "2026-12-22T01:22:41+00:00",
+   "last_seen": "2026-12-22T01:54:24+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27633,7 +27633,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27820,7 +27820,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -28475,7 +28475,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T07:57:51+00:00",
   "2026-12-18T08:21:50+00:00",
   "2026-12-18T08:23:25+00:00",
   "2026-12-18T08:24:57+00:00",
@@ -28774,7 +28773,8 @@
   "2026-12-22T00:16:39+00:00",
   "2026-12-22T00:18:04+00:00",
   "2026-12-22T00:50:45+00:00",
-  "2026-12-22T01:22:41+00:00"
+  "2026-12-22T01:22:41+00:00",
+  "2026-12-22T01:54:24+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

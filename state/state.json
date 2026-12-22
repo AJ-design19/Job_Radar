@@ -825,7 +825,6 @@
   "day": "2026-12-22",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE92S3JJVFhKVUpHXzJ0S2JzcGswMVV5UmFSZV9VcGdwbzhGWTA2ZElDU2UyTUtUMUdGM1ZmUmMzOU91bmpNY2paUklqS1Y4S29YSUM3VmpnWmY5RFhaY3QwYkxLM01kV3ZQTDhSem9VVmNFMGU2cklz?oc=5",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0FzQjlNc2h6YzhNMkEtSGJsaEJ2UWlXMTJLbTRhTDhmU1FaMmVjRUh2UjBJeWJmUXdzRHNTNjJvODU1ZWptQkREV0dZOFJVTVhTRUdmTHNGWWlweWx5SVR5d2x5RVFvMVlnMXVNOU9YLVNRQjBHODgyYUFDbkhDSmlHTDZkN1R1Ql9ITUxYcW04SXh1VzBERTB3?oc=5",
    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUmFUZWVLVU5OVmViN2tNMGxCaTdUUnVvMlpXd2FqTVpFMGpxSjFzYlN6dWY0ZEYwdkF3WDJkZnhwODNsaTJidW9ZWk1yWGY2bDlNdFdBVEtkaEQ1SzY5bndOOWdfU1JPTmlzR3RlbjE?oc=5",
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2VHdWxSYmpzLXhCbUc2OV9PcFNvdGlLTUxqMEI0NEZsdkVicWs5TGNqSnhrRW42TDE4aWVOSm5lSXFYU0VRdkF2Q1RvQVFSY3ctZFk5ZUdUNDhiZVZjVm9HeFp3T3dIMW1WS2dGdEJOdS1MZGNERVB6MmozdlJsV0E0cVNZal80TXhtcmdfdw?oc=5",
@@ -1424,7 +1423,8 @@
    "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1dmR0cDNkRkpFTWZ2dUg5MFJSQVdFdHgtUDhVSWFIczNWS1NlbGxyOHlxTjNEemowRE5qa29sSXU5U0FzLVowdnZPNnFPZjJVcWR4QkVyUEZfOXI3SDgwQ01yQ19UMTVGZWVRTnNkRVdvLXRqTnpaRU93?oc=5",
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2pwSmRVR3o5TGJVZmVfZDJ4YTRLaXhGQUp4UHVrZ0Q3UnBYSG82TFFXMHgwNU02NnZtMjR3RXdYTHFyUE5YV0ZQbmQwNmpKZFVhaHJSb2lHLTBXNXZuN2NHVUlzZXVjbWcxd2JWQ2JVNEJWSU1WQm1yc3Q0QlgwQWxiRXZ3T2VSMlFRNnlpanAteXQwRHVjcDE2VGlMVU5FRnp5d2hUQlJzemhOd2lWZW5YUUQ1emg4ZV8xMU1sR0RfZw?oc=5",
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE04R0xMVFVjUS1WWERpZ0F4cXI4Wm1jZjRiWU4tVHU0THBxSUpLTFVTeTlXZGF6OC1nbnVsOW8wTUVVN0pKRUZsd3NkM1NCeTBDZEVHbkF3QVJtdUNhaHVrMWVRSmhld1VnNnpzWGVLUW9jcnZPUklv?oc=5",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2hpa1NwdE94ZWZoeGJqcWR6S1RYVmNuT1kxc0pqMnVKQk1HUUN4bXhDYnZ6VzZfSU1MWGM4NU5HdzVjRWxaQjZXSlNYOHQxVTRjNzBqYTI1clp3eHZqZ005aExxUnQ3bkdoVU1OaHRHclJTOXdMUFktc1JyQ0hhVFNJYnkyQVdNMm8xdzB2UTdTam_SAaABQVVfeXFMTzhtX2lidUpFSnpmWmdUZnhmeU9DcEZ4VFFJWUFNbTRmYi1nNlJnMzJsOUkzVXE4OHJDcUNhU1hZYzZ4dXpiQllPNXF5RkNydGFiWnBqeDBUWmZUOWNuSS13WEtkQnB2T190Z0lGeV9GVW43MWNfQWd2dzlYRlprcWJ0UU82Nk9jU28tRmNKNE1rdVdlXzFpZDdLM1ctTVh0ag?oc=5"
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2hpa1NwdE94ZWZoeGJqcWR6S1RYVmNuT1kxc0pqMnVKQk1HUUN4bXhDYnZ6VzZfSU1MWGM4NU5HdzVjRWxaQjZXSlNYOHQxVTRjNzBqYTI1clp3eHZqZ005aExxUnQ3bkdoVU1OaHRHclJTOXdMUFktc1JyQ0hhVFNJYnkyQVdNMm8xdzB2UTdTam_SAaABQVVfeXFMTzhtX2lidUpFSnpmWmdUZnhmeU9DcEZ4VFFJWUFNbTRmYi1nNlJnMzJsOUkzVXE4OHJDcUNhU1hZYzZ4dXpiQllPNXF5RkNydGFiWnBqeDBUWmZUOWNuSS13WEtkQnB2T190Z0lGeV9GVW43MWNfQWd2dzlYRlprcWJ0UU82Nk9jU28tRmNKNE1rdVdlXzFpZDdLM1ctTVh0ag?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE9RUWVqVmRvTWwtM3dBRGducVNVbkVuUTRpWTFraTJmaTZjTmdWVk4xMngwRUlkZTBDdFhlR281VV9yQ3lBVzhMNDg3b1E1bjVUcC1wWEtCQ2w1OE9JRWVHeDV5Y3dWN25PSHZvRV80elhBdw?oc=5"
   ],
   "titles": [
    {
@@ -1820,7 +1820,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T22:52:09+00:00",
+   "last_seen": "2026-12-22T23:24:19+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2948,7 +2948,7 @@
    "elite": false,
    "first_seen": "2026-12-22T13:44:17+00:00",
    "id": "id:https://interndoor.com/jobs/datacultr-trainee-engineer-mern-stack-4504451453",
-   "last_seen": "2026-12-22T22:52:09+00:00",
+   "last_seen": "2026-12-22T23:24:19+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T12:29:19+00:00",
    "posted_kind": "listed",
@@ -4984,7 +4984,7 @@
    "elite": false,
    "first_seen": "2026-12-22T13:44:17+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454",
-   "last_seen": "2026-12-22T22:52:09+00:00",
+   "last_seen": "2026-12-22T23:24:19+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-22T12:44:27+00:00",
    "posted_kind": "listed",
@@ -7077,7 +7077,7 @@
    "elite": false,
    "first_seen": "2026-12-22T17:30:35+00:00",
    "id": "id:https://interndoor.com/jobs/yash-technologies-trainee-ai-job-4504465736",
-   "last_seen": "2026-12-22T22:52:09+00:00",
+   "last_seen": "2026-12-22T23:24:19+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T16:07:16+00:00",
    "posted_kind": "listed",
@@ -27820,7 +27820,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -28654,7 +28654,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T22:08:57+00:00",
   "2026-12-18T22:14:15+00:00",
   "2026-12-18T23:43:12+00:00",
   "2026-12-18T23:45:26+00:00",
@@ -28953,7 +28952,8 @@
   "2026-12-22T21:46:58+00:00",
   "2026-12-22T21:48:25+00:00",
   "2026-12-22T22:20:22+00:00",
-  "2026-12-22T22:52:09+00:00"
+  "2026-12-22T22:52:09+00:00",
+  "2026-12-22T23:24:19+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

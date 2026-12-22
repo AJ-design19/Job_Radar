@@ -1823,7 +1823,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T16:26:10+00:00",
+   "last_seen": "2026-12-22T16:58:13+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2507,7 +2507,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436",
-   "last_seen": "2026-12-22T16:26:10+00:00",
+   "last_seen": "2026-12-22T16:58:13+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T07:47:38+00:00",
    "posted_kind": "listed",
@@ -2951,7 +2951,7 @@
    "elite": false,
    "first_seen": "2026-12-22T13:44:17+00:00",
    "id": "id:https://interndoor.com/jobs/datacultr-trainee-engineer-mern-stack-4504451453",
-   "last_seen": "2026-12-22T16:26:10+00:00",
+   "last_seen": "2026-12-22T16:58:13+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T12:29:19+00:00",
    "posted_kind": "listed",
@@ -3262,7 +3262,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444",
-   "last_seen": "2026-12-22T16:26:10+00:00",
+   "last_seen": "2026-12-22T16:58:13+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T07:50:26+00:00",
    "posted_kind": "listed",
@@ -4987,7 +4987,7 @@
    "elite": false,
    "first_seen": "2026-12-22T13:44:17+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454",
-   "last_seen": "2026-12-22T16:26:10+00:00",
+   "last_seen": "2026-12-22T16:58:13+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-22T12:44:27+00:00",
    "posted_kind": "listed",
@@ -27575,7 +27575,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27638,7 +27638,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27723,7 +27723,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -28073,7 +28073,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28661,7 +28661,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T17:48:04+00:00",
   "2026-12-18T17:50:36+00:00",
   "2026-12-18T17:52:16+00:00",
   "2026-12-18T17:53:46+00:00",
@@ -28960,7 +28959,8 @@
   "2026-12-22T15:50:13+00:00",
   "2026-12-22T15:51:49+00:00",
   "2026-12-22T15:54:42+00:00",
-  "2026-12-22T16:26:10+00:00"
+  "2026-12-22T16:26:10+00:00",
+  "2026-12-22T16:58:13+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29010,8 +29010,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 540,
-   "note": "'intern' form 1: 4; 'internship' form 1: 292; 'software development engineer' form 1: 219; 'SDE' form 1: 102; 'university graduate 2027' form 4: 163; 'applied scientist' form 1: 67"
+   "fetched": 541,
+   "note": "'intern' form 1: 4; 'internship' form 1: 292; 'software development engineer' form 1: 219; 'SDE' form 1: 102; 'university graduate 2027' form 4: 164; 'applied scientist' form 1: 67"
   },
   "gh:airbnb": {
    "capped": false,

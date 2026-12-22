@@ -805,6 +805,7 @@
   "wyrdmedialabs|frontenddeveloperintern": "2026-12-16T13:45:24+00:00",
   "xandercontinentalllp|frontenddeveloperintern": "2026-12-15T16:46:42+00:00",
   "xandercontinentalllp|uiuxintern": "2026-12-15T13:23:35+00:00",
+  "yashtechnologies|aitrainee": "2026-12-22T17:30:35+00:00",
   "yellowsensetechnologies|aimlinternindorecitybasedonly": "2026-12-07T06:23:03+00:00",
   "zaldern|aimlinternagenticaiautomation": "2026-12-13T23:26:58+00:00",
   "zebratechnologies|20276monthinternshipbengalurusoftwareengineering": "2026-11-18T10:05:25+00:00",
@@ -824,7 +825,6 @@
   "day": "2026-12-22",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGVYQk1lRVhfc2Q1ZVk3bHJyX00ta2RKbmlpS2VsSU9udnA1aHVQYjhOR01YWWY4ZFBFTWpZRTVBZjQzUWpuR3ZISDdNaTNSbEticXNHNlFCdVJERGF0MGtDTEFsR1NQY1VyeGdscTFlX0pSdXpEZXdlMDM3THhfd1BWLTBmemh3WThOOHc2Q05wR0JvNUdScEpqUVBod3NISzk3YTVWbw?oc=5",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaWtHaDFIUUlXYXFGcjdCcjU1RW9UeEo2dnRHenJFWlpESE4yTS1Cd2RzelFseWlmdjV1ZF9ITEJOX21IdE5UMHl6bzZKcU1HUHR0U2VDTmpFY1BacUx3dWxkZFZQcW5RVjFOdWczcw?oc=5",
    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdGZzZVNycmRxWEZPRzZ5cnFwcnBrc2F2WGVtWEhTdG83TFhSUkduSDV1MXRidGltSHVwbGMzMzBRR3lIT1dJaGxha21CeFUwdGlZR2drMnZmRjBzTnFsLXpsZlNwYkd1OWlLQ0JrWkg4cW10YjZZOUxENWhFMTljOTIxUVEwM2VHbFc1UjB3SnE5YTBQOVk5SmtxRDhXNXl1OEZKTURvWVNYN3FOTXVEVGctS1F1eDdfMjZ1dm9RRm5qeVB10gHLAUFVX3lxTE1OUlp6OHUzVnk0NGk5Zk5JMDY0RV9BQjk0QlFuaXUzdW45cm5pSjFCYy0waURZWGk2RFkxd1FGd2ZGSUQ2dTFRQ0lqUXNJRGlxMGNMazdSc1c1ejhpcHRPOEh0NWJiYWpKTkFJMzVPQVFsaHhJbVpBN1ZFVUhnX0ZNc2Y0M0dPU1FLTFJHRUxqRXN5REwtUUdwcnkxbVMteExrTVJWTFcybTFfUEpEeFlBNHgxUEZqMTZ5WFNHdllkLTBZXy11b00xVjZ3?oc=5",
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQW10aURTMWRHbl95R1Y4cmR3bmRRak8zYy04MmdmWm1YMkZsZGZ6WW9GMll3N3hwTmdlQ0ZvTFlXamNhdlAza0xqaFl4M3hJSmttVW5ZR0p3MTNkRkUwZEliMy1aUXEyWE5tYjljbG53YTNHOTZ3YjBtM1hFcnVhOXNIRl9HZnVLVkh6endZYV9oS2Y4S3pWM2h5X3RxMHZ3a241QUJGUlp0VnhHS2xEeHpOYXhiVnc2amc4dkZkS09naGRGV01Ud0x3RW1vN3M?oc=5",
@@ -1423,7 +1423,8 @@
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTHVxRUdzc3pGNUplSmhUd3lwRWtoSnlvQi04NVFvbTc5X2xzaTcxV0xWSFgySFoybV92XzdCOGlDTGdPUmZNRlFqN1FJN190U3BPdXYtWHVQSUpIWkJEeUY3SFVXMkU5UGxBaDFGUUItNGhyQU5HOEQtcXRPdGN2QTlVaHhDallwQXJCM3VGYUVSQdIBlwFBVV95cUxQVndyZWNabmJ3b1FwZXF2emgwQnFXcVdjb0xnWXlWYkdXdkg1QVJpOEREajlZaGlzT25CLWJEeW91RUZuQl9MTjZMMnJzMGdOTWtyYzhqclVVWm5xR1VhZENNdG9yUUt5TFNxeFk4SFdpMS0zaFQ1QzMzdE5HOEV6TGlpQ0xUemxjRThVSllaX2IwVDVkZ2Zv?oc=5",
    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuZTdzUlcwaVpXempRanJSVmxWdnhoOTc1VEQ3NTFtbkhsNndzcEw4TGR5dUlPbjR6OG1LSHFPMF9GV19JQ2xaa05LQW04enNTeWpVcWQyeDNuazF3UU5sanBwc0hoMU92U3c?oc=5",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGc1RGFFV085VElqUnZpQlh5YktJazNVWEd5Qy1LUk9PSEU5dmhlZDZEekZkNjI1al9NeWItNUstQndiWktkUXNqNVlIT2o3NXV2NXBKTElUcVdBMmt0bmFwTGJDb3VDa0p0Yk41UkxvOXpwTU1NMi16Q0NkNnZIWXozM3AtanZ6Y3hmVEpkNnB4ZVZXSjVIcQ?oc=5",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ya09SZkQ3cDIwOFR4VkJrNkhUaXVKSkVBVjMzOEIyUFY2RVNKdGxLU0Z0b3NzVVN4N3R3RmFGYnF6UDBDQ05TQWJoVThmRzBKU1hQazRQcUJhX2lTN3BOVDdWTkxveFlMR0h2a013?oc=5"
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ya09SZkQ3cDIwOFR4VkJrNkhUaXVKSkVBVjMzOEIyUFY2RVNKdGxLU0Z0b3NzVVN4N3R3RmFGYnF6UDBDQ05TQWJoVThmRzBKU1hQazRQcUJhX2lTN3BOVDdWTkxveFlMR0h2a013?oc=5",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IUGh0SEI2OHhNclJ6RXdWNTVPZjlseVh6QXltWFJINVFwcDhMQ3ZEWHF5cUFkYU5rSlBtemQtcks1X1cwdjFQT0ZOSFBVTlQ3VUg3d0ZDN0NrdjJSek1ReGtaZFdWSXJGMmc?oc=5"
   ],
   "titles": [
    {
@@ -1823,7 +1824,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T16:58:13+00:00",
+   "last_seen": "2026-12-22T17:30:35+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2507,7 +2508,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436",
-   "last_seen": "2026-12-22T16:58:13+00:00",
+   "last_seen": "2026-12-22T17:30:35+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T07:47:38+00:00",
    "posted_kind": "listed",
@@ -2951,7 +2952,7 @@
    "elite": false,
    "first_seen": "2026-12-22T13:44:17+00:00",
    "id": "id:https://interndoor.com/jobs/datacultr-trainee-engineer-mern-stack-4504451453",
-   "last_seen": "2026-12-22T16:58:13+00:00",
+   "last_seen": "2026-12-22T17:30:35+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T12:29:19+00:00",
    "posted_kind": "listed",
@@ -3262,7 +3263,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444",
-   "last_seen": "2026-12-22T16:58:13+00:00",
+   "last_seen": "2026-12-22T17:30:35+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T07:50:26+00:00",
    "posted_kind": "listed",
@@ -4987,7 +4988,7 @@
    "elite": false,
    "first_seen": "2026-12-22T13:44:17+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454",
-   "last_seen": "2026-12-22T16:58:13+00:00",
+   "last_seen": "2026-12-22T17:30:35+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-22T12:44:27+00:00",
    "posted_kind": "listed",
@@ -7095,6 +7096,30 @@
    "stipend_inr_month": null,
    "title": "Ui/Ux intern",
    "url": "https://interndoor.com/jobs/xander-continental-llp-ui-ux-intern-4501444269",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/yash-technologies-trainee-ai-job-4504465736": {
+   "apply_url": "https://careers.yash.com/job/Bangalore-Trainee-AI-Job-KA/1372004066/?utm_source=interndoor&utm_medium=referrer&ref=interndoor",
+   "baseline": false,
+   "company": "YASH Technologies",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-22T17:30:35+00:00",
+   "id": "id:https://interndoor.com/jobs/yash-technologies-trainee-ai-job-4504465736",
+   "last_seen": "2026-12-22T17:30:35+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-22T16:07:16+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI Trainee",
+   "url": "https://interndoor.com/jobs/yash-technologies-trainee-ai-job-4504465736",
    "verifiable": false,
    "watch": ""
   },
@@ -27723,7 +27748,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -28073,7 +28098,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28661,7 +28686,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T17:50:36+00:00",
   "2026-12-18T17:52:16+00:00",
   "2026-12-18T17:53:46+00:00",
   "2026-12-18T18:25:56+00:00",
@@ -28960,7 +28984,8 @@
   "2026-12-22T15:51:49+00:00",
   "2026-12-22T15:54:42+00:00",
   "2026-12-22T16:26:10+00:00",
-  "2026-12-22T16:58:13+00:00"
+  "2026-12-22T16:58:13+00:00",
+  "2026-12-22T17:30:35+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

@@ -74,6 +74,7 @@
   "bidovate|fullstackengineeringintern": "2026-12-13T07:18:44+00:00",
   "bijasa|agenticfullstackengineerinternaisdlc": "2026-12-07T09:47:34+00:00",
   "bimawalagroup|investmentresearchintern": "2026-12-11T08:50:28+00:00",
+  "bitespeed|aiapmintern": "2026-12-22T09:04:44+00:00",
   "blackrock|technologyinternblackrock": "2026-12-11T10:15:30+00:00",
   "blockones|firmwareinterninaiproduct": "2026-12-11T03:44:01+00:00",
   "bluebex|softwareengineerintern": "2026-12-09T04:42:03+00:00",
@@ -232,6 +233,7 @@
   "energyalternativesindia|renewableenergyresearchinternshipinchennai": "2026-12-04T00:26:43+00:00",
   "energyalternativesindia|solarenergyresearchandstrategyinternshipinchennai": "2026-12-04T00:26:43+00:00",
   "enxtai|aifilmmakinginternonsitenoida": "2026-12-06T11:47:35+00:00",
+  "esecfortetechnologies|iamintern": "2026-12-22T09:04:44+00:00",
   "ethereallabs|frontenddeveloperinternreactnative": "2026-12-10T13:32:28+00:00",
   "eve100|researchandpromotionintern": "2026-12-07T04:19:22+00:00",
   "eveconsultancy|researchandpromotionintern": "2026-12-10T15:21:03+00:00",
@@ -1818,7 +1820,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T08:32:53+00:00",
+   "last_seen": "2026-12-22T09:04:44+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2492,6 +2494,31 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436": {
+   "alerted_at": "2026-12-22T09:04:44+00:00",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504431436/",
+   "baseline": false,
+   "company": "BiteSpeed",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-22T09:04:44+00:00",
+   "id": "id:https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436",
+   "last_seen": "2026-12-22T09:04:44+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-22T07:47:38+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 6,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "AI APM Intern",
+   "url": "https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501326713": {
    "apply_url": "https://careers.blackrock.com/job/-/-/45831/104433269184?source=interndoor&ref=interndoor",
    "baseline": false,
@@ -2659,7 +2686,7 @@
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-15T13:26:03+00:00",
-   "last_seen": "2026-12-22T08:32:53+00:00",
+   "last_seen": "2026-12-22T09:04:44+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3158,7 +3185,7 @@
    "elite": false,
    "first_seen": "2026-12-22T06:10:03+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-power-greenfield-4478762154",
-   "last_seen": "2026-12-22T08:32:53+00:00",
+   "last_seen": "2026-12-22T09:04:44+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-22T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3184,7 +3211,7 @@
    "first_seen": "2026-12-12T09:58:45+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-22T08:32:53+00:00",
+   "last_seen": "2026-12-22T09:04:44+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-12T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3196,6 +3223,30 @@
    "stipend_inr_month": null,
    "title": "Technology Intern",
    "url": "https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4504431444/",
+   "baseline": false,
+   "company": "eSec Forte\u00ae Technologies",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-22T09:04:44+00:00",
+   "id": "id:https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444",
+   "last_seen": "2026-12-22T09:04:44+00:00",
+   "location": "Gurugram, Haryana, India",
+   "posted": "2026-12-22T07:50:26+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "IAM Intern",
+   "url": "https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444",
    "verifiable": false,
    "watch": ""
   },
@@ -27690,7 +27741,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28013,7 +28064,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28535,7 +28586,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T08:56:32+00:00",
   "2026-12-18T08:57:58+00:00",
   "2026-12-18T08:59:24+00:00",
   "2026-12-18T09:01:01+00:00",
@@ -28834,7 +28884,8 @@
   "2026-12-22T08:21:09+00:00",
   "2026-12-22T08:22:42+00:00",
   "2026-12-22T08:24:11+00:00",
-  "2026-12-22T08:32:53+00:00"
+  "2026-12-22T08:32:53+00:00",
+  "2026-12-22T09:04:44+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28884,8 +28935,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 542,
-   "note": "'intern' form 1: 4; 'internship' form 1: 292; 'software development engineer' form 1: 220; 'SDE' form 1: 103; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 66"
+   "fetched": 540,
+   "note": "'intern' form 1: 4; 'internship' form 1: 292; 'software development engineer' form 1: 220; 'SDE' form 1: 101; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65"
   },
   "gh:airbnb": {
    "capped": false,

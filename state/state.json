@@ -1817,7 +1817,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T00:50:45+00:00",
+   "last_seen": "2026-12-22T01:22:41+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2658,7 +2658,7 @@
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-15T13:26:03+00:00",
-   "last_seen": "2026-12-22T00:50:45+00:00",
+   "last_seen": "2026-12-22T01:22:41+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27310,29 +27310,6 @@
    "url": "https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1",
    "verifiable": true,
    "watch": ""
-  },
-  "wd:zebra:Zebra_careers:/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237": {
-   "baseline": false,
-   "company": "Zebra Technologies",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-21T22:41:43+00:00",
-   "id": "wd:zebra:Zebra_careers:/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237",
-   "last_seen": "2026-11-22T01:05:43+00:00",
-   "location": "Bengaluru, India",
-   "old": false,
-   "posted": "2026-11-21",
-   "posted_kind": "listed",
-   "reason": "",
-   "score": 6,
-   "src": "wd:zebra/Zebra_careers",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237",
-   "verifiable": true,
-   "watch": ""
   }
  },
  "last_digest": "2026-12-21",
@@ -28498,7 +28475,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T07:26:09+00:00",
   "2026-12-18T07:57:51+00:00",
   "2026-12-18T08:21:50+00:00",
   "2026-12-18T08:23:25+00:00",
@@ -28797,7 +28773,8 @@
   "2026-12-22T00:15:01+00:00",
   "2026-12-22T00:16:39+00:00",
   "2026-12-22T00:18:04+00:00",
-  "2026-12-22T00:50:45+00:00"
+  "2026-12-22T00:50:45+00:00",
+  "2026-12-22T01:22:41+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

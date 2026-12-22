@@ -1817,7 +1817,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T00:50:45+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2658,7 +2658,7 @@
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-15T13:26:03+00:00",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T00:50:45+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27978,7 +27978,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28070,7 +28070,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28498,7 +28498,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T06:54:04+00:00",
   "2026-12-18T07:26:09+00:00",
   "2026-12-18T07:57:51+00:00",
   "2026-12-18T08:21:50+00:00",
@@ -28797,7 +28796,8 @@
   "2026-12-22T00:10:11+00:00",
   "2026-12-22T00:15:01+00:00",
   "2026-12-22T00:16:39+00:00",
-  "2026-12-22T00:18:04+00:00"
+  "2026-12-22T00:18:04+00:00",
+  "2026-12-22T00:50:45+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

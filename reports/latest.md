@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 21 Dec 2026
-**458 companies** hiring interns · 801 open roles · 0 new in 24h · 0 closed in 24h
+# Job Radar daily report - 22 Dec 2026
+**458 companies** hiring interns · 804 open roles · 4 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -38,7 +38,14 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-_Nothing new._
+- [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) · ×2 listings - Cloudsek · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 last updated 21 Dec 2026, 01:47 PM IST · detected 21 Dec 2026, 03:45 PM IST
+- [Automation Intern](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412) - Micron Technology · Sanand - 303A - AT/SSD/MOD, India · **5/10**
+  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 04:18 PM IST
+- [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
+- [Research Intern - Electrical Systems](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913) - GE Vernova · Bengaluru · **4/10**
+  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 11:32 AM IST
 
 ## 🏢 Companies hiring interns right now (458)
 
@@ -172,6 +179,32 @@ _Nothing new._
 
 </details>
 
+<details><summary><b>GE Vernova</b> (11)</summary>
+
+- [Software Engineering Intern](https://careers.gevernova.com/software-engineering-intern/job/R5050069?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-software-engineering-intern-4494953039) - GE Vernova · Greater Hyderabad Area · **6/10**
+  - 🕒 posted 25 Nov 2026, 11:08 PM IST · detected 25 Nov 2026, 11:32 PM IST · 🔔 alert sent 25 Nov 2026, 11:32 PM IST
+- [Co-Op Intern-6](https://careers.gevernova.com/co-op-intern-6/job/R5054938?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-co-op-intern-6-4494941460) - GE Vernova · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
+- [Digital Technology Intern](https://careers.gevernova.com/digital-technology-intern/job/R5055951?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-digital-technology-intern-4494947238) - GE Vernova · Greater Hyderabad Area · **5/10**
+  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
+- [Grid Automation Intern](https://careers.gevernova.com/grid-automation-intern/job/R5058927?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-grid-automation-intern-4494940471) - GE Vernova · Andhra Pradesh, India · **5/10**
+  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
+- [Intern-1](https://careers.gevernova.com/intern-1/job/R5057073?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-1-4494947241) - GE Vernova · Greater Hyderabad Area · **5/10**
+  - 🕒 posted 25 Nov 2026, 11:07 PM IST · detected 25 Nov 2026, 11:32 PM IST
+- [Intern](https://careers.gevernova.com/intern/job/R5061434?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-4500977840) - GE Vernova · Chennai, Tamil Nadu, India · **5/10**
+  - 🕒 posted 14 Dec 2026, 05:17 PM IST · detected 14 Dec 2026, 06:26 PM IST
+- [Aero-Thermal Science Intern](https://careers.gevernova.com/intern-aero-thermal-science/job/R5053778?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-aero-thermal-science-4494954004) - GE Vernova · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
+- [Power Systems Intern](https://careers.gevernova.com/power-systems-intern/job/R5049954?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-power-systems-intern-4494948243) - GE Vernova · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
+- [Research Intern](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern_R5057853-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5057853) - GE Vernova · Bengaluru · **4/10**
+  - 🕒 posted 15 Dec 2026, 05:30 AM IST · detected 15 Dec 2026, 06:53 PM IST
+- [Research Intern - Electrical Systems](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913) - GE Vernova · Bengaluru · **4/10**
+  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 11:32 AM IST
+- _+1 more_
+
+</details>
+
 <details><summary><b>Weskill</b> (11)</summary>
 
 - [Machine Learning Intern](https://www.linkedin.com/jobs/view/4495791805) - Weskill · Gujarat, India · **6/10**
@@ -195,31 +228,6 @@ _Nothing new._
 - [cyber security intern](https://www.linkedin.com/jobs/view/4497724598) - Weskill · New Delhi, Delhi, India · **4/10**
   - 🕒 posted 06 Dec 2026, 12:08 PM IST · detected 06 Dec 2026, 12:22 PM IST
 - _+1 more_
-
-</details>
-
-<details><summary><b>GE Vernova</b> (10)</summary>
-
-- [Software Engineering Intern](https://careers.gevernova.com/software-engineering-intern/job/R5050069?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-software-engineering-intern-4494953039) - GE Vernova · Greater Hyderabad Area · **6/10**
-  - 🕒 posted 25 Nov 2026, 11:08 PM IST · detected 25 Nov 2026, 11:32 PM IST · 🔔 alert sent 25 Nov 2026, 11:32 PM IST
-- [Co-Op Intern-6](https://careers.gevernova.com/co-op-intern-6/job/R5054938?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-co-op-intern-6-4494941460) - GE Vernova · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
-- [Digital Technology Intern](https://careers.gevernova.com/digital-technology-intern/job/R5055951?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-digital-technology-intern-4494947238) - GE Vernova · Greater Hyderabad Area · **5/10**
-  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
-- [Grid Automation Intern](https://careers.gevernova.com/grid-automation-intern/job/R5058927?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-grid-automation-intern-4494940471) - GE Vernova · Andhra Pradesh, India · **5/10**
-  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
-- [Intern-1](https://careers.gevernova.com/intern-1/job/R5057073?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-1-4494947241) - GE Vernova · Greater Hyderabad Area · **5/10**
-  - 🕒 posted 25 Nov 2026, 11:07 PM IST · detected 25 Nov 2026, 11:32 PM IST
-- [Intern](https://careers.gevernova.com/intern/job/R5061434?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-4500977840) - GE Vernova · Chennai, Tamil Nadu, India · **5/10**
-  - 🕒 posted 14 Dec 2026, 05:17 PM IST · detected 14 Dec 2026, 06:26 PM IST
-- [Aero-Thermal Science Intern](https://careers.gevernova.com/intern-aero-thermal-science/job/R5053778?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-aero-thermal-science-4494954004) - GE Vernova · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
-- [Power Systems Intern](https://careers.gevernova.com/power-systems-intern/job/R5049954?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-power-systems-intern-4494948243) - GE Vernova · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
-- [Research Intern](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern_R5057853-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5057853) - GE Vernova · Bengaluru · **4/10**
-  - 🕒 posted 15 Dec 2026, 05:30 AM IST · detected 15 Dec 2026, 06:53 PM IST
-- [Intern-1 Materials Management Engineer](https://www.linkedin.com/jobs/view/4499763936) - GE Vernova · Sriperumbudur, Tamil Nadu, India · **4/10**
-  - 🕒 posted 11 Dec 2026, 05:17 AM IST · detected 11 Dec 2026, 05:30 AM IST
 
 </details>
 
@@ -404,6 +412,40 @@ _Nothing new._
 
 </details>
 
+<details><summary><b>Micron Technology</b> (6)</summary>
+
+- [Automation Intern](https://careers.micron.com/careers/job/44273937?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-4499786339) - Micron Technology · Gujarat, India · **5/10**
+  - 🕒 posted 11 Dec 2026, 05:59 AM IST · detected 11 Dec 2026, 06:35 AM IST
+- [Automation Intern](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412) - Micron Technology · Sanand - 303A - AT/SSD/MOD, India · **5/10**
+  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 04:18 PM IST
+- [Intern](https://careers.micron.com/careers/job/43751444?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-4479138995) - Micron Technology · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 25 Nov 2026, 06:13 AM IST · detected 25 Nov 2026, 07:37 AM IST
+- [Intern](https://careers.micron.com/careers/job/43751444?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-4479148676) - Micron Technology · Hyderabad, Telangana, India · **5/10**
+  - 🕒 posted 25 Nov 2026, 06:14 AM IST · detected 25 Nov 2026, 07:37 AM IST
+- [Intern , DRAM PE](https://careers.micron.com/careers/job/44544649?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944) - Micron Technology · Gujarat, India · **5/10**
+  - 🕒 posted 07 Dec 2026, 06:48 PM IST · detected 07 Dec 2026, 07:19 PM IST
+- [Technician Apprentice](https://careers.micron.com/careers/job/43617841?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-technician-apprentice-4447142107) - Micron Technology · Gujarat, India · **4/10**
+  - 🕒 posted 07 Dec 2026, 02:37 PM IST · detected 07 Dec 2026, 03:42 PM IST
+
+</details>
+
+<details><summary><b>Philips</b> (6)</summary>
+
+- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) · ×2 listings - Philips · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 14 Dec 2026, 11:56 PM IST · detected 15 Dec 2026, 12:14 AM IST
+- [Software Engineering Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-engineering-intern-software-engineering-4494907630) - Philips · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 25 Nov 2026, 05:45 PM IST · detected 25 Nov 2026, 06:21 PM IST · 🔔 alert sent 25 Nov 2026, 06:21 PM IST
+- [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
+- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Software-Intern_596114/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4495039705) - Philips · Chennai, Tamil Nadu, India · **5/10**
+  - 🕒 posted 26 Nov 2026, 11:56 PM IST · detected 27 Nov 2026, 01:05 AM IST
+- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4498681662) · ×2 listings - Philips · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 08 Dec 2026, 05:56 PM IST · detected 08 Dec 2026, 06:54 PM IST
+- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590165) - Philips · Bangalore · **4/10**
+  - 🕒 posted 14 Dec 2026, 05:30 AM IST · detected 14 Dec 2026, 12:35 PM IST
+
+</details>
+
 <details><summary><b>ThinkNovaa Pvt. Ltd.</b> (6)</summary>
 
 - [Machine Learning Intern](https://www.linkedin.com/jobs/view/4500916178) · ×5 listings - ThinkNovaa Pvt. Ltd. · India · **6/10**
@@ -466,21 +508,6 @@ _Nothing new._
 
 </details>
 
-<details><summary><b>Micron Technology</b> (5)</summary>
-
-- [Automation Intern](https://careers.micron.com/careers/job/44273937?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-4499786339) - Micron Technology · Gujarat, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 05:59 AM IST · detected 11 Dec 2026, 06:35 AM IST
-- [Intern](https://careers.micron.com/careers/job/43751444?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-4479138995) - Micron Technology · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 25 Nov 2026, 06:13 AM IST · detected 25 Nov 2026, 07:37 AM IST
-- [Intern](https://careers.micron.com/careers/job/43751444?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-4479148676) - Micron Technology · Hyderabad, Telangana, India · **5/10**
-  - 🕒 posted 25 Nov 2026, 06:14 AM IST · detected 25 Nov 2026, 07:37 AM IST
-- [Intern , DRAM PE](https://careers.micron.com/careers/job/44544649?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944) - Micron Technology · Gujarat, India · **5/10**
-  - 🕒 posted 07 Dec 2026, 06:48 PM IST · detected 07 Dec 2026, 07:19 PM IST
-- [Technician Apprentice](https://careers.micron.com/careers/job/43617841?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-technician-apprentice-4447142107) - Micron Technology · Gujarat, India · **4/10**
-  - 🕒 posted 07 Dec 2026, 02:37 PM IST · detected 07 Dec 2026, 03:42 PM IST
-
-</details>
-
 <details><summary><b>Motorola Solutions</b> (5)</summary>
 
 - [AI Automation Intern](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/AI-Automation---Intern_R71000/apply/autofillWithResume?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/motorola-solutions-ai-automation-intern-4502693909) · ×2 listings - Motorola Solutions · Bengaluru, Karnataka, India · **6/10**
@@ -493,21 +520,6 @@ _Nothing new._
   - 🕒 posted 15 Dec 2026, 10:06 PM IST · detected 16 Dec 2026, 12:49 AM IST
 - [Incentive compensation Trainee](https://www.linkedin.com/jobs/view/4502696652/) · [listing](https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652) - Motorola Solutions · Bengaluru, Karnataka, India · **4/10**
   - 🕒 posted 15 Dec 2026, 10:09 PM IST · detected 16 Dec 2026, 12:49 AM IST
-
-</details>
-
-<details><summary><b>Philips</b> (5)</summary>
-
-- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) · ×2 listings - Philips · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 14 Dec 2026, 11:56 PM IST · detected 15 Dec 2026, 12:14 AM IST
-- [Software Engineering Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-engineering-intern-software-engineering-4494907630) - Philips · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 25 Nov 2026, 05:45 PM IST · detected 25 Nov 2026, 06:21 PM IST · 🔔 alert sent 25 Nov 2026, 06:21 PM IST
-- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Software-Intern_596114/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4495039705) - Philips · Chennai, Tamil Nadu, India · **5/10**
-  - 🕒 posted 26 Nov 2026, 11:56 PM IST · detected 27 Nov 2026, 01:05 AM IST
-- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4498681662) · ×2 listings - Philips · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 08 Dec 2026, 05:56 PM IST · detected 08 Dec 2026, 06:54 PM IST
-- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590165) - Philips · Bangalore · **4/10**
-  - 🕒 posted 14 Dec 2026, 05:30 AM IST · detected 14 Dec 2026, 12:35 PM IST
 
 </details>
 
@@ -954,6 +966,15 @@ _Nothing new._
 
 </details>
 
+<details><summary><b>Cloudsek</b> (2)</summary>
+
+- [Security Consultant Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) - Cloudsek · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 last updated 27 Nov 2026, 04:52 PM IST · detected 27 Nov 2026, 05:18 PM IST
+- [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) · ×2 listings - Cloudsek · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 last updated 21 Dec 2026, 01:47 PM IST · detected 21 Dec 2026, 03:45 PM IST
+
+</details>
+
 <details><summary><b>CME Group</b> (2)</summary>
 
 - [Software Engineer - Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35023) · ×5 listings - CME Group · Bangalore - Bagmane Tridib · **5/10**
@@ -1298,15 +1319,6 @@ _Nothing new._
 
 </details>
 
-<details><summary><b>Uniphore</b> (2)</summary>
-
-- [Full Stack AI Engineer Intern](https://www.linkedin.com/jobs/view/4494796445/) · [listing](https://interndoor.com/jobs/uniphore-full-stack-ai-engineer-intern-6-months-internship-4494796445) - Uniphore · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 25 Nov 2026, 02:09 PM IST · detected 25 Nov 2026, 03:47 PM IST · 🔔 alert sent 25 Nov 2026, 03:47 PM IST
-- [Full Stack AI Engineer Internship](https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/uniphore-full-stack-ai-engineer-internship-4499856810) · ×2 listings - Uniphore · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 08 Dec 2026, 05:44 PM IST · detected 08 Dec 2026, 07:30 PM IST
-
-</details>
-
 ## 📅 Opportunity tracker (full list: reports/opportunities.md)
 **Check / apply now**
 - **Goldman Sachs Summer Analyst 2027 (India)** [A] 2028 graduates · usually Jul, Aug, Sep, Oct, Nov - applications opened 1 Jul for the 2028 batch, rolling review: apply now if you have not _(reported)_ · where: search 'Summer Analyst' + India on higher.gs.com
@@ -1385,11 +1397,11 @@ _12 more programs open later in the year; see the full list._
 - **Walmart Sparkathon** - [latest news](https://news.google.com/search?q=Walmart+Sparkathon&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Microsoft Engage** - [latest news](https://news.google.com/search?q=%22Microsoft+Engage%22+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Google Summer of Code** - [latest news](https://news.google.com/search?q=%22Google+Summer+of+Code%22+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - alerted 10 Dec 2026, 02:45 AM IST - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-- **Google internships (India)** - [latest news](https://news.google.com/search?q=Google+internship+India+2027+students+apply&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?
+- **Google internships (India)** - [latest news](https://news.google.com/search?q=Google+internship+India+2027+students+apply&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Meta internships (India)** - [latest news](https://news.google.com/search?q=Meta+internship+India+2027+students&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Apple internships (India)** - [latest news](https://news.google.com/search?q=Apple+internship+India+students+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Netflix internships** - [latest news](https://news.google.com/search?q=Netflix+internship+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-- **WiSE@TI Hackathon (women, Texas Instruments)** - [latest news](https://news.google.com/search?q=%22WiSE%40TI%22+hackathon&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **WiSE@TI Hackathon (women, Texas Instruments)** - [latest news](https://news.google.com/search?q=%22WiSE%40TI%22+hackathon&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?
 - **BNY Code Divas (women)** - [latest news](https://news.google.com/search?q=%22Code+Divas%22+BNY&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Adobe Codiva (women)** - [latest news](https://news.google.com/search?q=%22Adobe+Codiva%22&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Adobe India Women-in-Technology Scholarship** - [latest news](https://news.google.com/search?q=Adobe+India+%22Women-in-Technology%22+scholarship&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://research.adobe.com/adobe-india-women-in-technology-scholarship/) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
@@ -1418,24 +1430,29 @@ _12 more programs open later in the year; see the full list._
 
 <details><summary><b>📡 What the radar read this run</b></summary>
 
-- `amazon`: 530 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 284; 'software development engineer' form 1: 210; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65)
-- `interndoor`: 50 postings read, 179 match you
+- `amazon`: 540 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 290; 'software development engineer' form 1: 219; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 66)
+- `interndoor`: 50 postings read, 182 match you
 - `internscan`: 20 postings read, 13 match you
 - `wd:piramalpharma/PIRAMAL_EXTERNAL_CAREERS`: 60 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 0) (list cut off at the page limit)
-- `wd:rocket/rocket_careers`: 1 postings read, 0 match you (searches: 'intern india' 1, 'intern bangalore' 0)
-- `wd:salesforce/External_Career_Site`: 72 postings read, 1 match you (searches: 'intern india' 60, 'intern bangalore' 12) (list cut off at the page limit)
+- `wd:salesforce/External_Career_Site`: 73 postings read, 1 match you (searches: 'intern india' 60, 'intern bangalore' 13) (list cut off at the page limit)
 - `wd:uniphore/Uniphore`: 1 postings read, 0 match you (searches: 'intern india' 1, 'intern bangalore' 0)
-- `company boards (Greenhouse / Lever / Ashby)`: 44 read fine, 1 match you
-- `scan timing`: 76 scans in the last 24h, longest gap 1h 25m (the radar loop aims for one every 5 minutes)
-- `learned boards`: 11 company boards found from InternDoor apply links and now read directly: oaknorth, sophos, inovalon, cloudsek, zyngaearlycareers, paytm, zeta, Uniphore, Piramal Pharma Ltd, Salesforce, Rocket Software
+- `company boards (Greenhouse / Lever / Ashby)`: 44 read fine, 2 match you
+- `scan timing`: 61 scans in the last 24h, longest gap 3h 4m (the radar loop aims for one every 5 minutes)
+- `learned boards`: 14 company boards found from InternDoor apply links and now read directly: oaknorth, sophos, inovalon, cloudsek, zyngaearlycareers, paytm, zeta, Uniphore, Piramal Pharma Ltd, Salesforce, Rocket Software, GE Vernova ...
 
 </details>
 
 ## Source problems (check slug / network)
-- `atlassian`: ValueError: no listings (feed address changed?) (x36)
-- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x10)
-- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x25)
-- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x36)
-- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x36)
-- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x25)
-- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x31)
+- `atlassian`: ValueError: no listings (feed address changed?) (x43)
+- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x8)
+- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x17)
+- `wd:gevernova/Vernova_ExternalSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevern (x6)
+- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x32)
+- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x8)
+- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x8)
+- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x43)
+- `wd:micron/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/Ex (x4)
+- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x43)
+- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x32)
+- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x8)
+- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x38)

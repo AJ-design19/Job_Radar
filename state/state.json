@@ -1817,7 +1817,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T01:54:24+00:00",
+   "last_seen": "2026-12-22T02:29:48+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2658,7 +2658,7 @@
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-15T13:26:03+00:00",
-   "last_seen": "2026-12-22T01:54:24+00:00",
+   "last_seen": "2026-12-22T02:29:48+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -2781,12 +2781,14 @@
   "id:https://interndoor.com/jobs/cloudsek-security-researcher-intern-ats-greenhouse-cloudsek-6251277004": {
    "apply_url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004?ref=interndoor",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "CloudSEK",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-21T09:14:17+00:00",
    "id": "id:https://interndoor.com/jobs/cloudsek-security-researcher-intern-ats-greenhouse-cloudsek-6251277004",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-21T17:14:33+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T08:17:41+00:00",
@@ -3750,12 +3752,14 @@
   "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913": {
    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1?ref=interndoor",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "GE Vernova",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-21T06:02:08+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-21T12:54:56+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-21T00:00:00+00:00",
@@ -4874,12 +4878,14 @@
   "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412": {
    "apply_url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "Micron Technology",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-21T10:48:51+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-21T12:54:56+00:00",
    "location": "Sanand - 303A - AT/SSD/MOD, India",
    "posted": "2026-12-21T00:00:00+00:00",
@@ -5577,12 +5583,14 @@
   "id:https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416": {
    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "Philips",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-21T18:56:23+00:00",
    "id": "id:https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-21T19:28:27+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T18:14:13+00:00",
@@ -11562,12 +11570,14 @@
   "li:4497468276": {
    "alerted_at": "2026-12-08T16:52:47+00:00",
    "baseline": false,
+   "closed_strikes": 1,
    "company": "Antyl_AI",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-08T16:52:47+00:00",
    "id": "li:4497468276",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-08T17:18:47+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T16:49:51+00:00",
@@ -11584,12 +11594,14 @@
   },
   "li:4497472073": {
    "baseline": false,
+   "closed_strikes": 1,
    "company": "Antyl_AI",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-10T17:06:44+00:00",
    "id": "li:4497472073",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-10T18:05:44+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10T17:05:46+00:00",
@@ -11606,12 +11618,14 @@
   },
   "li:4497472074": {
    "baseline": false,
+   "closed_strikes": 1,
    "company": "Antyl_AI",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-08T17:13:47+00:00",
    "id": "li:4497472074",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-08T18:17:52+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-08T17:12:49+00:00",
@@ -11628,12 +11642,14 @@
   },
   "li:4497477424": {
    "baseline": false,
+   "closed_strikes": 0,
    "company": "SunsysTechsol Pvt. Ltd.",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-08T19:08:35+00:00",
    "id": "li:4497477424",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-08T19:31:36+00:00",
    "location": "India",
    "posted": "2026-12-08T18:57:57+00:00",
@@ -11650,12 +11666,14 @@
   },
   "li:4497480182": {
    "baseline": false,
+   "closed_strikes": 0,
    "company": "TORSECURE CYBER LLP",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-08T18:30:34+00:00",
    "id": "li:4497480182",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-08T19:31:36+00:00",
    "location": "Mangaluru, Karnataka, India",
    "posted": "2026-12-08T18:29:35+00:00",
@@ -11672,12 +11690,14 @@
   },
   "li:4497500560": {
    "baseline": false,
+   "closed_strikes": 1,
    "company": "JobSPhere",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T08:18:51+00:00",
    "id": "li:4497500560",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-04T08:46:40+00:00",
    "location": "India",
    "posted": "2026-12-04T08:01:53+00:00",
@@ -11695,12 +11715,14 @@
   "li:4497501369": {
    "alerted_at": "2026-12-04T06:41:15+00:00",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "Disbug",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T06:41:15+00:00",
    "id": "li:4497501369",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-04T07:24:57+00:00",
    "location": "Coimbatore, Tamil Nadu, India",
    "posted": "2026-12-04T06:36:18+00:00",
@@ -11717,12 +11739,14 @@
   },
   "li:4497503519": {
    "baseline": false,
+   "closed_strikes": 1,
    "company": "Kar Parivartan",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T09:19:09+00:00",
    "id": "li:4497503519",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-04T09:19:09+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-04T09:16:13+00:00",
@@ -11739,12 +11763,14 @@
   },
   "li:4497504587": {
    "baseline": false,
+   "closed_strikes": 1,
    "company": "College KakshA",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T09:45:08+00:00",
    "id": "li:4497504587",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-04T10:09:40+00:00",
    "location": "India",
    "posted": "2026-12-04T09:24:09+00:00",
@@ -11761,12 +11787,14 @@
   },
   "li:4497506358": {
    "baseline": false,
+   "closed_strikes": 1,
    "company": "ThinkNovaa",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T08:40:16+00:00",
    "id": "li:4497506358",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-04T09:32:00+00:00",
    "location": "India",
    "posted": "2026-12-04T08:27:18+00:00",
@@ -11784,12 +11812,14 @@
   "li:4497507344": {
    "alerted_at": "2026-12-04T09:19:09+00:00",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "Seetharam Tech services",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T09:19:09+00:00",
    "id": "li:4497507344",
+   "last_checked": "2026-12-22T03:01:42+00:00",
    "last_seen": "2026-12-04T09:19:09+00:00",
    "location": "Salem, Tamil Nadu, India",
    "posted": "2026-12-04T09:04:13+00:00",
@@ -27312,7 +27342,7 @@
    "watch": ""
   }
  },
- "last_digest": "2026-12-21",
+ "last_digest": "2026-12-22",
  "learned": {
   "ashby": [
    "oaknorth",
@@ -27633,7 +27663,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27791,7 +27821,8 @@
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5VTAydTg5MV84SGxWUU1xbzhLQTNIMjJjdW9kMEE3VDFnSnBZOXRnQkJzNlhadGpoQmRsR3ZSV3lJZnZZWVVNUVBkREpQeHl3ZWlWNS1IenVId01CTTE3WlN0UTM4N3ZjWHFQTkFUUmFXelJlWTh1bG5PcG5GWlk?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE55WHByQ1kxanBoNkdJbTR5cTBJVlNQdDlKSzVYMGxBLWNGNTlva3o2Rk9iZVRnc2xPNl9ZN0RuNlBtMWZ6VDNoOEdPOTB3SEFWWnNZNGI2blQwdlFhbmpfdUR0ZUlXREl6RV9pZWdpVVAwR1hadVdRYg?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDZzbDc3QmE4S3FoejBPemRVUzhvdEdFSWp3dFFSbWVUUk9JeDBrX3RZQmFvNy15aXNBZ1VleUZwbUFfLS1jdXJzRS0wOWNEcE9BNEd2ZllOYmlGaUFWek9rSS1IejZTdDRab2M4SDRLcXlZSS1aSDd6ZE5xLW1nSm1RUFRMZjR0bnYzdlN6aUtYejhUVncySlgydjRLVkk?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUMxM2taZWI2TVY4N01tV1RqLVEtUnNmdjBuaXp4SzBObFFTMnFueFdiSVZWTmdRM1k3Z1VQTVA2SHQ2SFlCZ3hjeEhVSnhDVXFMQ2xlYnFMbHpDWkJxUWt4Ql8wTmdweTZXWU1oY1pkM2MtalhTNXhpNVN5TXRvZHpfb2RTVHBlVEZacWdlWkNpNWpMRmVPbHlLVkhqUWs3bUI2OGRabnE1cUhfakE0RjNDZGl0amFFRUtWOS1R?oc=5"
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUMxM2taZWI2TVY4N01tV1RqLVEtUnNmdjBuaXp4SzBObFFTMnFueFdiSVZWTmdRM1k3Z1VQTVA2SHQ2SFlCZ3hjeEhVSnhDVXFMQ2xlYnFMbHpDWkJxUWt4Ql8wTmdweTZXWU1oY1pkM2MtalhTNXhpNVN5TXRvZHpfb2RTVHBlVEZacWdlWkNpNWpMRmVPbHlLVkhqUWs3bUI2OGRabnE1cUhfakE0RjNDZGl0amFFRUtWOS1R?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZGxUdTU4Zm9Fc1pNckwwLTdWZU1NTHF0WmthNjdLY3JxeFozTzlyZjczQnlKaWprQmt1UnRPRjh3ZXItcks2TEt4R0F4dlpSUHZQQmdwRG5Qd2VRcGEtdkE4TkhTZzZvOWt2SGlteXFxTTVOWDNIRmxRQmNOM3VMRTh2QkRES2lnVmRGZ0ZlLTFjdTVDaE9NQjJwRndDMXRV?oc=5"
    ],
    "pages": {}
   },
@@ -27820,7 +27851,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -28024,7 +28055,8 @@
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYVFfQmszdGE4M3dFQW9MWUo5NVVfWDRrV0FIV1ZQQWhya3RFSVlPQWJLc2NQd1ZDdERnWVZLWno4YTdzRC1KLWJHZm9icVVHeXFNVFdOcDQ5TWkwSlRLR1B3M1drR1RrLVloNXhiVDQ4RjB5TXRmcG9wc2JsU2gzU1c2dGVjakNOYmRLSlQzY0dCZnFDY3JtdXdvQVJxU1E1T3hIbmFsc0lGR0pOZzZ4ZGxWeUdZS1RMdUV6dGszMWZkY01fOU1vZW03bXZuSkdZSDNZ0gHYAUFVX3lxTE9wcGZ1eG5aV0pJNUVhRDEwcHlqMGNZTEd2Mm5RZkpQY2tXMnlQdHRGVUd4Y2tpUHVKR3Fsa0RQMmdQb29UeGZQd2k2SEVBdzRPcGN5TXJrQkVvdzNnN29pWW9XRE95ajNFcTZUVHhEQ184MDYxRnpSMDVEMU1iMG8wVmRfVE5KZGJ2SWNGbUdPRkhmRzZObHRuN3lBZGFjbFRZdzh5VVh1WUpBXzlQZDd1MEZ1RmhaS29QUlZ3TlFHQjl5eHppS1ByZVpPdFZEMTVLV1BQbzRVcw?oc=5",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPckpUeFQ4VHdCdW15TXhiTWYyUFB1bjJsZUhRMnBielRLQlVXR2V1d3FKdGRfeU9ka2Z2M3VWR19NNFBWWVFkVFpUMzlNMG51a3RYSTlFNWxCLXNkNUZoa3dURVppNmFXc09wRklKMnRnUElDMUUydHpqTFVkRHNQR0RxZ29jdHRrbGVuWjJPLWVvclg1Rk03X2JVNm5NS0tLT3VwSEx0TlNSX01abnVaUENZQ0ExcklYV1ozR2VGQmJBM1QyaVM2WXFEMVNVMWVEbUZVMF96b1FBS2VQcDdVQmFtbEVFc0NsU0HSAboBQVVfeXFMT09pT2x2VHdoOFpNMmpVc3pHaEE4X09ud0N5TVkzZXhKazluMmJLVHZ4b2VjU3ZnYTVzWkdBd1NNWHFWUl93bmhEZ3lBM2xKbjVJS0pJQjlVODhValJOck1xSTV0bUVSZ3IyNS1QdFJJTXQzZXJScHJQd1Vid3p3dEdZRDNXZm12cXFnRWlpUzFoMVFFQ2FidGpVTGItUUV1X0hza2RFQjdtdGd0VmE1Y3VQSGxfWkZpSnRB?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVd4M1hXY2p4LUd5UWMtWDJaOEluRnVaLVI5UEY2aEtuOFNuRmpueHp6Unk4cUZ0SEZscGt2VzRQYmZRREFVby1NWURnektHWWRqMDNvOE9nMVgtWHJUcDlJSHdaYW4zOGtYZTlvUzJ3d2JTQ3VoM3pPYklaTW1rWXNMdW16VXNlRGg4MW1LWFZad1N3OEQ0ejFVWTEzSG00RXk3Rmc4NlpRV0tOWEJjVWxyVEPSAboBQVVfeXFMT09pT2x2VHdoOFpNMmpVc3pHaEE4X09ud0N5TVkzZXhKazluMmJLVHZ4b2VjU3ZnYTVzWkdBd1NNWHFWUl93bmhEZ3lBM2xKbjVJS0pJQjlVODhValJOck1xSTV0bUVSZ3IyNS1QdFJJTXQzZXJScHJQd1Vid3p3dEdZRDNXZm12cXFnRWlpUzFoMVFFQ2FidGpVTGItUUV1X0hza2RFQjdtdGd0VmE1Y3VQSGxfWkZpSnRB?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXh0YXNrS1Uzemw5c2VKQ290OVJ4WmdvRHRfWml2WThWUFJSMHpqcXJNTG53MHowTW9KZWc0ZUxvMC1OV0hHOXhCTHl1bmRfNnlicWw4Qm9LSUhXTEY5ajJQN1ZwQkhIN0NodUJKWDAxZW50UnJWUHpYUTNSWl9iSDQwU2hCODVtSXAzamlXZ2JDczd5TWczSnZ5MEVXS1VvUGI4YTNDaXkwSzhXQWgxZzhKcjJpd9IBuwFBVV95cUxOenkwZ2ZvZENmVEN4U3lJYkx5UVFTVEJvTFNqWUN0MHhsMFhFbnBMeUp1WTZMQkNiM2pwVEVBaXlmalp2aGVPRXdTcUstaVBLdlhsSFFkbmZfcXJxWnczYl9qaWlEMjM2SlhJTWlRWndQT1hoMVJoUld0ZWlQWlV0T3NybW1DX0pOTFNDUGVSVzQ5SzVqRDRoS2p1UGQ5UHh4YXVUaGhwTjhoVk81cmlEUFhfTjhsNEEwX2t3?oc=5"
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXh0YXNrS1Uzemw5c2VKQ290OVJ4WmdvRHRfWml2WThWUFJSMHpqcXJNTG53MHowTW9KZWc0ZUxvMC1OV0hHOXhCTHl1bmRfNnlicWw4Qm9LSUhXTEY5ajJQN1ZwQkhIN0NodUJKWDAxZW50UnJWUHpYUTNSWl9iSDQwU2hCODVtSXAzamlXZ2JDczd5TWczSnZ5MEVXS1VvUGI4YTNDaXkwSzhXQWgxZzhKcjJpd9IBuwFBVV95cUxOenkwZ2ZvZENmVEN4U3lJYkx5UVFTVEJvTFNqWUN0MHhsMFhFbnBMeUp1WTZMQkNiM2pwVEVBaXlmalp2aGVPRXdTcUstaVBLdlhsSFFkbmZfcXJxWnczYl9qaWlEMjM2SlhJTWlRWndQT1hoMVJoUld0ZWlQWlV0T3NybW1DX0pOTFNDUGVSVzQ5SzVqRDRoS2p1UGQ5UHh4YXVUaGhwTjhoVk81cmlEUFhfTjhsNEEwX2t3?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaDJBbnExVzlRazd0T1g4MF9jVXNMbFVwWk9yTlZ6VTFCSFJ2Z1A4dVFLWGdqb1JGaF9hemJYOHc5dl9mUDIwczJKNVFjTHBvcnF3SzMzTHRwdDJuODQwbHJwUkw1Z0pGY2JESFd1R19QSnk5XzVBVU5UNnFfVFBFWVRHODVPdk5OcEI2YnNES0VTYW5nWm5hNlVWTXViQkZoRkthd2x4MmN5ZWPSAasBQVVfeXFMUGgyQW5xMVc5UWs3dE9YODBfY1VzTGxVcFpPck5WelUxQkhSdmdQOHVRS1hnam9SRmhfYXpiWDh3OXZfZlAyMHMySjVRY0xwb3Jxd0szM0x0cHQybjg0MGxycFJMNWdKRmNiREhXdUdfUEp5OV81QVVOVDZxX1RQRVlURzg1T3ZOTnBCNmJzREtFU2FuZ1puYTZVVk11YkJGaEZLYXdseDJjeWVj?oc=5"
    ],
    "pages": {}
   },
@@ -28077,7 +28109,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28475,10 +28507,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T08:21:50+00:00",
-  "2026-12-18T08:23:25+00:00",
-  "2026-12-18T08:24:57+00:00",
-  "2026-12-18T08:26:24+00:00",
   "2026-12-18T08:27:52+00:00",
   "2026-12-18T08:29:22+00:00",
   "2026-12-18T08:30:48+00:00",
@@ -28774,7 +28802,11 @@
   "2026-12-22T00:18:04+00:00",
   "2026-12-22T00:50:45+00:00",
   "2026-12-22T01:22:41+00:00",
-  "2026-12-22T01:54:24+00:00"
+  "2026-12-22T01:54:24+00:00",
+  "2026-12-22T02:25:19+00:00",
+  "2026-12-22T02:26:56+00:00",
+  "2026-12-22T02:28:22+00:00",
+  "2026-12-22T02:29:48+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

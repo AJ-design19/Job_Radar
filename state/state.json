@@ -1818,7 +1818,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T06:55:44+00:00",
+   "last_seen": "2026-12-22T07:26:49+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2659,7 +2659,7 @@
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-15T13:26:03+00:00",
-   "last_seen": "2026-12-22T06:55:44+00:00",
+   "last_seen": "2026-12-22T07:26:49+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3158,7 +3158,7 @@
    "elite": false,
    "first_seen": "2026-12-22T06:10:03+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-power-greenfield-4478762154",
-   "last_seen": "2026-12-22T06:55:44+00:00",
+   "last_seen": "2026-12-22T07:26:49+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-22T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3184,7 +3184,7 @@
    "first_seen": "2026-12-12T09:58:45+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898",
    "last_checked": "2026-12-13T02:30:19+00:00",
-   "last_seen": "2026-12-22T06:55:44+00:00",
+   "last_seen": "2026-12-22T07:26:49+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-12T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27444,7 +27444,7 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27464,7 +27464,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0E0Rnp4TmxBZnIxYXpjRWJPTTc1ZjY0N3dKa21RdXVueEpUbjF3U0xjZ0xudmljaFYxTmxudkpSaVpjZmEzX3hpQ3RtSzYxbmIybXZra0ZzcGtkTzN1a2hHSFpMRDFlWDNNSTNkWEQ2a3AtQWpld2RCdFp2bThfMDFJblZIWXVEY1JKRUFvQVlKMGZZcUdBMnJNSVgyOGdaR0pDbVJpU2JnYm4xTFZEWUZqN2c0dDJRbVZlcE01dEJ0bnlFY3JBdTBnYUxQelBmQjBpZW1TUEJvS1RhTFBna01iZXFRSjZpZC1kMk1pVDVBVGNNdWfSAfsBQVVfeXFMUC01dzhPZEpQVGtobm5aODNPMWpNSzMxQlBFRjBHNDZkaWticGQ3V1lDZFpiWTItM3FHYVRsdzZ5RTNIQTJ2bm9OdGJ2Z3FoemU4TUh6MVZ0bDFVR19LRlJGbF9IQXRTNGNEQzhmMVNtT05wSENnTEF2c2o0dmZOUWRqa3d3OWtwNmJYM1hxc3JTQ0xrek1aR2wtcHdCWlJMTlgwUjEzNEIzSktlQ3VkLVdkc1pDTDFHeXRyZkxFV0JuM3doM0ZOcGdNSEtRWVRyTGtlVXByekdyTlVIQVJhNnJRRXhOc2o4TXpxUHM3TVpKZW42cDNuV21XcHM?oc=5"
@@ -27878,7 +27878,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -27941,19 +27941,19 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "init": true,
-   "news_seen": [],
-   "pages": {}
-  },
-  "Microsoft Engage": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
-  "Microsoft internships (India)": {
+  "Microsoft Engage": {
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "init": true,
+   "news_seen": [],
+   "pages": {}
+  },
+  "Microsoft internships (India)": {
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -28118,13 +28118,13 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Walmart CodeHers": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28174,6 +28174,7 @@
   "id:https://interndoor.com/jobs/marbles-health-embedded-systems-r-and-d-intern-4496728559": "2026-12-01T15:38:23+00:00",
   "id:https://interndoor.com/jobs/mastek-engineering-apprentice-4492369849": "2026-11-23T10:41:44+00:00",
   "id:https://interndoor.com/jobs/nected-qa-intern-4500661597": "2026-12-10T08:33:25+00:00",
+  "id:https://interndoor.com/jobs/nected-solution-engineer-intern-2027-batch-4504408989": "2026-12-22T07:26:49+00:00",
   "id:https://interndoor.com/jobs/northern-trust-apprentice-4497615931": "2026-12-02T12:28:31+00:00",
   "id:https://interndoor.com/jobs/northern-trust-technology-apprentice-4496136799": "2026-12-04T23:19:12+00:00",
   "id:https://interndoor.com/jobs/oceaneering-apprentice-cybersecurity-ats-oraclecloud-ebfr-fa-us2-oraclecloud-com-12148": "2026-12-15T13:23:35+00:00",
@@ -28534,7 +28535,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T08:46:36+00:00",
   "2026-12-18T08:48:52+00:00",
   "2026-12-18T08:50:22+00:00",
   "2026-12-18T08:51:56+00:00",
@@ -28833,7 +28833,8 @@
   "2026-12-22T06:11:41+00:00",
   "2026-12-22T06:13:18+00:00",
   "2026-12-22T06:23:07+00:00",
-  "2026-12-22T06:55:44+00:00"
+  "2026-12-22T06:55:44+00:00",
+  "2026-12-22T07:26:49+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

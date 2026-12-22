@@ -818,9 +818,6 @@
   "day": "2026-12-22",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YY0RaUzYxVktwT0tMUGp3N3BvZ2xPcGpMSC1WVnZkTTNIU0k2dXcyVmphcTlfZVBsR2JpTGcxNkkweU1qelpCcFdubXdEaUV3YkhGdEFpRGlPa3pyVERWSXU5bmJvYmtnSXZN?oc=5",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSE1JbUlpQjdKV3VwcWdkZ0VObS1jYjhkVm15dEQ1RnN6SDBtdmRzbHAyNURYSWxfcWRsclR5Z1h5emhCZVYzRW9WRFdXSmVxNEM1ZC04d25Fa0hJSFBtb0t0WEtuZ0Fab3FjdHFqYjN2RF83Z0MzeVprbVJmcC1xMXc1ckszc0dXNnN1V3hEalMyNWU2SDF5TFZLVmpHWEMxb1NKaHcyRzVoeno4NTh5WWpQWVhYanhx0gG-AUFVX3lxTFBCYmZ6cTFMQ1lBVEc4ZUM4Y1Z1M3VPcTcwSlhaSHczWlN0ZkRhSUtGak9ZNXRKb2Y1cVp5bFBCYXJqZXF1SFVWelpabi1wZlR3ZmQ5VVB4QmxQbzhLWVdlTi1QNVgyU3R6eVBQZ0pvNERBTTUtQUQwdmZ6Y0RCb09GSDNoSi01QjFNSngzOU9ueThrRVBQaEVKN3ZZOUdpeDFTcGFvYTR1a2lReGdjZmswSDMxVWlobnZhSmlEc2c?oc=5",
-   "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMzQ5ZTlRMjltMzAweTdRUGctM2R1a3RKdWpGcldBS1I1Q3ZuYjVEczZzOTBCYlJDWUNnaDV3NFM3Snpqb2lqUUxBZWJqTVFrOFhjallpdVZmekZwSTU3QmNzRDE5aFUydmhHd2JOdC1OM3Y2Z255NW14WEVJMVh6LVhVMXBiZkZMcW41MVpveGlfa3ZGbjQzb3U4SG9GS3prNkUySk42b04zX3doTVJpRVJoYzB4M1I1X3lUbWlSSGtEdjduRmJ6Yy1UcldaRkxNbUJhQzkyU3lCSS1jUDNLeGw2aHNGcFV6aGtmMmhqSFBHUi1fdlhaV1duT1hpQdIBgwJBVV95cUxOcVlheXhRV1hEOW5aUEFHbG9kRmZDQWVyUS00Vlo2TXQtSFBIQ1JSOE9Weng2TzBBRjdFV0xjdTdlOWd0QUtPeWczUVdtWnlWNkxTN1BqX1hoV0JENW45aE5HakJOd1hMRzRqLUhyZkVnVENQRGUwU2tIUFkyVXpSRkpmQThUOWlOTjdBSmFLTlNVS2puQV9tY1psbURVbG4zY1BvTHRfbVJHYVY4b1pDaWdIamdxN1V0WGtaeEFCWU9vdjhCczluYmFCWDJCR0hkbE5mSmZLcjdkOGFWTWxYb2EtS0Q1VDZXLTN3T2x3NGFyY0Z4alRGbEd0TGo5Sktjai04?oc=5",
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmJmenExTENZQVRHOGVDOGNWdTN1T3E3MEpYWkh3M1pTdGZEYUlLRmpPWTV0Sm9mNXFaeWxQQmFyamVxdUhVVnpaWm4tcGZUd2ZkOVVQeEJsUG84S1lXZU4tUDVYMlN0enlQUGdKbzREQU01LUFEMHZmemNEQm9PRkgzaEotNUIxTUp4MzlPbnk4a0VQUGhFSjd2WTlHaXgxU3Bhb2E0dWtpUXhnY2ZrMEgzMVVpaG52YUppRHNn0gG-AUFVX3lxTFBCYmZ6cTFMQ1lBVEc4ZUM4Y1Z1M3VPcTcwSlhaSHczWlN0ZkRhSUtGak9ZNXRKb2Y1cVp5bFBCYXJqZXF1SFVWelpabi1wZlR3ZmQ5VVB4QmxQbzhLWVdlTi1QNVgyU3R6eVBQZ0pvNERBTTUtQUQwdmZ6Y0RCb09GSDNoSi01QjFNSngzOU9ueThrRVBQaEVKN3ZZOUdpeDFTcGFvYTR1a2lReGdjZmswSDMxVWlobnZhSmlEc2c?oc=5",
    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT0o0OS12d1dXTkU0XzJkZkNPc1RVS3FjbTd3VVM5MklQNXUtTTVyUk12OWxpQjVsNDFnNUdXWFNJOTNlS1hPREZqNEFzd3FiS2syVHB1UEpHOXFBY0o1U0pQOHdVT3lKaTNfdkVPbEx1RllURERSenkyeVFTcTl3TXBBZ1Z6ZTQ4QWZiZ2RYc1NFSXhQMmp3NjRRNE1aZlE2enowWUs4dTI3LTVaSkk1bjlSQVRESU9DOFdsUWpGalNQdnFfMXBkMDN4OHZwQmNCSzZHMw?oc=5",
    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRTh2aHJTczlNM3BSQ0kzczVjVXg5MjZBUEVodHpOSmZYX3BBSWZoNWMtTTYzV3JHaVdNQkdaaVJERWl0a1VVWGZXNTNiangwNkpoM3lWcnNwYVJIRjRVNGhyZWJINncwWWFEaG9vTjdTNTFRd0dROHpORnlXUG9XMm1FMDQ0SE1pXzJxVVNKM3FwSUZuLUxQb3AxMFVYeEJCU2t1M21TWnRNWGsxeVEzSG1LM0IwQVZCZ0M0Mll1YkJheFhvMDBoTi04bjdaR2hfSkp0SW5BUlZHUdIB2gFBVV95cUxPRTh2aHJTczlNM3BSQ0kzczVjVXg5MjZBUEVodHpOSmZYX3BBSWZoNWMtTTYzV3JHaVdNQkdaaVJERWl0a1VVWGZXNTNiangwNkpoM3lWcnNwYVJIRjRVNGhyZWJINncwWWFEaG9vTjdTNTFRd0dROHpORnlXUG9XMm1FMDQ0SE1pXzJxVVNKM3FwSUZuLUxQb3AxMFVYeEJCU2t1M21TWnRNWGsxeVEzSG1LM0IwQVZCZ0M0Mll1YkJheFhvMDBoTi04bjdaR2hfSkp0SW5BUlZHUQ?oc=5",
@@ -1417,7 +1414,10 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHJobW13dnp6eGRFU2VNelJZLXV2X18tdEtvRWRnM3ZxeVhmX0VmSDRPQ0dCcTh5YW1UbkJUUk9DR204c2RIRjNEOGFmVWw2LUJiRjZSYlJTS2ExMkc3blZoQUdQcTg1UFVNVmc4TVFSQjl4eWd5TklKeml2bVlpTzZRa1hGYkxzeHBKbUFNZXN4NXdhX1BIaklqb2dpXzBIakI2cFZ2WkljYWx6OGRpZG5teS0?oc=5",
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NUXlwejFSeC0tcHliRC1fWTJpVGl4b0RsYzliSG1FVVc0Z2ZpNnI5MTVYUVhJVFdidkVRN0c4MTBCTnhEMVJFRTREcnROdE8za1pZbnBrLTJEdw?oc=5",
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUMxM2taZWI2TVY4N01tV1RqLVEtUnNmdjBuaXp4SzBObFFTMnFueFdiSVZWTmdRM1k3Z1VQTVA2SHQ2SFlCZ3hjeEhVSnhDVXFMQ2xlYnFMbHpDWkJxUWt4Ql8wTmdweTZXWU1oY1pkM2MtalhTNXhpNVN5TXRvZHpfb2RTVHBlVEZacWdlWkNpNWpMRmVPbHlLVkhqUWs3bUI2OGRabnE1cUhfakE0RjNDZGl0amFFRUtWOS1R?oc=5",
-   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CZEl2VUY1dElJejN3OEJVbG1WYlBoOGZjTVFZTzltbTROM0FwOVZwQkJEcTU4OUhoRngzbTBRU18yZ0tPYjA2NDlXeFhtYmpJalhpdmRYMEhHX1RZOHBn?oc=5"
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CZEl2VUY1dElJejN3OEJVbG1WYlBoOGZjTVFZTzltbTROM0FwOVZwQkJEcTU4OUhoRngzbTBRU18yZ0tPYjA2NDlXeFhtYmpJalhpdmRYMEhHX1RZOHBn?oc=5",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxQakk0TEwxSHpwZlJRZEhNS3hpQmUxUnc1NDZwQzhONHN5VEVVNi1tTUxtRHN4WTA1a2FlYllDVy15Z0N1a1ZjQWZ5am93eHBLU0dHUkdyNmVQdko1S2QtWXcwcXVtNWpybW40MC04dk1CZGd6dlVfNUpzRHZxRWNDR2dsZUJoSTZkU3RXQlkwbnJpVjQ1aE1IWG1wT1phT3lpQjBWSy0zMlNjVmlIZDVvbWV0T1lHNlI4UWxSenJOd2tDUzA4eTgw?oc=5",
+   "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM3hCWUJ0Qkw4XzdDQ2EyOW5qOFhkMXdob2VlcllsaFlDcWdKcVkxY0xNSFVvQW1fODZUaTZyYlFVQjFVNTJyV2NYTkpickZaRzBIRkh5QnpVWjZLc25QUGdmUk5TWC1pdWo5ZzU3SUJXdlk0VkdTQVo0UUhrYS11OXMyejBYVlRsbC1Pc3BHWVdrM1BsUnhUS3MxekREeVRkb3BTZ1BIOEI2SWZlRHFhbzhySmJ0VzRkOXN3V245TGlpLTNHclZsUk13RGZjZjY5Q2JZSThmdVFVUW84LW9QVnNqcy04NWkwV0HSAe8BQVVfeXFMT2tyd05jbUlqOUNndkc2cEM4NzJvamVwOC01RE9QRkFVeTJzNG9HY1kyRlp5TjR2Z2IwUk1qTkxlNU5EdkNKMi1wNHFLY2otNWhIM3dfMnVnMjFrQVcxY1pTWkVWMmF5X0RKUTlrMl9tZE5fVDUteGlIZlBtaHZyaWVHT21ybTFsTnRBbExLYk5HR0FCSnFNV0R2cnZaZVJEYWVuT3IyTzlWcDY3bE1QWFY5cXNaQW9yUGwyeVNCc3NicU5CN1N6MXR5d1FBYlQ0Y0Zuakh0V2NOOUM3YU93X1FtaFpVQ2xqR05CTHYwLTg?oc=5",
+   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbW5Wa25GXzRrTGladkJfRDZmS3RhMTJBNWkyd3Jlc0EtdkJSOXNvWk94LTVGREpOQlBwY3ZHbzZPdUhJeThQS1R3RGxqTXpTNExoX2Z0X1p0NzZ6VFBZZXN4dlZPRUNUSE1IX1dLSTloWGFKeEFFMHBHb3c2SUFoMEVYVEVsdmc0RGFoRklfMFh1NkhPOHNpRGRwRGJBWnFZWDBvYnRVM3BIWno1Und6ajB5dU5NdnBYbWQwVzdYbjFoT3JDR1l4ZHk0czVxWHF4XzAxY3FVMGREeE5qcnfSAeMBQVVfeXFMT2RWbWZYMEt0SldaalZlRm96U1RreWdmTVlaOFhjb04wMWFNZGx0RFBIazM1ZGIyMUJKZW15Rmg3aWZVMEQ3ekhNNE9EcGdoYW16Z1EtUzBJbHpveEQ2R3lhN050MDdBTmlrMDlTaEJKYXgzSDFhakhSV1BkZjhHcmcxaXUwTHVWMDNqaTlvejBpY1RZRm1qSnlpZ2JPSDZVRFhiZlNaRlBHTmVrWFdFd25pa3Jwc3FGQ2x2dmxQTlAxcHdEUHpsRnpiQkk3Q2ZhTjVNb2NzRWJ0RTRUOUNJbVE3c3M?oc=5"
   ],
   "titles": [
    {
@@ -1697,63 +1697,67 @@
  },
  "failures": {
   "atlassian": {
-   "count": 43,
+   "count": 44,
    "error": "ValueError: no listings (feed address changed?)"
   },
   "wd:adobe/external_experienced": {
-   "count": 8,
+   "count": 9,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 17,
+   "count": 18,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:gevernova/Vernova_ExternalSite": {
-   "count": 6,
+   "count": 7,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevern"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 32,
+   "count": 33,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 8,
+   "count": 9,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 8,
+   "count": 9,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 43,
+   "count": 44,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:micron/External": {
-   "count": 4,
+   "count": 5,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/Ex"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 43,
+   "count": 44,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 32,
+   "count": 33,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:philips/jobs-and-careers": {
-   "count": 2,
+   "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/"
   },
   "wd:rocket/rocket_careers": {
-   "count": 1,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rocket.wd5.myworkdayjobs.com/wday/cxs/rocket/ro"
   },
+  "wd:uniphore/Uniphore": {
+   "count": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://uniphore.wd503.myworkdayjobs.com/wday/cxs/uniph"
+  },
   "wd:visa/Visa": {
-   "count": 8,
+   "count": 9,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
   },
   "wd:visa/Visa_Talent_Portal": {
-   "count": 38,
+   "count": 39,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
@@ -1817,7 +1821,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T03:01:56+00:00",
+   "last_seen": "2026-12-22T04:08:04+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1839,7 +1843,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -1885,7 +1889,7 @@
    "elite": false,
    "first_seen": "2026-12-21T10:15:56+00:00",
    "id": "gh:cloudsek:6251277004",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T03:17:41-05:00",
    "posted_kind": "updated",
@@ -2658,7 +2662,7 @@
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-15T13:26:03+00:00",
-   "last_seen": "2026-12-22T03:01:56+00:00",
+   "last_seen": "2026-12-22T04:08:04+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -7083,7 +7087,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -7124,7 +7128,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -7145,7 +7149,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -7164,7 +7168,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -7185,7 +7189,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:02:21+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Hyderabad, Telang\u0101na, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -7206,7 +7210,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -7220,6 +7224,7 @@
    "verifiable": true
   },
   "is:https://discoverdollar.keka.com/careers/jobdetails/155175": {
+   "closed_at": "2026-12-22T03:57:06+00:00",
    "company": "Discover Dollar",
    "deadline": "",
    "desc": "",
@@ -7231,7 +7236,7 @@
    "reason": "",
    "score": 6,
    "src": "internscan",
-   "status": "open",
+   "status": "closed",
    "stipend_inr_month": null,
    "tech_checked": true,
    "title": "AI Engineer Intern",
@@ -7264,7 +7269,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -7395,7 +7400,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -7418,7 +7423,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -7441,7 +7446,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -7486,7 +7491,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-22T00:18:04+00:00",
+   "last_seen": "2026-12-22T03:57:06+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -7525,6 +7530,7 @@
   },
   "is:https://www.google.com/about/careers/applications/jobs/results/139460656104383174": {
    "baseline": false,
+   "closed_at": "2026-12-22T03:57:06+00:00",
    "company": "Google",
    "deadline": "",
    "desc": "",
@@ -7538,7 +7544,7 @@
    "reason": "",
    "score": 5,
    "src": "internscan",
-   "status": "open",
+   "status": "closed",
    "stipend_inr_month": null,
    "tech_checked": true,
    "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
@@ -27920,7 +27926,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28507,9 +28513,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T08:29:22+00:00",
-  "2026-12-18T08:30:48+00:00",
-  "2026-12-18T08:33:01+00:00",
   "2026-12-18T08:34:27+00:00",
   "2026-12-18T08:35:57+00:00",
   "2026-12-18T08:37:27+00:00",
@@ -28806,7 +28809,10 @@
   "2026-12-22T02:26:56+00:00",
   "2026-12-22T02:28:22+00:00",
   "2026-12-22T02:29:48+00:00",
-  "2026-12-22T03:01:56+00:00"
+  "2026-12-22T03:57:06+00:00",
+  "2026-12-22T03:59:17+00:00",
+  "2026-12-22T04:00:43+00:00",
+  "2026-12-22T04:08:04+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28821,7 +28827,7 @@
   },
   "ab:notion": {
    "capped": false,
-   "fetched": 175,
+   "fetched": 176,
    "note": ""
   },
   "ab:oaknorth": {
@@ -28831,7 +28837,7 @@
   },
   "ab:openai": {
    "capped": false,
-   "fetched": 896,
+   "fetched": 892,
    "note": ""
   },
   "ab:ramp": {
@@ -28857,16 +28863,16 @@
   "amazon": {
    "capped": false,
    "fetched": 540,
-   "note": "'intern' form 1: 4; 'internship' form 1: 290; 'software development engineer' form 1: 219; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 66"
+   "note": "'intern' form 1: 4; 'internship' form 1: 290; 'software development engineer' form 1: 219; 'SDE' form 1: 99; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 66"
   },
   "gh:airbnb": {
    "capped": false,
-   "fetched": 197,
+   "fetched": 196,
    "note": ""
   },
   "gh:anthropic": {
    "capped": false,
-   "fetched": 728,
+   "fetched": 730,
    "note": ""
   },
   "gh:asana": {
@@ -28896,12 +28902,12 @@
   },
   "gh:databricks": {
    "capped": false,
-   "fetched": 730,
+   "fetched": 729,
    "note": ""
   },
   "gh:datadog": {
    "capped": false,
-   "fetched": 394,
+   "fetched": 395,
    "note": ""
   },
   "gh:discord": {
@@ -28941,7 +28947,7 @@
   },
   "gh:mongodb": {
    "capped": false,
-   "fetched": 449,
+   "fetched": 448,
    "note": ""
   },
   "gh:okta": {
@@ -28966,12 +28972,12 @@
   },
   "gh:rubrik": {
    "capped": false,
-   "fetched": 239,
+   "fetched": 238,
    "note": ""
   },
   "gh:samsara": {
    "capped": false,
-   "fetched": 317,
+   "fetched": 318,
    "note": ""
   },
   "gh:scaleai": {
@@ -28986,7 +28992,7 @@
   },
   "gh:twilio": {
    "capped": false,
-   "fetched": 108,
+   "fetched": 107,
    "note": ""
   },
   "gh:vercel": {
@@ -29011,7 +29017,7 @@
   },
   "internscan": {
    "capped": false,
-   "fetched": 20,
+   "fetched": 19,
    "note": ""
   },
   "lv:cred": {
@@ -29053,11 +29059,6 @@
    "capped": true,
    "fetched": 73,
    "note": "searches: 'intern india' 60, 'intern bangalore' 13"
-  },
-  "wd:uniphore/Uniphore": {
-   "capped": false,
-   "fetched": 1,
-   "note": "searches: 'intern india' 1, 'intern bangalore' 0"
   }
  },
  "sources_seen": [

@@ -696,6 +696,7 @@
   "swiftb2b|softwareengineerinternship": "2026-12-08T07:47:09+00:00",
   "sydanticiq|internshipgrcaiandfullstack": "2026-12-03T14:55:30+00:00",
   "synopsysinc|campusinterntechnicalengineering": "2026-12-11T12:02:21+00:00",
+  "synopsysinc|summerinterntechnicalengineering2027": "2026-12-22T12:41:18+00:00",
   "synopsysinc|technicalengineeringcampusintern": "2026-12-11T12:59:46+00:00",
   "syplatlabsprivatelimited|aicloudengineeringintern": "2026-12-12T11:47:42+00:00",
   "systemround|softwareengineerinterngrowth": "2026-12-11T04:51:38+00:00",
@@ -1817,7 +1818,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T12:08:35+00:00",
+   "last_seen": "2026-12-22T12:41:18+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2501,7 +2502,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436",
-   "last_seen": "2026-12-22T12:08:35+00:00",
+   "last_seen": "2026-12-22T12:41:18+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T07:47:38+00:00",
    "posted_kind": "listed",
@@ -3232,7 +3233,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444",
-   "last_seen": "2026-12-22T12:08:35+00:00",
+   "last_seen": "2026-12-22T12:41:18+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T07:50:26+00:00",
    "posted_kind": "listed",
@@ -6438,6 +6439,31 @@
    "stipend_inr_month": null,
    "title": "Technical-Engineering Campus Intern",
    "url": "https://interndoor.com/jobs/synopsys-inc-campus-intern-technical-engineering-4501350271",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/synopsys-inc-summer-intern-technical-engineering-2027-4505180494": {
+   "alerted_at": "2026-12-22T12:41:18+00:00",
+   "apply_url": "https://careers.synopsys.com/job/-/-/44408/104880639792?ref=interndoor",
+   "baseline": false,
+   "company": "Synopsys Inc",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-22T12:41:18+00:00",
+   "id": "id:https://interndoor.com/jobs/synopsys-inc-summer-intern-technical-engineering-2027-4505180494",
+   "last_seen": "2026-12-22T12:41:18+00:00",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-22T11:40:11+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 6,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Summer Intern Technical-Engineering | 2027",
+   "url": "https://interndoor.com/jobs/synopsys-inc-summer-intern-technical-engineering-2027-4505180494",
    "verifiable": false,
    "watch": ""
   },
@@ -27918,7 +27944,7 @@
    "pages": {}
   },
   "JPMorgan Code for Good (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28581,7 +28607,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T11:57:42+00:00",
   "2026-12-18T12:29:47+00:00",
   "2026-12-18T13:01:41+00:00",
   "2026-12-18T13:32:48+00:00",
@@ -28880,7 +28905,8 @@
   "2026-12-22T12:01:06+00:00",
   "2026-12-22T12:05:29+00:00",
   "2026-12-22T12:07:06+00:00",
-  "2026-12-22T12:08:35+00:00"
+  "2026-12-22T12:08:35+00:00",
+  "2026-12-22T12:41:18+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

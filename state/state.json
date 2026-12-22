@@ -1820,7 +1820,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T10:57:44+00:00",
+   "last_seen": "2026-12-22T11:29:41+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2504,7 +2504,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436",
-   "last_seen": "2026-12-22T10:57:44+00:00",
+   "last_seen": "2026-12-22T11:29:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T07:47:38+00:00",
    "posted_kind": "listed",
@@ -2686,7 +2686,7 @@
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-15T13:26:03+00:00",
-   "last_seen": "2026-12-22T10:57:44+00:00",
+   "last_seen": "2026-12-22T11:29:41+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3235,7 +3235,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444",
-   "last_seen": "2026-12-22T10:57:44+00:00",
+   "last_seen": "2026-12-22T11:29:41+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T07:50:26+00:00",
    "posted_kind": "listed",
@@ -5522,32 +5522,6 @@
    "stipend_inr_month": null,
    "title": "Vehicle Engineering Intern",
    "url": "https://interndoor.com/jobs/ola-electric-intern-vehicle-engineering-4500714968",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/park-place-technologies-software-development-intern-4477101779": {
-   "apply_url": "https://recruiting.ultipro.com/PAR1035PPTL/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13/OpportunityDetail?opportunityId=bade43a3-270f-49fa-b9c5-e2dd8d17c8d7&source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Park Place Technologies",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-21T22:33:43+00:00",
-   "id": "id:https://interndoor.com/jobs/park-place-technologies-software-development-intern-4477101779",
-   "last_checked": "2026-11-29T02:30:10+00:00",
-   "last_seen": "2026-11-22T11:28:24+00:00",
-   "location": "Hyderabad, Telangana, India",
-   "posted": "2026-11-20T18:59:11+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Development Intern",
-   "url": "https://interndoor.com/jobs/park-place-technologies-software-development-intern-4477101779",
    "verifiable": false,
    "watch": ""
   },
@@ -27523,7 +27497,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -27649,7 +27623,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -27690,7 +27664,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -28089,7 +28063,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -28157,7 +28131,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28586,7 +28560,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T10:05:57+00:00",
   "2026-12-18T10:37:51+00:00",
   "2026-12-18T11:52:19+00:00",
   "2026-12-18T11:54:34+00:00",
@@ -28885,7 +28858,8 @@
   "2026-12-22T09:56:04+00:00",
   "2026-12-22T09:57:30+00:00",
   "2026-12-22T10:26:22+00:00",
-  "2026-12-22T10:57:44+00:00"
+  "2026-12-22T10:57:44+00:00",
+  "2026-12-22T11:29:41+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

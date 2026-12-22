@@ -194,6 +194,7 @@
   "cttcbhubaneswar|cloudcomputingintern": "2026-12-12T10:30:09+00:00",
   "cybertoddler|aipoweredcyberlabdeveloperinternfreshersremotect01": "2026-12-04T15:50:02+00:00",
   "cyberviecybersecurityservices|aiengineeringinternship": "2026-12-14T09:47:23+00:00",
+  "datacultr|mernstacktraineeengineer": "2026-12-22T13:44:17+00:00",
   "datareality|softwareengineerintern": "2026-12-16T13:45:24+00:00",
   "decentro|softwaredeveloperintern": "2026-11-05T10:19:00+00:00",
   "deckovizspacelabs|fullstackwebdevelopmentintern": "2026-12-09T09:43:30+00:00",
@@ -1818,7 +1819,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T13:12:55+00:00",
+   "last_seen": "2026-12-22T13:44:17+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2502,7 +2503,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436",
-   "last_seen": "2026-12-22T13:12:55+00:00",
+   "last_seen": "2026-12-22T13:44:17+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T07:47:38+00:00",
    "posted_kind": "listed",
@@ -2937,6 +2938,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/datacultr-trainee-engineer-mern-stack-4504451453": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4504451453/",
+   "baseline": false,
+   "company": "Datacultr",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-22T13:44:17+00:00",
+   "id": "id:https://interndoor.com/jobs/datacultr-trainee-engineer-mern-stack-4504451453",
+   "last_seen": "2026-12-22T13:44:17+00:00",
+   "location": "Gurugram, Haryana, India",
+   "posted": "2026-12-22T12:29:19+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "MERN Stack Trainee Engineer",
+   "url": "https://interndoor.com/jobs/datacultr-trainee-engineer-mern-stack-4504451453",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/deloitte-intern-4493869612": {
    "apply_url": "https://www.linkedin.com/jobs/view/4493869612/",
    "baseline": false,
@@ -3233,7 +3258,7 @@
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444",
-   "last_seen": "2026-12-22T13:12:55+00:00",
+   "last_seen": "2026-12-22T13:44:17+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T07:50:26+00:00",
    "posted_kind": "listed",
@@ -4949,6 +4974,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454": {
+   "apply_url": "https://careers.micron.com/careers/job/44273994?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Micron Technology",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-22T13:44:17+00:00",
+   "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454",
+   "last_seen": "2026-12-22T13:44:17+00:00",
+   "location": "Gujarat, India",
+   "posted": "2026-12-22T12:44:27+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Automation Intern",
+   "url": "https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412": {
    "apply_url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor",
    "baseline": false,
@@ -6452,7 +6501,7 @@
    "elite": false,
    "first_seen": "2026-12-22T12:41:18+00:00",
    "id": "id:https://interndoor.com/jobs/synopsys-inc-summer-intern-technical-engineering-2027-4505180494",
-   "last_seen": "2026-12-22T13:12:55+00:00",
+   "last_seen": "2026-12-22T13:44:17+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T11:40:11+00:00",
    "posted_kind": "listed",
@@ -27544,7 +27593,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -27711,7 +27760,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -28607,7 +28656,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-18T13:01:41+00:00",
   "2026-12-18T13:32:48+00:00",
   "2026-12-18T14:00:03+00:00",
   "2026-12-18T14:02:27+00:00",
@@ -28906,7 +28954,8 @@
   "2026-12-22T12:07:06+00:00",
   "2026-12-22T12:08:35+00:00",
   "2026-12-22T12:41:18+00:00",
-  "2026-12-22T13:12:55+00:00"
+  "2026-12-22T13:12:55+00:00",
+  "2026-12-22T13:44:17+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28956,7 +29005,7 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 541,
+   "fetched": 540,
    "note": "'intern' form 1: 4; 'internship' form 1: 292; 'software development engineer' form 1: 219; 'SDE' form 1: 102; 'university graduate 2027' form 4: 163; 'applied scientist' form 1: 67"
   },
   "gh:airbnb": {

@@ -1825,7 +1825,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T09:26:05+00:00",
+   "last_seen": "2026-12-23T09:58:30+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -4576,7 +4576,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-23T09:26:05+00:00",
+   "last_seen": "2026-12-23T09:58:30+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -28098,7 +28098,7 @@
    "pages": {}
   },
   "Salesforce Futureforce internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28128,7 +28128,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28203,7 +28203,6 @@
   "id:https://interndoor.com/jobs/tracelink-qa-intern-4495455509": "2026-12-03T07:14:54+00:00",
   "id:https://interndoor.com/jobs/tractebel-post-graduate-engineer-trainee-4501354829": "2026-12-11T12:59:46+00:00",
   "id:https://interndoor.com/jobs/volody-qa-intern-mumbai-based-only-4498895000": "2026-12-05T08:03:18+00:00",
-  "id:https://interndoor.com/jobs/volody-software-tester-intern-mumbai-based-only-4493728984": "2026-11-23T09:45:44+00:00",
   "id:https://interndoor.com/jobs/wabtec-graduate-engineer-trainee-ats-smartrecruiters-wabtec-3743990017527036": "2026-12-18T07:26:09+00:00",
   "id:https://interndoor.com/jobs/wabtec-software-development-trainee-ats-smartrecruiters-wabtec-3743990016895925": "2026-12-07T06:10:27+00:00",
   "id:https://interndoor.com/jobs/wex-software-development-trainee-1-4498534647": "2026-12-04T15:11:26+00:00",
@@ -28546,7 +28545,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T06:14:14+00:00",
   "2026-12-19T06:15:39+00:00",
   "2026-12-19T06:17:13+00:00",
   "2026-12-19T06:18:39+00:00",
@@ -28845,7 +28843,8 @@
   "2026-12-23T09:21:38+00:00",
   "2026-12-23T09:23:07+00:00",
   "2026-12-23T09:24:40+00:00",
-  "2026-12-23T09:26:05+00:00"
+  "2026-12-23T09:26:05+00:00",
+  "2026-12-23T09:58:30+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

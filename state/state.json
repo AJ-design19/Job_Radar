@@ -1827,7 +1827,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T19:24:02+00:00",
+   "last_seen": "2026-12-23T19:56:02+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2210,32 +2210,6 @@
    "stipend_inr_month": null,
    "title": "Design Evaluation Intern",
    "url": "https://interndoor.com/jobs/analog-devices-design-evaluation-intern-4500722232",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/appinventiv-software-intern-4488292701": {
-   "apply_url": "https://www.linkedin.com/jobs/view/4488292701/",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Appinventiv",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-12T10:16:51+00:00",
-   "id": "id:https://interndoor.com/jobs/appinventiv-software-intern-4488292701",
-   "last_checked": "2026-11-28T02:31:12+00:00",
-   "last_seen": "2026-11-23T19:39:59+00:00",
-   "location": "India",
-   "posted": "2026-11-12T09:07:40+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Intern",
-   "url": "https://interndoor.com/jobs/appinventiv-software-intern-4488292701",
    "verifiable": false,
    "watch": ""
   },
@@ -4122,32 +4096,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/harman-india-internship-android-hmi-development-4492605365": {
-   "apply_url": "https://jobsearch.harman.com/careers/searchjobs/R-57362-2026?source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "HARMAN India",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T12:57:44+00:00",
-   "id": "id:https://interndoor.com/jobs/harman-india-internship-android-hmi-development-4492605365",
-   "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-11-23T19:39:59+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-23T11:58:06+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Android HMI Development Internship",
-   "url": "https://interndoor.com/jobs/harman-india-internship-android-hmi-development-4492605365",
-   "verifiable": false,
-   "watch": ""
-  },
   "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-ai-4484050988": {
    "alerted_at": "2026-12-23T10:30:03+00:00",
    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/164588?ref=interndoor",
@@ -4574,7 +4522,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-23T19:24:02+00:00",
+   "last_seen": "2026-12-23T19:56:02+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -4600,7 +4548,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-23T19:24:02+00:00",
+   "last_seen": "2026-12-23T19:56:02+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4626,7 +4574,7 @@
    "first_seen": "2026-12-01T18:32:57+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
    "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-23T19:24:02+00:00",
+   "last_seen": "2026-12-23T19:56:02+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-01T17:31:22+00:00",
    "posted_kind": "listed",
@@ -27906,7 +27854,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28494,7 +28442,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T19:40:16+00:00",
   "2026-12-19T20:13:28+00:00",
   "2026-12-19T20:45:42+00:00",
   "2026-12-19T21:18:01+00:00",
@@ -28793,7 +28740,8 @@
   "2026-12-23T19:19:27+00:00",
   "2026-12-23T19:20:52+00:00",
   "2026-12-23T19:22:37+00:00",
-  "2026-12-23T19:24:02+00:00"
+  "2026-12-23T19:24:02+00:00",
+  "2026-12-23T19:56:02+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

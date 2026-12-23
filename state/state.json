@@ -301,6 +301,7 @@
   "gevernova|researchintern": "2026-12-15T13:23:35+00:00",
   "gevernova|researchinternelectricalsystems": "2026-12-21T06:02:08+00:00",
   "gevernova|softwareengineeringintern": "2026-11-25T18:02:14+00:00",
+  "gevernova|technicalapplicationengineeringintern": "2026-12-23T18:26:21+00:00",
   "giftdminds|rdinternshipamateursoundingrocketdesignengineeringavionicsairframepropulsionrecovery": "2026-12-11T01:43:08+00:00",
   "globalfoundries|internfabengineering": "2026-12-11T12:59:46+00:00",
   "gokwik|internai": "2026-12-15T15:33:49+00:00",
@@ -1826,7 +1827,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T17:54:15+00:00",
+   "last_seen": "2026-12-23T18:26:21+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3784,6 +3785,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/ge-vernova-intern-technical-application-engineering-4504910438": {
+   "apply_url": "https://careers.gevernova.com/intern-technical-application-engineering/job/R5034253?ref=interndoor",
+   "baseline": false,
+   "company": "GE Vernova",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-23T18:26:21+00:00",
+   "id": "id:https://interndoor.com/jobs/ge-vernova-intern-technical-application-engineering-4504910438",
+   "last_seen": "2026-12-23T18:26:21+00:00",
+   "location": "Pallavaram, Tamil Nadu, India",
+   "posted": "2026-12-23T17:44:56+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Technical Application Engineering Intern",
+   "url": "https://interndoor.com/jobs/ge-vernova-intern-technical-application-engineering-4504910438",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/ge-vernova-power-systems-intern-4494948243": {
    "apply_url": "https://careers.gevernova.com/power-systems-intern/job/R5049954?ref=interndoor",
    "baseline": false,
@@ -4549,7 +4574,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-23T13:32:03+00:00",
+   "last_seen": "2026-12-23T18:26:21+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -4601,7 +4626,7 @@
    "first_seen": "2026-12-01T18:32:57+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
    "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-03T14:23:21+00:00",
+   "last_seen": "2026-12-23T18:26:21+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-01T17:31:22+00:00",
    "posted_kind": "listed",
@@ -27386,7 +27411,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0E0Rnp4TmxBZnIxYXpjRWJPTTc1ZjY0N3dKa21RdXVueEpUbjF3U0xjZ0xudmljaFYxTmxudkpSaVpjZmEzX3hpQ3RtSzYxbmIybXZra0ZzcGtkTzN1a2hHSFpMRDFlWDNNSTNkWEQ2a3AtQWpld2RCdFp2bThfMDFJblZIWXVEY1JKRUFvQVlKMGZZcUdBMnJNSVgyOGdaR0pDbVJpU2JnYm4xTFZEWUZqN2c0dDJRbVZlcE01dEJ0bnlFY3JBdTBnYUxQelBmQjBpZW1TUEJvS1RhTFBna01iZXFRSjZpZC1kMk1pVDVBVGNNdWfSAfsBQVVfeXFMUC01dzhPZEpQVGtobm5aODNPMWpNSzMxQlBFRjBHNDZkaWticGQ3V1lDZFpiWTItM3FHYVRsdzZ5RTNIQTJ2bm9OdGJ2Z3FoemU4TUh6MVZ0bDFVR19LRlJGbF9IQXRTNGNEQzhmMVNtT05wSENnTEF2c2o0dmZOUWRqa3d3OWtwNmJYM1hxc3JTQ0xrek1aR2wtcHdCWlJMTlgwUjEzNEIzSktlQ3VkLVdkc1pDTDFHeXRyZkxFV0JuM3doM0ZOcGdNSEtRWVRyTGtlVXByekdyTlVIQVJhNnJRRXhOc2o4TXpxUHM3TVpKZW42cDNuV21XcHM?oc=5"
@@ -28065,7 +28090,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28469,7 +28494,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T18:01:30+00:00",
   "2026-12-19T18:33:00+00:00",
   "2026-12-19T19:05:21+00:00",
   "2026-12-19T19:35:51+00:00",
@@ -28768,7 +28792,8 @@
   "2026-12-23T17:13:24+00:00",
   "2026-12-23T17:14:51+00:00",
   "2026-12-23T17:21:00+00:00",
-  "2026-12-23T17:54:15+00:00"
+  "2026-12-23T17:54:15+00:00",
+  "2026-12-23T18:26:21+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

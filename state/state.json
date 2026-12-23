@@ -828,8 +828,6 @@
   "day": "2026-12-23",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMixgJBVV95cUxQMktpV2dIUDVlS0g3aDdEZHRPUU1fZ3lZbFpXWjZDSGdyTnVWUG9qaVp0eDNVcVdBX2dJcF93elRsVFBNZGF2Q185OWJiV0ZFNWtjVWhEdWNwamJ3YVZVVDBsdEJ6Mkt2aWk1Q3Uxb3NRUjdNZWtkNnV2TU1TVEJfN1FKaVJIWE5JTzBqa1RwbG5fYWpJQi1ldUl5Mm5FR2ZLTHJUOW00TW5LdE9yTjgzSnpseTVRTGkyTVRhMXZpUDBxNnRYSmxNdFBndVlXbXppREtELVFMcHBFeVdTb2doV1ZTZ1dha3VWeE5lZE8wekFXOGZLTkNDWWV5V2stSHE5STF4R3F2MnNmbldSM0ptamNWMEtGQ1QzMFVQUndXak84RVV4VUNmNEFnbS1hZjl6X2I3STVCM1RHTlhmWGp3cGt0bWx0QdIBywJBVV95cUxPbFlGa0FnWnZoUlQtYm1TUkVBZnlPaGJ6WmUxbnhRcHJfUjFCWkZDZF9FbldTQmRwUHY0cWZ5UTQyZVRSMG93M19JdFZfeWlUYzJMOTNMamhsMXNqMWx4dEktQjE5b0ExaDNUbHpESXRHYkVHM3hPZDBSUkMwUkFlMkxJT2JPVHpwT0wxS1NKM25aSWtvU3ZUUDZKTWdyV3ZDOHNnVUFZYmROUG5zT2UxcFdvajN3cTlmWndJRFYwTjhzS1hDcmlsekpzUXRHM2YyT2F0VlVqUzhyR2U2X2ZqeXNDSjhKSEUweVlyU29iT2h5YzFDLU5HdHUtUnBkVTdwVG1Udm5DNXZlMklrVjJXcXlwcW1PeEFCa2RxcElZR1htZ05mRnVpem5OSVhPWnM0OGFZLXBhTVVLVG5pQkw3VHdYUTMzZ0xIN284?oc=5",
-   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaXp1cWluc1Bhc3FobHR0ZFE0dko4LXVneFk1ckJYemRWWjRiS3pVU3FJS2RucUhjOXdJdVljckFVVm1WMi0xbE9Mc3Z3dndXSDE1b0pCTmxBMnk2WGttcFo4eVAzRnRSSm5hRldGSjNVS3ZWQWlaN1U0Nld0dWdxLUxJejRCTElVSmxpS3lfbGhpeWNGVEViUWV0NXVCeE02ZU5LX2hFV1BveTBCQTI1NGpfam9Wa05OeEw4bThuczBmVmVZVUpGUVloc0pxcG5tLUpqeXFoMlR4U2sySnVMcTNnMC1DNUdqVmVrN01vT2xuT1RwVFHSAfYBQVVfeXFMTml6dXFpbnNQYXNxaGx0dGRRNHZKOC11Z3hZNXJCWHpkVlo0Ykt6VVNxSUtkbnFIYzl3SXVZY3JBVVZtVjItMWxPTHN2d3Z3V0gxNW9KQk5sQTJ5NlhrbXBaOHlQM0Z0UkpuYUZXRkozVUt2VkFpWjdVNDZXdHVncS1MSXo0QkxJVUpsaUt5X2xoaXljRlRFYlFldDV1QnhNNmVOS19oRVdQb3kwQkEyNTRqX2pvVmtOTnhMOG04bnMwZlZlWVVKRlFZaHNKcXBubS1KanlxaDJUeFNrMkp1THEzZzAtQzVHalZlazdNb09sbk9UcFRR?oc=5",
    "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZW02ZDRhM0ZReXpZNVRQQ2lyV0hSLWw3cVlwUlVMQkxiX19uY1M1SjN1SVd6bEUzVmplTTBHLVB6c1BMaHRrUHpFbjJfYXdDRTh3UWdSaGhOZFVjdE5hR0ktMVNWMmVhZlppSkdHQ2c2SEtmaW1PQnNXcTlGOGhCMjhXRkxkNjRjM1J0MFYyNVJKMmZtRU1iWjY4azZYdXBVNEE4QzFNOFh6dnRsMUZOdU44ZUw0VGxVck1VWkpEX2JSMUdQU2NIdjhLQmhJMERGcjJDNFlaOThiN2pPSE0yeWJpNGluRERPbk5HcUFjWUMzSDQyYXBqZnlnZVhWY1JucUVr?oc=5",
    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HN1JYdU5sSFhLaFRqcGt2cGZJWEd3cDlMX0hLM0VVd0VoSmlnY2RIVXRyWlNIZjJkcTlHYnhjX0JNamoyNmFJSGhmYTBPeVRaaDNSNVlueTl0anJzU1kwWWVaLVdOemNIYkE?oc=5",
    "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNmFGNUxtMzlCOEIybk5vSzNfeUNCbG53eV9HX1llQ08xbVZNdzdROWF0dWZmNGFzQ3hKVmVnWjZfQlFQLW5iX0ZTSU5EbEdXSWlPcUlLd2FoeWtoQW1VMkt1c0ZjMkZPSzNJS3B6YmtuWU9sMFl4QWJBRkZxbndWRERpZjZkellRel9FUXp0eGVkbnBoTS1CNThvZjM4amJVa00zZnlfRzdmaV83aXM1Q1c0VWRBbUlPczNFeEM0YmdJMkhWNnduTE44dXozRFpUYnR0QVFIUmpUcWs2bmdQbmZqTEZ3UEd4NUNmbkFOd3ZwdnhVVm1oRElXSFRURkhxX3Fvczg2Qncwdk1JTGdFUmJ6MDN3Z0xNanhvRDdZbEFZVGfSAagCQVVfeXFMTUdBanViZklOa0FWZXAzLVUtcjJNaHZtaEd4UW5hZ1B4Q1QybFNtWGJxbUZXYWExbk9RcThmREV4VnBhLUpVdzE0ZWZsTTlLRlhKNFQwaEJTNkpMUDAyRTBiaFhRNExjQzlQY2xrZEp4MmFWRHJBMFdUcExNTFdXZE8wZEFQazlBQUp3eUFSQkRqRnAyS0o3aFFWMHptblRjY1FHc09CTjdZTG5jN3hLTlZ5bkxaWV9HNVB0NnBzU2pIYUlsdG5iT0pXLU9lNlZHc0pNazRHelM4ZzIzWUlaZ2owY3VnalZPamROLWN3WWNycHczcGZpSlZRMlV3clNPNUhLSElQYXNST0hpVWVsYWVuSjIwUXhGNGVXekM4WEZuV0hWZTBabHU?oc=5",
@@ -1427,7 +1425,9 @@
    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoazNwVUhWcFpvVVV2N1BjTFJYNHotNFRVR0QwOUY3Rl9NVXB0VU9qWmNCcy1ocmhhSGgtc2J1X2lXa3NTN2h3bXNZUWxPZV84RjNwOWU1Nlp0QzhrNFVXZVdBSllTaWxiZnlXd0xiVWhNbVpPNE11cUVn?oc=5",
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQME1FbUZsU1JqN1k3Y2JpUEVEZ25SaHNQaEU1MlhFQl9uaEJrQUwzQWUxM1FzWXNkaEExNGtDOUpuZ2hlVmRZVEx3dFByYTRYblN0TktBSjlYam54SkRaV0NlS3ZvQzNwSi1qNVRqUThIeEdwTllxSDg1ckpld0p3UjlFTGo?oc=5",
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU44Y09TV0dOUG1Fc1NHaDNoaDh3NEhZYUx3bTE0QTNwYjNJZVdXZEZ5cGE4YmJKT2E0dEthazdHbnJtZ0ZfWE5hZjdnWkFFZ3psdkNoWmYxZ2JMYzJadkhzcXhqMk42WDZZaHVYeG1sc0dkRzFNM2dTeG1CN3VJYnVaN3VlVm1jSUNGQ3ZlX09EOVh3ZTZmUjRyVktVZDBEYmx0WnM5UXk?oc=5",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjUtZDE2cnBaQ1NGRENPenVfbmdsWjN0bFlMVHozeHE3NTUxUHlyQ2JwcFJYaTF6Q2NMM0tGb3JaRjF0RHV5X084NDdvaDFHTXc3LXMzRlVJT0JBUWtWbmxqNTU1MnBxQUNSLUp2Vm9sWUVybk5PT0FtbngtRjdxeWFCaU9Rdl9pMVVESEpn?oc=5"
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjUtZDE2cnBaQ1NGRENPenVfbmdsWjN0bFlMVHozeHE3NTUxUHlyQ2JwcFJYaTF6Q2NMM0tGb3JaRjF0RHV5X084NDdvaDFHTXc3LXMzRlVJT0JBUWtWbmxqNTU1MnBxQUNSLUp2Vm9sWUVybk5PT0FtbngtRjdxeWFCaU9Rdl9pMVVESEpn?oc=5",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGR5cGlvY0QtMWc4cVdjd2lmeElCV1o0S1laOV9oVDFZMmgzb1UxdVNTVnBBbW8xdkpqaW8tQUhZNlZPbEZINDlzYzJnWDZzMllrRi04U3FYQXNwbWV0ai1VRWlac3djX0Q2dWFpUmRoS3JjcVZhUzFaUGVMYW9GVHFMTzNHVlBrZGY5NHYySkRnSXBXS3BPVGlQVGhMU1Y5eF9uN01VTmRiNzRtWGc?oc=5",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnVEWWoxbEFwOFROVjhOemV1cHZDVFZBbUQtTUZzODlrWlFCV3E5S1VVY0dBUGx1bXEtSkM0OHRvNGtEVG14N3kwbjk1VVhHQTAtTTJ0TXNZdXJiOG15bzJEcmM0Tm5NcmlZYkhxdHpsbEFTbXJGa0FXaGpTazZQR2VsYzFqUWM5YW9LUFhrOA?oc=5"
   ],
   "titles": [
    {
@@ -1835,7 +1835,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T22:07:41+00:00",
+   "last_seen": "2026-12-23T22:40:11+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -4530,7 +4530,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-23T22:07:41+00:00",
+   "last_seen": "2026-12-23T22:40:11+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -4556,7 +4556,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-23T22:07:41+00:00",
+   "last_seen": "2026-12-23T22:40:11+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4582,7 +4582,7 @@
    "first_seen": "2026-12-01T18:32:57+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
    "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-23T22:07:41+00:00",
+   "last_seen": "2026-12-23T22:40:11+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-01T17:31:22+00:00",
    "posted_kind": "listed",
@@ -27443,7 +27443,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27806,7 +27806,7 @@
    "pages": {}
   },
   "LinkedIn Wintathon / CoachIn (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUlNmNGdUN1o2M0VoMHVydFk2cFd0NnhIUTQ4LTdLZmpscURkVG1OSVpQbWw4ajI1NnV4U0pPN2VfWE9ha2ZObmxEOFZHVzhlQ3o5T0hnRHhmdURDQVZpYWdLUHFsd0dPcmdLS0lURXBLQWhjcjItZUtsaDFaUHFjS3ctWVJsanVORjhxUG9jM0l6Wnh5ZFJLUERLMUxJaHFqdzdOdnVTUExoZlZ1bkhsV0d1eGhkMHNzUFk5YWh5U1VKUlFRdG0tWjA0NXZ1bGI0dTk0?oc=5",
@@ -28034,7 +28034,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28450,7 +28450,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T18:33:00+00:00",
   "2026-12-19T19:05:21+00:00",
   "2026-12-19T19:35:51+00:00",
   "2026-12-19T19:37:25+00:00",
@@ -28749,7 +28748,8 @@
   "2026-12-23T21:02:48+00:00",
   "2026-12-23T21:04:13+00:00",
   "2026-12-23T21:36:05+00:00",
-  "2026-12-23T22:07:41+00:00"
+  "2026-12-23T22:07:41+00:00",
+  "2026-12-23T22:40:11+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

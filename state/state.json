@@ -1825,7 +1825,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T01:39:13+00:00",
+   "last_seen": "2026-12-23T02:19:08+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2503,12 +2503,14 @@
    "alerted_at": "2026-12-22T09:52:26+00:00",
    "apply_url": "https://www.linkedin.com/jobs/view/4504431436/",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "BiteSpeed",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-22T19:44:47+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T07:47:38+00:00",
@@ -2947,13 +2949,15 @@
   "id:https://interndoor.com/jobs/datacultr-trainee-engineer-mern-stack-4504451453": {
    "apply_url": "https://www.linkedin.com/jobs/view/4504451453/",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "Datacultr",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-22T13:44:17+00:00",
    "id": "id:https://interndoor.com/jobs/datacultr-trainee-engineer-mern-stack-4504451453",
-   "last_seen": "2026-12-23T01:39:13+00:00",
+   "last_checked": "2026-12-23T02:51:04+00:00",
+   "last_seen": "2026-12-23T02:19:08+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T12:29:19+00:00",
    "posted_kind": "listed",
@@ -3208,12 +3212,14 @@
   "id:https://interndoor.com/jobs/emerson-intern-power-greenfield-4478762154": {
    "apply_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26015884?ref=interndoor",
    "baseline": false,
+   "closed_strikes": 1,
    "company": "Emerson",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-22T06:10:03+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-power-greenfield-4478762154",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-22T09:57:30+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-22T00:00:00+00:00",
@@ -3258,12 +3264,14 @@
   "id:https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444": {
    "apply_url": "https://www.linkedin.com/jobs/view/4504431444/",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "eSec Forte\u00ae Technologies",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-22T09:52:26+00:00",
    "id": "id:https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-22T19:44:47+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-22T07:50:26+00:00",
@@ -4560,13 +4568,15 @@
   "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214": {
    "apply_url": "https://click.appcast.io/t/zOmJacDPOnzamH4x70iK3Isr9sqyQz-DwnnFT9Hso0i-qQnGnPH-49nog6DjTqt0?source=interndoor&ref=interndoor",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "Johnson Controls",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
-   "last_seen": "2026-12-23T01:39:13+00:00",
+   "last_checked": "2026-12-23T02:51:04+00:00",
+   "last_seen": "2026-12-23T02:19:08+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -5007,13 +5017,15 @@
   "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454": {
    "apply_url": "https://careers.micron.com/careers/job/44273994?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "Micron Technology",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-22T13:44:17+00:00",
    "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454",
-   "last_seen": "2026-12-23T01:39:13+00:00",
+   "last_checked": "2026-12-23T02:51:04+00:00",
+   "last_seen": "2026-12-23T02:19:08+00:00",
    "location": "Gujarat, India",
    "posted": "2026-12-22T12:44:27+00:00",
    "posted_kind": "listed",
@@ -6498,12 +6510,14 @@
    "alerted_at": "2026-12-22T12:41:18+00:00",
    "apply_url": "https://careers.synopsys.com/job/-/-/44408/104880639792?ref=interndoor",
    "baseline": false,
+   "closed_strikes": 1,
    "company": "Synopsys Inc",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-22T12:41:18+00:00",
    "id": "id:https://interndoor.com/jobs/synopsys-inc-summer-intern-technical-engineering-2027-4505180494",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-22T14:54:41+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T11:40:11+00:00",
@@ -7100,13 +7114,15 @@
   "id:https://interndoor.com/jobs/yash-technologies-trainee-ai-job-4504465736": {
    "apply_url": "https://careers.yash.com/job/Bangalore-Trainee-AI-Job-KA/1372004066/?utm_source=interndoor&utm_medium=referrer&ref=interndoor",
    "baseline": false,
+   "closed_strikes": 0,
    "company": "YASH Technologies",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-22T17:30:35+00:00",
    "id": "id:https://interndoor.com/jobs/yash-technologies-trainee-ai-job-4504465736",
-   "last_seen": "2026-12-23T01:39:13+00:00",
+   "last_checked": "2026-12-23T02:51:04+00:00",
+   "last_seen": "2026-12-23T02:19:08+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T16:07:16+00:00",
    "posted_kind": "listed",
@@ -11987,12 +12003,14 @@
   },
   "li:4497508376": {
    "baseline": false,
+   "closed_strikes": 0,
    "company": "College KakshA",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T09:45:08+00:00",
    "id": "li:4497508376",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-04T09:45:08+00:00",
    "location": "India",
    "posted": "2026-12-04T09:24:09+00:00",
@@ -12009,12 +12027,14 @@
   },
   "li:4497508923": {
    "baseline": false,
+   "closed_strikes": 1,
    "company": "Iceil Stretch Ceilings",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T12:35:41+00:00",
    "id": "li:4497508923",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-04T13:26:39+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-04T12:26:43+00:00",
@@ -12031,12 +12051,14 @@
   },
   "li:4497510209": {
    "baseline": false,
+   "closed_strikes": 1,
    "company": "JobSPhere",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T08:18:51+00:00",
    "id": "li:4497510209",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-04T08:46:40+00:00",
    "location": "India",
    "posted": "2026-12-04T08:01:53+00:00",
@@ -12054,12 +12076,14 @@
   "li:4497511314": {
    "alerted_at": "2026-12-04T09:19:09+00:00",
    "baseline": false,
+   "closed_strikes": 1,
    "company": "Digitalyoushop AI",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T09:19:09+00:00",
    "id": "li:4497511314",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-04T09:19:09+00:00",
    "location": "Nagpur, Maharashtra, India",
    "posted": "2026-12-04T09:16:16+00:00",
@@ -12077,12 +12101,14 @@
   "li:4497511990": {
    "alerted_at": "2026-12-04T12:22:50+00:00",
    "baseline": false,
+   "closed_strikes": 1,
    "company": "HYBRID STUDIO",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T12:22:50+00:00",
    "id": "li:4497511990",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-04T12:35:41+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-04T12:20:53+00:00",
@@ -12100,12 +12126,14 @@
   "li:4497514023": {
    "alerted_at": "2026-12-04T08:46:40+00:00",
    "baseline": false,
+   "closed_strikes": 1,
    "company": "ThinkNovaa",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T08:46:40+00:00",
    "id": "li:4497514023",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-04T09:32:00+00:00",
    "location": "India",
    "posted": "2026-12-04T08:31:41+00:00",
@@ -12122,12 +12150,14 @@
   },
   "li:4497515908": {
    "baseline": false,
+   "closed_strikes": 1,
    "company": "ThinkNovaa",
    "deadline": "",
    "desc": "",
    "elite": false,
    "first_seen": "2026-12-04T13:45:44+00:00",
    "id": "li:4497515908",
+   "last_checked": "2026-12-23T02:51:04+00:00",
    "last_seen": "2026-12-04T14:07:02+00:00",
    "location": "India",
    "posted": "2026-12-04T13:39:46+00:00",
@@ -27517,7 +27547,7 @@
    "watch": ""
   }
  },
- "last_digest": "2026-12-22",
+ "last_digest": "2026-12-23",
  "learned": {
   "ashby": [
    "oaknorth",
@@ -27584,7 +27614,7 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27596,7 +27626,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -27738,7 +27768,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -27780,7 +27810,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -27991,7 +28021,8 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE55WHByQ1kxanBoNkdJbTR5cTBJVlNQdDlKSzVYMGxBLWNGNTlva3o2Rk9iZVRnc2xPNl9ZN0RuNlBtMWZ6VDNoOEdPOTB3SEFWWnNZNGI2blQwdlFhbmpfdUR0ZUlXREl6RV9pZWdpVVAwR1hadVdRYg?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDZzbDc3QmE4S3FoejBPemRVUzhvdEdFSWp3dFFSbWVUUk9JeDBrX3RZQmFvNy15aXNBZ1VleUZwbUFfLS1jdXJzRS0wOWNEcE9BNEd2ZllOYmlGaUFWek9rSS1IejZTdDRab2M4SDRLcXlZSS1aSDd6ZE5xLW1nSm1RUFRMZjR0bnYzdlN6aUtYejhUVncySlgydjRLVkk?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUMxM2taZWI2TVY4N01tV1RqLVEtUnNmdjBuaXp4SzBObFFTMnFueFdiSVZWTmdRM1k3Z1VQTVA2SHQ2SFlCZ3hjeEhVSnhDVXFMQ2xlYnFMbHpDWkJxUWt4Ql8wTmdweTZXWU1oY1pkM2MtalhTNXhpNVN5TXRvZHpfb2RTVHBlVEZacWdlWkNpNWpMRmVPbHlLVkhqUWs3bUI2OGRabnE1cUhfakE0RjNDZGl0amFFRUtWOS1R?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZGxUdTU4Zm9Fc1pNckwwLTdWZU1NTHF0WmthNjdLY3JxeFozTzlyZjczQnlKaWprQmt1UnRPRjh3ZXItcks2TEt4R0F4dlpSUHZQQmdwRG5Qd2VRcGEtdkE4TkhTZzZvOWt2SGlteXFxTTVOWDNIRmxRQmNOM3VMRTh2QkRES2lnVmRGZ0ZlLTFjdTVDaE9NQjJwRndDMXRV?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZGxUdTU4Zm9Fc1pNckwwLTdWZU1NTHF0WmthNjdLY3JxeFozTzlyZjczQnlKaWprQmt1UnRPRjh3ZXItcks2TEt4R0F4dlpSUHZQQmdwRG5Qd2VRcGEtdkE4TkhTZzZvOWt2SGlteXFxTTVOWDNIRmxRQmNOM3VMRTh2QkRES2lnVmRGZ0ZlLTFjdTVDaE9NQjJwRndDMXRV?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NcThRNF9oaVAyUFp2N2t2ZmVKOHpPa1UxUFZ0LW5tOHV5Nlp4VXBKZXYydDRhTlpOOC1oRFB0V0paR3huOUlBUkdtbnFENzRxVXdYNnR3?oc=5"
    ],
    "pages": {}
   },
@@ -28256,7 +28287,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28679,10 +28710,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T01:22:10+00:00",
-  "2026-12-19T01:51:06+00:00",
-  "2026-12-19T01:52:32+00:00",
-  "2026-12-19T01:53:58+00:00",
   "2026-12-19T01:55:24+00:00",
   "2026-12-19T05:38:58+00:00",
   "2026-12-19T05:41:25+00:00",
@@ -28978,7 +29005,11 @@
   "2026-12-23T00:03:10+00:00",
   "2026-12-23T00:35:30+00:00",
   "2026-12-23T01:07:24+00:00",
-  "2026-12-23T01:39:13+00:00"
+  "2026-12-23T01:39:13+00:00",
+  "2026-12-23T02:06:02+00:00",
+  "2026-12-23T02:07:33+00:00",
+  "2026-12-23T02:09:02+00:00",
+  "2026-12-23T02:19:08+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

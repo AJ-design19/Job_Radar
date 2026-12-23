@@ -1,12 +1,12 @@
 @AJ-design19
 
-# Job Radar daily report - 22 Dec 2026
-**458 companies** hiring interns · 804 open roles · 4 new in 24h · 0 closed in 24h
+# Job Radar daily report - 23 Dec 2026
+**461 companies** hiring interns · 810 open roles · 9 new in 24h · 2 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
+  - [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.linkedin.com/jobs/view/4498393620) · Bengaluru, Karnataka, India · posted 10 Dec 2026, 01:52 PM IST
   - [Customer Solutions Engineering Intern](https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620) · Bengaluru, Karnataka, India · posted 10 Dec 2026, 01:52 PM IST
-  - [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) · Bengaluru, Karnataka, India · posted 10 Dec 2026
 - **Microsoft**: 3 open
   - [Applied Sciences Intern](https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519) · Multiple Locations, Multiple Locations, India · posted 23 Nov 2026, 11:53 AM IST
   - [Research Science Intern](https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637) · Bangalore, Karnataka, India · posted 02 Dec 2026, 03:30 PM IST
@@ -38,16 +38,26 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) · ×2 listings - Cloudsek · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 last updated 21 Dec 2026, 01:47 PM IST · detected 21 Dec 2026, 03:45 PM IST
-- [Automation Intern](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412) - Micron Technology · Sanand - 303A - AT/SSD/MOD, India · **5/10**
-  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 04:18 PM IST
-- [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
-- [Research Intern - Electrical Systems](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913) - GE Vernova · Bengaluru · **4/10**
-  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 11:32 AM IST
+- [Cybersecurity Intern – Product & AI Security](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) - PayPal · Bangalore, Karnataka, India · **8/10**
+  - 🕒 posted 22 Dec 2026 · detected 22 Dec 2026, 05:38 PM IST · 🔔 alert sent 22 Dec 2026, 05:38 PM IST
+- [AI APM Intern](https://www.linkedin.com/jobs/view/4504431436/) · [listing](https://interndoor.com/jobs/bitespeed-ai-apm-intern-4504431436) - BiteSpeed · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 22 Dec 2026, 01:17 PM IST · detected 22 Dec 2026, 03:22 PM IST · 🔔 alert sent 22 Dec 2026, 03:22 PM IST
+- [Summer Intern Technical-Engineering | 2027](https://careers.synopsys.com/job/-/-/44408/104880639792?ref=interndoor) · [listing](https://interndoor.com/jobs/synopsys-inc-summer-intern-technical-engineering-2027-4505180494) - Synopsys Inc · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 22 Dec 2026, 05:10 PM IST · detected 22 Dec 2026, 06:11 PM IST · 🔔 alert sent 22 Dec 2026, 06:11 PM IST
+- [Intern](https://click.appcast.io/t/zOmJacDPOnzamH4x70iK3Isr9sqyQz-DwnnFT9Hso0i-qQnGnPH-49nog6DjTqt0?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/johnson-controls-intern-4503558214) - Johnson Controls · Pune/Pimpri-Chinchwad Area · **5/10**
+  - 🕒 posted 23 Dec 2026, 04:48 AM IST · detected 23 Dec 2026, 05:25 AM IST
+- [Automation Intern](https://careers.micron.com/careers/job/44273994?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454) · ×2 listings - Micron Technology · Gujarat, India · **5/10**
+  - 🕒 posted 22 Dec 2026, 06:14 PM IST · detected 22 Dec 2026, 07:14 PM IST
+- [AI Trainee](https://careers.yash.com/job/Bangalore-Trainee-AI-Job-KA/1372004066/?utm_source=interndoor&utm_medium=referrer&ref=interndoor) · [listing](https://interndoor.com/jobs/yash-technologies-trainee-ai-job-4504465736) - YASH Technologies · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 22 Dec 2026, 09:37 PM IST · detected 22 Dec 2026, 11:00 PM IST
+- [MERN Stack Trainee Engineer](https://www.linkedin.com/jobs/view/4504451453/) · [listing](https://interndoor.com/jobs/datacultr-trainee-engineer-mern-stack-4504451453) - Datacultr · Gurugram, Haryana, India · **4/10**
+  - 🕒 posted 22 Dec 2026, 05:59 PM IST · detected 22 Dec 2026, 07:14 PM IST
+- [Power Greenfield Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26015884?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-power-greenfield-4478762154) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
+  - 🕒 posted 22 Dec 2026, 05:30 AM IST · detected 22 Dec 2026, 11:40 AM IST
+- [IAM Intern](https://www.linkedin.com/jobs/view/4504431444/) · [listing](https://interndoor.com/jobs/esec-forte-technologies-intern-iam-4504431444) - eSec Forte® Technologies · Gurugram, Haryana, India · **4/10**
+  - 🕒 posted 22 Dec 2026, 01:20 PM IST · detected 22 Dec 2026, 03:22 PM IST
 
-## 🏢 Companies hiring interns right now (458)
+## 🏢 Companies hiring interns right now (461)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -414,8 +424,8 @@
 
 <details><summary><b>Micron Technology</b> (6)</summary>
 
-- [Automation Intern](https://careers.micron.com/careers/job/44273937?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-4499786339) - Micron Technology · Gujarat, India · **5/10**
-  - 🕒 posted 11 Dec 2026, 05:59 AM IST · detected 11 Dec 2026, 06:35 AM IST
+- [Automation Intern](https://careers.micron.com/careers/job/44273994?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454) · ×2 listings - Micron Technology · Gujarat, India · **5/10**
+  - 🕒 posted 22 Dec 2026, 06:14 PM IST · detected 22 Dec 2026, 07:14 PM IST
 - [Automation Intern](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412) - Micron Technology · Sanand - 303A - AT/SSD/MOD, India · **5/10**
   - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 04:18 PM IST
 - [Intern](https://careers.micron.com/careers/job/43751444?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-4479138995) - Micron Technology · Bengaluru, Karnataka, India · **5/10**
@@ -523,6 +533,21 @@
 
 </details>
 
+<details><summary><b>PayPal</b> (5)</summary>
+
+- [Cybersecurity Intern – Product & AI Security](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) - PayPal · Bangalore, Karnataka, India · **8/10**
+  - 🕒 posted 22 Dec 2026 · detected 22 Dec 2026, 05:38 PM IST · 🔔 alert sent 22 Dec 2026, 05:38 PM IST
+- [Software Engineer Intern](https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-software-engineer-intern-ats-eightfold-paypal-eightfold-ai-274923210258) - PayPal · Bangalore, Karnataka, India · **7/10**
+  - 🕒 posted 04 Dec 2026, 05:30 AM IST · detected 04 Dec 2026, 05:46 PM IST
+- [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) - PayPal · 2 Locations, Bangalore Karnataka India · **7/10**
+  - 🕒 posted 10 Nov 2026 · detected 14 Nov 2026, 08:45 AM IST · 🔔 alert sent 14 Nov 2026, 08:45 AM IST
+- [Software Engineer Intern](https://www.linkedin.com/jobs/view/4498535352) - PayPal · Bengaluru, Karnataka, India · **7/10**
+  - 🕒 posted 04 Dec 2026, 06:11 PM IST · detected 04 Dec 2026, 06:37 PM IST
+- [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) · ×2 listings - PayPal · Chennai, Tamil Nadu, India · **7/10**
+  - 🕒 posted 15 Dec 2026 · detected 17 Dec 2026, 07:59 PM IST
+
+</details>
+
 <details><summary><b>Qualcomm</b> (5)</summary>
 
 - [Software Engineering Intern](https://careers.qualcomm.com/careers/job/446719785836?hl=en-US&utm_source=interndoor&domain=qualcomm.com&source=APPLICANT_SOURCE-6-2&ref=interndoor) · [listing](https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453) - Qualcomm · Greater Hyderabad Area · **8/10**
@@ -574,40 +599,6 @@
   - 🕒 posted 07 Dec 2026, 05:17 PM IST · detected 07 Dec 2026, 07:19 PM IST
 - [Baker Tilly One - TDIO Intern - DevOps Engineering](https://www.linkedin.com/jobs/view/4496448643) - Baker Tilly US · Bengaluru East, Karnataka, India · **5/10**
   - 🕒 posted 07 Dec 2026, 04:12 PM IST · detected 07 Dec 2026, 04:27 PM IST
-- [Platform Infrastructure Intern](https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/IND-KA-Bangalore---Cherry-Hills/Baker-Tilly-One---TDIO-Intern---Platform-Infrastructure_JR109263?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-tdio-intern-platform-infrastructure-4496462132) - Baker Tilly US · Bengaluru East, Karnataka, India · **4/10**
-  - 🕒 posted 07 Dec 2026, 05:20 PM IST · detected 07 Dec 2026, 07:19 PM IST
-
-</details>
-
-<details><summary><b>Fox Corporation</b> (4)</summary>
-
-- [AI/ML Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034395?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-ai-ml-engineer-4496706440) - Fox Corporation · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 01 Dec 2026, 03:48 PM IST · detected 01 Dec 2026, 05:04 PM IST · 🔔 alert sent 01 Dec 2026, 05:04 PM IST
-- [Backend & Applied AI Engineering Intern](https://www.foxcareers.com/Search/JobDetail/R50034388?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-backend-and-applied-ai-engineering-4496318854) - Fox Corporation · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 30 Nov 2026, 03:58 PM IST · detected 30 Nov 2026, 04:13 PM IST · 🔔 alert sent 30 Nov 2026, 04:13 PM IST
-- [Android Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034390?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-android-engineer-4496317960) - Fox Corporation · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 30 Nov 2026, 03:57 PM IST · detected 30 Nov 2026, 04:57 PM IST
-- [Web Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034391?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-web-engineer-4496319912) - Fox Corporation · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 30 Nov 2026, 03:57 PM IST · detected 30 Nov 2026, 04:13 PM IST
-
-</details>
-
-<details><summary><b>Krunalkumar Shah</b> (4)</summary>
-
-- [Python Developer Intern](https://www.linkedin.com/jobs/view/4496195456) - Krunalkumar Shah · India · **5/10**
-  - 🕒 posted 06 Dec 2026, 12:53 PM IST · detected 06 Dec 2026, 01:00 PM IST
-- [Python Automation Intern](https://www.linkedin.com/jobs/view/4499142407) - Krunalkumar Shah · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 04:06 PM IST · detected 11 Dec 2026, 04:22 PM IST
-- [Product Engineer Intern](https://www.linkedin.com/jobs/view/4499535976) - Krunalkumar Shah · India · **5/10**
-  - 🕒 posted 12 Dec 2026, 02:31 PM IST · detected 12 Dec 2026, 02:40 PM IST
-- [Game Developer Intern](https://www.linkedin.com/jobs/view/4499968017) - Krunalkumar Shah · Gujarat, India · **4/10**
-  - 🕒 posted 14 Dec 2026, 02:25 PM IST · detected 14 Dec 2026, 02:34 PM IST
-
-</details>
-
-<details><summary><b>Labcorp</b> (4)</summary>
-
-- [Data Analyst Intern](https://careers.labcorp.com/intern-associate-data-analyst/job/2638244?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514) - Labcorp · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 D
+- [Platform Infrastructure Intern](https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/IND-KA-Bangalore---Cherry-Hills/Baker-Tilly-One---TDIO-Intern---Platform-Infrastructure_JR109263?source
 
 _(shortened for GitHub; full report in reports/latest.md)_

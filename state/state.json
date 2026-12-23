@@ -1798,7 +1798,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T16:11:47+00:00",
+   "last_seen": "2026-12-23T16:43:38+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3103,33 +3103,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/electronic-arts-ea-software-engineering-intern-4492386861": {
-   "alerted_at": "2026-11-23T11:35:44+00:00",
-   "apply_url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineering-Intern/216554?source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Electronic Arts (EA)",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T11:35:44+00:00",
-   "id": "id:https://interndoor.com/jobs/electronic-arts-ea-software-engineering-intern-4492386861",
-   "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-11-23T16:15:59+00:00",
-   "location": "Hyderabad, Telangana, India",
-   "posted": "2026-11-23T10:36:46+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 7,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Engineering Intern",
-   "url": "https://interndoor.com/jobs/electronic-arts-ea-software-engineering-intern-4492386861",
-   "verifiable": false,
-   "watch": ""
-  },
   "id:https://interndoor.com/jobs/eli-lilly-and-company-goso-intern-4499283512": {
    "apply_url": "https://careers.lilly.com/us/en/job/LILLUSR111209EXTERNALENUS/GOSO-Intern?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor",
    "baseline": false,
@@ -4119,32 +4092,6 @@
    "stipend_inr_month": null,
    "title": "Android HMI Development Internship",
    "url": "https://interndoor.com/jobs/harman-india-internship-android-hmi-development-4492605365",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/honeywell-technologies-intern-bach-data-engineering-4483553776": {
-   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/162258/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Honeywell Technologies",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-16T22:02:38+00:00",
-   "id": "id:https://interndoor.com/jobs/honeywell-technologies-intern-bach-data-engineering-4483553776",
-   "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-11-23T16:15:59+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-16T21:49:38+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Data Engineering Intern",
-   "url": "https://interndoor.com/jobs/honeywell-technologies-intern-bach-data-engineering-4483553776",
    "verifiable": false,
    "watch": ""
   },
@@ -27364,7 +27311,7 @@
  },
  "programs": {
   "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TUjRzR0tzSVdPWlpTUW56ZWlrYV9VdlRRN0dIbktnYU82bXhKQ1RGNTBJTXp3WmxzLWxj?oc=5"
@@ -28494,7 +28441,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T13:39:34+00:00",
   "2026-12-19T13:47:56+00:00",
   "2026-12-19T17:24:33+00:00",
   "2026-12-19T17:26:50+00:00",
@@ -28793,7 +28739,8 @@
   "2026-12-23T15:07:09+00:00",
   "2026-12-23T15:08:34+00:00",
   "2026-12-23T15:40:18+00:00",
-  "2026-12-23T16:11:47+00:00"
+  "2026-12-23T16:11:47+00:00",
+  "2026-12-23T16:43:38+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

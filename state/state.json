@@ -1826,7 +1826,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T17:21:00+00:00",
+   "last_seen": "2026-12-23T17:54:15+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -27372,7 +27372,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28065,7 +28065,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28469,7 +28469,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T17:30:19+00:00",
   "2026-12-19T18:01:30+00:00",
   "2026-12-19T18:33:00+00:00",
   "2026-12-19T19:05:21+00:00",
@@ -28768,7 +28767,8 @@
   "2026-12-23T17:11:58+00:00",
   "2026-12-23T17:13:24+00:00",
   "2026-12-23T17:14:51+00:00",
-  "2026-12-23T17:21:00+00:00"
+  "2026-12-23T17:21:00+00:00",
+  "2026-12-23T17:54:15+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

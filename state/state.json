@@ -1822,7 +1822,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T12:27:35+00:00",
+   "last_seen": "2026-12-23T13:00:01+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -4182,7 +4182,7 @@
    "elite": false,
    "first_seen": "2026-12-23T10:30:03+00:00",
    "id": "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-ai-4484050988",
-   "last_seen": "2026-12-23T12:27:35+00:00",
+   "last_seen": "2026-12-23T13:00:01+00:00",
    "location": "Pune, Maharashtra, India",
    "posted": "2026-12-23T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4598,7 +4598,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-23T12:27:35+00:00",
+   "last_seen": "2026-12-23T13:00:01+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -4929,32 +4929,6 @@
    "stipend_inr_month": null,
    "title": "IT Infrastructure Intern",
    "url": "https://interndoor.com/jobs/magna-international-intern-it-infrastructure-and-engineering-4502632080",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/menstrupedia-intern-laravel-developer-4492377762": {
-   "apply_url": "https://www.linkedin.com/jobs/view/4492377762/",
-   "baseline": false,
-   "closed_strikes": 1,
-   "company": "Menstrupedia",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T09:21:44+00:00",
-   "id": "id:https://interndoor.com/jobs/menstrupedia-intern-laravel-developer-4492377762",
-   "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-11-23T12:55:44+00:00",
-   "location": "Ahmedabad, Gujarat, India",
-   "posted": "2026-11-23T08:04:58+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Laravel Developer Intern",
-   "url": "https://interndoor.com/jobs/menstrupedia-intern-laravel-developer-4492377762",
    "verifiable": false,
    "watch": ""
   },
@@ -27479,7 +27453,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -27536,13 +27510,13 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27557,7 +27531,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28041,7 +28015,7 @@
    "pages": {}
   },
   "Morgan Stanley Code to Give": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28128,7 +28102,7 @@
    "pages": {}
   },
   "TCS CodeVita": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28164,7 +28138,7 @@
    "pages": {}
   },
   "Walmart Sparkathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28568,7 +28542,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T09:06:49+00:00",
   "2026-12-19T09:39:16+00:00",
   "2026-12-19T10:10:47+00:00",
   "2026-12-19T11:29:08+00:00",
@@ -28867,7 +28840,8 @@
   "2026-12-23T11:53:46+00:00",
   "2026-12-23T11:55:15+00:00",
   "2026-12-23T11:56:40+00:00",
-  "2026-12-23T12:27:35+00:00"
+  "2026-12-23T12:27:35+00:00",
+  "2026-12-23T13:00:01+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

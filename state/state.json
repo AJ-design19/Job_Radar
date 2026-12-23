@@ -826,9 +826,6 @@
   "day": "2026-12-23",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PWFpVZV9BMVZjUnRETU04ZzlZWXZ3QnpJLVJuODFOWW16OGhVTmcxb1pCaFhIeVpndGhnN1BNREFTY2dEN2ZiWWVYNEdBSTIwc3Iwa18tTW91LUhBQWxfRGlSTC1NWWl1LVQwQ3NGYm4yVlpZckE?oc=5",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tR2ZSNnE4ZXBVYTA3bXY1cmROamlWOE9fNjVacDVNY0xEdkE4dHlJUVppWXBRUUttX3poT3NhU1VhLWhPQ0pGUHR5TDM3UFZhUzd3M0t4UmdvSUxvQ2dYZjhDUWpiVUJhZEpGeGstemZuN1J4M0E?oc=5",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LTXZkSEc1cU1GUGp0QmZ5N0g1U1YteVZGYWhIZy0yUVNKdkQ5LW9yWFREeG5YOWZ5UHFqdGYwNjJhMHRIOXJxcERwVWdyWHR4UnBYUWVObmpiOG04eG1Ic0dLb3NsMm4xLTNOYg?oc=5",
    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVoyZ0ZhVzRpRFB3STBINHYxLW9Qdl9XdjNfVlFnZHZnU0VHYTBKZ1VvNExVMDNEMzk0R0RVdkNhUmxnbWVrYkNRSHRhSV85bG1LQVRBVHhOY0hCTnRqWFJrNEJDVnVRaS1mSTdPcGRod085VlUxRUE5Z0EySGZzT2NxZVdiQ3RVemt0TFZqTHhJYldXRThCcFRLcl9kdk9ZcFhnR3ppaGppY2puR0RzeWotTXN3cXU2b2hhdEdxYWEzMFNDZEZyWS1YWGczYjZmU2JSN29POW1yOXpqMERyTnVwU3A0OFowWGVJ0gHyAUFVX3lxTE9ueTRMQWNKREdwTV9lSVVjSlhvQVBxbjVVYXVRRUh1UzVfSGRmY1h6RlVnNVFZdzM1TVZYY05WTXdyVDJ4MDJhUTlNVjBpMlBEeDllUnBQMzZUdUpHQnVwSzdhdngzY0FVT1djc2hmYWdiMXFMbV9kbW0xeXpIODZ2a3J2aHBVaFFIUlplVkRLX3ZXY1FySmFnbVhSQTlmeGIwck13aXFfdDVtQ0VWN3ZPWXg3ZTlzT2t5X1B5QWFqMXhSek1RWGJiQjlUenVqZUpGU0N1NHkxNHFYLXMzTVFfeWROT0Joc3lObWs5NC0xWVpR?oc=5",
    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVDllcWFrT2dsVjZyWkZKRmlmdTc2a1JYazQ0dW9aNUFtRGx3eHdGelA4QXFTNTlpS2xKam1iZW1oejA1WUZnUDc5NFZmOUpLSm9Od3BQVWtQTHp1bXFmbkFRbGVqZ1VsZGZVdENBZ0lnLTNUS0R1U1NQT2plX2FySkI2dXhuUGo3bEFROVM5QkttOWxfVWtUQjRwN201M3QxNDZMVWNXV0NBaWIwb3gzWkozZEtLV0tkaWliUk95YURGX1BjaHh0NW56dHhYbFVFSndnMnZwb3lFTUnSAeABQVVfeXFMTkdYV3VjcTFYYTQzNFZUUkNtUHV3eHgtbnRDQjJtdTM0R0JRX2ZwSk0xT3QwNUlWQ2pMZVJPVTVIX0kzXzNpakFoc05GOTQwMlBHa09SekhkRHhHMDBrdGVXU1g0Qmd2dXFDMVJQVy1mUHJDd01FX2UwejlGUFpyTy1iYmlmWU5lemNxaVRkdWNfRHNhZ2pBZFhiY1RDWDNfSk0wTGJza0tXS2hOLUljdVo4TFJlVjdXOFF3ZWU0Qm11a0NwV2U4RE5ZSFk3SDB1bno4LUQwUlJ5bS1KaHkwUVM?oc=5",
    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWWhOaXhlcDRNTHpqZ3pjUDVXWGJEYUM1RlBWQXljcHgtTUo5M2taSVp0Z0dBNF9fdlBwWU54dGIwS1dNejR6T2dSaHJmSWpaLXU3RHFNMXBRWExNYXdSbU9pX3BGVG9Kcnc?oc=5",
@@ -1425,7 +1422,10 @@
    "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQMjhya2xZblp6ZmRZaEdaQmpZd2RtN25Za0JzaXBDVWR1Ynh5dldPUFZMVFBvcWg0LTFFUkhBRzBnZVhuc0hqdXhqVVZ4allTdlRmbzExTXpXMG5ZZzFkcEpFa3dqYVFOTFZOMjRuUzUtZEZIYzJCMmRnTVVOMG1Rc2VDOHJ2UnBKLU1rRVpjajFTZDU1al9HSS04bUY1ZWlNdUhyVVFhWkRsMDhSeGhOZncyb0x4cXA1R3V4VTVCWjdSOU1sZlluUDJtcWxZWjhGb3RJcGZvS0hNRWJRQ1Yyd0gxZ1N5c0JPTVpuUTN5eWlOdHd2VHpxbUlWc292X1lodm1qcTc4TzFqcmlieDZ1d0g5b2FSd2ZLNVZNcWZDSHBtQlVHNExyWm9n0gGvAkFVX3lxTE1TVWI1MXRBOVR6Q05TY1ozMmJlWVh1bzVEQXY0OFlmSVpxMTdJMkkySXk4SWhhdnJUWHg5T3UwSW9iQjJubmxveHJVbHkzWDVCRlBYQVRjRGhnSlNjMDJwWGRMd01FbFpZLTlvOEptR01yeko4UmhyQy1DS0t6MUxfSnNzb2h2emRtTkhpZDVOM2NDYTU0ZkZVSGM2OFEtNlV1SThDcC00REhxeERRb1EyeXNwUV9ZTm1tZzJIR3VrUVVYU3YwT2NKdEVQaXpRQ2Z4LUZ5STJpRjZDQmtHZ3ozZk8zblFhZjI4UGZYMkpDZXFTemR4a193WXpsMGkteURjVWhFLWZBdWV2R3g4NUN5clhJX1JsNEdWTHUybnJ5bUNGRk5MV1g5YkdHc1lpUQ?oc=5",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXBoS0poY01Vd3puVkxLVzBUYjAyeEw1NHIzVkNPTmRuQTFyLXBGdEMyVDNQeEVVZXVhRUw5QWd0dy1Bc1lpOVhEVDF2dTBQYlpVSW94UExVX2QycXRVSEJwbkFielNGYmY1VVpRbTFfQnVKYjJ5cFoxYTFCWTFyc3FDajZha00zQ01oSHBIZnVLMmVGSkJ2MQ?oc=5",
    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMnpyUk5rYTNNcGZHVGdCTXpQRFY2dVdHaFRqVlA1MnJIRzBxSEJrWHF3akVxZDJ1VzdPRTV5M1NlaVF4cWdfTTBGbDc4QVFmQmIyWGVJVW55Rkd1Qmw4d3FzZmNsZVZ2OHYtakxpVEpzUFNQSkdxdnFEbzljSE12VUpGd3ItUUIzaWhvZmdJM29Yd0V4UnMxbnAzNWdlNjNlU2Y0WXRMZWM0d2pnRl9TTndKd3NjZFZETjlOMEJ2UFpTVjBYWlczU1ZQeGhGTC1sWmdkd2M4SzhDWEJGbVRJYkZXTkdHdGZGVFBaUWVIRE1NTFZ00gH6AUFVX3lxTFBZWXZkNDB4ZGd2UWYtem11aUJydDctYXY5bVRLZkdZN3BHZ0tNWkMyLTBXVGVOWXVITnRha0FPY1podWJQcGx4SFZoOU9vN29XbnVRTVpLZmVlV3Z3Q3JzZHR4N3g5UFhzUzdaRUIyaV9yWHBVRm85ZnMyajJJMEVQdjVhXzBSU1JDUUNhZHc3cDRKQzl1NUJaLTNBNGIydFN3ZlNGX2toZ3BNSWh5MENsZHlyX3RiUVh0VzBuY1I4c0Y3T3dpU2pNaVBvZ2xhZm4yV2dJb040VWRSNWRWamlnZ21uSjBRLXZLTTh5ZnBlNFJITlVmcGFaakE?oc=5",
-   "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZG9wcDRMQ3pzd1c3Wkh1ZEk4MW52SWJhcW9OVHl2aDY1WEFrdDY4TzNjd2pWcFVNaXhxN3BzYl93TW4tUTlQR2dzdGNPRHdQNDdXd09yS0hsX0N3akhZSHBFenFvUTlHcVVOR0xJS0tiQXNpM0ltQklNTVF4SmJPYUFLOUJXd0tTTzZaMThjM1Nibk1fN2diOVZpTHk4dXhMSTdQU1B6V21zandxc0dtb253RF8yRVdLSHFuSUI5MjAtbUoyb01EUll4MGhQaGR1M0RTRWcwUmdzd19CNGFLaTNzUjNhTThOeF9HMFhiWTFta1lELWU3ZUxWV0ZoTExnSzFta2lB0gGLAkFVX3lxTE5DbVdsdnplTTlCWXp1dS1BeFdyTmVVYS1CNnNNZTQtTVRtVWxkMm9PTHFwUnFfdTB2eXZhMXA0WnhmTjZwOHpTSC1nWlJubHJoSm44dkxWSTdlelVBdHFuYUJySWVvanoxbWRfSEVEUC1GdTNVcm5oOWFOY2NWUHozUnNkRzRoV3lMQXo5dENEYTdxcWUwYjFXaFBjaDFMQXZ5YzdTLV9DT2xaaWhsbE1UckFSbUViRjQ4S0RQX1JqZ2JxbjI0MC02R2p5S3dRRkcxMThXWmdrSHBhZWM5OVNRSWVCeDdJNDAxMnJfY0hxbjBrZW95ZkpJdV9lLUczZUFFVmFLZDhpRXdDRQ?oc=5"
+   "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZG9wcDRMQ3pzd1c3Wkh1ZEk4MW52SWJhcW9OVHl2aDY1WEFrdDY4TzNjd2pWcFVNaXhxN3BzYl93TW4tUTlQR2dzdGNPRHdQNDdXd09yS0hsX0N3akhZSHBFenFvUTlHcVVOR0xJS0tiQXNpM0ltQklNTVF4SmJPYUFLOUJXd0tTTzZaMThjM1Nibk1fN2diOVZpTHk4dXhMSTdQU1B6V21zandxc0dtb253RF8yRVdLSHFuSUI5MjAtbUoyb01EUll4MGhQaGR1M0RTRWcwUmdzd19CNGFLaTNzUjNhTThOeF9HMFhiWTFta1lELWU3ZUxWV0ZoTExnSzFta2lB0gGLAkFVX3lxTE5DbVdsdnplTTlCWXp1dS1BeFdyTmVVYS1CNnNNZTQtTVRtVWxkMm9PTHFwUnFfdTB2eXZhMXA0WnhmTjZwOHpTSC1nWlJubHJoSm44dkxWSTdlelVBdHFuYUJySWVvanoxbWRfSEVEUC1GdTNVcm5oOWFOY2NWUHozUnNkRzRoV3lMQXo5dENEYTdxcWUwYjFXaFBjaDFMQXZ5YzdTLV9DT2xaaWhsbE1UckFSbUViRjQ4S0RQX1JqZ2JxbjI0MC02R2p5S3dRRkcxMThXWmdrSHBhZWM5OVNRSWVCeDdJNDAxMnJfY0hxbjBrZW95ZkpJdV9lLUczZUFFVmFLZDhpRXdDRQ?oc=5",
+   "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeG9mbXdRY3JlX0t4dW9RTFE4QUdoY1dubU50bkk4OE40LTJULUpTM2NTZjBwM0c1UnlLdFdWcU1iNjZQRnF3ZEs0aUxxaklJY1dCdEpSdWoyYnQ0Q0ZEY1JIc3BqeHhXU19LYnUyTmpBMmpuVkFHTzdyTkFoMTBCNU5GdGw2MzBzVnpIR003ZVdZeTlXN0JETF8xNklkOFFRU3VFbEtzamZrZWtyVmVFUUJWeUJLYmFaby1sa216Y25YTWFELVRQNmtCNHhZS3hKV0JZYzlfbEV4bG84ZDg2OWNORW91Q0hKTURqd2t5OUNSUlZGbWtFZkIxX3Bwa1pOUXNxV2ZQRC1vbUFp0gGSAkFVX3lxTE5sUWM2LXoyWVBRbmFVY0gyWUsxR0JMWndRckgxemEzcTJMdXFZR3VhRWFwU2xxWWpBYTBvUE1MLVhrSHlkVjBzRkZlMmYxSHFoVkxBWkxVcjFuRF9Wb2dwcVBFOXloeUJMeWFmcXZSZ2oydHlaRWFlTEw0czJIUzRVRXNsbXBrb3Y1ZlhPWkM1ZkxVcHJHTTRWZDI1UUJrc1VGd1VXaWtJcHUyaktGWDNrSDRoNC1tV0NMTW5KSzA2a3hPZV9EcElWTDI1UDJmN2dXRFZ2bFoydFFFTktvandaY2preURISktUV3d3NXVoRjkwb2lJeDZEZXhrcjJndWwzcWhuMmNCT2NJdTZUbnVzNXc?oc=5",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmsxUTZKLUliSVoyLW00WmlqcE1tRGxrVWxpOWNmRDd5eXFRcG85Nllsbkp2Qzl2ZXd3R29Vb0J5TkpkUG9RWWN6SkJVNk45X1NfcWQ3dmhpdlFzREtIS1ROYkRZZUc2YmVNWnZOY2tZV2lvVlZFenluMUJxX3FBcjhzSGlrYV9sakJ4THdkVGwwLUFER0JmT0laWDZkeTgzQmtUS0dVQ1BRZ0hVR1E?oc=5",
+   "https://news.google.com/rss/articles/CBMixAJBVV95cUxQY0xTVG5BU2tPVXBUVjFoWDFqTUlSc1RWby13T1RlX3BoaUIxSXVrWks5RXEzUkdLSF9RZC05STlRT1RKNlJGcUt2N0pMbEt3bG1mbnB1MWlHd0cxb2Y4VHhtYjFDbzlQUmFVa0E5aDc5d1laVmRtcnZ1cHF1VGtSZG5kblp3M1RXRnRHWm55R3RaZmRZcWNxRXFvcG02cElPX2t4XzRhN3JMQ1pIaVhET0c1elFhS2h5NHpNWHYza2ttVDRvUjYyOFJJT0pLTXVLXy1SMTRNZG9JUEZYZm5rd0NfUVRJdDFrOHppYWxZTktpMDNNMEZOVGpXTGlpejRYRUN1dDhBTDMwSWdkbEVYQ0EwZlRzS1UxS2NEUW1DU0VRZDZNWFpydWY4LVYwZkJINTZwdDItdm1hdWs3RG85M1pMVmrSAfoBQVVfeXFMUFlZdmQ0MHhkZ3ZRZi16bXVpQnJ0Ny1hdjltVEtmR1k3cEdnS01aQzItMFdUZU5ZdUhOdGFrQU9jWmh1YlBwbHhIVmg5T283b1dudVFNWktmZWVXdndDcnNkdHg3eDlQWHNTN1pFQjJpX3JYcFVGbzlmczJqMkkwRVB2NWFfMFJTUkNRQ2FkdzdwNEpDOXU1QlotM0E0YjJ0U3dmU0Zfa2hncE1JaHkwQ2xkeXJfdGJRWHRXMG5jUjhzRjdPd2lTak1pUG9nbGFmbjJXZ0lvTjRVZFI1ZFZqaWdnbW5KMFEtdktNOHlmcGU0UkhOVWZwYVpqQQ?oc=5"
   ],
   "titles": [
    {
@@ -1825,7 +1825,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T07:13:58+00:00",
+   "last_seen": "2026-12-23T07:52:31+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -4576,7 +4576,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-23T07:13:58+00:00",
+   "last_seen": "2026-12-23T07:52:31+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -7122,7 +7122,7 @@
    "first_seen": "2026-12-22T17:30:35+00:00",
    "id": "id:https://interndoor.com/jobs/yash-technologies-trainee-ai-job-4504465736",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-23T07:13:58+00:00",
+   "last_seen": "2026-12-23T07:52:31+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-22T16:07:16+00:00",
    "posted_kind": "listed",
@@ -27146,167 +27146,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Security-Engineer---Intern_34987": {
-   "baseline": false,
-   "company": "CME Group",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T07:51:30+00:00",
-   "id": "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Security-Engineer---Intern_34987",
-   "last_seen": "2026-11-23T07:51:30+00:00",
-   "location": "Bangalore - Bagmane Tridib",
-   "old": false,
-   "posted": "2026-11-23",
-   "posted_kind": "listed",
-   "reason": "",
-   "score": 4,
-   "src": "wd:cmegroup/cme_careers",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Security Engineer - Intern",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Security-Engineer---Intern_34987",
-   "verifiable": true,
-   "watch": ""
-  },
-  "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Security-Engineer---Intern_34990": {
-   "baseline": false,
-   "company": "CME Group",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T07:51:30+00:00",
-   "id": "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Security-Engineer---Intern_34990",
-   "last_seen": "2026-11-23T07:51:30+00:00",
-   "location": "Bangalore - Bagmane Tridib",
-   "old": false,
-   "posted": "2026-11-23",
-   "posted_kind": "listed",
-   "reason": "",
-   "score": 4,
-   "src": "wd:cmegroup/cme_careers",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Security Engineer - Intern",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Security-Engineer---Intern_34990",
-   "verifiable": true,
-   "watch": ""
-  },
-  "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35023": {
-   "baseline": false,
-   "company": "CME Group",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T07:51:30+00:00",
-   "id": "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35023",
-   "last_seen": "2026-11-23T07:51:30+00:00",
-   "location": "Bangalore - Bagmane Tridib",
-   "old": false,
-   "posted": "2026-11-23",
-   "posted_kind": "listed",
-   "reason": "",
-   "score": 5,
-   "src": "wd:cmegroup/cme_careers",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Engineer - Intern",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35023",
-   "verifiable": true,
-   "watch": ""
-  },
-  "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35027": {
-   "baseline": false,
-   "company": "CME Group",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T07:51:30+00:00",
-   "id": "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35027",
-   "last_seen": "2026-11-23T07:51:30+00:00",
-   "location": "Bangalore - Bagmane Tridib",
-   "old": false,
-   "posted": "2026-11-23",
-   "posted_kind": "listed",
-   "reason": "",
-   "score": 5,
-   "src": "wd:cmegroup/cme_careers",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Engineer - Intern",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35027",
-   "verifiable": true,
-   "watch": ""
-  },
-  "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35035": {
-   "baseline": false,
-   "company": "CME Group",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T07:51:30+00:00",
-   "id": "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35035",
-   "last_seen": "2026-11-23T07:51:30+00:00",
-   "location": "Bangalore - Bagmane Tridib",
-   "old": false,
-   "posted": "2026-11-23",
-   "posted_kind": "listed",
-   "reason": "",
-   "score": 5,
-   "src": "wd:cmegroup/cme_careers",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Engineer - Intern",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35035",
-   "verifiable": true,
-   "watch": ""
-  },
-  "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35038": {
-   "baseline": false,
-   "company": "CME Group",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T07:51:30+00:00",
-   "id": "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35038",
-   "last_seen": "2026-11-23T07:51:30+00:00",
-   "location": "Bangalore - Bagmane Tridib",
-   "old": false,
-   "posted": "2026-11-23",
-   "posted_kind": "listed",
-   "reason": "",
-   "score": 5,
-   "src": "wd:cmegroup/cme_careers",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Engineer - Intern",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35038",
-   "verifiable": true,
-   "watch": ""
-  },
-  "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35039": {
-   "baseline": false,
-   "company": "CME Group",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-23T07:51:30+00:00",
-   "id": "wd:cmegroup:cme_careers:/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35039",
-   "last_seen": "2026-11-23T07:51:30+00:00",
-   "location": "Bangalore - Bagmane Tridib",
-   "old": false,
-   "posted": "2026-11-23",
-   "posted_kind": "listed",
-   "reason": "",
-   "score": 5,
-   "src": "wd:cmegroup/cme_careers",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Engineer - Intern",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Software-Engineer---Intern_35039",
-   "verifiable": true,
-   "watch": ""
-  },
   "wd:hpe:Jobsathpe:/job/Bengaluru-Karntaka-India/Research-PhD_1191423": {
    "alerted_at": "2026-11-12T05:54:23+00:00",
    "baseline": false,
@@ -27824,7 +27663,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-09T21:15:55+00:00",
    "news_seen": [
@@ -28019,7 +27858,9 @@
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUMxM2taZWI2TVY4N01tV1RqLVEtUnNmdjBuaXp4SzBObFFTMnFueFdiSVZWTmdRM1k3Z1VQTVA2SHQ2SFlCZ3hjeEhVSnhDVXFMQ2xlYnFMbHpDWkJxUWt4Ql8wTmdweTZXWU1oY1pkM2MtalhTNXhpNVN5TXRvZHpfb2RTVHBlVEZacWdlWkNpNWpMRmVPbHlLVkhqUWs3bUI2OGRabnE1cUhfakE0RjNDZGl0amFFRUtWOS1R?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZGxUdTU4Zm9Fc1pNckwwLTdWZU1NTHF0WmthNjdLY3JxeFozTzlyZjczQnlKaWprQmt1UnRPRjh3ZXItcks2TEt4R0F4dlpSUHZQQmdwRG5Qd2VRcGEtdkE4TkhTZzZvOWt2SGlteXFxTTVOWDNIRmxRQmNOM3VMRTh2QkRES2lnVmRGZ0ZlLTFjdTVDaE9NQjJwRndDMXRV?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NcThRNF9oaVAyUFp2N2t2ZmVKOHpPa1UxUFZ0LW5tOHV5Nlp4VXBKZXYydDRhTlpOOC1oRFB0V0paR3huOUlBUkdtbnFENzRxVXdYNnR3?oc=5",
-    "https://news.google.com/rss/articles/CBMirwNBVV95cUxOT2VmaUhJMk1SSHB0NkhsWWNLWW5OWWppNmNveHlJVXNNTzZ5MVhseExNTGdHblVqbWJaamdvQmZMdnM2WDRQWk5zWTJDUlB4M0NEc0pRS0dxeXV0U2hmYjlWWFNjQ3BlZm5mWXdiSHN2ZEZOSGR5RURpRlI1SDNVTWl0U2NWQzhiRlFBM3BIXzlqNXVPVGh5b0RhWVllZEZLQ0VFRW1qeXJwZmpPS040WTFMZnJNeXp2SmUxeHpjSXRmejRJNWlaR2VMcklyOUlUTHJuSVFId0pSeTdXV09zbmM0MkNZQUtuVU96cS1sdWctVndncmM1UlJRT0FaWlhFYVRaNHhxclo3TjA1WEtNQmlaM1ZDVzNkbldlMTR1dXRFZWg1cHNOOXpPWlprMFVpSE9nc0JmOU11blZ2ekxmTGVOdWxReXo0ZHk4NjgzZk5aNlNVUm14TEJNWFZfYWNTajAzaUxyblhwYWFrZllqSnI0SS1aRFBYT21zdGtFN0M4ajZ5dWJRN2h2MlBKMDFrU3h4M1BoeXA5ZWM5OHNDSnlJSW9UYUM4a2ZmQTViSdIBtANBVV95cUxPN1hHUnhHejJDMEtOUTEtN3ZnRzAyQTRHV0p4S3VuVU5uSE02LVk5N2dpQ3RZbUZJVVVqMVhzLV9mQzZoNEVoTUVjQmNfYmdwRDY2U0Y2anpidFdRZnptR3FEUzFVOEl1SmN0Y2EtYUxDMlhNWG1NOTNyUkZTcGFDaGh0cThHUzVvUlNzVlNZZms4TU9XS2h0dEFFd0hLRFNmbmkxcnJXRXpCMnVwdHY2NHdscHdMRlJEMi1qWXRsTVlERHlDMzJpN2R6SlJHVllrXzJRWUJ4d1p2ZDV5RXNCbmt0dGlaT2g5ajkxVm96WEZZbUpMR0dsWk1RTEJKM3ZjSmlQUXVpaXBVekxIT1dZblU4U2FXRW0tcUVNTXZLTjk4cFdCVE5oNjJDb3hwRU1zQmJ3YTFBR1hFRk55TGJMYWg1cmJ3b1dJSVl3TGVHS0p4NG4tbmRMMzQ2SXVRZ2QtbGxrTlJydkRWSzVLWXlXb205RTk0WXM0V3BzeGR5ZGZMOEN4X2V6cUZRV29kamxfd2g2X0NJeDF5TjZZM25uVHJyVXR6bDJZUVp1ek45OHdnOEd1?oc=5"
+    "https://news.google.com/rss/articles/CBMirwNBVV95cUxOT2VmaUhJMk1SSHB0NkhsWWNLWW5OWWppNmNveHlJVXNNTzZ5MVhseExNTGdHblVqbWJaamdvQmZMdnM2WDRQWk5zWTJDUlB4M0NEc0pRS0dxeXV0U2hmYjlWWFNjQ3BlZm5mWXdiSHN2ZEZOSGR5RURpRlI1SDNVTWl0U2NWQzhiRlFBM3BIXzlqNXVPVGh5b0RhWVllZEZLQ0VFRW1qeXJwZmpPS040WTFMZnJNeXp2SmUxeHpjSXRmejRJNWlaR2VMcklyOUlUTHJuSVFId0pSeTdXV09zbmM0MkNZQUtuVU96cS1sdWctVndncmM1UlJRT0FaWlhFYVRaNHhxclo3TjA1WEtNQmlaM1ZDVzNkbldlMTR1dXRFZWg1cHNOOXpPWlprMFVpSE9nc0JmOU11blZ2ekxmTGVOdWxReXo0ZHk4NjgzZk5aNlNVUm14TEJNWFZfYWNTajAzaUxyblhwYWFrZllqSnI0SS1aRFBYT21zdGtFN0M4ajZ5dWJRN2h2MlBKMDFrU3h4M1BoeXA5ZWM5OHNDSnlJSW9UYUM4a2ZmQTViSdIBtANBVV95cUxPN1hHUnhHejJDMEtOUTEtN3ZnRzAyQTRHV0p4S3VuVU5uSE02LVk5N2dpQ3RZbUZJVVVqMVhzLV9mQzZoNEVoTUVjQmNfYmdwRDY2U0Y2anpidFdRZnptR3FEUzFVOEl1SmN0Y2EtYUxDMlhNWG1NOTNyUkZTcGFDaGh0cThHUzVvUlNzVlNZZms4TU9XS2h0dEFFd0hLRFNmbmkxcnJXRXpCMnVwdHY2NHdscHdMRlJEMi1qWXRsTVlERHlDMzJpN2R6SlJHVllrXzJRWUJ4d1p2ZDV5RXNCbmt0dGlaT2g5ajkxVm96WEZZbUpMR0dsWk1RTEJKM3ZjSmlQUXVpaXBVekxIT1dZblU4U2FXRW0tcUVNTXZLTjk4cFdCVE5oNjJDb3hwRU1zQmJ3YTFBR1hFRk55TGJMYWg1cmJ3b1dJSVl3TGVHS0p4NG4tbmRMMzQ2SXVRZ2QtbGxrTlJydkRWSzVLWXlXb205RTk0WXM0V3BzeGR5ZGZMOEN4X2V6cUZRV29kamxfd2g2X0NJeDF5TjZZM25uVHJyVXR6bDJZUVp1ek45OHdnOEd1?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmsxUTZKLUliSVoyLW00WmlqcE1tRGxrVWxpOWNmRDd5eXFRcG85Nllsbkp2Qzl2ZXd3R29Vb0J5TkpkUG9RWWN6SkJVNk45X1NfcWQ3dmhpdlFzREtIS1ROYkRZZUc2YmVNWnZOY2tZV2lvVlZFenluMUJxX3FBcjhzSGlrYV9sakJ4THdkVGwwLUFER0JmT0laWDZkeTgzQmtUS0dVQ1BRZ0hVR1E?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQjRWeGhqaHMweWxXczAyZFlBVkMxMi1Rdkc1N2RrUm9FSGFBYmZadTJEVHY5aVlfcm5JYk8ybnVQaF9jT3J6a2lJN1pjeUJRU09iXzdGSUhET09CT3hJckRLQTFBTnRHNTM3bDlWTmx2aHVYRW9RUDVRam9CaXBVTWJsNGxfWjIyTWZ5N3ZPV3J1bXhSVU5fMjJ5RmthZlhVRjAxQVpkOGtDWGh1M1lyWjZ4ZmpIbkZrRlRwaGIxdHlDMXB4cV85WGZyVUZHNkFYLTljTW95aldNaVnSAeABQVVfeXFMT3ZlNFBCSFZmOGE2ZDhFakVNakc3amI5R2k2NHhyTjNYT25RdTJoOEdvVVdCb0hIOEV0OGZ1d1RYTXpCeUgtRmVkQnpZTnktNzBUTUs3dEx0dnVKcHpna0QzMy0zVGVfZGVzTFdiU3RLRmZQNnJ0QlJVbHJaOUo1M0NkOXJwQmRUOERQUzd1VnpwYnhNNHJXbUcxVF9pTHdlcmZQM093N3lsSzdwZHdJeXFzbWNEX2VKQ1VfenlscmtHYkNTVUNiN0JKQWJhNUNzZkFhQUVDUU0tSGxheThoLVg?oc=5"
    ],
    "pages": {}
   },
@@ -28048,7 +27889,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -28108,7 +27949,8 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1BvLWNQTGdBU08xMC1ZckJYdldYb25CNTlNT0lOYWNKZWFZblNQSkFSVFFJUHpna21jOEVlQWdWSUhoekpFTWtISmZrSzdndEhKUVlmYWlqbG5zQ1gtRG9XdDNLM3VueHo1T3N6ZUFMY1lPX2FFVl9NR2ctM0huNHVjZWVoYkZPVk5SOFZISDRtU2FfZll2b3lZY1BieXlUVDNWcTJLUnNvSEVTcEE?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQXzVTSUxYSDBjdEpORmU4UXBVeXNJQWZIcDAtM1RkYUlrbFA1eng4V0s5UXZzSWRMZGkwVkJHNXBxcDZ0clNyWDlkZ0x5OGxhNHItVDloazlxbkEwa0tpYlEwUVJSVmpXWWpNM3hERHFRUmxnUVRmcmZCaUJZX01QTHVtNWxBa3o3?oc=5",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcDB6M2JBLUVCT3NqMEJsX2J0TnVVTGdTc2phR0c4YnZ3Qm54UjdCdnZfMFNBQ1N2Vk9JRDhnaVZFRjl4RkotWjF1WldwQ1BtVmxjUkdkSzljdVlGWEl1VTVKTURoRnpLeERmaV9aWGRUaWZDTVlCcGZWRXk5cnRXd0lWX3lfUWk4dG5SQmdCN1Z2NTdtZGhWc19QYVJLSDU5YkJHNTRSZlYyR0E3NXFMbmtzLXR0bFR1b3h4NzluTjIwVVdnRExfeGdKTFdJMVE20gHXAUFVX3lxTE1pV0Z5TzA2OEtwY3RXeE9DTXd2QTJpSTZRLWcyVFY3ZDRCamh2MFM2X0dFLXZLY3J2R0NIbTAxbXN2aGQzRUwxeUtTVmpaYWdNbzhnU3pNVXFETkVFQU9KNmpvUFlSQ3BYOUJ3V0F1aWtERHlsRUtmZ0R4cTBoRE0ybWtISGMyVm9GRml4WUtHRUs0RzRFWmVKQTdvREcyNGRsMmpMaEhQY3J5ZFlYTy0yaG81dXZIRDdjWllNMFlHMFhZQjVlaUVqR0xpaExZSXJlamVTSTVj?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE55WHByQ1kxanBoNkdJbTR5cTBJVlNQdDlKSzVYMGxBLWNGNTlva3o2Rk9iZVRnc2xPNl9ZN0RuNlBtMWZ6VDNoOEdPOTB3SEFWWnNZNGI2blQwdlFhbmpfdUR0ZUlXREl6RV9pZWdpVVAwR1hadVdRYg?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE55WHByQ1kxanBoNkdJbTR5cTBJVlNQdDlKSzVYMGxBLWNGNTlva3o2Rk9iZVRnc2xPNl9ZN0RuNlBtMWZ6VDNoOEdPOTB3SEFWWnNZNGI2blQwdlFhbmpfdUR0ZUlXREl6RV9pZWdpVVAwR1hadVdRYg?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmsxUTZKLUliSVoyLW00WmlqcE1tRGxrVWxpOWNmRDd5eXFRcG85Nllsbkp2Qzl2ZXd3R29Vb0J5TkpkUG9RWWN6SkJVNk45X1NfcWQ3dmhpdlFzREtIS1ROYkRZZUc2YmVNWnZOY2tZV2lvVlZFenluMUJxX3FBcjhzSGlrYV9sakJ4THdkVGwwLUFER0JmT0laWDZkeTgzQmtUS0dVQ1BRZ0hVR1E?oc=5"
    ],
    "pages": {}
   },
@@ -28185,7 +28027,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28708,10 +28550,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T05:59:32+00:00",
-  "2026-12-19T06:00:57+00:00",
-  "2026-12-19T06:03:11+00:00",
-  "2026-12-19T06:04:44+00:00",
   "2026-12-19T06:06:09+00:00",
   "2026-12-19T06:07:34+00:00",
   "2026-12-19T06:09:03+00:00",
@@ -29007,7 +28845,11 @@
   "2026-12-23T05:36:53+00:00",
   "2026-12-23T06:09:53+00:00",
   "2026-12-23T06:41:43+00:00",
-  "2026-12-23T07:13:58+00:00"
+  "2026-12-23T07:13:58+00:00",
+  "2026-12-23T07:39:27+00:00",
+  "2026-12-23T07:40:54+00:00",
+  "2026-12-23T07:42:27+00:00",
+  "2026-12-23T07:52:31+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -29057,8 +28899,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 540,
-   "note": "'intern' form 1: 3; 'internship' form 1: 292; 'software development engineer' form 1: 220; 'SDE' form 1: 102; 'university graduate 2027' form 4: 163; 'applied scientist' form 1: 68"
+   "fetched": 539,
+   "note": "'intern' form 1: 3; 'internship' form 1: 291; 'software development engineer' form 1: 220; 'SDE' form 1: 102; 'university graduate 2027' form 4: 163; 'applied scientist' form 1: 68"
   },
   "gh:airbnb": {
    "capped": false,

@@ -827,7 +827,6 @@
   "day": "2026-12-23",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWWhOaXhlcDRNTHpqZ3pjUDVXWGJEYUM1RlBWQXljcHgtTUo5M2taSVp0Z0dBNF9fdlBwWU54dGIwS1dNejR6T2dSaHJmSWpaLXU3RHFNMXBRWExNYXdSbU9pX3BGVG9Kcnc?oc=5",
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yUm4ycHBmbkN1bXRELUJUcXpKd05GRURIQWtjUzItRmlWdXlnd0VEeUVveU00MUZfaUN6M2JWREM4N2phcEJhQXNUd3NBREktem9TRXRJTHJCRS0wUmt2Zk16c1IxdGVGdmxsdw?oc=5",
    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbnk0TEFjSkRHcE1fZUlVY0pYb0FQcW41VWF1UUVIdVM1X0hkZmNYekZVZzVRWXczNU1WWGNOVk13clQyeDAyYVE5TVYwaTJQRHg5ZVJwUDM2VHVKR0J1cEs3YXZ4M2NBVU9XY3NoZmFnYjFxTG1fZG1tMXl6SDg2dmtydmhwVWhRSFJaZVZES192V2NRckphZ21YUkE5ZnhiMHJNd2lxX3Q1bUNFVjd2T1l4N2U5c09reV9QeUFhajF4UnpNUVhiYkI5VHp1amVKRlNDdTR5MTRxWC1zM01RX3lkTk9CaHN5Tm1rOTQtMVlaUdIB8gFBVV95cUxPbnk0TEFjSkRHcE1fZUlVY0pYb0FQcW41VWF1UUVIdVM1X0hkZmNYekZVZzVRWXczNU1WWGNOVk13clQyeDAyYVE5TVYwaTJQRHg5ZVJwUDM2VHVKR0J1cEs3YXZ4M2NBVU9XY3NoZmFnYjFxTG1fZG1tMXl6SDg2dmtydmhwVWhRSFJaZVZES192V2NRckphZ21YUkE5ZnhiMHJNd2lxX3Q1bUNFVjd2T1l4N2U5c09reV9QeUFhajF4UnpNUVhiYkI5VHp1amVKRlNDdTR5MTRxWC1zM01RX3lkTk9CaHN5Tm1rOTQtMVlaUQ?oc=5",
    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ydnVVZXlpbFgxTTljV2tXOVNCdjl2dWk4VnhzakJyNEp4MlZiWUxrWkRHQW0yX004aFVSVjlMSTl3cFBLaUhZdXBsT2J5bHZKMzlqQmtIRi1kNWhWYk54T29WT2hYc0RtUlE?oc=5",
@@ -1426,7 +1425,8 @@
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmsxUTZKLUliSVoyLW00WmlqcE1tRGxrVWxpOWNmRDd5eXFRcG85Nllsbkp2Qzl2ZXd3R29Vb0J5TkpkUG9RWWN6SkJVNk45X1NfcWQ3dmhpdlFzREtIS1ROYkRZZUc2YmVNWnZOY2tZV2lvVlZFenluMUJxX3FBcjhzSGlrYV9sakJ4THdkVGwwLUFER0JmT0laWDZkeTgzQmtUS0dVQ1BRZ0hVR1E?oc=5",
    "https://news.google.com/rss/articles/CBMixAJBVV95cUxQY0xTVG5BU2tPVXBUVjFoWDFqTUlSc1RWby13T1RlX3BoaUIxSXVrWks5RXEzUkdLSF9RZC05STlRT1RKNlJGcUt2N0pMbEt3bG1mbnB1MWlHd0cxb2Y4VHhtYjFDbzlQUmFVa0E5aDc5d1laVmRtcnZ1cHF1VGtSZG5kblp3M1RXRnRHWm55R3RaZmRZcWNxRXFvcG02cElPX2t4XzRhN3JMQ1pIaVhET0c1elFhS2h5NHpNWHYza2ttVDRvUjYyOFJJT0pLTXVLXy1SMTRNZG9JUEZYZm5rd0NfUVRJdDFrOHppYWxZTktpMDNNMEZOVGpXTGlpejRYRUN1dDhBTDMwSWdkbEVYQ0EwZlRzS1UxS2NEUW1DU0VRZDZNWFpydWY4LVYwZkJINTZwdDItdm1hdWs3RG85M1pMVmrSAfoBQVVfeXFMUFlZdmQ0MHhkZ3ZRZi16bXVpQnJ0Ny1hdjltVEtmR1k3cEdnS01aQzItMFdUZU5ZdUhOdGFrQU9jWmh1YlBwbHhIVmg5T283b1dudVFNWktmZWVXdndDcnNkdHg3eDlQWHNTN1pFQjJpX3JYcFVGbzlmczJqMkkwRVB2NWFfMFJTUkNRQ2FkdzdwNEpDOXU1QlotM0E0YjJ0U3dmU0Zfa2hncE1JaHkwQ2xkeXJfdGJRWHRXMG5jUjhzRjdPd2lTak1pUG9nbGFmbjJXZ0lvTjRVZFI1ZFZqaWdnbW5KMFEtdktNOHlmcGU0UkhOVWZwYVpqQQ?oc=5",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fM3VfOWZhNmpfX0luaEJ2V3NHNU5wMXZUQUxnSDR6ajd3MHROTEJ5UVMzaUxyT3R6RzRnU09BVjdkVEVWWndWblVjUlBhc0piMmJVZnVSWlhRWEpmZ1hERV9zSGxxMWJwcy1fellZd0t6YUlORHc?oc=5",
-   "https://news.google.com/rss/articles/CBMilwJBVV95cUxPanZpYVpRblNfX3JOV0g0QjVKY3dHTnRqOXh3bWJSUGF4MGl1Wm8tQlRYU1k1N1l3Q0pQMEdmSmRueFF2MDc3OS1sVm41TVoxWHJ5UjJrOEw2WVktLXVTU0ZXZlI3OEZWUE84Nm9PSVBpM2VVaG1yX1FHei16bXgtQ3dTOTBCUExzZkI2TXItcEJwUnZNMEp5Nnd2cFczbkp4d3gtRGhlaG1BbHgwQ1ctNi1vUGNDbXFQR1h6OGxvSS1kMk9zNzE3NVJIUGQyNVhiaWVCVFNtNkJ0NVBmU2YyU1ZocTktbWhVR3NYNkE5dTBVOVVST3dNbXZkVnhQbjVDNFJMc1U3Z3FDTlYzYzN1QVVNdFU1dFnSAZwCQVVfeXFMTUU1N2Z5cEpSclMzQksybjhMLTdDV0FHcHB4b2s0Y1NvSGhOMDRLbHdkOXBkbjh1OFZaak9aZF92OG1TbmtnWElObDBrTVZvd0lISVlBa2J4ZjVodThQX3lhR3c3Si1RZjBsaGNhYmFmRnA2Y3ZLV0RHcHJQV1pLUFgtNXJZUkRtLVpzQnlTUVA3WmlXdnQ3NTlZTlZhUDB2bkFRS0R2X3p5MjZvVHBUTEFZZDVJSWRtVG54akowdGp0QmlSMGJVOW1GQnJXclVSUERQOG9UUXVYTC13UHpROUFlR2k0Yzh6RUZnSlBQaXJZUzdYWGNuOHloMkdIbExrU0ZSRGloRjFkODVyYXY0Y0YtNlJUNHFySnNuRDc?oc=5"
+   "https://news.google.com/rss/articles/CBMilwJBVV95cUxPanZpYVpRblNfX3JOV0g0QjVKY3dHTnRqOXh3bWJSUGF4MGl1Wm8tQlRYU1k1N1l3Q0pQMEdmSmRueFF2MDc3OS1sVm41TVoxWHJ5UjJrOEw2WVktLXVTU0ZXZlI3OEZWUE84Nm9PSVBpM2VVaG1yX1FHei16bXgtQ3dTOTBCUExzZkI2TXItcEJwUnZNMEp5Nnd2cFczbkp4d3gtRGhlaG1BbHgwQ1ctNi1vUGNDbXFQR1h6OGxvSS1kMk9zNzE3NVJIUGQyNVhiaWVCVFNtNkJ0NVBmU2YyU1ZocTktbWhVR3NYNkE5dTBVOVVST3dNbXZkVnhQbjVDNFJMc1U3Z3FDTlYzYzN1QVVNdFU1dFnSAZwCQVVfeXFMTUU1N2Z5cEpSclMzQksybjhMLTdDV0FHcHB4b2s0Y1NvSGhOMDRLbHdkOXBkbjh1OFZaak9aZF92OG1TbmtnWElObDBrTVZvd0lISVlBa2J4ZjVodThQX3lhR3c3Si1RZjBsaGNhYmFmRnA2Y3ZLV0RHcHJQV1pLUFgtNXJZUkRtLVpzQnlTUVA3WmlXdnQ3NTlZTlZhUDB2bkFRS0R2X3p5MjZvVHBUTEFZZDVJSWRtVG54akowdGp0QmlSMGJVOW1GQnJXclVSUERQOG9UUXVYTC13UHpROUFlR2k0Yzh6RUZnSlBQaXJZUzdYWGNuOHloMkdIbExrU0ZSRGloRjFkODVyYXY0Y0YtNlJUNHFySnNuRDc?oc=5",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbDB2WEpTX2dTMUwzdk82OXF5NWozQU1kMHRvTlRfcVcyTnBnUjVseE1VeDg0Y3NXSUNzTXlTS1hwNjl6bElZY2ZtN2xvMU92WHpHTEdTaFJKbVR6bVJfVjR0N3ZhdkVIT01nTzQyM3JhcTM4Z0Fpa0ZfWDdWenlrZ1VTS1o3elU5dVpUSEFFU1BlZ1NxcG5haVJDNEtlS1pOM3hBcg?oc=5"
   ],
   "titles": [
    {
@@ -1826,7 +1826,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T10:30:03+00:00",
+   "last_seen": "2026-12-23T11:01:55+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -4186,7 +4186,7 @@
    "elite": false,
    "first_seen": "2026-12-23T10:30:03+00:00",
    "id": "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-ai-4484050988",
-   "last_seen": "2026-12-23T10:30:03+00:00",
+   "last_seen": "2026-12-23T11:01:55+00:00",
    "location": "Pune, Maharashtra, India",
    "posted": "2026-12-23T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4602,7 +4602,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-23T10:30:03+00:00",
+   "last_seen": "2026-12-23T11:01:55+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -27531,7 +27531,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -27567,7 +27567,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27625,7 +27625,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -27899,7 +27899,7 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28130,7 +28130,7 @@
    "pages": {}
   },
   "TCS CodeVita": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28209,7 +28209,6 @@
   "id:https://interndoor.com/jobs/jungleworks-software-testing-internship-in-kharar-mohali-chandigarh-landran-4502791832": "2026-12-16T06:42:05+00:00",
   "id:https://interndoor.com/jobs/jungleworks-software-testing-internship-in-kharar-mohali-chandigarh-landran-4503007118": "2026-12-16T06:42:05+00:00",
   "id:https://interndoor.com/jobs/marbles-health-embedded-systems-r-and-d-intern-4496728559": "2026-12-01T15:38:23+00:00",
-  "id:https://interndoor.com/jobs/mastek-engineering-apprentice-4492369849": "2026-11-23T10:41:44+00:00",
   "id:https://interndoor.com/jobs/nected-qa-intern-4500661597": "2026-12-10T08:33:25+00:00",
   "id:https://interndoor.com/jobs/nected-solution-engineer-intern-2027-batch-4504408989": "2026-12-22T07:26:49+00:00",
   "id:https://interndoor.com/jobs/northern-trust-apprentice-4497615931": "2026-12-02T12:28:31+00:00",
@@ -28571,7 +28570,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-19T06:17:13+00:00",
   "2026-12-19T06:18:39+00:00",
   "2026-12-19T06:20:05+00:00",
   "2026-12-19T06:21:31+00:00",
@@ -28870,7 +28868,8 @@
   "2026-12-23T09:24:40+00:00",
   "2026-12-23T09:26:05+00:00",
   "2026-12-23T09:58:30+00:00",
-  "2026-12-23T10:30:03+00:00"
+  "2026-12-23T10:30:03+00:00",
+  "2026-12-23T11:01:55+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28920,8 +28919,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 539,
-   "note": "'intern' form 1: 3; 'internship' form 1: 288; 'software development engineer' form 1: 217; 'SDE' form 1: 100; 'university graduate 2027' form 4: 166; 'applied scientist' form 1: 68"
+   "fetched": 540,
+   "note": "'intern' form 1: 3; 'internship' form 1: 288; 'software development engineer' form 1: 217; 'SDE' form 1: 100; 'university graduate 2027' form 4: 167; 'applied scientist' form 1: 68"
   },
   "gh:airbnb": {
    "capped": false,

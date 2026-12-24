@@ -1827,7 +1827,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-24T03:31:54+00:00",
+   "last_seen": "2026-12-24T04:03:54+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -4526,7 +4526,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-24T03:31:54+00:00",
+   "last_seen": "2026-12-24T04:03:54+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -4552,7 +4552,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-24T03:31:54+00:00",
+   "last_seen": "2026-12-24T04:03:54+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4578,7 +4578,7 @@
    "first_seen": "2026-12-01T18:32:57+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4494558472",
    "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-24T03:31:54+00:00",
+   "last_seen": "2026-12-24T04:03:54+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-01T17:31:22+00:00",
    "posted_kind": "listed",
@@ -27337,7 +27337,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0E0Rnp4TmxBZnIxYXpjRWJPTTc1ZjY0N3dKa21RdXVueEpUbjF3U0xjZ0xudmljaFYxTmxudkpSaVpjZmEzX3hpQ3RtSzYxbmIybXZra0ZzcGtkTzN1a2hHSFpMRDFlWDNNSTNkWEQ2a3AtQWpld2RCdFp2bThfMDFJblZIWXVEY1JKRUFvQVlKMGZZcUdBMnJNSVgyOGdaR0pDbVJpU2JnYm4xTFZEWUZqN2c0dDJRbVZlcE01dEJ0bnlFY3JBdTBnYUxQelBmQjBpZW1TUEJvS1RhTFBna01iZXFRSjZpZC1kMk1pVDVBVGNNdWfSAfsBQVVfeXFMUC01dzhPZEpQVGtobm5aODNPMWpNSzMxQlBFRjBHNDZkaWticGQ3V1lDZFpiWTItM3FHYVRsdzZ5RTNIQTJ2bm9OdGJ2Z3FoemU4TUh6MVZ0bDFVR19LRlJGbF9IQXRTNGNEQzhmMVNtT05wSENnTEF2c2o0dmZOUWRqa3d3OWtwNmJYM1hxc3JTQ0xrek1aR2wtcHdCWlJMTlgwUjEzNEIzSktlQ3VkLVdkc1pDTDFHeXRyZkxFV0JuM3doM0ZOcGdNSEtRWVRyTGtlVXByekdyTlVIQVJhNnJRRXhOc2o4TXpxUHM3TVpKZW42cDNuV21XcHM?oc=5"
@@ -27386,7 +27386,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28422,7 +28422,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-20T00:29:08+00:00",
   "2026-12-20T01:00:58+00:00",
   "2026-12-20T01:29:41+00:00",
   "2026-12-20T01:31:19+00:00",
@@ -28721,7 +28720,8 @@
   "2026-12-24T02:56:50+00:00",
   "2026-12-24T02:58:15+00:00",
   "2026-12-24T02:59:40+00:00",
-  "2026-12-24T03:31:54+00:00"
+  "2026-12-24T03:31:54+00:00",
+  "2026-12-24T04:03:54+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

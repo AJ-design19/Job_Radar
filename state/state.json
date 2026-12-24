@@ -1834,7 +1834,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-24T12:57:55+00:00",
+   "last_seen": "2026-12-24T13:29:30+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2113,33 +2113,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572": {
-   "alerted_at": "2026-11-24T05:18:27+00:00",
-   "apply_url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern?ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Amazon",
-   "deadline": "",
-   "desc": "",
-   "elite": true,
-   "first_seen": "2026-11-24T05:18:27+00:00",
-   "id": "id:https://interndoor.com/jobs/amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572",
-   "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-11-24T13:06:56+00:00",
-   "location": "Chennai, Tamil Nadu, IND",
-   "posted": "2026-11-23T18:30:00+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 8,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Data Scientist I Intern",
-   "url": "https://interndoor.com/jobs/amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572",
-   "verifiable": false,
-   "watch": "Amazon"
-  },
   "id:https://interndoor.com/jobs/american-express-apprentice-ats-oraclecloud-egug-fa-us2-oraclecloud-com-26016647": {
    "alerted_at": "2026-12-17T12:18:42+00:00",
    "apply_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016647?ref=interndoor",
@@ -2282,7 +2255,7 @@
    "elite": false,
    "first_seen": "2026-12-24T08:36:30+00:00",
    "id": "id:https://interndoor.com/jobs/avanade-intern-ai-ml-and-agentic-ai-4506153308",
-   "last_seen": "2026-12-24T12:57:55+00:00",
+   "last_seen": "2026-12-24T13:29:30+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-24T06:56:28+00:00",
    "posted_kind": "listed",
@@ -3277,7 +3250,7 @@
    "elite": false,
    "first_seen": "2026-12-24T12:30:09+00:00",
    "id": "id:https://interndoor.com/jobs/ets-internship-advanced-analytics-4506175123",
-   "last_seen": "2026-12-24T12:57:55+00:00",
+   "last_seen": "2026-12-24T13:29:30+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-24T11:35:08+00:00",
    "posted_kind": "listed",
@@ -4582,7 +4555,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-24T12:57:55+00:00",
+   "last_seen": "2026-12-24T13:29:30+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -6262,7 +6235,7 @@
    "first_seen": "2026-12-03T00:00:40+00:00",
    "id": "id:https://interndoor.com/jobs/silicon-labs-intern-sqa-4495441259",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-24T12:57:55+00:00",
+   "last_seen": "2026-12-24T13:29:30+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-02T23:16:53+00:00",
    "posted_kind": "listed",
@@ -6811,7 +6784,7 @@
    "elite": false,
    "first_seen": "2026-12-24T12:30:09+00:00",
    "id": "id:https://interndoor.com/jobs/volvo-group-graduate-apprentice-trainee-4506150166",
-   "last_seen": "2026-12-24T12:57:55+00:00",
+   "last_seen": "2026-12-24T13:29:30+00:00",
    "location": "Hoskote, Karnataka, India",
    "posted": "2026-12-24T05:40:56+00:00",
    "posted_kind": "listed",
@@ -27528,7 +27501,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -27820,7 +27793,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -27837,7 +27810,7 @@
    "pages": {}
   },
   "LinkedIn Wintathon / CoachIn (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUlNmNGdUN1o2M0VoMHVydFk2cFd0NnhIUTQ4LTdLZmpscURkVG1OSVpQbWw4ajI1NnV4U0pPN2VfWE9ha2ZObmxEOFZHVzhlQ3o5T0hnRHhmdURDQVZpYWdLUHFsd0dPcmdLS0lURXBLQWhjcjItZUtsaDFaUHFjS3ctWVJsanVORjhxUG9jM0l6Wnh5ZFJLUERLMUxJaHFqdzdOdnVTUExoZlZ1bkhsV0d1eGhkMHNzUFk5YWh5U1VKUlFRdG0tWjA0NXZ1bGI0dTk0?oc=5",
@@ -27846,7 +27819,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -27900,7 +27873,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -27986,7 +27959,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -28108,12 +28081,10 @@
   "id:https://interndoor.com/jobs/crowe-capabilities-center-india-net-developer-apprentice-4488467064": "2026-12-03T13:32:01+00:00",
   "id:https://interndoor.com/jobs/ericsson-graduate-engineer-trainee-4498425406": "2026-12-07T13:49:44+00:00",
   "id:https://interndoor.com/jobs/esec-forte-technologies-soc-trainee-4498098180": "2026-12-07T08:10:33+00:00",
-  "id:https://interndoor.com/jobs/forge-software-technologies-pvt-ltd-quality-assurance-tester-intern-4493008379": "2026-11-24T13:08:56+00:00",
   "id:https://interndoor.com/jobs/fox-corporation-intern-video-engineer-4496597973": "2026-12-01T11:34:40+00:00",
   "id:https://interndoor.com/jobs/fox-corporation-intern-video-engineering-4496713290": "2026-12-01T11:34:40+00:00",
   "id:https://interndoor.com/jobs/ge-healthcare-graduate-engineer-trainee-4484971840": "2026-12-08T19:08:35+00:00",
   "id:https://interndoor.com/jobs/harman-india-dsp-embedded-intern-4500744897": "2026-12-15T19:19:08+00:00",
-  "id:https://interndoor.com/jobs/harman-india-embedded-intern-4492699807": "2026-11-24T13:08:56+00:00",
   "id:https://interndoor.com/jobs/honeywell-intern-masters-embedded-eng-ats-oraclecloud-ibqbjb-fa-ocs-oraclecloud-com-163128": "2026-12-23T07:13:58+00:00",
   "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-embedded-eng-4479817557": "2026-12-10T14:43:03+00:00",
   "id:https://interndoor.com/jobs/impact-analytics-qa-intern-ats-keka-impactanalytics-98472": "2026-12-07T13:49:44+00:00",
@@ -28481,7 +28452,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-20T13:10:27+00:00",
   "2026-12-20T13:12:00+00:00",
   "2026-12-20T13:23:51+00:00",
   "2026-12-20T13:56:12+00:00",
@@ -28780,7 +28750,8 @@
   "2026-12-24T12:53:19+00:00",
   "2026-12-24T12:54:44+00:00",
   "2026-12-24T12:56:31+00:00",
-  "2026-12-24T12:57:55+00:00"
+  "2026-12-24T12:57:55+00:00",
+  "2026-12-24T13:29:30+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

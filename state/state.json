@@ -1838,7 +1838,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-24T17:17:42+00:00",
+   "last_seen": "2026-12-24T17:50:37+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3227,7 +3227,7 @@
    "elite": false,
    "first_seen": "2026-12-24T14:31:51+00:00",
    "id": "id:https://interndoor.com/jobs/ets-internship-advanced-analytics-4506175123",
-   "last_seen": "2026-12-24T17:17:42+00:00",
+   "last_seen": "2026-12-24T17:50:37+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-24T11:35:08+00:00",
    "posted_kind": "listed",
@@ -4532,7 +4532,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-24T17:17:42+00:00",
+   "last_seen": "2026-12-24T17:50:37+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -6212,7 +6212,7 @@
    "first_seen": "2026-12-03T00:00:40+00:00",
    "id": "id:https://interndoor.com/jobs/silicon-labs-intern-sqa-4495441259",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-24T17:17:42+00:00",
+   "last_seen": "2026-12-24T17:50:37+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-02T23:16:53+00:00",
    "posted_kind": "listed",
@@ -6761,7 +6761,7 @@
    "elite": false,
    "first_seen": "2026-12-24T14:31:51+00:00",
    "id": "id:https://interndoor.com/jobs/volvo-group-graduate-apprentice-trainee-4506150166",
-   "last_seen": "2026-12-24T17:17:42+00:00",
+   "last_seen": "2026-12-24T17:50:37+00:00",
    "location": "Hoskote, Karnataka, India",
    "posted": "2026-12-24T05:40:56+00:00",
    "posted_kind": "listed",
@@ -27486,7 +27486,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27831,7 +27831,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -27898,7 +27898,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -27973,7 +27973,7 @@
    "pages": {}
   },
   "TCS CodeVita": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28410,7 +28410,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-20T12:41:31+00:00",
   "2026-12-20T13:09:02+00:00",
   "2026-12-20T13:10:27+00:00",
   "2026-12-20T13:12:00+00:00",
@@ -28709,7 +28708,8 @@
   "2026-12-24T16:41:53+00:00",
   "2026-12-24T16:43:19+00:00",
   "2026-12-24T16:44:44+00:00",
-  "2026-12-24T17:17:42+00:00"
+  "2026-12-24T17:17:42+00:00",
+  "2026-12-24T17:50:37+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

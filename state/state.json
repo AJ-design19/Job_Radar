@@ -833,7 +833,6 @@
   "day": "2026-12-25",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRjg0aVl6RGVFbVlmMWZBdWh0Q25EcVcxdS1oeW9TSXIxaC0zUGFicnd4WlZxRFdXaTdqSEhESEhkc3F6VTVqM3FRWXBhYXByZktFMzVJcWRfVzZadndBcDJIdEVmSXo0aS1qOWplVmFIUnM4SFl1azVHZGY2S1FTckoxSXd4ZkhoTnFLVENxMFRoTm5TSUFHUzBwMVYteG1KM1ZBNjMtemJvRzFpV0ZmUDNTckJqSk1zeDRVZGs1RFN5WUhDV2ZGUkVvLXo2WFpDUjdaT2FTS3c5aWJPakg4UkgtREdfOFFxRTJBSnd2SUdLLXRvbUd3Q0hGcWZIOUtxd3dCUVB2SnlwWDFPYjR6azRyajYzR0RVNDQ4VDdDUEPSAaYCQVVfeXFMT25MbnhGX00zR3ppeDB0clYyOWtnUzdWOGZaNTd3V2hZbzNHY1RqLUs4c2JIQ3pLaFdKcHRKdkxjWnBSMHVETUFwVUZ4bUY5NU9GTmZwcTR1QmZ5ZjRhX01uSjJyVXdLQXVKMjBndVg0S3RyUkRKZFhxV2RjR25zRkdidHg0VnFiZC14ZElWUlBxTmVhMmJNSDdoWDQ3S2hPb1VMZUI4NmtiQ0ZiYWNDWXItcFdhWVNKd3VBeC1wR1JHNkhsS01sNmVKZFYtQm1aU1EyZnFFekZDdGFDY295QzEtdFU2ZTU3RXNLNXoxbjIxNThoa3VXSmdBWmVNb0p4enVfX0p6QlBzVHV4RlRfMS1NWGJhbFlRdzkzc2JiYjdnaGJocnBn?oc=5",
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VLVlNNFZucnZuU3lzQUR2QV9mY3Y0WnlJSXNoX0ZPTGVCS2dZTTdmbUlLUHhwTEF1ZFJ6Yk44ZGs2UzdVMmUwSTJKZ2U0SUt6U1Q5enRiUUFlcU5UQ05kdk8weXVSQXRlRE9wTQ?oc=5",
    "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNmRHdjBKTzczUnJwYmNHOUhHaXVDaFBVQktnNU5NekZQOEEtVzVCblBiM0lqMXdJa3hxQ1lUbkR3T2c2TVhZVnZrb3B0SkZaeDhQb0QxLVA2Y0o0eEE5Y1FxYU9hTEJGdVFiYW9xeU1jT016TkZmdFJRQWZVV1F6N3hxOVprQUpVTjBRQ2dXNmdjenZZYVItbHNmc1F3eXFYUGxlSzdrSks3ajdrZk10YWJkbHdIZ1BXTnQ4RW1iSDFwaHJkR2dYR2lnbXNoTHh3M2lKZnpGMTJ5Y2NxMzdYWEZ6aTN4Yi1CU29KeDBVR0ZCWHhfX1FLSWozcHlkVG15ek1WR0tn0gGMAkFVX3lxTE5RZ1NuZi1GQXRTeTZxT1czUlRLSVZGcFRxSngtZGd1ekVWWklOcHBqMUtLQ19YUWZyUUN0eFdxSDMwQVVSb2h0ZmM1SFZwcDFtSnVlM1p0SWY2Qld1T19Xa3puNDA2QjdIVnZudVo3VWY0WmVOeHZTSzlSZDNlUl9oejM0eVhvdmZFNjlRaG9ET285LWVrNVRSd0lGck9OQ3JDOHdEYktvZEJjRVJ3QUhPYVpBaUNjYjB6NkptbEpzdFJ5UnEzZFo2S2VwMTBidjhXdlJZNzZKcWhIUzhIMEtKa1VTZXNZeVExeC15dFBGWXl4Q1VDQ2V4Qml1Y2J2cXNkeEJNOHhpQ3lpLXY?oc=5",
    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaHpvWDZlSklfLUdRcndIMzAxNE1vT1h1TzAtQlMtVnc0Q1diUEFhU2FBTjJxREtyTDh1UFhndHU5b2dzUTN3YWxBcnBrcnlCRXA1bWNYb2xaM21TaGlFV2I5U1JoWWUzLTVKMGMtQm1KMVkzenFFdjBzOWxnS1I4TjN5eV9rLUVMcjhVbjhXX2RDQXUzaExYa3UzQ3p5QU1fbDJYN0VSdnhuRFZLdlAzRGc4VFpoUHJ2cGt1NkZ1aXROTWloNG1RVG9oWUZqeDRnbkF1ZUlfMkRBR2RwSFVvSHNmQlBNTUUzbjlobDJGN1NZWjBJc050NHR2WV81Mmx3?oc=5",
@@ -1432,7 +1431,8 @@
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BdWFsVmFTVDVxOFFfQU9IRVJBeVZvWTctMlZxZGl5YmFSclM5dkxmQWpub1Bwcmt3SGl0VExCWmhlNW5ONU1NdjRkOUxyRlhJZ3Y2TklJdHliSmRJZGpiTmhiZkxXNG5LUmJUSm1hek1ycm1vdUhyVl9EX0xoUQ?oc=5",
    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFenJEaEM3VXZ2cXZzZUQ5UEdvWlN0QUw2QWp3QTBtVFFrM0VWOEFSWVliclQxR3g0SlRTUWpwMnMzSGc2RFpKYXRjdW5lRnB4UTlSQi0xczh1Z08tM2toN1JPQjU1UllwcXVnQl82NFNPRkk?oc=5",
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0UUtBbzhoemVoSmZVUGtIMHN5RlZidGprRlRoSnhBMWthclRBX0NpUzhqSjZLMFhfdklRTk1hOV91cnV3dDRVa1N4SnFseW5aQmRHQi13RERZTl9qN1ZEWWRmd0YwWWFr?oc=5",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OQjh0OFpDSUlaTGNueWNrRGdzN1ZaQktpZGk1dmxzcEhIRzZIc2tMVWxJcmdQcDBXUlBreTZ1OWNCcUZGTWtFakY1NTlNMlVaUWJEVmVHVDlkdWk5bVZ3Z3FIVjhtcDNWYmlmNTV3?oc=5"
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OQjh0OFpDSUlaTGNueWNrRGdzN1ZaQktpZGk1dmxzcEhIRzZIc2tMVWxJcmdQcDBXUlBreTZ1OWNCcUZGTWtFakY1NTlNMlVaUWJEVmVHVDlkdWk5bVZ3Z3FIVjhtcDNWYmlmNTV3?oc=5",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE94ZzVhVmM1d2ZtUW1jaEVPQTI0dklSb0RMUjAtNUhyOEVfNDh6OXBDcmM1OVVQcEt2M1VkMF8xNTlhYmRnaHNUVEVZb3RuWTNDQnVIbFZ2ekVUVzc0aFVub2xud3lMTEM5cmRacS13?oc=5"
   ],
   "titles": [
    {
@@ -1863,7 +1863,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-25T11:38:26+00:00",
+   "last_seen": "2026-12-25T12:10:44+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2889,7 +2889,7 @@
    "first_seen": "2026-11-30T13:49:49+00:00",
    "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
    "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-12-25T11:38:26+00:00",
+   "last_seen": "2026-12-25T12:10:44+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-11-30T12:12:47+00:00",
    "posted_kind": "listed",
@@ -2991,7 +2991,7 @@
    "elite": false,
    "first_seen": "2026-12-25T06:46:34+00:00",
    "id": "id:https://interndoor.com/jobs/digiplus-agency-mobile-application-developer-intern-4505238264",
-   "last_seen": "2026-12-25T11:38:26+00:00",
+   "last_seen": "2026-12-25T12:10:44+00:00",
    "location": "Tiruchirappalli, Tamil Nadu, India",
    "posted": "2026-12-25T06:05:30+00:00",
    "posted_kind": "listed",
@@ -3253,7 +3253,7 @@
    "first_seen": "2026-12-24T14:31:51+00:00",
    "id": "id:https://interndoor.com/jobs/ets-internship-advanced-analytics-4506175123",
    "last_checked": "2026-12-25T02:55:47+00:00",
-   "last_seen": "2026-12-25T11:38:26+00:00",
+   "last_seen": "2026-12-25T12:10:44+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-24T11:35:08+00:00",
    "posted_kind": "listed",
@@ -4531,7 +4531,7 @@
    "elite": false,
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
-   "last_seen": "2026-12-25T11:38:26+00:00",
+   "last_seen": "2026-12-25T12:10:44+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27433,7 +27433,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27790,7 +27790,7 @@
    "pages": {}
   },
   "JPMorgan Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0xPUDVOMV9VSXRCWHJoelFFalYwdkpWa1FmbmdiVlFzWEhLWGs0bVhseUpnMnRiTi0temYwUnNJdWk5QXNmZWV4SzNLWHBGOXQtb0FqLTNzbUs2ZzJtLTlrVlM5VFVxZkRIUGhBVnpteG0wQ1JGV0hReG9iYkZsUzhIN2JnbTlZMzM4cjhDcTIyQ3NESGlvLWp6N1QwN0lNMVFaUXowZ1NGMmhRem1KODhSZDZZODlsWF9ES3VEVGo4c2VMZ0J5V0hmd1A?oc=5",
@@ -27936,13 +27936,13 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -28454,7 +28454,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-21T04:20:18+00:00",
   "2026-12-21T04:22:30+00:00",
   "2026-12-21T04:24:11+00:00",
   "2026-12-21T04:25:38+00:00",
@@ -28753,7 +28752,8 @@
   "2026-12-25T10:34:40+00:00",
   "2026-12-25T10:36:04+00:00",
   "2026-12-25T11:06:30+00:00",
-  "2026-12-25T11:38:26+00:00"
+  "2026-12-25T11:38:26+00:00",
+  "2026-12-25T12:10:44+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

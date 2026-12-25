@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 24 Dec 2026
-**457 companies** hiring interns · 802 open roles · 2 new in 24h · 0 closed in 24h
+# Job Radar daily report - 25 Dec 2026
+**458 companies** hiring interns · 801 open roles · 3 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -11,15 +11,13 @@
   - [Applied Sciences Intern](https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519) · Multiple Locations, Multiple Locations, India · posted 23 Nov 2026, 11:53 AM IST
   - [Research Science Intern](https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637) · Bangalore, Karnataka, India · posted 02 Dec 2026, 03:30 PM IST
   - [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) · India, Multiple Locations, Multiple Locations · posted 26 Oct 2026
-- **Amazon**: 2 open
+- **Amazon**: 1 open
   - [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) · Bengaluru, Karnataka, IND · posted 14 Dec 2026
-  - [Data Scientist I Intern](https://interndoor.com/jobs/amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572) · Chennai, Tamil Nadu, IND · posted 24 Nov 2026, 12:00 AM IST
 - **Meta**: nothing open in India right now (radar keeps checking)
 - **Apple**: nothing open in India right now (radar keeps checking)
 - **Netflix**: nothing open in India right now (radar keeps checking)
 - **OpenAI**: nothing open in India right now (radar keeps checking)
-- **NVIDIA**: 1 open
-  - [System Software Engineering Intern - Spring 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineering-Intern---Spring-2027_JR2030374-1) · India, Bengaluru · posted 24 Nov 2026
+- **NVIDIA**: nothing open in India right now (radar keeps checking)
 - **Atlassian**: nothing open in India right now (radar keeps checking)
 - **Uber**: nothing open in India right now (radar keeps checking)
 - **Adobe**: 1 open
@@ -38,12 +36,14 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [AI Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/164588?ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-ai-4484050988) - Honeywell · Pune, Maharashtra, India · **6/10**
-  - 🕒 posted 23 Dec 2026, 05:30 AM IST · detected 23 Dec 2026, 04:00 PM IST · 🔔 alert sent 23 Dec 2026, 04:00 PM IST
-- [Technical Application Engineering Intern](https://careers.gevernova.com/intern-technical-application-engineering/job/R5034253?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-technical-application-engineering-4504910438) - GE Vernova · Pallavaram, Tamil Nadu, India · **4/10**
-  - 🕒 posted 23 Dec 2026, 11:14 PM IST · detected 23 Dec 2026, 11:56 PM IST
+- [AI/ML Intern](https://www.avanade.com/en/career/job-details/R00383734?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/avanade-intern-ai-ml-and-agentic-ai-4506153308) - Avanade · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 24 Dec 2026, 12:26 PM IST · detected 24 Dec 2026, 02:06 PM IST · 🔔 alert sent 24 Dec 2026, 02:06 PM IST
+- [SDE Intern](https://jobs.volvogroup.com/job/Hosakote-Graduate-Apprentice-Trainee-562122/1382296655/?feedId=361555&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/volvo-group-graduate-apprentice-trainee-4506150166) - Volvo Group · Hoskote, Karnataka, India · **5/10**
+  - 🕒 posted 24 Dec 2026, 11:10 AM IST · detected 24 Dec 2026, 08:01 PM IST
+- [Advanced Analytics Intern](https://etscareers-global.submit4jobs.com/?src=interndoor&ref=interndoor#/jobDescription/371596/) · [listing](https://interndoor.com/jobs/ets-internship-advanced-analytics-4506175123) - ETS · Gurugram, Haryana, India · **4/10**
+  - 🕒 posted 24 Dec 2026, 05:05 PM IST · detected 24 Dec 2026, 08:01 PM IST
 
-## 🏢 Companies hiring interns right now (457)
+## 🏢 Companies hiring interns right now (458)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -608,6 +608,6 @@
 - [Intern](https://jobsearch.harman.com/careers/searchjobs/R-57666-2026?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/harman-india-intern-4496453728) - HARMAN India · Gurugram, Haryana, India · **4/10**
   - 🕒 posted 07 Dec 2026, 05:29 PM IST · detected 07 Dec 2026, 07:19 PM IST
 - [System Test & Validation Intern](https://jobsearch.harman.com/careers/searchjobs/R-57455-2026?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/harman-india-intern-system-test-and-validation-4485079650) - HARMAN India · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 pos
+  - 🕒 posted 03 Dec 2026, 05:29 PM IST · detected 03 Dec 2026, 07:02 PM 
 
 _(shortened for GitHub; full report in reports/latest.md)_

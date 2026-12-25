@@ -1,4 +1,4 @@
-# Internship opportunity tracker - 24 Dec 2026
+# Internship opportunity tracker - 25 Dec 2026
 Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical' = usual pattern, check the official page.
 
 ## Check / apply now
@@ -28,9 +28,9 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
   - 🔗 [Ph D/Research Intern - AI Research Lab](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423) · Bengaluru, Karnātaka, India
   - 🔗 [Cybersecurity Intern – Product & AI Security](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) · Bangalore, Karnataka, India
 - **NVIDIA, Qualcomm, Texas Instruments, Samsung R&D** [B] check posting · usually Aug, Sep, Oct, Nov, Dec - NVIDIA is read directly; Qualcomm comes via InternScan _(typical)_ · where: each careers page
-  - 🔗 [System Software Engineering Intern - Spring 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineering-Intern---Spring-2027_JR2030374-1) · India, Bengaluru
   - 🔗 [Software Engineering Intern](https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453) · Greater Hyderabad Area
   - 🔗 [Interim Engineering Intern_2027_HW](https://www.linkedin.com/jobs/view/4440743863) · Bengaluru, Karnataka, India
+  - 🔗 [Interim Engineering Intern_2027_SW](https://www.linkedin.com/jobs/view/4499713453) · Greater Hyderabad Area
 - **Product startups: Razorpay, CRED, Meesho, Swiggy, Zomato, Groww, PhonePe** [B] check posting · usually Sep, Oct, Nov, Dec - CRED and Meesho are read directly _(typical)_ · where: each careers page
 - **AWS Winter Hacks (Bharat Builds Tour)** [Program] university students in India, 18+ (open to 2028) · usually Dec - online, 17 to 20 Dec 2026, teams of 1 to 4, free; top 10 students get a fast-track Amazon interview. One tour signup covers all events _(reported)_ · where: wemakedevs.org/aws/winter
 - **Salesforce Futureforce internships (India)** [Program] 3rd-year B.Tech · usually Dec, Jan - a summary listed the Summer 2027 internship as open in Dec 2026 (Bengaluru/Hyderabad); check the Salesforce careers page _(reported)_ · where: Salesforce careers
@@ -45,7 +45,6 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 ## Later in the year
 - **Amazon SDE Intern (India)** [A] current round: 2027 graduates, NOT your batch · usually Aug, Sep, Oct - 6-month internship; radar reads amazon.jobs and flags a 2028-batch round _(confirmed)_ · where: amazon.jobs
   - 🔗 [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) · Bengaluru, Karnataka, IND
-  - 🔗 [Data Scientist I Intern](https://interndoor.com/jobs/amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572) · Chennai, Tamil Nadu, IND
 - **Google Software Engineering Intern, Summer 2027** [A] 2027 and 2028 penultimate · usually May, Jun - applications closed around 28 Jun 2026; you are already in this process, so prepare. Next cycle opens around Jun 2027 _(reported)_ · where: Google careers
   - 🔗 [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.linkedin.com/jobs/view/4498393620) · Bengaluru, Karnataka, India
   - 🔗 [Customer Solutions Engineering Intern](https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620) · Bengaluru, Karnataka, India

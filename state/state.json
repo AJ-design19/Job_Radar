@@ -1871,7 +1871,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-25T18:40:59+00:00",
+   "last_seen": "2026-12-25T19:13:22+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2878,7 +2878,7 @@
    "first_seen": "2026-11-30T13:49:49+00:00",
    "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
    "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-12-25T18:40:59+00:00",
+   "last_seen": "2026-12-25T19:13:22+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-11-30T12:12:47+00:00",
    "posted_kind": "listed",
@@ -4520,7 +4520,7 @@
    "elite": false,
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
-   "last_seen": "2026-12-25T18:40:59+00:00",
+   "last_seen": "2026-12-25T19:13:22+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5503,33 +5503,6 @@
    "stipend_inr_month": null,
    "title": "Apprentice Software Intern",
    "url": "https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/philips-engineering-intern-software-engineering-4494907630": {
-   "alerted_at": "2026-11-25T12:51:59+00:00",
-   "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338/?source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 1,
-   "company": "Philips",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-25T12:51:59+00:00",
-   "id": "id:https://interndoor.com/jobs/philips-engineering-intern-software-engineering-4494907630",
-   "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-11-25T19:04:14+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-25T12:15:06+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 6,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Engineering Intern",
-   "url": "https://interndoor.com/jobs/philips-engineering-intern-software-engineering-4494907630",
    "verifiable": false,
    "watch": ""
   },
@@ -27350,7 +27323,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -28316,7 +28289,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-21T16:10:25+00:00",
   "2026-12-21T16:11:54+00:00",
   "2026-12-21T16:42:23+00:00",
   "2026-12-21T17:14:33+00:00",
@@ -28615,7 +28587,8 @@
   "2026-12-25T18:27:56+00:00",
   "2026-12-25T18:29:21+00:00",
   "2026-12-25T18:30:45+00:00",
-  "2026-12-25T18:40:59+00:00"
+  "2026-12-25T18:40:59+00:00",
+  "2026-12-25T19:13:22+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

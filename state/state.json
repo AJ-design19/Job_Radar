@@ -828,7 +828,7 @@
  },
  "discovery": {
   "count": 0,
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "init": true,
   "seen": [
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE44QTZhZ0s4SnZmYTBqNjhRWDZZTTVoNXl6TzVvUDl4UUNoSE5fY2RiQXNqekZJbjcyYU1iX0NSeGlEbDVEWjlhM0N4eEFZcm51ZnJESEdKSWtxZGJwYmV4ZVdCNUROaERjZnhCcjF3UnJDYzItLVE0bkF5Yw?oc=5",
@@ -1842,7 +1842,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-24T23:13:13+00:00",
+   "last_seen": "2026-12-24T23:45:27+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2893,7 +2893,7 @@
    "first_seen": "2026-11-30T13:49:49+00:00",
    "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
    "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-12-24T23:13:13+00:00",
+   "last_seen": "2026-12-24T23:45:27+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-11-30T12:12:47+00:00",
    "posted_kind": "listed",
@@ -3231,7 +3231,7 @@
    "elite": false,
    "first_seen": "2026-12-24T14:31:51+00:00",
    "id": "id:https://interndoor.com/jobs/ets-internship-advanced-analytics-4506175123",
-   "last_seen": "2026-12-24T23:13:13+00:00",
+   "last_seen": "2026-12-24T23:45:27+00:00",
    "location": "Gurugram, Haryana, India",
    "posted": "2026-12-24T11:35:08+00:00",
    "posted_kind": "listed",
@@ -4510,7 +4510,7 @@
    "first_seen": "2026-12-22T23:55:07+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-intern-4503558214",
    "last_checked": "2026-12-23T02:51:04+00:00",
-   "last_seen": "2026-12-24T23:13:13+00:00",
+   "last_seen": "2026-12-24T23:45:27+00:00",
    "location": "Pune/Pimpri-Chinchwad Area",
    "posted": "2026-12-22T23:18:32+00:00",
    "posted_kind": "listed",
@@ -27504,7 +27504,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28363,7 +28363,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-20T14:27:57+00:00",
   "2026-12-20T14:59:59+00:00",
   "2026-12-20T15:20:14+00:00",
   "2026-12-20T15:21:43+00:00",
@@ -28662,7 +28661,8 @@
   "2026-12-24T22:36:48+00:00",
   "2026-12-24T22:38:13+00:00",
   "2026-12-24T22:39:37+00:00",
-  "2026-12-24T23:13:13+00:00"
+  "2026-12-24T23:13:13+00:00",
+  "2026-12-24T23:45:27+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

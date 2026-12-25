@@ -833,7 +833,6 @@
   "day": "2026-12-25",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TM2FuLXgwMERNNmF6ZnUtUlJlQkFRaVFCWmdNd181T0RQcTdzQXM2ZElXdjkyeXZfbHVDaUE5eTItV2cyajhOYTVkOU1SRjdrU1pZd1FIS1RsemJZWWhueU8zUHdKNFVwbHh3?oc=5",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rUEdtNkNNdldjOW1fM18yeWpRWndCOG9jejNyV1hDaTI2NmFlVjJnMHgxNXNYd3lDZlE4VkxfX25vSjBSWlRYcHlNOGJZeFZsZi01VDZVUE5kMG96NVRDSkIxbXJqRTF2dl9RZVB4T2tJYlJqMGc?oc=5",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nLVVRRW9GdldTRWUwZTZ0S2tpbVYtRHR6NTdER19tM1c2MHZrR0VuNUhTalJDRnRON1pNUGFVQUlINnRqWnJvQlFNWTRhWGNyellSNWRwSXBieUd0VGpva2M3amQyME5LMl83ZmtB?oc=5",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vOGdNc2UwQUVseTV2TXh4NXJfY1R6azVGT1FQQVdmXzhPdnBHR3BFbzF1VWhfZG95X1BxWFBSdVBLX1NmNmZ6aVdVTE5XTV9kZEd4aW1YVG1fckdOX1Mtemp6MzFDRjhWWERDY3ZsZF83aUJtRXc?oc=5",
@@ -1432,7 +1431,8 @@
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MS2NqeWVUQmFxOFFCTjhoMzI4NjF6cTM3Mm1xS3NmM0VKSlc3dW15Sm00Mk5XaWs5SU1TQmxPdFFHU05tSW9DOTlSRk9oUDRqZlNUbnJKemtpRGk4OFNMaXlFdnJEZDNOMnQ3eGVhWVY?oc=5",
    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KTWd0Nk5VeUhxWFdPQUdhTE9ad0FVOVZVSW9mdHdnR0J6dnZPT21vOVg2VkpzYVBOOWEwYVo4OGlMMDg5R0Y4cnlMU3ZLbDNFVk9fQmpMVWVYQjFUb29tSG5zdTdiZVk1LW1mR0NtT1QyQk0?oc=5",
    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZEtxcnNnSHpQbG13TUpkLVY3elFNUzQ0RldtMlR4WFp2MzhTcEJyRFEtRHg0UjBDSGRxU2FrZ1lLSk1ma0Qxc2xnTGl4dW5ramZnSHo4SHN5aHNTN3IydW1BbEV0bUZscFVEUlVmYWNCV013X2FTRFM3ck5TN0hvNWhlTFhiZmFRRU9RU3poSmJ2V2ZuN0poSDdrU2dZX2lvYTY3MGFOcjRzS2VfR25YUFhwX1lMN2tLeWs3QVNDcC1LaE1DNzJJZ0J3blVzTGlsejNmMUZJVQ?oc=5",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrR1hsQWZOY1psRjRrV1dtRFJwbU4xWnNjTjJJTkxQYkdSM0RucnA2VThjWXhyVGVIVkxaUnFlY2pvczVaMGMtRHRSeDlObjA0enE2WUNKUXg3MXk1T1Jyd1hOSWRJbkxoUDlfUWc4WjU4aGNZU1E?oc=5"
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrR1hsQWZOY1psRjRrV1dtRFJwbU4xWnNjTjJJTkxQYkdSM0RucnA2VThjWXhyVGVIVkxaUnFlY2pvczVaMGMtRHRSeDlObjA0enE2WUNKUXg3MXk1T1Jyd1hOSWRJbkxoUDlfUWc4WjU4aGNZU1E?oc=5",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZG1HdUlGOXVySXBWWURfU0ktMnZxT2pWaTR6amoteDJYN0hjQTIwTUZyMFlOMmVjWW5QNlkzdWxod29kOXpBOW5Da2ZxZjEwNF8xM09SOUtXXzdNYm96VndkTjRWdXNiTHJTSnp1STdQQnBZTU1kdFplTnVJaUhZclgtaHRZQ1lacFhjWmMtOA?oc=5"
   ],
   "titles": [
    {
@@ -1863,7 +1863,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-25T15:21:42+00:00",
+   "last_seen": "2026-12-25T15:53:33+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2889,7 +2889,7 @@
    "first_seen": "2026-11-30T13:49:49+00:00",
    "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
    "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-12-25T15:21:42+00:00",
+   "last_seen": "2026-12-25T15:53:33+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-11-30T12:12:47+00:00",
    "posted_kind": "listed",
@@ -2991,7 +2991,7 @@
    "elite": false,
    "first_seen": "2026-12-25T06:46:34+00:00",
    "id": "id:https://interndoor.com/jobs/digiplus-agency-mobile-application-developer-intern-4505238264",
-   "last_seen": "2026-12-25T15:21:42+00:00",
+   "last_seen": "2026-12-25T15:53:33+00:00",
    "location": "Tiruchirappalli, Tamil Nadu, India",
    "posted": "2026-12-25T06:05:30+00:00",
    "posted_kind": "listed",
@@ -4531,7 +4531,7 @@
    "elite": false,
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
-   "last_seen": "2026-12-25T15:21:42+00:00",
+   "last_seen": "2026-12-25T15:53:33+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -6538,33 +6538,6 @@
    "stipend_inr_month": null,
    "title": "Software Engineer Intern",
    "url": "https://interndoor.com/jobs/tracelink-sofware-engineer-intern-4495783308",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/uniphore-full-stack-ai-engineer-intern-6-months-internship-4494796445": {
-   "alerted_at": "2026-11-25T10:17:42+00:00",
-   "apply_url": "https://www.linkedin.com/jobs/view/4494796445/",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Uniphore",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-25T10:17:42+00:00",
-   "id": "id:https://interndoor.com/jobs/uniphore-full-stack-ai-engineer-intern-6-months-internship-4494796445",
-   "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-11-25T15:51:59+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-25T08:39:36+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 6,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Full Stack AI Engineer Intern",
-   "url": "https://interndoor.com/jobs/uniphore-full-stack-ai-engineer-intern-6-months-internship-4494796445",
    "verifiable": false,
    "watch": ""
   },
@@ -27475,7 +27448,7 @@
    "pages": {}
   },
   "Google Summer of Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-09T21:15:55+00:00",
    "news_seen": [
@@ -27731,7 +27704,7 @@
    "pages": {}
   },
   "LinkedIn Wintathon / CoachIn (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUlNmNGdUN1o2M0VoMHVydFk2cFd0NnhIUTQ4LTdLZmpscURkVG1OSVpQbWw4ajI1NnV4U0pPN2VfWE9ha2ZObmxEOFZHVzhlQ3o5T0hnRHhmdURDQVZpYWdLUHFsd0dPcmdLS0lURXBLQWhjcjItZUtsaDFaUHFjS3ctWVJsanVORjhxUG9jM0l6Wnh5ZFJLUERLMUxJaHFqdzdOdnVTUExoZlZ1bkhsV0d1eGhkMHNzUFk5YWh5U1VKUlFRdG0tWjA0NXZ1bGI0dTk0?oc=5",
@@ -28379,7 +28352,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-21T10:15:56+00:00",
   "2026-12-21T10:48:51+00:00",
   "2026-12-21T11:20:42+00:00",
   "2026-12-21T11:52:47+00:00",
@@ -28678,7 +28650,8 @@
   "2026-12-25T14:17:00+00:00",
   "2026-12-25T14:18:24+00:00",
   "2026-12-25T14:50:23+00:00",
-  "2026-12-25T15:21:42+00:00"
+  "2026-12-25T15:21:42+00:00",
+  "2026-12-25T15:53:33+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

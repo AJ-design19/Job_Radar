@@ -833,7 +833,6 @@
   "day": "2026-12-26",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcWFoVzRweHdHeWUyTmU5RVhyYjN0dFFYTkNsV1FnZEczUk96M01BdE5aeTVvNWVIMEVXUXptYmlId0h2Umd2WGxBVlhPRGdwUF8yT0FTOXFfV0JveUtuMWlFTUlCRThhZTlrcDNqVkpyVkN3SHl0bTVEQ1BSMTBPcFNwa0V6T2NiZmRKU1d4ME1CYmp3ai1OUGdXSjJZNG9TUjNyRF9jSTc2VzctcjFndjJXLVNVOFZqRlVXRnBYbDdUdGNCVDNFbm5sNjlCQklic2wyMG1aQS1seGxrb0xZcjVsM2xqTklBREdBONIB7AFBVV95cUxNcWFoVzRweHdHeWUyTmU5RVhyYjN0dFFYTkNsV1FnZEczUk96M01BdE5aeTVvNWVIMEVXUXptYmlId0h2Umd2WGxBVlhPRGdwUF8yT0FTOXFfV0JveUtuMWlFTUlCRThhZTlrcDNqVkpyVkN3SHl0bTVEQ1BSMTBPcFNwa0V6T2NiZmRKU1d4ME1CYmp3ai1OUGdXSjJZNG9TUjNyRF9jSTc2VzctcjFndjJXLVNVOFZqRlVXRnBYbDdUdGNCVDNFbm5sNjlCQklic2wyMG1aQS1seGxrb0xZcjVsM2xqTklBREdBOA?oc=5",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSFViR1ZXZkk4dUV5cUFOT1l3c2VzWTd0X1haNzJzZ1FUTXJUaTRHTGpkYXJlSmZKUVRwbGVReXNPTktzLWJwMTROQVlRZjFXSHVZNWk5cWtrTjNvbjdkWUxHNlJiTkIzM2RndjZaOThmNnl4OWRJWWRKelcwdUVsS1FvdWpOUDl4TDJwZHY4dDBEMFpweGNucVBPcEowTlA2SHBmcnMwZmhDZw?oc=5",
    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNblRra3o5N1BjQWRmRTNwVjdCUHFWMmc4d1BhWTNjV1BRQkFIV3p0WUFVUHlsdHJDOTJxbXJtbHBPUEpoS2ItQ1NuQXFmWWhTa2w1MzFCRlRFemUtbnNaWWlLZXpHZU41VFRtMlB3YWJnZGZ1ZUU1OE9hZ0NadFZTYkNrQ3FJWndsYU94TGp0VV9QY241Y2t3SGZCc2c4eThUSC0xYXlLWDZ6RV9XOTZZcG5uMkNpTmxjZEd3RFU5WldyXzBsTk1QSFJ3Ny1jSnlxLUpBenl6QWY?oc=5",
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3paZzE2VTZHZW9xNVFYMFJCWGoxaG15TkJaS05TbkYtUzdfRnNiWkRpNkVKRWFubk5uVEU1Z1Mya2REN0dWX3FNUU1tMW4tSGFwRWZUM2RDOVBEYWtkTkd2V2F5ZHdGU29zT0gxUFUzWmQ5QzBnbFBOdHdzT3F2amEtQURfRFA1cC1ROU5KRlZyRjQ0RktlQmpqSVhHRjMz?oc=5",
@@ -1432,7 +1431,8 @@
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM0x3RWJjQnRpcFhDUzBib2xtRVQzcDI3LVQtUEZpX0tfQWZwVnE2LW9yVmNERXcxQXktYlFVZFBuUFB2VzdzTFR3WmxZQXcyZVkySTJDMVYwdmhJaEFRenFOaVRuWVNmTU5UcXpqYVRVZWFsYUI2bkpETzBVbzd2aE9QSl9xX0FpSXhKalpNQWpDYXB4aENXSmo2Tml3d2g5cHBvWDlZSEpfODYwNnVKUWYzYWNtTlF2Vnl4OUhPcHhiVy1valB3?oc=5",
    "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQZHNlbW54aDVhbXRhajVyWmx6UDZnY0RoeWxRWERHMFV6aHl4VEx1dzIyZmd5NlQ4a241b0MzV2pTelphMHBxcjhWYVd4WkNBWnZfSkNPbmd6S2NKajc4Z1RkYUxhbGtDSlhlODhCbXR2NWdaT2s1Y0FYTkJyUFFvUkZjVTR0VU44cHltQl9tOGdXaVdaYUtGUGJHSGw2VXBIYWJDbFdUMWwtUmFJYzRxeDFuaGt3d3pLaXlGNHNNYlFhZEMzdk9JbU91QTdpbmU1V0pVWTFVS2w1Y1UyRWlWVW5VaDNlY0RGMkxZVXJ2aHVpU1hHRHRILW9jWWMyY3lnM2c1N0hEa09zM2pPckNBV2Zja0VHV0hHcjk5R0hlYnRfN1p6S2MzTnkwZEF6Z0ZwSzRXRkQtX0hWQUZLQ1hONTZibnhOam9BOEFKUkdpOWNDeGkyV3Nz0gGMAkFVX3lxTE94aE5kZy1wcWVWVVd4VlZIMEtfSW1kOW9RMVhtSVIzZU9UbFlyRC1qUHpFdFlDWTJ5X0VRUGZidGVmNHdEdmUxS291RnowOEF1NlRnb3lnbTRpcjludWdfdUp3WkJjUGRlUHVjTF95aTk4SXF4WGxRZUlWR0tvbFhySk42LWJJNXM1UzRlTkhCQzFjSTNEUF9nRlQyeG1QWXhyUnJyWDFrai1jNXVZcUNnTVZrcHNqWFRFMjJiVWcwX195elVLUWV0cklnb2cyYU9uN2stS2lKajRpdVk0bDFINUlsS0FLdlAxZ29paTg3T3pVeUhESmVvT2NqMjJCekV4VDBNdjMzX2hDQV8?oc=5",
    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4wZFNnMUhwdHdNYmtUR3NMUUNzMzV5TTZIYlAzZ2Q0RjZBQ0lmUGJGeTcweU8yRVNhWC1N?oc=5",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDd1V3B5UDEtTXM5cEo5TWpCYkg0RkZjWWVUcmhBanFkaE9pYXZZenFVZFVjQXhhNExTbHZkbzBuM2otbTNuWnFCUkdYNU45aTMwWFZuRWtRYzR2c18wNE9zZXhIMTdrUFdxTUV1d1k1OTRKV0ExTWpPSFF3cmlPYkZTZmYzYVMzcFJQeEFSZ3I?oc=5"
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDd1V3B5UDEtTXM5cEo5TWpCYkg0RkZjWWVUcmhBanFkaE9pYXZZenFVZFVjQXhhNExTbHZkbzBuM2otbTNuWnFCUkdYNU45aTMwWFZuRWtRYzR2c18wNE9zZXhIMTdrUFdxTUV1d1k1OTRKV0ExTWpPSFF3cmlPYkZTZmYzYVMzcFJQeEFSZ3I?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rUEdtNkNNdldjOW1fM18yeWpRWndCOG9jejNyV1hDaTI2NmFlVjJnMHgxNXNYd3lDZlE4VkxfX25vSjBSWlRYcHlNOGJZeFZsZi01VDZVUE5kMG96NVRDSkIxbXJqRTF2dl9RZVB4T2tJYlJqMGc?oc=5"
   ],
   "titles": [
    {
@@ -1867,7 +1867,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-26T15:02:07+00:00",
+   "last_seen": "2026-12-26T15:34:38+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2546,32 +2546,6 @@
    "stipend_inr_month": null,
    "title": "Technology-Intern, BlackRock",
    "url": "https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501331679",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/blue-machines-ai-forward-deployed-engineer-intern-4495256881": {
-   "apply_url": "https://www.linkedin.com/jobs/view/4495256881/",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Blue Machines AI",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-26T07:58:51+00:00",
-   "id": "id:https://interndoor.com/jobs/blue-machines-ai-forward-deployed-engineer-intern-4495256881",
-   "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-11-26T15:25:06+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-26T07:40:33+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Forward Deployed Engineer Intern",
-   "url": "https://interndoor.com/jobs/blue-machines-ai-forward-deployed-engineer-intern-4495256881",
    "verifiable": false,
    "watch": ""
   },
@@ -4311,7 +4285,7 @@
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
    "last_checked": "2026-12-26T02:35:07+00:00",
-   "last_seen": "2026-12-26T15:02:07+00:00",
+   "last_seen": "2026-12-26T15:34:38+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4603,7 +4577,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-26T15:02:07+00:00",
+   "last_seen": "2026-12-26T15:34:38+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -27636,7 +27610,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28030,7 +28004,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-22T10:57:44+00:00",
   "2026-12-22T11:29:41+00:00",
   "2026-12-22T12:01:06+00:00",
   "2026-12-22T12:05:29+00:00",
@@ -28329,7 +28302,8 @@
   "2026-12-26T13:58:18+00:00",
   "2026-12-26T13:59:42+00:00",
   "2026-12-26T14:30:08+00:00",
-  "2026-12-26T15:02:07+00:00"
+  "2026-12-26T15:02:07+00:00",
+  "2026-12-26T15:34:38+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

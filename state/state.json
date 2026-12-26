@@ -1867,7 +1867,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-26T00:34:10+00:00",
+   "last_seen": "2026-12-26T01:06:11+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2204,32 +2204,6 @@
    "stipend_inr_month": null,
    "title": "Design Evaluation Intern",
    "url": "https://interndoor.com/jobs/analog-devices-design-evaluation-intern-4500722232",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/aptiv-engineering-intern-4494659575": {
-   "apply_url": "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/IND-Bangalore-India---WR/Engineering-Intern_J000699833/apply?AdCode=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Aptiv",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-25T17:36:14+00:00",
-   "id": "id:https://interndoor.com/jobs/aptiv-engineering-intern-4494659575",
-   "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-11-26T00:42:36+00:00",
-   "location": "Bengaluru East, Karnataka, India",
-   "posted": "2026-11-25T16:47:19+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Engineering Intern",
-   "url": "https://interndoor.com/jobs/aptiv-engineering-intern-4494659575",
    "verifiable": false,
    "watch": ""
   },
@@ -2874,7 +2848,7 @@
    "first_seen": "2026-11-30T13:49:49+00:00",
    "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
    "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-12-26T00:34:10+00:00",
+   "last_seen": "2026-12-26T01:06:11+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-11-30T12:12:47+00:00",
    "posted_kind": "listed",
@@ -4516,7 +4490,7 @@
    "elite": false,
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
-   "last_seen": "2026-12-26T00:34:10+00:00",
+   "last_seen": "2026-12-26T01:06:11+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27179,7 +27153,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -28285,7 +28259,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-21T22:05:29+00:00",
   "2026-12-21T22:06:59+00:00",
   "2026-12-21T22:34:50+00:00",
   "2026-12-21T23:06:33+00:00",
@@ -28584,7 +28557,8 @@
   "2026-12-26T00:26:41+00:00",
   "2026-12-26T00:28:05+00:00",
   "2026-12-26T00:29:30+00:00",
-  "2026-12-26T00:34:10+00:00"
+  "2026-12-26T00:34:10+00:00",
+  "2026-12-26T01:06:11+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

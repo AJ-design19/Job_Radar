@@ -1863,7 +1863,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-26T22:03:48+00:00",
+   "last_seen": "2026-12-26T22:36:34+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -4175,7 +4175,7 @@
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
    "last_checked": "2026-12-26T02:35:07+00:00",
-   "last_seen": "2026-12-26T22:03:48+00:00",
+   "last_seen": "2026-12-26T22:36:34+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4467,7 +4467,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-26T22:03:48+00:00",
+   "last_seen": "2026-12-26T22:36:34+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -27866,7 +27866,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-22T17:30:35+00:00",
   "2026-12-22T17:59:56+00:00",
   "2026-12-22T18:02:01+00:00",
   "2026-12-22T18:03:32+00:00",
@@ -28165,7 +28164,8 @@
   "2026-12-26T21:58:58+00:00",
   "2026-12-26T22:00:23+00:00",
   "2026-12-26T22:02:23+00:00",
-  "2026-12-26T22:03:48+00:00"
+  "2026-12-26T22:03:48+00:00",
+  "2026-12-26T22:36:34+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

@@ -829,8 +829,8 @@
   "zyppelectric|searchengineoptimizationintern": "2026-11-30T14:27:49+00:00"
  },
  "discovery": {
-  "count": 2,
-  "day": "2026-12-25",
+  "count": 0,
+  "day": "2026-12-26",
   "init": true,
   "seen": [
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzlybmxUdGNKUTh6NURmT3RpVEJteHdTTVA1NDhHREMtTExuM19JaGRYdW50Vi1Zd3FyT0h6Vi1xeVotRUVja1BITnpFSTFSSXhxblVMbzF3VkYtRTZOYmhLdHVQTHYtaWVjaExsTTlXdWFzN1JQeTZ2dDN5Y21DbnZQQVlJZndlY2lXZ0hwcE1KWTBWdDdvVG9EaUtPcDQ?oc=5",
@@ -1867,7 +1867,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-25T23:28:21+00:00",
+   "last_seen": "2026-12-26T00:00:17+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2874,7 +2874,7 @@
    "first_seen": "2026-11-30T13:49:49+00:00",
    "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
    "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-12-25T23:28:21+00:00",
+   "last_seen": "2026-12-26T00:00:17+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-11-30T12:12:47+00:00",
    "posted_kind": "listed",
@@ -4516,7 +4516,7 @@
    "elite": false,
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
-   "last_seen": "2026-12-25T23:28:21+00:00",
+   "last_seen": "2026-12-26T00:00:17+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27255,7 +27255,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27414,7 +27414,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27861,7 +27861,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28285,7 +28285,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-21T20:32:14+00:00",
   "2026-12-21T20:33:40+00:00",
   "2026-12-21T20:41:10+00:00",
   "2026-12-21T22:01:42+00:00",
@@ -28584,7 +28583,8 @@
   "2026-12-25T22:22:04+00:00",
   "2026-12-25T22:23:29+00:00",
   "2026-12-25T22:56:32+00:00",
-  "2026-12-25T23:28:21+00:00"
+  "2026-12-25T23:28:21+00:00",
+  "2026-12-26T00:00:17+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

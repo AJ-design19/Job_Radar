@@ -1759,47 +1759,51 @@
  },
  "failures": {
   "atlassian": {
-   "count": 79,
+   "count": 80,
    "error": "ValueError: no listings (feed address changed?)"
   },
   "wd:adobe/external_experienced": {
-   "count": 21,
+   "count": 22,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 53,
+   "count": 54,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 68,
+   "count": 69,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 18,
+   "count": 19,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:jll/jllcareers": {
-   "count": 7,
+   "count": 8,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcaree"
   },
+  "wd:mastercard/Campus": {
+   "count": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
+  },
   "wd:mastercard/CorporateCareers": {
-   "count": 14,
+   "count": 15,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 21,
+   "count": 22,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 21,
+   "count": 22,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:visa/Visa": {
-   "count": 29,
+   "count": 30,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
   },
   "wd:visa/Visa_Talent_Portal": {
-   "count": 15,
+   "count": 16,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
@@ -1863,7 +1867,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-26T06:57:15+00:00",
+   "last_seen": "2026-12-26T08:04:53+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1885,7 +1889,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -1931,7 +1935,7 @@
    "elite": false,
    "first_seen": "2026-12-21T10:15:56+00:00",
    "id": "gh:cloudsek:6251277004",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T03:17:41-05:00",
    "posted_kind": "updated",
@@ -2844,7 +2848,7 @@
    "first_seen": "2026-11-30T13:49:49+00:00",
    "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
    "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-12-26T06:57:15+00:00",
+   "last_seen": "2026-12-26T08:04:53+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-11-30T12:12:47+00:00",
    "posted_kind": "listed",
@@ -3592,110 +3596,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/ge-vernova-co-op-intern-6-4494941460": {
-   "apply_url": "https://careers.gevernova.com/co-op-intern-6/job/R5054938?ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "GE Vernova",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-25T18:02:14+00:00",
-   "id": "id:https://interndoor.com/jobs/ge-vernova-co-op-intern-6-4494941460",
-   "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-11-26T07:32:51+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-25T17:47:02+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Co-Op Intern-6",
-   "url": "https://interndoor.com/jobs/ge-vernova-co-op-intern-6-4494941460",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/ge-vernova-digital-technology-intern-4494947238": {
-   "apply_url": "https://careers.gevernova.com/digital-technology-intern/job/R5055951?ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "GE Vernova",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-25T18:02:14+00:00",
-   "id": "id:https://interndoor.com/jobs/ge-vernova-digital-technology-intern-4494947238",
-   "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-11-26T07:32:51+00:00",
-   "location": "Greater Hyderabad Area",
-   "posted": "2026-11-25T17:47:35+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Digital Technology Intern",
-   "url": "https://interndoor.com/jobs/ge-vernova-digital-technology-intern-4494947238",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/ge-vernova-grid-automation-intern-4494940471": {
-   "apply_url": "https://careers.gevernova.com/grid-automation-intern/job/R5058927?ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "GE Vernova",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-25T18:02:14+00:00",
-   "id": "id:https://interndoor.com/jobs/ge-vernova-grid-automation-intern-4494940471",
-   "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-11-26T07:32:51+00:00",
-   "location": "Andhra Pradesh, India",
-   "posted": "2026-11-25T17:47:38+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Grid Automation Intern",
-   "url": "https://interndoor.com/jobs/ge-vernova-grid-automation-intern-4494940471",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/ge-vernova-intern-1-4494947241": {
-   "apply_url": "https://careers.gevernova.com/intern-1/job/R5057073?ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "GE Vernova",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-25T18:02:14+00:00",
-   "id": "id:https://interndoor.com/jobs/ge-vernova-intern-1-4494947241",
-   "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-11-26T07:32:51+00:00",
-   "location": "Greater Hyderabad Area",
-   "posted": "2026-11-25T17:37:59+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Intern-1",
-   "url": "https://interndoor.com/jobs/ge-vernova-intern-1-4494947241",
-   "verifiable": false,
-   "watch": ""
-  },
   "id:https://interndoor.com/jobs/ge-vernova-intern-4500977840": {
    "apply_url": "https://careers.gevernova.com/intern/job/R5061434?ref=interndoor",
    "baseline": false,
@@ -3774,32 +3674,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/ge-vernova-power-systems-intern-4494948243": {
-   "apply_url": "https://careers.gevernova.com/power-systems-intern/job/R5049954?ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "GE Vernova",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-25T18:02:14+00:00",
-   "id": "id:https://interndoor.com/jobs/ge-vernova-power-systems-intern-4494948243",
-   "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-11-26T07:32:51+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-25T17:47:43+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Power Systems Intern",
-   "url": "https://interndoor.com/jobs/ge-vernova-power-systems-intern-4494948243",
-   "verifiable": false,
-   "watch": ""
-  },
   "id:https://interndoor.com/jobs/ge-vernova-research-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5057853": {
    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern_R5057853-1?ref=interndoor",
    "baseline": false,
@@ -3849,33 +3723,6 @@
    "stipend_inr_month": null,
    "title": "Research Intern - Electrical Systems",
    "url": "https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/ge-vernova-software-engineering-intern-4494953039": {
-   "alerted_at": "2026-11-25T18:02:14+00:00",
-   "apply_url": "https://careers.gevernova.com/software-engineering-intern/job/R5050069?ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "GE Vernova",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-25T18:02:14+00:00",
-   "id": "id:https://interndoor.com/jobs/ge-vernova-software-engineering-intern-4494953039",
-   "last_checked": "2026-11-26T02:30:37+00:00",
-   "last_seen": "2026-11-26T07:32:51+00:00",
-   "location": "Greater Hyderabad Area",
-   "posted": "2026-11-25T17:38:26+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 6,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Software Engineering Intern",
-   "url": "https://interndoor.com/jobs/ge-vernova-software-engineering-intern-4494953039",
    "verifiable": false,
    "watch": ""
   },
@@ -4490,7 +4337,7 @@
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
    "last_checked": "2026-12-26T02:35:07+00:00",
-   "last_seen": "2026-12-26T06:57:15+00:00",
+   "last_seen": "2026-12-26T08:04:53+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4755,7 +4602,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-13T14:15:47+00:00",
+   "last_seen": "2026-12-26T08:04:53+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4782,7 +4629,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-26T06:57:15+00:00",
+   "last_seen": "2026-12-26T08:04:53+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -6925,7 +6772,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -6966,7 +6813,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -6987,7 +6834,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -7006,7 +6853,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -7027,7 +6874,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:02:21+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Hyderabad, Telang\u0101na, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -7048,7 +6895,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -7107,7 +6954,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -7238,7 +7085,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -7261,7 +7108,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -7284,7 +7131,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -7329,7 +7176,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -27048,7 +26895,7 @@
    "elite": true,
    "first_seen": "2026-12-12T04:49:06+00:00",
    "id": "wd:salesforce:External_Career_Site:/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
-   "last_seen": "2026-12-26T04:17:18+00:00",
+   "last_seen": "2026-12-26T07:59:11+00:00",
    "location": "India - Bangalore",
    "old": false,
    "posted": "2026-12-12",
@@ -27171,7 +27018,6 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0E0Rnp4TmxBZnIxYXpjRWJPTTc1ZjY0N3dKa21RdXVueEpUbjF3U0xjZ0xudmljaFYxTmxudkpSaVpjZmEzX3hpQ3RtSzYxbmIybXZra0ZzcGtkTzN1a2hHSFpMRDFlWDNNSTNkWEQ2a3AtQWpld2RCdFp2bThfMDFJblZIWXVEY1JKRUFvQVlKMGZZcUdBMnJNSVgyOGdaR0pDbVJpU2JnYm4xTFZEWUZqN2c0dDJRbVZlcE01dEJ0bnlFY3JBdTBnYUxQelBmQjBpZW1TUEJvS1RhTFBna01iZXFRSjZpZC1kMk1pVDVBVGNNdWfSAfsBQVVfeXFMUC01dzhPZEpQVGtobm5aODNPMWpNSzMxQlBFRjBHNDZkaWticGQ3V1lDZFpiWTItM3FHYVRsdzZ5RTNIQTJ2bm9OdGJ2Z3FoemU4TUh6MVZ0bDFVR19LRlJGbF9IQXRTNGNEQzhmMVNtT05wSENnTEF2c2o0dmZOUWRqa3d3OWtwNmJYM1hxc3JTQ0xrek1aR2wtcHdCWlJMTlgwUjEzNEIzSktlQ3VkLVdkc1pDTDFHeXRyZkxFV0JuM3doM0ZOcGdNSEtRWVRyTGtlVXByekdyTlVIQVJhNnJRRXhOc2o4TXpxUHM3TVpKZW42cDNuV21XcHM?oc=5"
@@ -27240,7 +27086,6 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27255,7 +27100,6 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27319,7 +27163,6 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -27349,7 +27192,6 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27670,7 +27512,8 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE55d2FEYWlIRUZlMDRpRW9oVXZGU29Db1M2a0Utal91UTRPS0VZaEJKNUdwMHJ2LXFpUXVxSlI0TDA0SUFIV1hGQWpOeFRWNlFiSUhPWU1HOWlEcTNCNm15Rk9zWkpVc0hweGpaY05XeUxkQlBSalE?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsWVdJa21DWDdRTEQ5dU9DMy1SamhKOXFBOUY1dU5mUXR4VEVpbC1feUFkdlp4YUR3a0huMzF3X1JxRWJCMjk1ajhHQWlBZ3JFNEFLeWlNS29tMXhvNGFIWVdTbzF1aHh3?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DUGRqZGFoUjUyQmt6QmEyNmVGbXFxTlZzSFhyZW5UWWNKejJMZTFObFJ5RndUdDJRWXRZZ2d6UkdlS2hRVG1rVHRoUGM5aG10NTdMSk9lRi1ETHVMa3ltMEZDdmNTZkFlTjl3?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fM3VfOWZhNmpfX0luaEJ2V3NHNU5wMXZUQUxnSDR6ajd3MHROTEJ5UVMzaUxyT3R6RzRnU09BVjdkVEVWWndWblVjUlBhc0piMmJVZnVSWlhRWEpmZ1hERV9zSGxxMWJwcy1fellZd0t6YUlORHc?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fM3VfOWZhNmpfX0luaEJ2V3NHNU5wMXZUQUxnSDR6ajd3MHROTEJ5UVMzaUxyT3R6RzRnU09BVjdkVEVWWndWblVjUlBhc0piMmJVZnVSWlhRWEpmZ1hERV9zSGxxMWJwcy1fellZd0t6YUlORHc?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xRW9ubzFpbll1cGdDcjNJckl5eHlhTzJnZzE5RlZZTkRYQlhXSU9ERGNZbFpiNExRZ0hacFBnZDlydW9wbXMyemJ2dlAzbjV4YzRYYS16RnVrZTFtdFlFZWZrd3Z6czlRNENZM3lVdEhieUhPY1E?oc=5"
    ],
    "pages": {}
   },
@@ -27707,7 +27550,6 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -27794,7 +27636,6 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -27862,7 +27703,6 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27880,7 +27720,6 @@
    "pages": {}
   },
   "Walmart CodeHers": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28286,6 +28125,7 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
+  "2026-12-22T02:28:22+00:00",
   "2026-12-22T02:29:48+00:00",
   "2026-12-22T03:57:06+00:00",
   "2026-12-22T03:59:17+00:00",
@@ -28581,11 +28421,10 @@
   "2026-12-26T04:50:47+00:00",
   "2026-12-26T05:22:45+00:00",
   "2026-12-26T05:54:42+00:00",
-  "2026-12-26T06:20:51+00:00",
-  "2026-12-26T06:22:20+00:00",
-  "2026-12-26T06:23:47+00:00",
-  "2026-12-26T06:25:12+00:00",
-  "2026-12-26T06:57:15+00:00"
+  "2026-12-26T07:59:11+00:00",
+  "2026-12-26T08:01:23+00:00",
+  "2026-12-26T08:03:24+00:00",
+  "2026-12-26T08:04:53+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28635,8 +28474,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 530,
-   "note": "'intern' form 1: 3; 'internship' form 1: 277; 'software development engineer' form 1: 210; 'SDE' form 1: 99; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 67"
+   "fetched": 529,
+   "note": "'intern' form 1: 3; 'internship' form 1: 276; 'software development engineer' form 1: 210; 'SDE' form 1: 98; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 67"
   },
   "gh:airbnb": {
    "capped": false,
@@ -28822,11 +28661,6 @@
    "capped": false,
    "fetched": 31,
    "note": ""
-  },
-  "wd:mastercard/Campus": {
-   "capped": false,
-   "fetched": 0,
-   "note": "searches: 'intern india' 0, 'intern bangalore' 0"
   },
   "wd:piramalpharma/PIRAMAL_EXTERNAL_CAREERS": {
    "capped": true,

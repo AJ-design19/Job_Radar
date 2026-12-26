@@ -1867,7 +1867,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-26T08:31:30+00:00",
+   "last_seen": "2026-12-26T09:02:33+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2848,7 +2848,7 @@
    "first_seen": "2026-11-30T13:49:49+00:00",
    "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
    "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-12-26T08:31:30+00:00",
+   "last_seen": "2026-12-26T09:02:33+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-11-30T12:12:47+00:00",
    "posted_kind": "listed",
@@ -4337,7 +4337,7 @@
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
    "last_checked": "2026-12-26T02:35:07+00:00",
-   "last_seen": "2026-12-26T08:31:30+00:00",
+   "last_seen": "2026-12-26T09:02:33+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4602,7 +4602,7 @@
    "first_seen": "2026-11-13T16:30:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-agent-engineer-intern-4479326067",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-26T08:31:30+00:00",
+   "last_seen": "2026-12-26T09:02:33+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T15:33:57+00:00",
    "posted_kind": "listed",
@@ -4629,7 +4629,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-26T08:31:30+00:00",
+   "last_seen": "2026-12-26T09:02:33+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -27261,7 +27261,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27523,7 +27523,7 @@
    "pages": {}
   },
   "Meta internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QjZnX2VzaGMzMWR6T19jOFp6dkhaRHd5eTZHdndDWElKSVE3djVYYkRlaTZwRWhRSXQxMktfZmF6UmZHeVJsN3llejNFVHN6NVRHTGhvUFI4c2lCOHdsRUVvV3lEeDVvdFQ0?oc=5",
@@ -27749,7 +27749,6 @@
  "rejected": {
   "am:10627610": "2026-12-14T04:59:07+00:00",
   "gh:rubrik:8166537": "2026-12-18T17:48:04+00:00",
-  "gh:rubrik:8413157": "2026-11-26T08:54:51+00:00",
   "id:https://interndoor.com/jobs/aditya-birla-group-diploma-engineer-trainee-4501587504": "2026-12-12T05:27:35+00:00",
   "id:https://interndoor.com/jobs/amazon-data-center-security-intern-data-center-security-ats-amazon-ind-10627610": "2026-12-14T05:56:41+00:00",
   "id:https://interndoor.com/jobs/atlas-copco-graduate-engineer-trainee-service-professional-gurgaon-4497320358": "2026-12-03T18:38:50+00:00",
@@ -28135,7 +28134,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-22T02:29:48+00:00",
   "2026-12-22T03:57:06+00:00",
   "2026-12-22T03:59:17+00:00",
   "2026-12-22T04:00:43+00:00",
@@ -28434,7 +28432,8 @@
   "2026-12-26T08:01:23+00:00",
   "2026-12-26T08:03:24+00:00",
   "2026-12-26T08:04:53+00:00",
-  "2026-12-26T08:31:30+00:00"
+  "2026-12-26T08:31:30+00:00",
+  "2026-12-26T09:02:33+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28484,8 +28483,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 529,
-   "note": "'intern' form 1: 3; 'internship' form 1: 276; 'software development engineer' form 1: 210; 'SDE' form 1: 98; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 67"
+   "fetched": 528,
+   "note": "'intern' form 1: 3; 'internship' form 1: 275; 'software development engineer' form 1: 209; 'SDE' form 1: 98; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 67"
   },
   "gh:airbnb": {
    "capped": false,

@@ -1867,7 +1867,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-26T18:15:34+00:00",
+   "last_seen": "2026-12-26T18:48:18+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -4206,7 +4206,7 @@
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
    "last_checked": "2026-12-26T02:35:07+00:00",
-   "last_seen": "2026-12-26T18:15:34+00:00",
+   "last_seen": "2026-12-26T18:48:18+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4498,7 +4498,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-26T18:15:34+00:00",
+   "last_seen": "2026-12-26T18:48:18+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -26745,7 +26745,7 @@
    }
   },
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26763,13 +26763,13 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlleXZuWFFkaXd6dS1FT0RlMm81dDBsaVhNcDN4NlRSUFZIOWt6aWFiR0dDdm1namNDZ1d1djh2N0FnVjZsMUNDYkNwRkJBQ0FZdUZQb1QxVjNzZHJLTldCOWxMTEJpWmVxR3NLd1hBNHFRWW93MTJWa3RpOHZ0TUpIUy1MNXl2Sm8wSlhMMkJwVEFMYV9rc3RuZjIxZWJDd3lSdFNoODdTVEJ2UEt2cWdn0gGyAUFVX3lxTE16aWV5dm5YUWRpd3p1LUVPRGUybzV0MGxpWE1wM3g2VFJQVkg5a3ppYWJHR0N2bWdqY0NnV3V2OHY3QWdWNmwxQ0NiQ3BGQkFDQVl1RlBvVDFWM3NkcktOV0I5bExMQmlaZXFHc0t3WEE0cVFZb3cxMlZrdGk4dnRNSkhTLUw1eXZKbzBKWEwyQnBUQUxhX2tzdG5mMjFlYkN3eVJ0U2g4N1NUQnZQS3ZxZ2c?oc=5"
@@ -27896,7 +27896,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-22T14:22:45+00:00",
   "2026-12-22T15:47:51+00:00",
   "2026-12-22T15:50:13+00:00",
   "2026-12-22T15:51:49+00:00",
@@ -28195,7 +28194,8 @@
   "2026-12-26T18:11:19+00:00",
   "2026-12-26T18:12:44+00:00",
   "2026-12-26T18:14:09+00:00",
-  "2026-12-26T18:15:34+00:00"
+  "2026-12-26T18:15:34+00:00",
+  "2026-12-26T18:48:18+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

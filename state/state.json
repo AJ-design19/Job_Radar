@@ -833,8 +833,6 @@
   "day": "2026-12-26",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzlybmxUdGNKUTh6NURmT3RpVEJteHdTTVA1NDhHREMtTExuM19JaGRYdW50Vi1Zd3FyT0h6Vi1xeVotRUVja1BITnpFSTFSSXhxblVMbzF3VkYtRTZOYmhLdHVQTHYtaWVjaExsTTlXdWFzN1JQeTZ2dDN5Y21DbnZQQVlJZndlY2lXZ0hwcE1KWTBWdDdvVG9EaUtPcDQ?oc=5",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQakV3X1BlLUJxVnZMUmVnTTJtemVqeVFkVmJWMXhOeGdnZDVfU2RKcHJQNzZSSjloMVhLNVExSGJlXy1HZ0tIVjZiSHZaUW9kbzN5NWgyc0F2ZE82eFNiaEVQUnFuN1RoaGQxTTd1OGtHR0FxZjQyUU1wMVdDZXhNWlowUUgtZHFFaTAtV2t4SVluUlhtY3lwNTFzY2ZpbnlmY05WM01TNXltSUpxdEdlSkQ1a2cyUjBMeGdDag?oc=5",
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb0NNbEhHUW9FV0JNUEdrYTltaDBwNk00bWxoOG1rRDJlcTB1bHVLWXpKLUQ0VkMxcnVDSlc3aE95UFM0MF8ycmpiNGtsZFQta3pZdEtzaGdkQkFjR3BoNXBWd0JwSVc1eURBcGZ6SjgtVXpIUzI5NDl1aGQzdk5EX3VPdU81ZndqSkhUTzF4Qi15c1FESHExMEVRYkVubGxNVkhfcThsZ1RPX1dwaE9ud05nUQ?oc=5",
    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VTURLcC03YkpneDk4Q3NQc05ZNU83VjBOWGtCUFRLUEFLTml4SFYzTHE5Nkx5R1d6TFYyYTZ5Unl4TGJJMmpvaTRsaE1jTjRPSVFGLWpUbDdGR2Z4VG9MWmdzUUY?oc=5",
    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNzlXSVBvMTgzbkF2WFU3RTMzdE1lem5OODBWUEc0ZkhJWVBza1pYamktVUJLdnlJMTBXLXdXZzJBdGVXQlROTWVtdWNmbHNYcTZwTnRxR2YzLWVqN2ljS0h4c2dSLUZhdzZRSWg2RjVyMTNpTEVvX3RSWno3RW1TRjF3Y21mVFU5M1Z5WDdyTHFndDI4UVFfQmZhUXlQcFZSVWJucmVuTTN1VEJWOEdCdnVpdnZMVkktemVuZV92VGpDQmtjazZ6Yjg5NWJvZEYxUWk2dUJTSjdxUQ?oc=5",
@@ -1432,7 +1430,9 @@
    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS3AyLWNVakhGaWE4NC1TQnYwSXYwWFlDaS0yLUwxUHhOU2lsdE5FUHU2U1Y5MU1iYVJQZWxrZ2FHTS1nVHlVd29wQTc2OVVxeWV0eVR0d1hldlJtc0lqT2pwY0tiOGloUHpXMEJQYWZQLVZMUGthZ2QyZ0pSS05DcmNxcXpTUU5ERDgzYndzaGUtRy1PUmdqZGNpRWNXMXE5VmVGSFM3T3Q2ODdLSGdjcW5FRmJVOHl6alpGTFZ6YWtsTDNyTHNDaUdITmRPMTRyUHpLWTc0d2xuWjhsODNhSGx2VHhGQUFFdlHSAe8BQVVfeXFMTnV3LTZDNnZ3aW5UYlZrMEdRZjV5V3YxbFY3RVNvUmlnN0VSRy1JdGwyek9mRV9aVDBDMHpHekM2ci1QOFhQOUpRX2Q3MDhoRF9TUjhCQXlQSFVuVk9OYTQ0WEtSV21OQ3B2bWNzRHAydE5mRmRvYi1yWXN4Q1hfeGcwekd3bmhFSzRMS3V6ZGYtZjVHdUVOWWl2aGwtTVVndTNMc2l4WnFXSDRSRmZBazBPcXJuWUFDV3VXU0p1OVRUOGZNWURuQU9YVllmOUEtc3Z1ak9YT3dfTGQyZTZJbXlyaktmRE9MaE10N2tfcjA?oc=5",
    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VTlhwVi1RWm5OWXQ2dTMydkJfN2d2S2F4UldMUEcycHJkWVFCaTl5T3IxZG5PdHV6VGJFTVlYdlB6UG5aVXF3OHdvaHhkU2NxS2lGNkh5Rm5TOXByWVJlam03cU81dVJGenc?oc=5",
    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRnd6N0JPM0JKd1RocktuaVNrWE9pTUVJZW1rMTdKZlVZZkJubi0zOFo2Q2Y5ZTl3WWp5NWwtY21tTDU0MGJUVDc3MVNFMi0wWXYtdEZMMUVuS1Y0WkF0LUZwZDRNQWpyTzBqa2w1d19UMjVfUkhrMDRoOXZ3dG9NLWZJTFJ2YUdISU5kOWlVd0cxTjlMV3RtanBhZEM1YklLNXVkbTg2ekRFZTJFaVVrb0VhNmZmR0lsSjZkY00zOUVPN2VoTThMdml0UGUyNGNZZjBySTRVb2dZb19La3pPd3BSODFKNDROLXRTOFE3VQ?oc=5",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0NpcnBzZG14WEZBeHVkWGhpay16X1FuSzdkM2pMeXBnQ20yRnFjcTNnWk4yNG1EVUQtdFBRUkJ1cTdIaGx2YTkxdGpoWnBIS0IzamltTzRONnI5TDFOTFlibU8yVXRVMjA0Y0ZpVjhvOUN0ZVVOeC03Qkx1RzJvVUtPTjFESHluUkh1Tkx3YmZ4THcyUVZWYnRzeW42V1lycnNwclFsZ0c4UQ?oc=5"
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0NpcnBzZG14WEZBeHVkWGhpay16X1FuSzdkM2pMeXBnQ20yRnFjcTNnWk4yNG1EVUQtdFBRUkJ1cTdIaGx2YTkxdGpoWnBIS0IzamltTzRONnI5TDFOTFlibU8yVXRVMjA0Y0ZpVjhvOUN0ZVVOeC03Qkx1RzJvVUtPTjFESHluUkh1Tkx3YmZ4THcyUVZWYnRzeW42V1lycnNwclFsZ0c4UQ?oc=5",
+   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRHVtaDVLMUFHN3NfaFk0em9ZZldrVW1YSUdtQkhFV2tPWllhd1VyRW9QZUNaaW1xN0tWVThnMWo0U2swTHh5bmpYYVdxUG1KcDhHQ0N0aUJXc3lGNVJ1ZEs4QVg3N2JWTjFMdlJ2UV92OTRJZkRwTjhoUHNBY3lCbzBfR3ZBOE96NVA2dDhjZUxZTG42bmJSQzF6anlqbHhKTUx2MWMwbGUtd1ppUnozdnN1OGx5V0NiX2ZvZTFfLTc0SXR1MGVxeWJsUzBrT1ZhT0lwUkI1MXVrVENRU0dyRGhETnJsTUxXRlVZRUdzLVfSAfYBQVVfeXFMT0o4Y0NsU1VUSTVlZ19VcllYa1pnOFIzc3ZFU1JYSEctekFhUW5HWk95VHhPaGFwVE9DZWVhaGoyUW1FVHZub0FEd2tpekVzcnZQN3BZNGtyVmg3QmRsdGRPTDI4Q2dXSG15NGlFSDlmdjRMZjI2OUhCMDhnY29XR25tZ0dTeXRxdldRTDBJUldfRDFfbjVJN1VtWklZNllNTEpDWXpPcHk2dlFVdDRpTVRUdUxLUzVDUU84T2x6Rm1HUEh6VlNCYnpsT3lvcWhHU2tpQ2R6bGdIQjM1VWxoeEpPSG9QdC1hVEJPWk52OEs1aVlnTHlR?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52aUxZY1dOYWJ3ZkRTVS1IdC1fN2RaWTdvSFFRcDVIRlFoOUdvRnEya0pfSlpocjREaGFOVUNQMUNUYzZCMXhsZGl5WHFYb2l5OUkxbWUtRnhYTUJqRnpVVUlRNE1ON28?oc=5"
   ],
   "titles": [
    {
@@ -1867,7 +1867,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-26T00:00:17+00:00",
+   "last_seen": "2026-12-26T00:34:10+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2874,7 +2874,7 @@
    "first_seen": "2026-11-30T13:49:49+00:00",
    "id": "id:https://interndoor.com/jobs/crowe-capabilities-center-india-data-engineer-apprentice-4496344348",
    "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-12-26T00:00:17+00:00",
+   "last_seen": "2026-12-26T00:34:10+00:00",
    "location": "Greater Hyderabad Area",
    "posted": "2026-11-30T12:12:47+00:00",
    "posted_kind": "listed",
@@ -4516,7 +4516,7 @@
    "elite": false,
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
-   "last_seen": "2026-12-26T00:00:17+00:00",
+   "last_seen": "2026-12-26T00:34:10+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27255,7 +27255,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27414,7 +27414,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27861,7 +27861,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28285,10 +28285,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-21T20:33:40+00:00",
-  "2026-12-21T20:41:10+00:00",
-  "2026-12-21T22:01:42+00:00",
-  "2026-12-21T22:03:56+00:00",
   "2026-12-21T22:05:29+00:00",
   "2026-12-21T22:06:59+00:00",
   "2026-12-21T22:34:50+00:00",
@@ -28584,7 +28580,11 @@
   "2026-12-25T22:23:29+00:00",
   "2026-12-25T22:56:32+00:00",
   "2026-12-25T23:28:21+00:00",
-  "2026-12-26T00:00:17+00:00"
+  "2026-12-26T00:00:17+00:00",
+  "2026-12-26T00:26:41+00:00",
+  "2026-12-26T00:28:05+00:00",
+  "2026-12-26T00:29:30+00:00",
+  "2026-12-26T00:34:10+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

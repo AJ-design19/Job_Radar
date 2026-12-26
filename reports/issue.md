@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 25 Dec 2026
-**458 companies** hiring interns · 801 open roles · 3 new in 24h · 0 closed in 24h
+# Job Radar daily report - 26 Dec 2026
+**458 companies** hiring interns · 795 open roles · 2 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -36,12 +36,10 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [AI/ML Intern](https://www.avanade.com/en/career/job-details/R00383734?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/avanade-intern-ai-ml-and-agentic-ai-4506153308) - Avanade · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 24 Dec 2026, 12:26 PM IST · detected 24 Dec 2026, 02:06 PM IST · 🔔 alert sent 24 Dec 2026, 02:06 PM IST
-- [SDE Intern](https://jobs.volvogroup.com/job/Hosakote-Graduate-Apprentice-Trainee-562122/1382296655/?feedId=361555&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/volvo-group-graduate-apprentice-trainee-4506150166) - Volvo Group · Hoskote, Karnataka, India · **5/10**
-  - 🕒 posted 24 Dec 2026, 11:10 AM IST · detected 24 Dec 2026, 08:01 PM IST
-- [Advanced Analytics Intern](https://etscareers-global.submit4jobs.com/?src=interndoor&ref=interndoor#/jobDescription/371596/) · [listing](https://interndoor.com/jobs/ets-internship-advanced-analytics-4506175123) - ETS · Gurugram, Haryana, India · **4/10**
-  - 🕒 posted 24 Dec 2026, 05:05 PM IST · detected 24 Dec 2026, 08:01 PM IST
+- [AI Automation Intern](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251?ref=interndoor) · [listing](https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251) - JLL · Gurugram, HR · **6/10**
+  - 🕒 posted 25 Dec 2026, 05:30 AM IST · detected 25 Dec 2026, 04:00 PM IST · 🔔 alert sent 25 Dec 2026, 04:00 PM IST
+- [Mobile Application Developer Intern](https://www.linkedin.com/jobs/view/4505238264/) · [listing](https://interndoor.com/jobs/digiplus-agency-mobile-application-developer-intern-4505238264) - DigiPlus Agency · Tiruchirappalli, Tamil Nadu, India · **5/10**
+  - 🕒 posted 25 Dec 2026, 11:35 AM IST · detected 25 Dec 2026, 12:16 PM IST
 
 ## 🏢 Companies hiring interns right now (458)
 
@@ -406,40 +404,6 @@
 
 </details>
 
-<details><summary><b>Micron Technology</b> (6)</summary>
-
-- [Automation Intern](https://careers.micron.com/careers/job/44273994?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454) · ×2 listings - Micron Technology · Gujarat, India · **5/10**
-  - 🕒 posted 22 Dec 2026, 06:14 PM IST · detected 22 Dec 2026, 07:14 PM IST
-- [Automation Intern](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412) - Micron Technology · Sanand - 303A - AT/SSD/MOD, India · **5/10**
-  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 04:18 PM IST
-- [Intern](https://careers.micron.com/careers/job/43751444?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-4479138995) - Micron Technology · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 25 Nov 2026, 06:13 AM IST · detected 25 Nov 2026, 07:37 AM IST
-- [Intern](https://careers.micron.com/careers/job/43751444?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-4479148676) - Micron Technology · Hyderabad, Telangana, India · **5/10**
-  - 🕒 posted 25 Nov 2026, 06:14 AM IST · detected 25 Nov 2026, 07:37 AM IST
-- [Intern , DRAM PE](https://careers.micron.com/careers/job/44544649?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-intern-dram-pe-4498457944) - Micron Technology · Gujarat, India · **5/10**
-  - 🕒 posted 07 Dec 2026, 06:48 PM IST · detected 07 Dec 2026, 07:19 PM IST
-- [Technician Apprentice](https://careers.micron.com/careers/job/43617841?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-technician-apprentice-4447142107) - Micron Technology · Gujarat, India · **4/10**
-  - 🕒 posted 07 Dec 2026, 02:37 PM IST · detected 07 Dec 2026, 03:42 PM IST
-
-</details>
-
-<details><summary><b>Philips</b> (6)</summary>
-
-- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) · ×2 listings - Philips · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 14 Dec 2026, 11:56 PM IST · detected 15 Dec 2026, 12:14 AM IST
-- [Software Engineering Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-engineering-intern-software-engineering-4494907630) - Philips · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 25 Nov 2026, 05:45 PM IST · detected 25 Nov 2026, 06:21 PM IST · 🔔 alert sent 25 Nov 2026, 06:21 PM IST
-- [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
-- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Software-Intern_596114/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4495039705) - Philips · Chennai, Tamil Nadu, India · **5/10**
-  - 🕒 posted 26 Nov 2026, 11:56 PM IST · detected 27 Nov 2026, 01:05 AM IST
-- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4498681662) · ×2 listings - Philips · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 08 Dec 2026, 05:56 PM IST · detected 08 Dec 2026, 06:54 PM IST
-- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590165) - Philips · Bangalore · **4/10**
-  - 🕒 posted 14 Dec 2026, 05:30 AM IST · detected 14 Dec 2026, 12:35 PM IST
-
-</details>
-
 <details><summary><b>ThinkNovaa Pvt. Ltd.</b> (6)</summary>
 
 - [Machine Learning Intern](https://www.linkedin.com/jobs/view/4500916178) · ×5 listings - ThinkNovaa Pvt. Ltd. · India · **6/10**
@@ -514,6 +478,21 @@
   - 🕒 posted 04 Dec 2026, 06:11 PM IST · detected 04 Dec 2026, 06:37 PM IST
 - [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) · ×2 listings - PayPal · Chennai, Tamil Nadu, India · **7/10**
   - 🕒 posted 15 Dec 2026 · detected 17 Dec 2026, 07:59 PM IST
+
+</details>
+
+<details><summary><b>Philips</b> (5)</summary>
+
+- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) · ×2 listings - Philips · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 14 Dec 2026, 11:56 PM IST · detected 15 Dec 2026, 12:14 AM IST
+- [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
+- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Software-Intern_596114/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4495039705) - Philips · Chennai, Tamil Nadu, India · **5/10**
+  - 🕒 posted 26 Nov 2026, 11:56 PM IST · detected 27 Nov 2026, 01:05 AM IST
+- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4498681662) · ×2 listings - Philips · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 08 Dec 2026, 05:56 PM IST · detected 08 Dec 2026, 06:54 PM IST
+- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590165) - Philips · Bangalore · **4/10**
+  - 🕒 posted 14 Dec 2026, 05:30 AM IST · detected 14 Dec 2026, 12:35 PM IST
 
 </details>
 
@@ -608,6 +587,40 @@
 - [Intern](https://jobsearch.harman.com/careers/searchjobs/R-57666-2026?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/harman-india-intern-4496453728) - HARMAN India · Gurugram, Haryana, India · **4/10**
   - 🕒 posted 07 Dec 2026, 05:29 PM IST · detected 07 Dec 2026, 07:19 PM IST
 - [System Test & Validation Intern](https://jobsearch.harman.com/careers/searchjobs/R-57455-2026?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/harman-india-intern-system-test-and-validation-4485079650) - HARMAN India · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 03 Dec 2026, 05:29 PM IST · detected 03 Dec 2026, 07:02 PM 
+  - 🕒 posted 03 Dec 2026, 05:29 PM IST · detected 03 Dec 2026, 07:02 PM IST
+
+</details>
+
+<details><summary><b>Krunalkumar Shah</b> (4)</summary>
+
+- [Python Developer Intern](https://www.linkedin.com/jobs/view/4496195456) - Krunalkumar Shah · India · **5/10**
+  - 🕒 posted 06 Dec 2026, 12:53 PM IST · detected 06 Dec 2026, 01:00 PM IST
+- [Python Automation Intern](https://www.linkedin.com/jobs/view/4499142407) - Krunalkumar Shah · India · **5/10**
+  - 🕒 posted 11 Dec 2026, 04:06 PM IST · detected 11 Dec 2026, 04:22 PM IST
+- [Product Engineer Intern](https://www.linkedin.com/jobs/view/4499535976) - Krunalkumar Shah · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:31 PM IST · detected 12 Dec 2026, 02:40 PM IST
+- [Game Developer Intern](https://www.linkedin.com/jobs/view/4499968017) - Krunalkumar Shah · Gujarat, India · **4/10**
+  - 🕒 posted 14 Dec 2026, 02:25 PM IST · detected 14 Dec 2026, 02:34 PM IST
+
+</details>
+
+<details><summary><b>Labcorp</b> (4)</summary>
+
+- [Data Analyst Intern](https://careers.labcorp.com/intern-associate-data-analyst/job/2638244?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514) - Labcorp · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
+- [RPA Intern](https://careers.labcorp.com/intern-rpa/job/2637199?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-rpa-4498804814) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
+- [Software Development Intern](https://careers.labcorp.com/intern-software-development-associate/job/2638444?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 05 Dec 2026, 10:15 AM IST · detected 05 Dec 2026, 11:01 AM IST · 🔔 alert sent 05 Dec 2026, 11:01 AM IST
+- [Intern - Software Development Associate](https://www.linkedin.com/jobs/view/4497718258) - Labcorp · Mumbai Metropolitan Region · **4/10**
+  - 🕒 posted 05 Dec 2026, 10:00 AM IST · detected 05 Dec 2026, 10:06 AM IST
+
+</details>
+
+<details><summary><b>Micron Technology</b> (4)</summary>
+
+- [Automation Intern](https://careers.micron.com/careers/job/44273994?utm_source=interndoor&domain=micron.com&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-4504459454) · ×2 listings - Micron Technology · Gujarat, India · **5/10**
+  - 🕒 posted 22 Dec 2026, 06:14 PM IST · detected 22 Dec 2026, 07:14 PM IST
+- [Automation Intern](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412) - Mic
 
 _(shortened for GitHub; full report in reports/latest.md)_

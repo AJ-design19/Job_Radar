@@ -1871,7 +1871,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-27T12:23:55+00:00",
+   "last_seen": "2026-12-27T12:55:42+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3558,7 +3558,7 @@
    "first_seen": "2026-12-27T00:18:02+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740",
    "last_checked": "2026-12-27T02:49:59+00:00",
-   "last_seen": "2026-12-27T12:23:55+00:00",
+   "last_seen": "2026-12-27T12:55:42+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-26T23:45:54+00:00",
    "posted_kind": "listed",
@@ -4209,7 +4209,7 @@
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
    "last_checked": "2026-12-26T02:35:07+00:00",
-   "last_seen": "2026-12-27T12:23:55+00:00",
+   "last_seen": "2026-12-27T12:55:42+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4501,7 +4501,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-27T12:23:55+00:00",
+   "last_seen": "2026-12-27T12:55:42+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -26746,7 +26746,7 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26864,7 +26864,7 @@
    "pages": {}
   },
   "Goldman Sachs India Hackathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNGh1ZWlLR1lWMkNWalZpQS1PWFNTYkdTb0t1NUo0SEtMMkNmLUQ3UHZwMlk1T05RV3Fnby1OUlpBeFJvc25GQ0ZTaXVXNTFHRkItU1dqWnotdDJSbWZybW1zZjlsMGJ6TTM5eTZiLUFpV1E4am5JM1JnRWNlSFdyV0FRR2VKZm8zNUJIS3JvdEk3aFM0NTNxR0pnQUpxcTFnM2xyNjhhaWZKNHBLODFBX1BvWlk2YkJzNVpjU01rNUNxQUZNMEZkclhR0gHPAUFVX3lxTE1VY0xya0VxczdNbE9feWtEZC01OGxvR1VSNlNDeFVQNXllX3VQQUMwMWZNc2x4dGgxYUZ5Xy1IMm1Ya3N0ZXdael9kY2VkUW5BbkRzU3pYOG5KMFRHSDRmakJTWTVQb2Znb2JDam5DcENBVXlMVFU4UktuMFVDU1QzQm5mYWRpV3l4WTZST2dMVTlaZ0piblhuWnBhWGQ2R1AwZ1hHUldFQS1uczdDSUJFaGczUm9USFRvaFVmOURpaU9KaDVFOHYtdUw4MUlLUQ?oc=5",
@@ -27192,7 +27192,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27517,6 +27517,7 @@
   "id:https://interndoor.com/jobs/ericsson-graduate-engineer-trainee-4498425406": "2026-12-07T13:49:44+00:00",
   "id:https://interndoor.com/jobs/esec-forte-technologies-soc-trainee-4498098180": "2026-12-07T08:10:33+00:00",
   "id:https://interndoor.com/jobs/f5-security-support-engineer-apprentice-4506642123": "2026-12-27T07:40:50+00:00",
+  "id:https://interndoor.com/jobs/f5-security-support-engineer-apprentice-4506646434": "2026-12-27T12:55:42+00:00",
   "id:https://interndoor.com/jobs/fox-corporation-intern-video-engineer-4496597973": "2026-12-01T11:34:40+00:00",
   "id:https://interndoor.com/jobs/fox-corporation-intern-video-engineering-4496713290": "2026-12-01T11:34:40+00:00",
   "id:https://interndoor.com/jobs/ge-healthcare-graduate-engineer-trainee-4484971840": "2026-12-08T19:08:35+00:00",
@@ -27889,7 +27890,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-23T07:40:54+00:00",
   "2026-12-23T07:42:27+00:00",
   "2026-12-23T07:52:31+00:00",
   "2026-12-23T09:19:19+00:00",
@@ -28188,7 +28188,8 @@
   "2026-12-27T11:59:15+00:00",
   "2026-12-27T12:00:48+00:00",
   "2026-12-27T12:02:46+00:00",
-  "2026-12-27T12:23:55+00:00"
+  "2026-12-27T12:23:55+00:00",
+  "2026-12-27T12:55:42+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28238,8 +28239,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 528,
-   "note": "'intern' form 1: 3; 'internship' form 1: 275; 'software development engineer' form 1: 209; 'SDE' form 1: 98; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 67"
+   "fetched": 527,
+   "note": "'intern' form 1: 3; 'internship' form 1: 274; 'software development engineer' form 1: 209; 'SDE' form 1: 97; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 67"
   },
   "gh:airbnb": {
    "capped": false,

@@ -1871,7 +1871,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-27T09:56:34+00:00",
+   "last_seen": "2026-12-27T10:28:33+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3558,7 +3558,7 @@
    "first_seen": "2026-12-27T00:18:02+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740",
    "last_checked": "2026-12-27T02:49:59+00:00",
-   "last_seen": "2026-12-27T09:56:34+00:00",
+   "last_seen": "2026-12-27T10:28:33+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-26T23:45:54+00:00",
    "posted_kind": "listed",
@@ -4209,7 +4209,7 @@
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
    "last_checked": "2026-12-26T02:35:07+00:00",
-   "last_seen": "2026-12-27T09:56:34+00:00",
+   "last_seen": "2026-12-27T10:28:33+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4501,7 +4501,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-27T09:56:34+00:00",
+   "last_seen": "2026-12-27T10:28:33+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -26798,7 +26798,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26877,7 +26877,7 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27250,7 +27250,7 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27356,7 +27356,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -27936,7 +27936,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-23T05:32:11+00:00",
   "2026-12-23T05:33:40+00:00",
   "2026-12-23T05:35:14+00:00",
   "2026-12-23T05:36:53+00:00",
@@ -28235,7 +28234,8 @@
   "2026-12-27T09:50:19+00:00",
   "2026-12-27T09:51:50+00:00",
   "2026-12-27T09:53:15+00:00",
-  "2026-12-27T09:56:34+00:00"
+  "2026-12-27T09:56:34+00:00",
+  "2026-12-27T10:28:33+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

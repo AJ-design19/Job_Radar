@@ -833,7 +833,6 @@
   "day": "2026-12-27",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQy1iTHhsclBMRjRtanpyRTIza3ZZTFNINVVqT0syZ0EzTGRHcG9vSDVKYlNRN3N1SG5KQldDWldzaFRVcmdESk4zOG1IZVUxRjhSMUpNclVtY2NkckdfQUlWXzhYR255ZVhJbUw0SWRST25kR1Q1Q1Bnc2tLNXZQRi1FZG80dw?oc=5",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM2xsUTVueF8tc0NlZlpCeWdLUGtsWHNyUVkyZVJwVzZnQkVSLXlnTk1XRTB5VXlkbUlrVTlWTm1NbHBJRE9OdmtlZ2gyY2NMbEozb3NYMUZDc25zTjdGUzlRR1NkU0dfQkhLTUJrV3d0UEQwQmhqcVd2SkEwQjZXeFJvb2RLWUZEWGctXzQtTnZRTkZXSlVHejJR?oc=5",
    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTlM5dnlOX3h4X2RVZXNJWGtlaUhnR0ptS3RzaDBQMTZIM0lmWWFMTzlXdkJqNXNCNl9iMXpsOWMzaGRVallvazlYSkQ4VHZoaWIyMUNjSUwxOHl6UUJidGZSN2dTMjBESy1xak5NbHVXeXJ4TmxWVkQyVkVpVmE3VzZJZlNvd2NSb3FOelZfQVpaLU1nRElfaXQyZGRGdDB2RW5ULXgyT2k5Ml85MTNuUVJ0d3JxZXhTOHJ3RXBtejJlY3ZCSmZxY2x4OUN5Sm5KS2hKUnc3V2VkSDY5MWhj?oc=5",
    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSTBwanZTaEdqWVk0YWlnUjBZU3ZicGFiQ28xUlRqbVc0WmlQaklMdmk1cElrdmVNTmJOM0ZqcVFGQk54ckhpenhVVTdYZ2J2Zm1mMXk2OExBeGNKOHFpbjhWWGRUVE1wQUs3QUJKclp6UzU5T1d3N09JME56Uzg2TldqNW9Xd21WVzloR1c4UTg5bGU1Z2JhVVVmN3RDbXpQWl8ySEtKeHZxWmQxUUdvRVhURndHUHBrU0twaXNaNzF2NjRvZ243a0FraEFOQlBGelRwYUxDUmpaNExHUFA0dHk4amJ3d9IB7AFBVV95cUxOUnRYSEZhelRkXzJsWEdhd29JRnY5UlhjNzFJV2VVNUNfSGJwX0ZzajFWczZBajBUbHdZd25KdC1JdHI0cDh1MlFQcjdyN3V4cnFxcTh6RGphdEIwMlZLcEVaSXBCWjlXZmdfd0tlX0lXTXY4bGh0VFdfUjFXb29QcTFfYlZQVnF5b281a1ItcV82TWhxdkgwTi1SX18tT1NXQ3BuYnFnMUlzN1h5ay1NMzBfV0hRcGs1aXloM2dQSkpfeUpLZXpkYXl6MEJtVEkzS0lJNmFtekRlRk5qeEVHa21FNVFkaGJjTkpDZg?oc=5",
@@ -1432,7 +1431,8 @@
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Tb2VENS0zWkd1elIwX1hvWU45eHgyTV9LcEI5QW5BYmxPTkliOXdxcWc4a3Y4UEswVURlbHBMaWc2WG1fdVRSYjJrc2RIZF9JeFI4QlRsanRJMGpkN25yTGVwNTJuS0g5WHlKTg?oc=5",
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR19JbHJHa3laSlpGRWJaS0llRkQ2cmZUb3BLX1Q4bHo5UWtpQjhMZUVCSWhqQVNyM240ai1PVkVRczZib0I4T1NzbzR6S1JicTdvcWY0UTNmbnhIZ1haenJnX1MtMllKQ1FPOXJMQnpONkFHZzVFM0tlVmdlRjRzS2pZMXpySWZyTkFN?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzd2poTEZsdW5IYmowcWdheF9KV3lWMzVoQk0zS2NXaFRra0ZNYlZLR1pNVzh0bzBheDVkaC0zNUxRemtROHRfdnpQY1VZX3Y1WmgwRXdRNjJQMmVVbGoxRnMyTzBlZGlwaExF?oc=5",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qbE9UN0dReUw2VmhQa1VkLWxmQ3dJQkFEM1IwWWd2NU9LYklvZHg3UWF6UXFYNFo3LVhMMkgtaE1IaGdKTGRhZlFqZmhkZVJDcU5IcGZtZlY0ZVI5RjFuODVNSFVkMDV4VmFfQg?oc=5"
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qbE9UN0dReUw2VmhQa1VkLWxmQ3dJQkFEM1IwWWd2NU9LYklvZHg3UWF6UXFYNFo3LVhMMkgtaE1IaGdKTGRhZlFqZmhkZVJDcU5IcGZtZlY0ZVI5RjFuODVNSFVkMDV4VmFfQg?oc=5",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRHdWbmlTZlRuX3IyVlZvUm9qaklCUjBHOWNkN3JZV0RRTGtXcW9qa2RpWkh1OFBITUpkaVhuXzkyN2RUT3VwOHY3TG5QYWNhaGV6RlRjek1TcjdXcjB0MURQOVdRdDhwNk9ISThMYjNzS1ZIa1ZUUnlqUjdTNzdYeEplSWhpaDNwMkpNVmdMYktwRVRldmhUcmZUWmo4cGx1WUV6S2ZxeVpVUTNzR2FGcU45c0xLUVlWNGU0bnUzU1EtZw?oc=5"
   ],
   "titles": [
    {
@@ -1867,7 +1867,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-27T05:36:55+00:00",
+   "last_seen": "2026-12-27T06:12:29+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3554,7 +3554,7 @@
    "first_seen": "2026-12-27T00:18:02+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740",
    "last_checked": "2026-12-27T02:49:59+00:00",
-   "last_seen": "2026-12-27T05:36:55+00:00",
+   "last_seen": "2026-12-27T06:12:29+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-26T23:45:54+00:00",
    "posted_kind": "listed",
@@ -4205,7 +4205,7 @@
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
    "last_checked": "2026-12-26T02:35:07+00:00",
-   "last_seen": "2026-12-27T05:36:55+00:00",
+   "last_seen": "2026-12-27T06:12:29+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4497,7 +4497,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-27T05:36:55+00:00",
+   "last_seen": "2026-12-27T06:12:29+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -27280,7 +27280,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4VkRfZElDcHlyaVR4N1lWZHpwWnR5OWRVSEFUd1A4TGhXZTI1M2dCWTJCV0JodThhQXRoTjFmSUVFVGV2WGVvX3VhbWRaaUljaVBPNy1VbUVIcDl4bzN6WkUtOWswYTl4UUE?oc=5",
@@ -27926,10 +27926,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-23T00:03:10+00:00",
-  "2026-12-23T00:35:30+00:00",
-  "2026-12-23T01:07:24+00:00",
-  "2026-12-23T01:39:13+00:00",
   "2026-12-23T02:06:02+00:00",
   "2026-12-23T02:07:33+00:00",
   "2026-12-23T02:09:02+00:00",
@@ -28225,7 +28221,11 @@
   "2026-12-27T03:59:37+00:00",
   "2026-12-27T04:32:04+00:00",
   "2026-12-27T05:04:02+00:00",
-  "2026-12-27T05:36:55+00:00"
+  "2026-12-27T05:36:55+00:00",
+  "2026-12-27T06:02:58+00:00",
+  "2026-12-27T06:04:24+00:00",
+  "2026-12-27T06:05:53+00:00",
+  "2026-12-27T06:12:29+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

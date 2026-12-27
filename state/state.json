@@ -1871,7 +1871,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-27T20:31:29+00:00",
+   "last_seen": "2026-12-27T21:04:02+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3505,7 +3505,7 @@
    "first_seen": "2026-12-27T00:18:02+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740",
    "last_checked": "2026-12-27T02:49:59+00:00",
-   "last_seen": "2026-12-27T20:31:29+00:00",
+   "last_seen": "2026-12-27T21:04:02+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-26T23:45:54+00:00",
    "posted_kind": "listed",
@@ -4448,7 +4448,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-27T20:31:29+00:00",
+   "last_seen": "2026-12-27T21:04:02+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -27816,7 +27816,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-23T11:50:44+00:00",
   "2026-12-23T11:52:21+00:00",
   "2026-12-23T11:53:46+00:00",
   "2026-12-23T11:55:15+00:00",
@@ -28115,7 +28114,8 @@
   "2026-12-27T19:27:03+00:00",
   "2026-12-27T19:28:28+00:00",
   "2026-12-27T19:59:00+00:00",
-  "2026-12-27T20:31:29+00:00"
+  "2026-12-27T20:31:29+00:00",
+  "2026-12-27T21:04:02+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

@@ -1871,7 +1871,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-27T14:05:33+00:00",
+   "last_seen": "2026-12-27T14:37:31+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3532,7 +3532,7 @@
    "first_seen": "2026-12-27T00:18:02+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740",
    "last_checked": "2026-12-27T02:49:59+00:00",
-   "last_seen": "2026-12-27T14:05:33+00:00",
+   "last_seen": "2026-12-27T14:37:31+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-26T23:45:54+00:00",
    "posted_kind": "listed",
@@ -4183,7 +4183,7 @@
    "first_seen": "2026-12-25T10:30:43+00:00",
    "id": "id:https://interndoor.com/jobs/jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251",
    "last_checked": "2026-12-26T02:35:07+00:00",
-   "last_seen": "2026-12-27T14:05:33+00:00",
+   "last_seen": "2026-12-27T14:37:31+00:00",
    "location": "Gurugram, HR",
    "posted": "2026-12-25T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4475,7 +4475,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-27T14:05:33+00:00",
+   "last_seen": "2026-12-27T14:37:31+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -26998,7 +26998,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -27208,7 +27208,7 @@
    "pages": {}
   },
   "LinkedIn Wintathon / CoachIn (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUlNmNGdUN1o2M0VoMHVydFk2cFd0NnhIUTQ4LTdLZmpscURkVG1OSVpQbWw4ajI1NnV4U0pPN2VfWE9ha2ZObmxEOFZHVzhlQ3o5T0hnRHhmdURDQVZpYWdLUHFsd0dPcmdLS0lURXBLQWhjcjItZUtsaDFaUHFjS3ctWVJsanVORjhxUG9jM0l6Wnh5ZFJLUERLMUxJaHFqdzdOdnVTUExoZlZ1bkhsV0d1eGhkMHNzUFk5YWh5U1VKUlFRdG0tWjA0NXZ1bGI0dTk0?oc=5",
@@ -27864,7 +27864,6 @@
   "li:4503093000": "2026-12-16T12:37:30+00:00"
  },
  "scan_log": [
-  "2026-12-23T09:23:07+00:00",
   "2026-12-23T09:24:40+00:00",
   "2026-12-23T09:26:05+00:00",
   "2026-12-23T09:58:30+00:00",
@@ -28163,7 +28162,8 @@
   "2026-12-27T13:30:13+00:00",
   "2026-12-27T13:32:12+00:00",
   "2026-12-27T13:33:37+00:00",
-  "2026-12-27T14:05:33+00:00"
+  "2026-12-27T14:05:33+00:00",
+  "2026-12-27T14:37:31+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

@@ -31,6 +31,7 @@
   "amazon|datascientistiintern": "2026-11-24T05:18:27+00:00",
   "amazon|sdeiinternamazonuniversitytalentacquisition": "2026-11-07T13:28:53+00:00",
   "amazon|supportengineerintern": "2026-11-09T20:59:32+00:00",
+  "amazon|technicalinfrastructureintern": "2026-12-28T14:16:12+00:00",
   "americanexpress|dataanalystintern": "2026-11-18T08:47:08+00:00",
   "americanexpress|softwareengineeringintern": "2026-12-17T12:18:42+00:00",
   "amgen|commercialdatascienceintern": "2026-12-12T12:25:16+00:00",
@@ -297,6 +298,7 @@
   "gevernova|aerothermalscienceintern": "2026-11-25T18:02:14+00:00",
   "gevernova|coopintern6": "2026-11-25T18:02:14+00:00",
   "gevernova|digitaltechnologyintern": "2026-11-25T18:02:14+00:00",
+  "gevernova|gaspowerintern": "2026-12-28T14:16:12+00:00",
   "gevernova|gridautomationintern": "2026-11-25T18:02:14+00:00",
   "gevernova|intern": "2026-12-14T12:56:45+00:00",
   "gevernova|intern1": "2026-11-25T18:02:14+00:00",
@@ -1877,7 +1879,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T13:44:28+00:00",
+   "last_seen": "2026-12-28T14:16:12+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2136,6 +2138,31 @@
    "url": "https://interndoor.com/jobs/alvarez-and-marsal-contract-analyst-digital-and-technology-services-global-capability-cen-4500614010",
    "verifiable": false,
    "watch": ""
+  },
+  "id:https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243": {
+   "alerted_at": "2026-12-28T14:16:12+00:00",
+   "apply_url": "https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern?ref=interndoor",
+   "baseline": false,
+   "company": "Amazon",
+   "deadline": "",
+   "desc": "",
+   "elite": true,
+   "first_seen": "2026-12-28T14:16:12+00:00",
+   "id": "id:https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243",
+   "last_seen": "2026-12-28T14:16:12+00:00",
+   "location": "Mumbai, Maharashtra, IND",
+   "posted": "2026-12-27T18:30:00+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 8,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Technical Infrastructure Intern",
+   "url": "https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243",
+   "verifiable": false,
+   "watch": "Amazon"
   },
   "id:https://interndoor.com/jobs/american-express-apprentice-ats-oraclecloud-egug-fa-us2-oraclecloud-com-26016647": {
    "alerted_at": "2026-12-17T12:18:42+00:00",
@@ -3039,7 +3066,7 @@
    "elite": false,
    "first_seen": "2026-12-28T05:41:44+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129",
-   "last_seen": "2026-12-28T13:44:28+00:00",
+   "last_seen": "2026-12-28T14:16:12+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3469,6 +3496,30 @@
    "stipend_inr_month": null,
    "title": "Technology Intern",
    "url": "https://interndoor.com/jobs/ge-appliances-a-haier-company-technology-intern-4498515660",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897": {
+   "apply_url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2?ref=interndoor",
+   "baseline": false,
+   "company": "GE Vernova",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-28T14:16:12+00:00",
+   "id": "id:https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897",
+   "last_seen": "2026-12-28T14:16:12+00:00",
+   "location": "Bengaluru",
+   "posted": "2026-12-28T00:00:00+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Gas Power Intern",
+   "url": "https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897",
    "verifiable": false,
    "watch": ""
   },
@@ -4159,7 +4210,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-28T13:44:28+00:00",
+   "last_seen": "2026-12-28T14:16:12+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -5494,7 +5545,7 @@
    "elite": false,
    "first_seen": "2026-12-28T11:06:03+00:00",
    "id": "id:https://interndoor.com/jobs/rolls-royce-intern-product-cost-work-ats-workday-rollsroyce-wd3-intern-graduate-jr6164908",
-   "last_seen": "2026-12-28T13:44:28+00:00",
+   "last_seen": "2026-12-28T14:16:12+00:00",
    "location": "Pune",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -26727,6 +26778,10 @@
    {
     "name": "Rolls-Royce",
     "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate"
+   },
+   {
+    "name": "GE Vernova",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
    }
   ]
  },
@@ -26865,7 +26920,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26972,7 +27027,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -27025,7 +27080,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27209,7 +27264,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27918,7 +27973,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-24T05:05:09+00:00",
   "2026-12-24T05:06:37+00:00",
   "2026-12-24T05:08:46+00:00",
   "2026-12-24T05:10:11+00:00",
@@ -28217,7 +28271,8 @@
   "2026-12-28T13:11:52+00:00",
   "2026-12-28T13:13:18+00:00",
   "2026-12-28T13:14:44+00:00",
-  "2026-12-28T13:44:28+00:00"
+  "2026-12-28T13:44:28+00:00",
+  "2026-12-28T14:16:12+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

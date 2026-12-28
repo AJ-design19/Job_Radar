@@ -606,6 +606,7 @@
   "qualcomm|interimengineeringintern2027hw": "2026-12-14T11:36:14+00:00",
   "qualcomm|interimengineeringintern2027sw": "2026-12-10T17:04:44+00:00",
   "qualcomm|softwareengineeringintern": "2026-12-10T17:19:44+00:00",
+  "quantiphi|cybersecurityintern": "2026-12-28T14:47:42+00:00",
   "questglobal|softwareengineerintern": "2026-12-08T06:09:32+00:00",
   "quickhyreai|sdeintern2months": "2026-12-14T03:32:00+00:00",
   "quickshelf|webdeveloperinternship": "2026-12-05T17:43:13+00:00",
@@ -1879,7 +1880,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T14:16:12+00:00",
+   "last_seen": "2026-12-28T14:47:42+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2149,7 +2150,7 @@
    "elite": true,
    "first_seen": "2026-12-28T14:16:12+00:00",
    "id": "id:https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243",
-   "last_seen": "2026-12-28T14:16:12+00:00",
+   "last_seen": "2026-12-28T14:47:42+00:00",
    "location": "Mumbai, Maharashtra, IND",
    "posted": "2026-12-27T18:30:00+00:00",
    "posted_kind": "listed",
@@ -3066,7 +3067,7 @@
    "elite": false,
    "first_seen": "2026-12-28T05:41:44+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129",
-   "last_seen": "2026-12-28T14:16:12+00:00",
+   "last_seen": "2026-12-28T14:47:42+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3508,7 +3509,7 @@
    "elite": false,
    "first_seen": "2026-12-28T14:16:12+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897",
-   "last_seen": "2026-12-28T14:16:12+00:00",
+   "last_seen": "2026-12-28T14:47:42+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4210,7 +4211,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-28T14:16:12+00:00",
+   "last_seen": "2026-12-28T14:47:42+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -5380,6 +5381,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732": {
+   "apply_url": "https://www.linkedin.com/jobs/view/4505004732/",
+   "baseline": false,
+   "company": "Quantiphi",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-28T14:47:42+00:00",
+   "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
+   "last_seen": "2026-12-28T14:47:42+00:00",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-12-28T14:13:48+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Cybersecurity Intern",
+   "url": "https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/quest-global-software-engineer-intern-4499816357": {
    "apply_url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125289EXTERNALENGLOBAL/Software-Engineer-Intern?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor",
    "baseline": false,
@@ -5545,7 +5570,7 @@
    "elite": false,
    "first_seen": "2026-12-28T11:06:03+00:00",
    "id": "id:https://interndoor.com/jobs/rolls-royce-intern-product-cost-work-ats-workday-rollsroyce-wd3-intern-graduate-jr6164908",
-   "last_seen": "2026-12-28T14:16:12+00:00",
+   "last_seen": "2026-12-28T14:47:42+00:00",
    "location": "Pune",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27080,7 +27105,7 @@
    "suppressed": 2
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27973,7 +27998,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-24T05:06:37+00:00",
   "2026-12-24T05:08:46+00:00",
   "2026-12-24T05:10:11+00:00",
   "2026-12-24T05:11:46+00:00",
@@ -28272,7 +28296,8 @@
   "2026-12-28T13:13:18+00:00",
   "2026-12-28T13:14:44+00:00",
   "2026-12-28T13:44:28+00:00",
-  "2026-12-28T14:16:12+00:00"
+  "2026-12-28T14:16:12+00:00",
+  "2026-12-28T14:47:42+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

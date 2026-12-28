@@ -1884,7 +1884,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T15:29:06+00:00",
+   "last_seen": "2026-12-28T16:01:35+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2154,7 +2154,7 @@
    "elite": true,
    "first_seen": "2026-12-28T14:16:12+00:00",
    "id": "id:https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243",
-   "last_seen": "2026-12-28T15:29:06+00:00",
+   "last_seen": "2026-12-28T16:01:35+00:00",
    "location": "Mumbai, Maharashtra, IND",
    "posted": "2026-12-27T18:30:00+00:00",
    "posted_kind": "listed",
@@ -3071,7 +3071,7 @@
    "elite": false,
    "first_seen": "2026-12-28T05:41:44+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129",
-   "last_seen": "2026-12-28T15:29:06+00:00",
+   "last_seen": "2026-12-28T16:01:35+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3513,7 +3513,7 @@
    "elite": false,
    "first_seen": "2026-12-28T14:16:12+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897",
-   "last_seen": "2026-12-28T15:29:06+00:00",
+   "last_seen": "2026-12-28T16:01:35+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -4215,7 +4215,7 @@
    "first_seen": "2026-11-24T13:08:56+00:00",
    "id": "id:https://interndoor.com/jobs/iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860",
    "last_checked": "2026-11-25T02:31:27+00:00",
-   "last_seen": "2026-12-28T15:29:06+00:00",
+   "last_seen": "2026-12-28T16:01:35+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-24T11:55:38+00:00",
    "posted_kind": "listed",
@@ -5394,7 +5394,7 @@
    "elite": false,
    "first_seen": "2026-12-28T14:47:42+00:00",
    "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
-   "last_seen": "2026-12-28T15:29:06+00:00",
+   "last_seen": "2026-12-28T16:01:35+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-28T14:13:48+00:00",
    "posted_kind": "listed",
@@ -5574,7 +5574,7 @@
    "elite": false,
    "first_seen": "2026-12-28T11:06:03+00:00",
    "id": "id:https://interndoor.com/jobs/rolls-royce-intern-product-cost-work-ats-workday-rollsroyce-wd3-intern-graduate-jr6164908",
-   "last_seen": "2026-12-28T15:29:06+00:00",
+   "last_seen": "2026-12-28T16:01:35+00:00",
    "location": "Pune",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27013,7 +27013,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -27043,7 +27043,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -28002,7 +28002,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-24T05:14:35+00:00",
   "2026-12-24T05:19:09+00:00",
   "2026-12-24T05:50:49+00:00",
   "2026-12-24T06:22:41+00:00",
@@ -28301,7 +28300,8 @@
   "2026-12-28T15:19:16+00:00",
   "2026-12-28T15:22:32+00:00",
   "2026-12-28T15:23:59+00:00",
-  "2026-12-28T15:29:06+00:00"
+  "2026-12-28T15:29:06+00:00",
+  "2026-12-28T16:01:35+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

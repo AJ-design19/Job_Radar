@@ -1880,7 +1880,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T21:23:23+00:00",
+   "last_seen": "2026-12-28T21:56:17+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3509,7 +3509,7 @@
    "elite": false,
    "first_seen": "2026-12-28T14:16:12+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897",
-   "last_seen": "2026-12-28T21:23:23+00:00",
+   "last_seen": "2026-12-28T21:56:17+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5390,7 +5390,7 @@
    "elite": false,
    "first_seen": "2026-12-28T14:47:42+00:00",
    "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
-   "last_seen": "2026-12-28T21:23:23+00:00",
+   "last_seen": "2026-12-28T21:56:17+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-28T14:13:48+00:00",
    "posted_kind": "listed",
@@ -26915,7 +26915,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -27052,7 +27052,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -27999,7 +27999,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-24T14:35:29+00:00",
   "2026-12-24T14:37:02+00:00",
   "2026-12-24T15:08:59+00:00",
   "2026-12-24T15:40:42+00:00",
@@ -28298,7 +28297,8 @@
   "2026-12-28T21:17:16+00:00",
   "2026-12-28T21:18:43+00:00",
   "2026-12-28T21:20:09+00:00",
-  "2026-12-28T21:23:23+00:00"
+  "2026-12-28T21:23:23+00:00",
+  "2026-12-28T21:56:17+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28348,8 +28348,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 529,
-   "note": "'intern' form 1: 4; 'internship' form 1: 276; 'software development engineer' form 1: 211; 'SDE' form 1: 95; 'university graduate 2027' form 4: 168; 'applied scientist' form 1: 68"
+   "fetched": 530,
+   "note": "'intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 211; 'SDE' form 1: 96; 'university graduate 2027' form 4: 168; 'applied scientist' form 1: 68"
   },
   "gh:airbnb": {
    "capped": false,

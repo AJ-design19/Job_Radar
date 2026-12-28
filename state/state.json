@@ -835,9 +835,6 @@
   "day": "2026-12-28",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE5vVzN2RGtpd2dqa2lFVlJ4bmRLZk04ZktXcmc3aGxMV21iNlhGWC1SaFJORTNzQ2p0RGF5T2JtNUxybU5nUnpVcXQ0bElKZkFjWUh6NVZweUM1aFJDUWVlU0QwaVQ3UEN1MVhCTkJKdUZIUQ?oc=5",
-   "https://news.google.com/rss/articles/CBMijAJBVV95cUxQdFg0WTd2SDBTdUxMRWJkMVJGaHNfSG9PUC03QWw1REp1dmVvYWs2d2V5d2xLbGFQaWJGOVRWaHpiQUhPd09GRHRqZkRNREhWX0l0NVBnTFlTTTdFbm5ZWlp1U1pidzFvMmk1R0Nta1FLdkVMVG84ajl6dW9zekpGY2hWNnhqS0cxR2NTQlhNbVJzM0sxaFA5ZnNLRC1VXzliOVUxZ0FPckpJME9nT082Ym1mQ0tfSkxTWExzbXVCcC1sa1d6cEpfeFdIQlRUX2lxS3NhNm1HSmNuOTdOQU9zZHJWdWl1YXRNb0hvaVlocWk1V3ExTmdTTV92ZGFpTUU3NDEtaWpUOXVjWTh60gGTAkFVX3lxTE1qbThjZzBiZ1J2TUdRcVRocW9WbzBZMVZyLXRpS2xCbnM5ZzZPWGpPVDFjTTRkazJBQUhEMTBfNmxuSmRaOUpjWmc5dk9CZGJzQVBrSEtsTU1ZZjdKMzFmZGlFd1Nib1A5YmwtQlZxa2k3bE1IRTlJM0tkb0NsaXhOSmZaWkcyWDJkUjl0ODhMYVdpMHlpeGNNUWd0VldETzJqbVpPWmdua0R5RWd0Rmk5WnF3Y0p0QjZUNEt4S1IySERodF9UWDc1a0tyZmU0T29sSHBaQU5TWFVfb21hS3VfcVFSMWhZWXdBNjVnTTc4Q0o5bUM1Wl9WdHh1UmlZajlERFlDbWgzVlVGTHlEeDlPdlZF?oc=5",
-   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGE5TkJSZUlnREl0VFA4X3NMVS1ULXlhaHpuNHJIR1p2aS0yWGxoM0ExTllrLTI5NXNJbWdfZnVxcWZpOFRsZHl0TUFzT2tXdnJXSndJZDQ4MDdFRDNLQUlLenVqenp1SHJBZFROZFV5b29Od1F6alVNeDdPNEdDd19uWGsyVFlwUzBEZ1FaTEhHeTlkSEJiTlVOZ0hRbkRIWXJKcUVXbTJZeC0tWlBvQzlCT2lvMXFLZGFFaHA4WU41azU0d2JkSUxjVVViYXppWGY4?oc=5",
    "https://news.google.com/rss/articles/CBMinwJBVV95cUxOYkZnN0NkeExnanJJWDBiT252OUhXbXdVZ1lsTkw4c3ZJNGU2NVZJeHZ0cFhIT1htQTl3dkYxSnFTVFlTcUVEdG1Zd2Y1RGJ4cW1IYWFRRTR1UlowbkpLWF9mWDVaS2FxVURlU1JGeC1FTlJNVF9Kb0VNb3o3N2FfdEZKZjcxWUtOdUdWODhHV3dxSll4UzNCRmozOVBRd1pSS3BqNkNrRnNsMWRiRnRrOF9EZzNrR0lteWx6cld6SVhCRVdBTGNRdWdYUlU1dWcybnI0dUhzNWUtNHRJRXhycUo4eUlxdURNNkNKc1I3eHJzV3JCcXNROVRzZjdGd2Y0Uk1hN0ZyZ3dlSWNOT1dMQVU1VmtBaWIxZVBIamZNa9IBpAJBVV95cUxQUmNXTExjNGpLYWFjOGl4NzVaTE5lT1JZS1ZtYkxUbHRaZWZYTWlLbk1nNTBvSWZFLWVxZ1VzdEVhRlJlYWFSdnBWTExCNjZfazF2dTU1ckVrZzBucUZrVjl3ektvdlNNMmhqcHI0dVJXUlc0c0I4a3o0ZHJRcUxxTl91V2MwdU1ic2NHajRqQU5kZFZfOF90THJmd1dtb1lGb1g0WlRZZWhkZW5JRlRZUHJDOG5PWUEwMTI4dVhsU1FIbUlfT2RxQXFQVDJmUmExZzI1Y0NjVkVEaWtLTWM4VGZMNVZtVE9seHRYRnpiMjF0b3ZHX3dpdWVoSE5WU0stazlmc3NYa29iaXRFM2ZRN2RZUlBYSEYzdzdsTEp4eGJGNGlH?oc=5",
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc1J0T09mcEhrajBWbklPNFF0MTlJUjV2d1ZFM0s1SGt2S1pGU19jc19odlR3eVpETUJpckVSMHhmY3N1MlNZaVBPOXV6REhQcG1uNU5NT0ZCUlhEWTdDREduWTF2ZEIxNi1oSk5CcWRna2lYU0ticXBDbkZwTzZEZFUtZE1kUkZOeGJXcEtsVlU4cTlVNFR1VEJxNm9PS1VUS0x5XzVBUWU5MUd6YnAtTnFsbV8tdXFaTTYtUy0tYS1uWnpINUFoeWF3?oc=5",
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUNFT0ctaVlycHVOLWtrTkJTQ3RETGdJM0ZQazl6d0VJS0pCY2tCeGNvQ3NmeVdibS1IMlAtQ3JJZ3lRYjZCSHRCYk9XblNzbFNwQjFhODN5ektuU1BPdUs5cFFKNkdobW5vQ1Rid3c2ajJXU0lQVzlqRjJZUExaX0hlNVpXcFlPS3QwdzlXTkg2UExnRkE?oc=5",
@@ -1434,7 +1431,10 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE54cGJXem1fMk5xVkpOcDJoVzd1MnoxQzRIVzhvS3FJMHAzMm9aX0NkTmlWb3lhYjMzNVFwMzc4ZGZrSE1FZGZfNEJUOWpaS2tvUGJHT29KYW1fdlVlR3YxX290Qzk0U3dKUjlEWmtwd0FUdkRF?oc=5",
    "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNX2s3LWdvNE5LV1p1SGI1ZnpMMHRQV09pR3dyckNSSmk3X0NrbFlUNnhZSTR1Z2lCcnRDOEs5UHl0VHJYRHFvQ1lhYVlQNGY2RkZiUnZraUx5YTdhTkZEdUVLcVhUVmRVaWhjblBTN0hyX183SVdNLU5tZzlLMy1EQ0NxbmxvNWttSmRsZlROMHM3RkViWlRGNWpYUXNNTEdnTVNMc0JZeDhGRzNTVXZNWm1KaC1TZ3psN0U1MGFNVUdiNTJSRmZCdXZ3TW83cWROTGlrNWlMLWFBaFlHRmF1bFNxRDNQNTlOOGNEUEVQb0ZqQTBSaTl5WjhSaG5vemZKc29FNmMyQ3pJRXVlU29kcUdmaE1wb29HY2RlN0NQbnE2UXRXVTFsNtIBrgJBVV95cUxPbDJyZWdlTThvWkx0cWM0VnQycU5sampYUmxSSjRzaU5OSk5QdENULUtQTmtPSUU3M0hkN2ZZU0xEUVFjQjRsR0FXby0tMjVRUUJOcVA0RXhmNkxRX2tFWDBzQVE2bzJtS0VEU2dJM3ZhRkpNZUlkUjh3ZWlMaTkzelVTSFFvRWU4SWpQV1RxOUhJajFQRE1OOHZVdWlTdDM0RlJwQlM2eGFNMTNRUS1lbFFoOUdBOVFXQnpKUGstdlpkX1dhcmlUY1gzVlc0UHZmRHJjcE1JYWNOSVp6UkNBWHF6dGlNbkt4V2tIejVlbGhxR2tfa25lYmRfd1VPY0tyaEZldkk0bEtJYWsxcFJTc1NVUEJZWkFGQTZGWTBWTDZjRWZUZ0xsMnQySDJkUQ?oc=5",
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLUY5cmFQcHBSemVZb2JNTE9xT1NHUldwR3lSVGJxeGR1RDZrRXN3Mjh5QTQ2bUs3X1dfcWRLTVJxaDFBZWJaZjZLRDVVeE90ejQwNXZqa0hqV2QzWlV5bkQzTkJTeVU1RDhrSHpoX3JSLVZKWTBQVmFVcXVWNFo4bUFkYVM2V3MtcXIxSGpabnBubjF6Mk52Vy1jTjVZdk8zYVVBSFFoMFJkbkRianFOVFBvWWFSUQ?oc=5",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MRzZBSS1ndkMwNDRDZlBCSk84eHdkMjZ0N0lJYWVXRXM3LXJqNWxheXNIc1lfZGJMcjM1TWRtUGNnMi1RMExoMi1zTWdtMGRuNkFkOXRwUmJNX2t2X3RmR05lQzZyVWtMS2R1cmZMMTQyTFpNbmc?oc=5"
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MRzZBSS1ndkMwNDRDZlBCSk84eHdkMjZ0N0lJYWVXRXM3LXJqNWxheXNIc1lfZGJMcjM1TWRtUGNnMi1RMExoMi1zTWdtMGRuNkFkOXRwUmJNX2t2X3RmR05lQzZyVWtMS2R1cmZMMTQyTFpNbmc?oc=5",
+   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWFVuSk1iVmVQQ3dzNmVPcUpiYkYtUnlWanFQZ3NnWWVLUVN2VmFVSW5ZUlg1Nmo4SldfWnN5SVVNcVhGcmlFd2VtaTd1V3dlMUtfLWlOZ0M2MTEtNF9vOWo5djBTMF82VzZYTjNLdnVnOVhfdmwyT21HaDdSWGMwZWIxWnlrVmFsRmltQkdFb1JIeEYxenh1bXBSa3ppTXVUVzBfekFtTi05WllWS2pHU2l3NFpucjV4cTI1THVKNDhhWGYwMU5xMWRvTVB0WTNZY2NvMkJmZkVtbC1GLXg5ZnFfd3Ziam1aZUU5ZklBcFpFV2RZbm41QWhjeGLSAYICQVVfeXFMUEVZYmhMelpqQ0RuZWVPbzNDRjFNNVlwc0lHb0xlUjM2bnB1YlU2OGpLT2pQQXFVOGw5U2xEOEJRMG5hWm9KcjBQRGhKd3FtUVp4N0QtcUdkNnc0U1NDLWNuVU1UR1BScmw0dmYzVmd1RzcyeVh3SHFlSllrZUpZZDJtT0xtNXBiMGhMbTRaejdPcFpNQm96blBSS1Y5THRQNGpsM3dSem5YaUtIdVV2Rkg1TVNBNFg3WUZWMDBQV2lTVjV6cjZnSHNobXZJVFB2d2syc2xQNnhWbTN6cXJkT3d1MUtqOWpENE56LUdKUWE5eHc3NTFTVXdkcmdmalhfM3pn?oc=5",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZy1YWURNenVqUEZCRXBYYkhIV1A2TWhNZFVGV0NDcTRPdGxVRHBLejZFeFUxVXlBT1pOZGNuNDFyQlY0RFpMVVVwckdxb0g2cDQ1RTBrRkNVdVRMSGw0TFRNOTdwM1lnZ0t5Q0xqQnB2V1hGaUYwTVJ3Wi1YRGxnSEgtaWdFQVBONjgwRS1rdkowQTlqWjZ4bHJmYkM2T2szYXJSV1AyNzg?oc=5",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMXA5WWFmNThrZ2VYR2VfRXdCejVLTVVacWkycC1CVGpBZUFoZmJYdWU5R3ZwQlhUQTd5S2tTMk4weDdGa0xhb25qYnU2NjlmOW9hR1ZUTGVDQTlRbGhkbGtiUldWVjJsMXRfYWE2dWktUFBEcE90dElQNmc0UWxvaHQyT0JQempoY0wwUzlObEVCM1Z2ajFhY2loWkp6cVE?oc=5"
   ],
   "titles": [
    {
@@ -1873,7 +1873,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T11:06:03+00:00",
+   "last_seen": "2026-12-28T11:49:26+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2618,7 +2618,7 @@
    "first_seen": "2026-12-14T11:21:24+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-15T13:26:03+00:00",
-   "last_seen": "2026-12-22T12:08:35+00:00",
+   "last_seen": "2026-12-28T11:49:26+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-14T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3035,7 +3035,7 @@
    "elite": false,
    "first_seen": "2026-12-28T05:41:44+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129",
-   "last_seen": "2026-12-28T11:06:03+00:00",
+   "last_seen": "2026-12-28T11:49:26+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3531,7 +3531,7 @@
    "first_seen": "2026-12-27T00:18:02+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740",
    "last_checked": "2026-12-27T02:49:59+00:00",
-   "last_seen": "2026-12-28T11:06:03+00:00",
+   "last_seen": "2026-12-28T11:49:26+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-26T23:45:54+00:00",
    "posted_kind": "listed",
@@ -4474,7 +4474,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-28T11:06:03+00:00",
+   "last_seen": "2026-12-28T11:40:15+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -5490,7 +5490,7 @@
    "elite": false,
    "first_seen": "2026-12-28T11:06:03+00:00",
    "id": "id:https://interndoor.com/jobs/rolls-royce-intern-product-cost-work-ats-workday-rollsroyce-wd3-intern-graduate-jr6164908",
-   "last_seen": "2026-12-28T11:06:03+00:00",
+   "last_seen": "2026-12-28T11:49:26+00:00",
    "location": "Pune",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27014,7 +27014,8 @@
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRW1uSUVrQ0l1UHBvdkVMTXJSNkxjYld3TkU3SmlGX2g2c2x1Y3JSdnJPR3gtTnItSzQ4VGJ3YXBJVW51T2Z1UldaVGZJRWV0Qm9sclJwYW5ZZGt5SWdZLUZHbE5rMU52UnowaDUybjVhMGNYWnh6YWI5c0I2NXlTWkZMYw?oc=5",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNi1pRWxTbVZ1MW5yWFZEb2hDcHU1aTY1SnI0dnIwMEYtZmdnQXNUVDNUZXpPV05nZHNDZmp2OFlNdnpnenlFOUlxekx0NDdxR2JsM1hCeDY0S0VNN0ExY2ZpY3NhTXgxWkJFLXlWM0FIMDNZYTE5YmFCcnVfSjZtNEFsNUpTMlVMWUo0eDQzMERJUk1TTXZUTWxhOVFIdW9HNGxzZ0F3NlRPMjY5cDE1X25n?oc=5",
     "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdWd2cWllOVNmY3IzLWhPVVFaQ0JwaFBMRi1NZURwWXd3eDdwdjhPSHFpOFpHeG5OejJmV2ZnVm9FcWxtS0V2QlVSenU2MnVYRGxmRmRaME9kMlNHX2FqelBVYl8xV0dlbkpjeVpDS3hSSng2THpJOHBSQm1Ieng5Z2oxZGI4b1BZekFGRzhmLUFQajJhdEYwWlQwRmhhU09pdUwwRjY1VnVMdVQyTk1WdTY2ZzdDZU1kTkJLZW5uUkJDTEtNbTJGb3J2TGVZY0QzNng3eTNkbzV6ZWJYSnl6ZzMzanU4WmtrdFBSNUFfSDlrS3ZodXRpQ1Ftd21JQVlVWDl6Mzd1WjhBbU9NdVVQdVdNeDBYclpkNG1vU1E5ZDU3MERVaTl3Zjl2YXkyZ3V4dksxNmtEa2dDMmJSXzFvc1R0RWduWnZtTlJjbHB0aUhhZUHSAdgCQVVfeXFMTzVENmFNX2xHelpaTGJmdHRFcE9PVnBia2wwSUpGZDZZZmgyTi0xZTN1NThSQUFKUFViUk13cV9RVS05YUw4eFhhckZxOTY0VWhuX2RQUmlBcTJnSzJ6cklneUJyenZsQjFKMHhhTWV0Y0JlVkpRWGN1eTBpRzZRUVUzX1Fmbk5Jams0Q3JBYV96SzFHNkZuS1JpbXJNbXdUZlR5N1ROOVdrd3NSUTBCMEIzbEMyMTRtT0Nxcmd3RzdrcHRpLXlISHJTS0ZkbGQwYWU0TDJGUEZHWmhjMzRNZHJnWEpYX2FULUF0VEFBaVRYUGl5eVRQbFFvRW5GVFVSZU9OSzVaaEhIRnV1ZlhMTG9VSkxwYl9kbWRMdnk5dFg4VmJXa281bGEtZlYzOVFNRllWZTRoWjNLckx3a0VRYkFpcWM0bjl1dWJnSVBOUXVmS3RvQXJMR0o?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2lMTXpxRy1XMDFGZkF4c3RYU3diRlRHa1lNeHlWU2V0eVpFU2lRQnVEUklfdmY3amZSVFZZMjRDVEdGaFNwRmlvQzRIQkx1RUNjYnA2VTRqYllqdjF5dVJBaWtWSmtoNk9xUGZLdk01QVkzX3NRVTRFTk15SjV1ejJVd19JZlhPOFFKR3ItUzRGSFhMYXg3LW92al9xTkE?oc=5"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2lMTXpxRy1XMDFGZkF4c3RYU3diRlRHa1lNeHlWU2V0eVpFU2lRQnVEUklfdmY3amZSVFZZMjRDVEdGaFNwRmlvQzRIQkx1RUNjYnA2VTRqYllqdjF5dVJBaWtWSmtoNk9xUGZLdk01QVkzX3NRVTRFTk15SjV1ejJVd19JZlhPOFFKR3ItUzRGSFhMYXg3LW92al9xTkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNkQ0SFduTDBaR0JzS0Y3Y19TTldfTFkyTkxBNmZvQTduZDIwdjMwZGhYS0NudlE2aDNEYzlrSnFsdjlka2ZQSG5LQ2xuTXBwb1hWVGh2cEZ4bUxNT3BtUjlGU0NBRHEwRnR1bHp5b1gxdVpkLXFEeXpUeTFMZ2tjcW10MGs1ZFpLNXhab3E3aFIxb2FCMWdwZWw3OTE3RVFDQnphcm50VF9VUlFpMmdLQUJ2LXdsUDZWN3pF?oc=5"
    ],
    "pages": {},
    "suppressed": 2
@@ -27311,7 +27312,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27496,7 +27497,7 @@
    "pages": {}
   },
   "Walmart CodeHers": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27907,10 +27908,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-24T02:54:26+00:00",
-  "2026-12-24T02:56:50+00:00",
-  "2026-12-24T02:58:15+00:00",
-  "2026-12-24T02:59:40+00:00",
   "2026-12-24T03:31:54+00:00",
   "2026-12-24T04:03:54+00:00",
   "2026-12-24T04:36:07+00:00",
@@ -28206,7 +28203,11 @@
   "2026-12-28T09:29:58+00:00",
   "2026-12-28T10:02:34+00:00",
   "2026-12-28T10:34:17+00:00",
-  "2026-12-28T11:06:03+00:00"
+  "2026-12-28T11:06:03+00:00",
+  "2026-12-28T11:37:13+00:00",
+  "2026-12-28T11:38:41+00:00",
+  "2026-12-28T11:40:15+00:00",
+  "2026-12-28T11:49:26+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28256,8 +28257,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 528,
-   "note": "'intern' form 1: 4; 'internship' form 1: 273; 'software development engineer' form 1: 208; 'SDE' form 1: 95; 'university graduate 2027' form 4: 170; 'applied scientist' form 1: 68"
+   "fetched": 527,
+   "note": "'intern' form 1: 4; 'internship' form 1: 273; 'software development engineer' form 1: 208; 'SDE' form 1: 95; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 68"
   },
   "gh:airbnb": {
    "capped": false,

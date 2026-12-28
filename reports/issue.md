@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 27 Dec 2026
-**450 companies** hiring interns · 780 open roles · 1 new in 24h · 0 closed in 24h
+# Job Radar daily report - 28 Dec 2026
+**447 companies** hiring interns · 776 open roles · 0 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -36,10 +36,9 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Intern](https://careers.gevernova.com/intern/job/R5050740?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740) - GE Vernova · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 27 Dec 2026, 05:15 AM IST · detected 27 Dec 2026, 05:48 AM IST
+_Nothing new._
 
-## 🏢 Companies hiring interns right now (450)
+## 🏢 Companies hiring interns right now (447)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -470,21 +469,6 @@
 
 </details>
 
-<details><summary><b>Philips</b> (5)</summary>
-
-- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) · ×2 listings - Philips · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 14 Dec 2026, 11:56 PM IST · detected 15 Dec 2026, 12:14 AM IST
-- [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
-- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Software-Intern_596114/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4495039705) - Philips · Chennai, Tamil Nadu, India · **5/10**
-  - 🕒 posted 26 Nov 2026, 11:56 PM IST · detected 27 Nov 2026, 01:05 AM IST
-- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4498681662) · ×2 listings - Philips · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 08 Dec 2026, 05:56 PM IST · detected 08 Dec 2026, 06:54 PM IST
-- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590165) - Philips · Bangalore · **4/10**
-  - 🕒 posted 14 Dec 2026, 05:30 AM IST · detected 14 Dec 2026, 12:35 PM IST
-
-</details>
-
 <details><summary><b>Qualcomm</b> (5)</summary>
 
 - [Software Engineering Intern](https://careers.qualcomm.com/careers/job/446719785836?hl=en-US&utm_source=interndoor&domain=qualcomm.com&source=APPLICANT_SOURCE-6-2&ref=interndoor) · [listing](https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453) - Qualcomm · Greater Hyderabad Area · **8/10**
@@ -606,6 +590,19 @@
 
 </details>
 
+<details><summary><b>Philips</b> (4)</summary>
+
+- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) · ×2 listings - Philips · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 14 Dec 2026, 11:56 PM IST · detected 15 Dec 2026, 12:14 AM IST
+- [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
+- [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4498681662) · ×2 listings - Philips · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 08 Dec 2026, 05:56 PM IST · detected 08 Dec 2026, 06:54 PM IST
+- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590165) - Philips · Bangalore · **4/10**
+  - 🕒 posted 14 Dec 2026, 05:30 AM IST · detected 14 Dec 2026, 12:35 PM IST
+
+</details>
+
 <details><summary><b>SkillNexGen</b> (4)</summary>
 
 - [Mobile app developer intern](https://www.linkedin.com/jobs/view/4500546840) - SkillNexGen · India · **5/10**
@@ -639,6 +636,17 @@
 - [Data Science Intern](https://www.linkedin.com/jobs/view/4500662806) · ×9 listings - TalentConnect · India · **5/10**
   - 🕒 posted 10 Dec 2026, 01:19 PM IST · detected 10 Dec 2026, 01:25 PM IST
 - [FULLSTACK WEB DEVELOPMENT INTERN](https://www.linkedin.com/jobs/view/4500806431) · ×14 listings - TalentConnect · India · **4/10**
-  - 🕒 posted 10
+  - 🕒 posted 10 Dec 2026 · detected 10 Dec 2026, 05:04 PM IST
+- [Cyber Security Analyst Intern](https://www.linkedin.com/jobs/view/4499230452) - TalentConnect · India · **4/10**
+  - 🕒 posted 07 Dec 2026, 01:27 PM IST · detected 07 Dec 2026, 01:27 PM IST
+
+</details>
+
+<details><summary><b>WhiterApps</b> (4)</summary>
+
+- [Flutter Developer Intern (iOS)](https://www.linkedin.com/jobs/view/4499103826) · ×2 listings - WhiterApps · India · **5/10**
+  - 🕒 posted 11 Dec 2026, 09:22 PM IST · detected 11 Dec 2026, 09:25 PM IST
+- [Flutter Developer Intern](https://www.linkedin.com/jobs/view/4497781739) - WhiterApps · India · **4/10**
+  - 🕒 posted 06 Dec 2026, 04:44 PM IST · detected
 
 _(shortened for GitHub; full report in reports/latest.md)_

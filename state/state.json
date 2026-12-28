@@ -1873,7 +1873,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T11:49:26+00:00",
+   "last_seen": "2026-12-28T12:21:28+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3035,7 +3035,7 @@
    "elite": false,
    "first_seen": "2026-12-28T05:41:44+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129",
-   "last_seen": "2026-12-28T11:49:26+00:00",
+   "last_seen": "2026-12-28T12:21:28+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -3531,7 +3531,7 @@
    "first_seen": "2026-12-27T00:18:02+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740",
    "last_checked": "2026-12-27T02:49:59+00:00",
-   "last_seen": "2026-12-28T11:49:26+00:00",
+   "last_seen": "2026-12-28T12:21:28+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-26T23:45:54+00:00",
    "posted_kind": "listed",
@@ -5490,7 +5490,7 @@
    "elite": false,
    "first_seen": "2026-12-28T11:06:03+00:00",
    "id": "id:https://interndoor.com/jobs/rolls-royce-intern-product-cost-work-ats-workday-rollsroyce-wd3-intern-graduate-jr6164908",
-   "last_seen": "2026-12-28T11:49:26+00:00",
+   "last_seen": "2026-12-28T12:21:28+00:00",
    "location": "Pune",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -26783,7 +26783,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -27221,7 +27221,7 @@
    "pages": {}
   },
   "JPMorgan Code for Good (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27497,7 +27497,7 @@
    "pages": {}
   },
   "Walmart CodeHers": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27908,7 +27908,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-24T03:31:54+00:00",
   "2026-12-24T04:03:54+00:00",
   "2026-12-24T04:36:07+00:00",
   "2026-12-24T05:02:08+00:00",
@@ -28207,7 +28206,8 @@
   "2026-12-28T11:37:13+00:00",
   "2026-12-28T11:38:41+00:00",
   "2026-12-28T11:40:15+00:00",
-  "2026-12-28T11:49:26+00:00"
+  "2026-12-28T11:49:26+00:00",
+  "2026-12-28T12:21:28+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

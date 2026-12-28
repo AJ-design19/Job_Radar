@@ -1872,7 +1872,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T20:14:36+00:00",
+   "last_seen": "2026-12-28T20:46:31+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3501,7 +3501,7 @@
    "elite": false,
    "first_seen": "2026-12-28T14:16:12+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897",
-   "last_seen": "2026-12-28T20:14:36+00:00",
+   "last_seen": "2026-12-28T20:46:31+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5382,7 +5382,7 @@
    "elite": false,
    "first_seen": "2026-12-28T14:47:42+00:00",
    "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
-   "last_seen": "2026-12-28T20:14:36+00:00",
+   "last_seen": "2026-12-28T20:46:31+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-28T14:13:48+00:00",
    "posted_kind": "listed",
@@ -27392,7 +27392,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27404,7 +27404,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -27567,7 +27567,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27991,7 +27991,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-24T08:38:50+00:00",
   "2026-12-24T08:40:15+00:00",
   "2026-12-24T08:42:56+00:00",
   "2026-12-24T14:31:51+00:00",
@@ -28290,7 +28289,8 @@
   "2026-12-28T19:08:45+00:00",
   "2026-12-28T19:10:11+00:00",
   "2026-12-28T19:42:31+00:00",
-  "2026-12-28T20:14:36+00:00"
+  "2026-12-28T20:14:36+00:00",
+  "2026-12-28T20:46:31+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

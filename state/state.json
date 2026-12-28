@@ -229,6 +229,7 @@
   "electronicartsea|softwareengineeringintern": "2026-11-23T11:35:44+00:00",
   "elilillyandcompany|gosointern": "2026-12-07T18:42:09+00:00",
   "emerson|internmodernizationexpansion": "2026-12-16T12:37:30+00:00",
+  "emerson|internrenewables": "2026-12-28T05:41:44+00:00",
   "emerson|interntechnology": "2026-12-11T18:07:44+00:00",
   "emerson|powergreenfieldintern": "2026-12-22T06:10:03+00:00",
   "emerson|technologyintern": "2026-12-12T09:58:45+00:00",
@@ -833,8 +834,6 @@
   "day": "2026-12-28",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUnRYSEZhelRkXzJsWEdhd29JRnY5UlhjNzFJV2VVNUNfSGJwX0ZzajFWczZBajBUbHdZd25KdC1JdHI0cDh1MlFQcjdyN3V4cnFxcTh6RGphdEIwMlZLcEVaSXBCWjlXZmdfd0tlX0lXTXY4bGh0VFdfUjFXb29QcTFfYlZQVnF5b281a1ItcV82TWhxdkgwTi1SX18tT1NXQ3BuYnFnMUlzN1h5ay1NMzBfV0hRcGs1aXloM2dQSkpfeUpLZXpkYXl6MEJtVEkzS0lJNmFtekRlRk5qeEVHa21FNVFkaGJjTkpDZtIB7AFBVV95cUxOUnRYSEZhelRkXzJsWEdhd29JRnY5UlhjNzFJV2VVNUNfSGJwX0ZzajFWczZBajBUbHdZd25KdC1JdHI0cDh1MlFQcjdyN3V4cnFxcTh6RGphdEIwMlZLcEVaSXBCWjlXZmdfd0tlX0lXTXY4bGh0VFdfUjFXb29QcTFfYlZQVnF5b281a1ItcV82TWhxdkgwTi1SX18tT1NXQ3BuYnFnMUlzN1h5ay1NMzBfV0hRcGs1aXloM2dQSkpfeUpLZXpkYXl6MEJtVEkzS0lJNmFtekRlRk5qeEVHa21FNVFkaGJjTkpDZg?oc=5",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wUDQ4R1N4eWMzSThPVEdZYkgxbC1vbWpNQ0h6dXZoM0dzd1hmeWtHYjNucjNfdW5CXzhzc1dLakNNQ3pFTkFmRWhWUFRfeG54cThyN0RSY1g4TWZlLVdjQTQ5dTFGaWZpbDB6VQ?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOVm9UaHdkSTJKMkJEaDllUnllb3owZ0JuWGVrekZ4QVlmYXY5ZmpkNTNRcnFqdnYtWU0wdVFfbFBmTVppbTVlQkEwcmhRX3FYMzdkYnV6MUFVSExHRmh6T0g5bVpoUWxrcU5j?oc=5",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVBwVzFBYWVYekFmRmhwbEM1U0NNa0xFeWFlTmlnaWJINVJQQjlNR21MQmRpN0dKd0hLM1duVXM0Q1VIamNBWTc0VEJZaE02QVBiUVA1UlJzWGs1ZXJZXzYtalgtNmpRZGUzTmEtMG1UbTNRY2tWWFlYUEREemJKTGswWHZXbDRjbTgwVWw2WUJEeWxQR0lFVg?oc=5",
    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ1h6cmozNGp3YzIzMXo3MlpKM0p3LWpqN1JfY19mVlJ6MWhiOVVCTmJBXzZkQkZqbXpBN1F4UWR5aEI3SmtkLW1uN253dkc4dmlkVV9SZ3RkWUs5UUc2aGU2aHNyeFZQUG1qVjNhMEplaWpoRWJuaHBqRzFjUm9uSjUzNmI4Q2x3TjFVVVRONU9GUXcwaEhndHNDSzJSVzdCUVR5blRyRlVuMGFZdHdPRVBKaXhvb1pXSXphMThuQUhYNllYVlFnX2ZIdFZRY0pUczV6c3UxRGVab1FPTWF0UQ?oc=5",
@@ -1432,7 +1431,9 @@
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VdWN6SW1HZVZIeF94QWc3ZVZBa2pXd1VubHp1N2lQV3hqYnQ3d0NHLVlZUks4Y0g1MFNpb0VVOHlKNFJPdTFpTFZGYVAzOFZ6alZMeEpfeVFEUDdyTEN1Y3JNaHRZdUswM1Yw?oc=5",
    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NdnVhUXFxUDRKRXF6WHYtSTFjQVNvT3BCdzBrVVNOb2xRaUJjc1RRc1ZJam0wS0xzcHJr?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yWXN0RnR2dUdDRFgzeDhwTHdYRjZsUC0zUXJ0NkpmSUs1T2R3YjRFNjdCYmJkUlpIaW1GeEU4UVA3bGR5OVFxd3dLUW9OOFlwTGRuUjhlOTJtd0F1SkQ0dnJjYUc4cDdLTEZR?oc=5",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PbVFVMGNGQUJvaV9VR1RYXzlCY003TDRVd3pETHdsTnNpYjZvdVcyblczdzljcFJjMVZXalFaZlUzUk9leGlFUklDdzFyYnJWako2czJzVFAtRE0yUzZlM3h3WWdtM3pEaldmTnhLdw?oc=5"
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PbVFVMGNGQUJvaV9VR1RYXzlCY003TDRVd3pETHdsTnNpYjZvdVcyblczdzljcFJjMVZXalFaZlUzUk9leGlFUklDdzFyYnJWako2czJzVFAtRE0yUzZlM3h3WWdtM3pEaldmTnhLdw?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE1UMEk3M3VmeGpVZDhXejl0T183eFJpQWwtR2Myd3d5ZkhTMTVtRXhqSzZ3S1hXbUFtNllzTFRvRTNVclMyN1VWSnpPNlk4eWRhVDA5UlRZMnEta3h0LTJkaXJmbjNidTM1cW44enpyZEtWUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xTG9VY2htM1gzVzQ2bWJmaE9WZjdKckZNNTMxTVFmSFViOU10QmJ3WFRjbEdxNFpLOTR5ME1LSWxsU285TEdLZ2xLUk10N2loOURWZlVxczVEQ0tCR2xITXpoZzEya2RCSGc?oc=5"
   ],
   "titles": [
    {
@@ -1871,7 +1872,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T05:10:59+00:00",
+   "last_seen": "2026-12-28T05:46:23+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3024,6 +3025,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129": {
+   "apply_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016129?ref=interndoor",
+   "baseline": false,
+   "company": "Emerson",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-28T05:41:44+00:00",
+   "id": "id:https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129",
+   "last_seen": "2026-12-28T05:46:23+00:00",
+   "location": "NOIDA, UTTAR PRADESH, India",
+   "posted": "2026-12-28T00:00:00+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Intern-Renewables",
+   "url": "https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898": {
    "apply_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26014897?ref=interndoor",
    "baseline": false,
@@ -3505,7 +3530,7 @@
    "first_seen": "2026-12-27T00:18:02+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740",
    "last_checked": "2026-12-27T02:49:59+00:00",
-   "last_seen": "2026-12-28T05:10:59+00:00",
+   "last_seen": "2026-12-28T05:46:23+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-26T23:45:54+00:00",
    "posted_kind": "listed",
@@ -4448,7 +4473,7 @@
    "first_seen": "2026-11-13T15:54:32+00:00",
    "id": "id:https://interndoor.com/jobs/lexsi-labs-ai-research-internship-4479199838",
    "last_checked": "2026-11-27T02:31:36+00:00",
-   "last_seen": "2026-12-28T05:10:59+00:00",
+   "last_seen": "2026-12-28T05:46:23+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-11-13T13:42:14+00:00",
    "posted_kind": "listed",
@@ -26729,7 +26754,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -27467,6 +27492,7 @@
   "id:https://interndoor.com/jobs/atlas-copco-graduate-engineer-trainee-service-professional-gurgaon-4497320358": "2026-12-03T18:38:50+00:00",
   "id:https://interndoor.com/jobs/bajaj-finserv-trainee-technology-4480587708": "2026-12-05T12:03:34+00:00",
   "id:https://interndoor.com/jobs/bajaj-finserv-trainee-technology-4496031705": "2026-12-05T12:03:34+00:00",
+  "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-it-soc-intern-4504760286": "2026-12-28T05:41:44+00:00",
   "id:https://interndoor.com/jobs/baker-tilly-us-baker-tilly-one-it-soc-intern-4504764208": "2026-12-28T05:10:59+00:00",
   "id:https://interndoor.com/jobs/baxter-international-inc-apprentice-trainee-4496485447": "2026-12-07T17:44:32+00:00",
   "id:https://interndoor.com/jobs/blue-machines-ai-qa-intern-4498502975": "2026-12-04T11:08:02+00:00",
@@ -27851,10 +27877,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-23T21:00:58+00:00",
-  "2026-12-23T21:02:48+00:00",
-  "2026-12-23T21:04:13+00:00",
-  "2026-12-23T21:36:05+00:00",
   "2026-12-23T22:07:41+00:00",
   "2026-12-23T22:40:11+00:00",
   "2026-12-23T23:06:14+00:00",
@@ -28150,7 +28172,11 @@
   "2026-12-28T03:34:37+00:00",
   "2026-12-28T04:07:20+00:00",
   "2026-12-28T04:38:39+00:00",
-  "2026-12-28T05:10:59+00:00"
+  "2026-12-28T05:10:59+00:00",
+  "2026-12-28T05:41:44+00:00",
+  "2026-12-28T05:43:15+00:00",
+  "2026-12-28T05:44:47+00:00",
+  "2026-12-28T05:46:23+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

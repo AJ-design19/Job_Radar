@@ -1876,7 +1876,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-29T19:43:51+00:00",
+   "last_seen": "2026-12-29T20:15:44+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -26933,7 +26933,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -28030,7 +28030,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-25T14:17:00+00:00",
   "2026-12-25T14:18:24+00:00",
   "2026-12-25T14:50:23+00:00",
   "2026-12-25T15:21:42+00:00",
@@ -28329,7 +28328,8 @@
   "2026-12-29T19:08:49+00:00",
   "2026-12-29T19:10:18+00:00",
   "2026-12-29T19:11:51+00:00",
-  "2026-12-29T19:43:51+00:00"
+  "2026-12-29T19:43:51+00:00",
+  "2026-12-29T20:15:44+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

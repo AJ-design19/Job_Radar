@@ -1876,7 +1876,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-29T19:11:51+00:00",
+   "last_seen": "2026-12-29T19:43:51+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -27138,7 +27138,7 @@
    }
   },
   "Google internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRGZkMTR6Z0J4X3hJNEZaTWpraldqODRabnVRVDRCM0tvdzROSEZheDljYUd5X01YTE5YdDlRYVlCUl9nNEQ4ZG4xV1loN3I5a3FfUll3RERGYnNTTEpVRm1zNzFtdHgtZGd0Yw?oc=5",
@@ -27330,7 +27330,7 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28030,7 +28030,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-25T14:15:18+00:00",
   "2026-12-25T14:17:00+00:00",
   "2026-12-25T14:18:24+00:00",
   "2026-12-25T14:50:23+00:00",
@@ -28329,7 +28328,8 @@
   "2026-12-29T19:06:35+00:00",
   "2026-12-29T19:08:49+00:00",
   "2026-12-29T19:10:18+00:00",
-  "2026-12-29T19:11:51+00:00"
+  "2026-12-29T19:11:51+00:00",
+  "2026-12-29T19:43:51+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

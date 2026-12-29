@@ -1880,7 +1880,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T23:41:59+00:00",
+   "last_seen": "2026-12-29T00:13:48+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -5390,7 +5390,7 @@
    "elite": false,
    "first_seen": "2026-12-28T14:47:42+00:00",
    "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
-   "last_seen": "2026-12-28T23:41:59+00:00",
+   "last_seen": "2026-12-29T00:13:48+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-28T14:13:48+00:00",
    "posted_kind": "listed",
@@ -27406,7 +27406,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27999,7 +27999,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-24T20:34:24+00:00",
   "2026-12-24T21:06:15+00:00",
   "2026-12-24T21:38:23+00:00",
   "2026-12-24T22:09:56+00:00",
@@ -28298,7 +28297,8 @@
   "2026-12-28T23:28:43+00:00",
   "2026-12-28T23:30:08+00:00",
   "2026-12-28T23:32:17+00:00",
-  "2026-12-28T23:41:59+00:00"
+  "2026-12-28T23:41:59+00:00",
+  "2026-12-29T00:13:48+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

@@ -1888,7 +1888,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-29T03:41:37+00:00",
+   "last_seen": "2026-12-29T04:13:39+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -5406,7 +5406,7 @@
    "first_seen": "2026-12-28T14:47:42+00:00",
    "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
    "last_checked": "2026-12-29T02:57:00+00:00",
-   "last_seen": "2026-12-29T03:41:37+00:00",
+   "last_seen": "2026-12-29T04:13:39+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-28T14:13:48+00:00",
    "posted_kind": "listed",
@@ -27337,13 +27337,13 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "JPMorgan Code for Good (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27505,7 +27505,7 @@
    "pages": {}
   },
   "Morgan Stanley Code to Give": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27586,7 +27586,7 @@
    "pages": {}
   },
   "Salesforce Futureforce internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28034,7 +28034,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-25T00:44:23+00:00",
   "2026-12-25T00:45:47+00:00",
   "2026-12-25T00:47:23+00:00",
   "2026-12-25T01:18:33+00:00",
@@ -28333,7 +28332,8 @@
   "2026-12-29T02:58:39+00:00",
   "2026-12-29T03:00:04+00:00",
   "2026-12-29T03:08:30+00:00",
-  "2026-12-29T03:41:37+00:00"
+  "2026-12-29T03:41:37+00:00",
+  "2026-12-29T04:13:39+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

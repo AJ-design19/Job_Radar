@@ -835,10 +835,9 @@
  },
  "discovery": {
   "count": 0,
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTk1kbVNPLTJKbDlrUVAzTGE3TXRIaXdRX2x4SzJFY2RVb2JjSWM1MHduWTRsYkFoRmIxTk1NSW5KZDJxRkU2LU53eTFjV05aTzRLSmVVOW1PQjFoTU9tWmdVM19iS0VKR0NfVWZqT0xVYk55Rmt3MHFwejdVdDlSOFZyTU9PWUtSamc?oc=5",
    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckVlOEFVSXMwTnIzQzZpeUJoZl9USjc4SFkwcVZpYnpGQnBqbEpKTzZtcG9qR05EZzFOYS00QXFWMmhYdzlhdG01alZIeGtGTTFFU2JiQXZrWGdCNW5QTE5DOVdNYW9QTVI3RzZ4ZExkbE1EaWVrUGFJSjZiTlNtZQ?oc=5",
    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWkRVYklTRkFwU1l0N01UVkRnMklTSHhqM2MyVFB6ZVZYWXpLcHBkeHZQeXMxVHZfX0xEcEtVaW4zMlNkOFBnT3FhcWFUQmNIa195eFNnZG5wblI5REdBRm0xWlJMa083MnpQbzUtRFU5cHZOc2Z1UVlEZGZZQmE4bS1kdGJSemZaM1ZubHNUZTN5dmRuQUUybm03TTlDTnhJVXhaVEZZVVZkX3ZiSDY2U2ZqZlZ2Rkc3dTE3NDdfSnl2ZlFQZHVNdXJNUFN5aXEtTTQ2YWZ2dU9GTWZFcGIybTdnQTJib09yOWxuQ0pDUdIB9AFBVV95cUxPNW13Sjd6RVNyOGxMbnRER0kzSHFYeWVYYl94cDJJZ0dnamIzdk9BWmp0TXVTMDd5MmNLQWFLNUhhQzlaY3BrTHQyNEJIemljdVJ1UVAzeUhuaElSdXVzaUxzQmJWQjZPVnNIQVhFU2ZHdXdQSnl6Vkk3bmlCMlAwZjZROExtU1dUQmZqSnh5el84TmplaFZfOThISUtFSVljdFU4UDEzNzZZVmlPbzdzd3hIZFdSOVpYbGxtSm5KelY1aFRfbXBNY2thUGFReFBXSTdvUm1NclR6TWwzcHF0Q1QzUXBBdUhrM2V5WnpqVDhPcDNK?oc=5",
    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG1qa3VwLU5GN3h0QWJtcWR3azBtNkgyOHVRLS0zMi1QTERpdXRoXzBxbHhIVld4c1BJZGxLd01ENEFKU3EyblVOZjhrX1NPQm9xdklwV0pIS0o0NzdsNElobXJsS3I4WWQ5M2lBMjFlRWtqUlFVOWVGMU1yLTZJYWlXdHhNNXRURGEzNnlyRnRrQUw0bzFRUUp6Skt4UXBObEhBM1FlZlZEMjlKRUYxSHJXLTRORGJOTTBuV1JIUGQ3WlBmbUZFTm9HOThOQQ?oc=5",
@@ -1437,7 +1436,8 @@
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjRZLU4xdVgwcy0zOW10Ny11UXdjNzJvM1NrWm5TSFFCWWhkR1BmUTUtczNmejU1aHZfYmdLemZiVkRqQU96ZTYtb21YbWFHeEVBS3NrcWFKMzh3MVdOY29uR2dZSE10cUZaRGdYcXBTeUJ2MFhiN0lCcWtXVnJ6M1p5RlgxbHBkaEFaVGRVbXFlWjVtNnAxaTZpbw?oc=5",
    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTGRFMm5SQWpqcFpPdUNYSmVkZU4xVnZrV0FFX1JqMzRZQjRkV20weHZkazBOSjMxT0lsMFYxZ1I0N0lpUThXSkpOdmpJOURHMjdBQWhRcWR1YjBmdmhHM1gwZ1Q0alpLbkJNTXh6RVVIdmhWclRNVUVfUHZJa1d5eUJoaGRlMm5aNlhUU2hQM0FpTXpnOXIxRjVodDE1Z0treklmd2hZY2xzSElfMnFFT3pwVjJfUGw2QmRlMER3V2lWM2ZfMWtjSzZCdWJzZEdvZ1libkZiVQ?oc=5",
    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNk5LY1dBbWFmQlN4QmFIdlVTUUZGVEJsc1VDQUZfUGtnckF6UE5pY0JvZjE3Sk5NbE5CNEtXY05OYjdsbUFmWUwtYmJER2lqc2V3RVB6WVlBX1RlNE5iQ1NrRXYxTy01X1U3MUZwMGt2UGlHVDVzeGxrMjdkZXBMMGt4TEtFakN0NHhHYWo2cDJDek1KQ0ZzbmxwY1N3NTJ2Yk1ITFA1X2ltSk5SWHVNaVExSnlDdUROdlo1djNJVTlOc1hV?oc=5",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoYjJHOG8zSWdkRUR2YldzUXBOZnBQMXo4N2VsNGg3NE4yd2h2U2EwQ1BQaGlXWUpscG56OVBZTm5PaUY1dE1IMFFrTEQ0UVpnT2E0M29WYWIyLUVpazgzanpaLTd1UjBRUXF1WnRxb2g?oc=5"
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoYjJHOG8zSWdkRUR2YldzUXBOZnBQMXo4N2VsNGg3NE4yd2h2U2EwQ1BQaGlXWUpscG56OVBZTm5PaUY1dE1IMFFrTEQ0UVpnT2E0M29WYWIyLUVpazgzanpaLTd1UjBRUXF1WnRxb2g?oc=5",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUp4YkQ4Tjl5WGs2SEJHNk01dUwwcGlpMmgySHZCODJUcnFXVHQwaEVjbFRuVzRqcDBVWHNQZk5sSlBYbkZzZXlCRW9RemwxeU5jU3BGSDdwaVN2UXY2MlNQYV82NHpJNzc5Y2l1T3NYRGVDdE5TYnZTUnBqcmljUnRKVThBUVRLc1FBYXVXZVlsZVBybjgyTXVMNA?oc=5"
   ],
   "titles": [
    {
@@ -1880,7 +1880,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-28T23:00:26+00:00",
+   "last_seen": "2026-12-28T23:41:59+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -5390,7 +5390,7 @@
    "elite": false,
    "first_seen": "2026-12-28T14:47:42+00:00",
    "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
-   "last_seen": "2026-12-28T23:00:26+00:00",
+   "last_seen": "2026-12-28T23:41:59+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-28T14:13:48+00:00",
    "posted_kind": "listed",
@@ -26930,7 +26930,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27406,7 +27406,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27999,10 +27999,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-24T15:40:42+00:00",
-  "2026-12-24T20:27:33+00:00",
-  "2026-12-24T20:29:38+00:00",
-  "2026-12-24T20:31:03+00:00",
   "2026-12-24T20:34:24+00:00",
   "2026-12-24T21:06:15+00:00",
   "2026-12-24T21:38:23+00:00",
@@ -28298,7 +28294,11 @@
   "2026-12-28T21:23:23+00:00",
   "2026-12-28T21:56:17+00:00",
   "2026-12-28T22:28:31+00:00",
-  "2026-12-28T23:00:26+00:00"
+  "2026-12-28T23:00:26+00:00",
+  "2026-12-28T23:28:43+00:00",
+  "2026-12-28T23:30:08+00:00",
+  "2026-12-28T23:32:17+00:00",
+  "2026-12-28T23:41:59+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

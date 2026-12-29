@@ -1888,7 +1888,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-29T05:28:13+00:00",
+   "last_seen": "2026-12-29T06:00:22+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -5406,7 +5406,7 @@
    "first_seen": "2026-12-28T14:47:42+00:00",
    "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
    "last_checked": "2026-12-29T02:57:00+00:00",
-   "last_seen": "2026-12-29T05:28:13+00:00",
+   "last_seen": "2026-12-29T06:00:22+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-28T14:13:48+00:00",
    "posted_kind": "listed",
@@ -26964,7 +26964,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27074,7 +27074,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27331,7 +27331,7 @@
    "pages": {}
   },
   "HackOn with Amazon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27604,7 +27604,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28034,7 +28034,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-25T02:25:38+00:00",
   "2026-12-25T02:27:03+00:00",
   "2026-12-25T02:56:01+00:00",
   "2026-12-25T03:28:02+00:00",
@@ -28333,7 +28332,8 @@
   "2026-12-29T05:04:10+00:00",
   "2026-12-29T05:05:49+00:00",
   "2026-12-29T05:07:38+00:00",
-  "2026-12-29T05:28:13+00:00"
+  "2026-12-29T05:28:13+00:00",
+  "2026-12-29T06:00:22+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

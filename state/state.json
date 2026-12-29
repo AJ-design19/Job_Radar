@@ -838,10 +838,6 @@
   "day": "2026-12-29",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXJQbS1uZ3QwOGZWQU9uNTRkT2hJSDI4d2xKWGlNb3dBZ2NLdlN5eDFobHRiRG5CQk83Y1ZzOGxvTWpsWmtDUHg1SU5kYk9xTGFMYUctN3BuTFBkZmVNLTh1bEZscmZUNmJJVVV0WVN6WEtQZy0yOFFmS1lVVVJSWXR5VXBRRG9oYTExZzFjdzdjZmhIV2FPY3JYZzZGb2VlUXZZ?oc=5",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OM08tblRGNjRHTXU3NjVfakR5cTllenZSNjlZWVZybk1oY0stYlpsVGxDZ1pVa0ptT3JMUEpXSW1jMFFVdlZjSnlvanFBTG1nR1BBaElaZE9WbGxoZldMZHBWWlBsVlB0SXU4ZnE2Wk8?oc=5",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtamFDY1RzUDl3cFpJSF9VcjFVTEZ0MjdzRDJsVzN2YXM1OEdIdGZTalgtWjhnNUhLNERFOHlGOTh2OUZ4NFRibUV6WHBFSllVZXNlRzJaRV9lMHJzR2FrdlNHejZOUE9DclpKZGVVNUFuQXhG?oc=5",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajhPNXRMdFpvYXZubWZFOVhUWC1jb3FVM3VsV194NS11WlNzMHFxOUhPamFuUnU1bkpfbXNsZVpIQ1owbXcyd2FrS2ZhUEgzUFNqMXVTUXRBaVc3QU8xSm9XdzN1ck03NE14X05NN3psbDNKQV9DTER4RzFwY050WVdQU2JQNWpBWm04?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUTE8tSFN0NGJFZkh5Z1ZUZ2trX3FObVNXOWotVm91Z0I4OElmSTVpelhPY190c2FicC0xcTNYMHdiMUhkN0QzbmNva01OaV8zOHRMN2ZLTnBaLU1WMFlRMlVPREJtN0VJUHI4?oc=5",
    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OODJ4NHlsd1RLY214YkE4N1djcEt1TEstMDJlbXNCa24xX3VVVVJUdllHYVAzcDhkY3h3?oc=5",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZWDVPcFdBWFc3V3d0UTYzMkVQMDBrVnZKVS1iYklwRk40bzFHa19SbHJhVUI3RldFWTlKN3FVVExBZnZYRTNILWo0bUhvNXUwYklEZ2ZKUlBndUl2cUdWaVgyamNhcHZTSmcxM3d3?oc=5",
@@ -1437,7 +1433,11 @@
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1meGdabWF2aE5NcmJtcWZNSkw3TUlTVXRwNERpNHI5Q01paldZRkN5NWR0czA0NklrcjFKemx2TVNMOXRHbjZLcTdXaVhSakg0bGljMm1WSEFxSmRFd18tMVRCaG5vSHljNXg5NTFOdw?oc=5",
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVRMVnE3SUc3NU5sUm9ZTTllcV9kTXlLTTFWQzBQd0lLZ0dnMlpnNkU1VTZRUHVreWFVTWxfTHlKX0NDcDVILVV3R0VQakFxLXYzaFRBcDctdGVrMUNNYTQyeGtzdm9VTncta1VFN2MtUmZqTUJMQk5hMWRoWWp6VnNIYWdQdXJFZzRkS2ZTZVN0V3dKZGNvZjZiZ3Q?oc=5",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzU3VDhBNXNoQ2pwYVlxTmVSQ1MxeXhLX0NFTUk0RmI2blBRRE5TTTlSSWpNc3dTSVdTNE1wNEZHb0R6cDBrYkpFTE5oaVh3Q01zVzZ2ODZyN3JONl93YTdlWF9UWGxxYjdMYUZhRTRsSUw1X2FJajdQZUpHM1VLc0Y3S0w5Tm5y?oc=5",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jdDJ4RXVrdHNKSEYwMENEUXBJR0N5YXJ6SURhMXlPLVlobHdlY1FHR29lMzI1aTJFUWZzRndlU3pJaElIU0QyQUo0OTltR0dxVHJIQ1l5QUtBTzlRdk1tMUYwOXpLRTR2Rm9FVENPX3hhb2RiLVQ0?oc=5"
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jdDJ4RXVrdHNKSEYwMENEUXBJR0N5YXJ6SURhMXlPLVlobHdlY1FHR29lMzI1aTJFUWZzRndlU3pJaElIU0QyQUo0OTltR0dxVHJIQ1l5QUtBTzlRdk1tMUYwOXpLRTR2Rm9FVENPX3hhb2RiLVQ0?oc=5",
+   "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZEp4MVR0aE9EWnQ3ZTF3N3VITnlRZHFGazI2VWJtczd5WjVBWWxjdEJ6TUFTX21OYTJ3ekNaN0dHb3Q4eWJ4RU1GQ2hiOGVyd1lZM1pnZi1vREdXNkxfcE1RckF4bnlnQmVCZ2RlVEh0TlVLdXdhRjVUOWItdUVnTzBzQ3ZzSlFHb1JXQkZmQmtNY2J3ZFcxZkJMdkhhNzVWV2l1Vm1leFdKYmx0N3hpVDRLX2JJWUM2T0dWX0c2ZlBhWUNVTmJ1LXFteU1EUlVWTkp0MS10VEhGT0pIQXFYVGg3aDdnN3lrYzZ5eFlUMFlyZUJyZ21Bc3A4QXlYMVVqSGp3RWp4d9IBjAJBVV95cUxPcjRCV3ZjTHRYNHBTUXdycEpBRko2a1cyQXVGZzJxckVKeVpGemJnek9udF92eG8zblBwZnlLbzYtWC05aEhIQmFvV1JHX0JqaHRkY3FjOVVwTTRsNUpYeWduU1lCb1hLaS1nTl9JUHNucUFBOEpEbHVUR005ek9sSWg2ZzUtdEVPM1pjX1E0cjNEUGRyd0VoeFVneG1hcVViMlJOYzdrOVdER0xMLUQ4Ukh6ZWtGSmNOTVF6NTBxNnNuaTRZMjd6UkZsMkZ3c3otSzQxYXU1anotNjNQNVRicFFXNUYxdVhfTGVtSFdfRWJfdlo2LS1NRTJMMm1CMWdlLWJPNXNycklPdWRR?oc=5",
+   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2FfZUNJU1NHeGJ4TWZRTWJFR2l2WVN1eC1sdjRfbnNrTFdCek1DWmhVZ2pBQ2N1ek5hU3pPOVBFNzB0QkZkOWo4QmRkWXhmb3luN3JWZFc1bjdvUk4zLWlkVE5qV1VrZ3hWaFJadEhBZTl1YXF4TUxnR2pQM3hRWnh3U0dwUGc2bzd4eWtSWDBld1dmTW02VEI3dEhPUkVyZEtuUXBtbFg2UUZhcTc1d3dtSUd3Qi12YTJtTEw3Y2pWalB5dUQ0bWhocnAtcTZSZUV0cy02YnA3RmM0UU0yZzJFUTFCMGhnZ1RMakpwR2NDQnpqX3fSAfsBQVVfeXFMTVhzeENxT2d3MWVsMnAzMXdYNVU3QVQwV29GbGFaVWxPS1psV3ZRZ1NJOTI2SEtocTk3OWd4Yi00RlpMZVhIYjQ3S0lqVTdFQ2M0WF9qTGY2RGhUek1LYWI4TC1XYzIwQm5Ub2dYWW41V2xJc3VYeXp4WHpocGxlTE5aVi04dEc2M1VCRjJ1bjBlVVF1c0RxdTAzcjM1eWtSQklEcGlFaGh5WE5CYzMwVUgxT1JoeDBPRmRNbC14dWt1ZXJQY1dnNFFsS3JjOWg1bVlodGFpMEtTejlnYzV4VFE4LVdxM011a1BJZGQxcE03RWVwQVlkSVdhTU0?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xRjlOOU9uSzRSS0VRelRaOU9WTVpzQy11R2dEcUNRdEVCVWpuOE1aalRpR2JUZ1QxNTByZFM4TXlNTGJfXzV1aXZxd0hJNUVuQkVvcEQwUHFuTUFvTDZuMmVJNUFTa3JUdnN6cWZ4WVE?oc=5",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQVk0cUNZUU5RbHNET1MwZ2Uzejh3VE9ZV3RVNTJIc3ZwREZWb0tIMXBYa2xUVGYycUhGc19iT0tVcFRDbXZqMWtTS3BZZkF5MUR5ajBUTGNuWUZEbjVRajJMUHU4TXpQVldfRXVGRnRESFh3SFhLRU9YWVo1WkUxYUN3?oc=5"
   ],
   "titles": [
    {
@@ -1880,7 +1880,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-29T07:41:18+00:00",
+   "last_seen": "2026-12-29T08:13:43+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3071,7 +3071,7 @@
    "first_seen": "2026-12-28T05:41:44+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129",
    "last_checked": "2026-12-29T02:57:00+00:00",
-   "last_seen": "2026-12-29T07:41:18+00:00",
+   "last_seen": "2026-12-29T08:13:43+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5398,7 +5398,7 @@
    "first_seen": "2026-12-28T14:47:42+00:00",
    "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
    "last_checked": "2026-12-29T02:57:00+00:00",
-   "last_seen": "2026-12-29T07:41:18+00:00",
+   "last_seen": "2026-12-29T08:13:43+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-28T14:13:48+00:00",
    "posted_kind": "listed",
@@ -28026,7 +28026,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-25T04:32:40+00:00",
   "2026-12-25T04:34:05+00:00",
   "2026-12-25T04:35:29+00:00",
   "2026-12-25T05:08:18+00:00",
@@ -28325,7 +28324,8 @@
   "2026-12-29T06:36:26+00:00",
   "2026-12-29T06:37:57+00:00",
   "2026-12-29T07:09:36+00:00",
-  "2026-12-29T07:41:18+00:00"
+  "2026-12-29T07:41:18+00:00",
+  "2026-12-29T08:13:43+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

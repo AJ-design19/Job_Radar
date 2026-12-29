@@ -834,11 +834,10 @@
   "zyppelectric|searchengineoptimizationintern": "2026-11-30T14:27:49+00:00"
  },
  "discovery": {
-  "count": 0,
+  "count": 1,
   "day": "2026-12-29",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdmY0OTJlZU9CeFpHd3owUDFxOTFuQzdvajhZek54UWhpUkR6X3ZORUdSeFZyX1FqYXRHVFZLdm9SZHdHUlZEU3hrX1h1Zl9wZUFrRE8zME96NGRrdTg2SUhoQXNySmNUeHFPcUlrUnRTWWZXQ3lFUEptcDRKMUxlWUpKVkktSlIwMHRJM0NNdWRwbkF5TndmRHl3SHNWcUhGV28zQUh6RzBvUkUzdU5jWnZnVFN3MURjSGgtbS1IY1RTWWVhcDVRaW1nbzlHb09FbGRHTDJybjJwVlk?oc=5",
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVBmZTNCS01EX1o2M2hzYTZvWm1WeG9Qc3FFOVlxMWFVeGloLVpvNGljampZQkNMcEU0ODVkLVFkb2pROXRiY2RQZEZlSERTQkhqQzJGMkxwRUhtYWMxeXMzbzhZRGREakJ2Yy0yY2E5dG5IVEpiM19UUVp4Z2V1clNjNzg?oc=5",
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeEcyN2llNzBDWWxFeFlmRGpNaUw3NVlYeFFWcFZpM3hJUWFzNlNCU1diVEMwRzBXM29kQVp0bmIwV3I5YjhYcEZpYVY1VUJIRWl6dmJhcllGRGVqSnlNT0kwU3ZLWVZkTmZZMXFlbU11YWdtS2ZMTkwtUU1sZ1RDM3VsX2tEQmN3YUZz?oc=5",
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSk5aeXY5Y0hLMGJfZjZkMUNKTFhhblpyT1VIWkNEaklmOThQOUJ0X1NEMW52X3F0blR2R1RVN195dW5xdG1ReTVJaWprbDdrRVRyWk1IYjNLbmR0V0ltQmplZlhCRjlKZzRMQWVyZi1YR2lnWC1XN2lkOE52VGRnME9vcnZaa01NWF9KOEVjRFhqOWlySDRaZ2d6a3IzUUZZdlFzZ0dYdw?oc=5",
@@ -1437,7 +1436,8 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IZjBkaUhXUnpOclRySWtmS2RFMnR6bUNzT3l3a2NpNHJoS2RsMHZxdjlZZV9YcjBxNXI1QVAwVUxrblM1N0JzcTBpWDFYM0pDWkZNdkRWcFp2WTdlUEJNNXNWS0JvWkczSlM2Q0hCbFA5LThzT0E?oc=5",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTE93NkFUR2owRllPWF9nbFBZM1A1R0ZHUFYyWE1TTUZ3ZUc0b0F1M2toVDdJeHNLMzZqeS1uRERkdmZmNFdRRF9TRzQ2WlJoR29fbzdfTDRnejlET1JyVXRReWUyNFZDdUI4NFM0ODFpSFc5ZEFUV1B6ZTVR?oc=5",
    "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Vk01TWpyU2pKMlJ0U2ZuY3ZVa28zM3BNb3VBVGh3UmQxX2JrVDF3MG00VVI1ZXliOHVhbHNGZ09ESzMzNlNxeC00TmpaOUw3ODg0U0hnc2dlRmtVbmptcV84Qy1aRXVKcEo5LVBVYkNCSTA?oc=5",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWJWbGFFX1lXSV93bTJQVGNuWmllcWFJTWRBeWdLRXVxekJCdEQtOEswVFJtNXo1a3NLa0l3MmMtYnpIcjJXc2YwcUtwb0JQUk85OThENERrN3VqbGtxVkEzUlFhRXdQNHdyaFhqOTllcmtCQU44bkxyazBfekpwLWVrWVNlV290WlFjWXFDQ1hHUEtnSWNGNmd6N0tiQkR3YWJ0RkFVaFN4N28?oc=5"
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWJWbGFFX1lXSV93bTJQVGNuWmllcWFJTWRBeWdLRXVxekJCdEQtOEswVFJtNXo1a3NLa0l3MmMtYnpIcjJXc2YwcUtwb0JQUk85OThENERrN3VqbGtxVkEzUlFhRXdQNHdyaFhqOTllcmtCQU44bkxyazBfekpwLWVrWVNlV290WlFjWXFDQ1hHUEtnSWNGNmd6N0tiQkR3YWJ0RkFVaFN4N28?oc=5",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5M00zZWZ6OWgtWWVOUTBRWm1iUktaQVZtOTFldC1rOFdmU3RYS0h6YktUMmRheDhPUzAzRDZnd1dwWFAyaGwwT2hUR2ZtQzlKdnJGR3lTbmtxaDNibUhSY1VjbjJWemNuSFQ4SEx3?oc=5"
   ],
   "titles": [
    {
@@ -1759,6 +1759,17 @@
      "taskforce"
     ],
     "t": "ai governance taskforce spring 2027 fellowship applications open for global professionals"
+   },
+   {
+    "at": "2026-12-29T21:12:07+00:00",
+    "k": [
+     "countries",
+     "foundation",
+     "openai",
+     "paid",
+     "year"
+    ],
+    "t": "openai foundation fellowship 2027 twoyear paid ai fellowship for software engineers in 20 countries"
    }
   ]
  },
@@ -1876,7 +1887,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-29T20:15:44+00:00",
+   "last_seen": "2026-12-29T20:48:18+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -26863,7 +26874,7 @@
    "pages": {}
   },
   "Amazon Propel Program": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26933,7 +26944,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -27324,7 +27335,7 @@
    "pages": {}
   },
   "HackOn with Amazon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28030,7 +28041,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-25T14:18:24+00:00",
   "2026-12-25T14:50:23+00:00",
   "2026-12-25T15:21:42+00:00",
   "2026-12-25T15:53:33+00:00",
@@ -28329,7 +28339,8 @@
   "2026-12-29T19:10:18+00:00",
   "2026-12-29T19:11:51+00:00",
   "2026-12-29T19:43:51+00:00",
-  "2026-12-29T20:15:44+00:00"
+  "2026-12-29T20:15:44+00:00",
+  "2026-12-29T20:48:18+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

@@ -1,4 +1,4 @@
-# Internship opportunity tracker - 28 Dec 2026
+# Internship opportunity tracker - 29 Dec 2026
 Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical' = usual pattern, check the official page.
 
 ## Check / apply now
@@ -45,6 +45,7 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 ## Later in the year
 - **Amazon SDE Intern (India)** [A] current round: 2027 graduates, NOT your batch · usually Aug, Sep, Oct - 6-month internship; radar reads amazon.jobs and flags a 2028-batch round _(confirmed)_ · where: amazon.jobs
   - 🔗 [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) · Bengaluru, Karnataka, IND
+  - 🔗 [Technical Infrastructure Intern](https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243) · Mumbai, Maharashtra, IND
 - **Google Software Engineering Intern, Summer 2027** [A] 2027 and 2028 penultimate · usually May, Jun - applications closed around 28 Jun 2026; you are already in this process, so prepare. Next cycle opens around Jun 2027 _(reported)_ · where: Google careers
   - 🔗 [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.linkedin.com/jobs/view/4498393620) · Bengaluru, Karnataka, India
   - 🔗 [Customer Solutions Engineering Intern](https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620) · Bengaluru, Karnataka, India

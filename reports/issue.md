@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 28 Dec 2026
-**447 companies** hiring interns · 776 open roles · 0 new in 24h · 0 closed in 24h
+# Job Radar daily report - 29 Dec 2026
+**448 companies** hiring interns · 781 open roles · 5 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -11,8 +11,9 @@
   - [Applied Sciences Intern](https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519) · Multiple Locations, Multiple Locations, India · posted 23 Nov 2026, 11:53 AM IST
   - [Research Science Intern](https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637) · Bangalore, Karnataka, India · posted 02 Dec 2026, 03:30 PM IST
   - [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) · India, Multiple Locations, Multiple Locations · posted 26 Oct 2026
-- **Amazon**: 1 open
+- **Amazon**: 2 open
   - [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) · Bengaluru, Karnataka, IND · posted 14 Dec 2026
+  - [Technical Infrastructure Intern](https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243) · Mumbai, Maharashtra, IND · posted 28 Dec 2026, 12:00 AM IST
 - **Meta**: nothing open in India right now (radar keeps checking)
 - **Apple**: nothing open in India right now (radar keeps checking)
 - **Netflix**: nothing open in India right now (radar keeps checking)
@@ -36,9 +37,19 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-_Nothing new._
+- [🔥 Technical Infrastructure Intern](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern?ref=interndoor) · [listing](https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243) - Amazon · Mumbai, Maharashtra, IND · **8/10**
+  - 🕒 posted 28 Dec 2026, 12:00 AM IST · detected 28 Dec 2026, 07:46 PM IST · 🔔 alert sent 28 Dec 2026, 07:46 PM IST
+  - 🤝 [your connections at Amazon](https://www.linkedin.com/search/results/people/?keywords=Amazon&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Amazon&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
+- [Gas Power Intern](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897) - GE Vernova · Bengaluru · **5/10**
+  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 07:46 PM IST
+- [Cybersecurity Intern](https://www.linkedin.com/jobs/view/4505004732/) · [listing](https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732) - Quantiphi · Mumbai, Maharashtra, India · **5/10**
+  - 🕒 posted 28 Dec 2026, 07:43 PM IST · detected 28 Dec 2026, 08:17 PM IST
+- [Product Cost Intern](https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern---Product-Cost-Work_JR6164908-2?ref=interndoor) · [listing](https://interndoor.com/jobs/rolls-royce-intern-product-cost-work-ats-workday-rollsroyce-wd3-intern-graduate-jr6164908) - Rolls-Royce · Pune · **5/10**
+  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 04:36 PM IST
+- [Intern-Renewables](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016129?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
+  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 11:11 AM IST
 
-## 🏢 Companies hiring interns right now (447)
+## 🏢 Companies hiring interns right now (448)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -242,6 +253,27 @@ _Nothing new._
 
 </details>
 
+<details><summary><b>GE Vernova</b> (8)</summary>
+
+- [Intern](https://careers.gevernova.com/intern/job/R5050740?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740) - GE Vernova · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 27 Dec 2026, 05:15 AM IST · detected 27 Dec 2026, 05:48 AM IST
+- [Gas Power Intern](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897) - GE Vernova · Bengaluru · **5/10**
+  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 07:46 PM IST
+- [Intern](https://careers.gevernova.com/intern/job/R5061434?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-4500977840) - GE Vernova · Chennai, Tamil Nadu, India · **5/10**
+  - 🕒 posted 14 Dec 2026, 05:17 PM IST · detected 14 Dec 2026, 06:26 PM IST
+- [Aero-Thermal Science Intern](https://careers.gevernova.com/intern-aero-thermal-science/job/R5053778?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-aero-thermal-science-4494954004) - GE Vernova · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
+- [Technical Application Engineering Intern](https://careers.gevernova.com/intern-technical-application-engineering/job/R5034253?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-technical-application-engineering-4504910438) - GE Vernova · Pallavaram, Tamil Nadu, India · **4/10**
+  - 🕒 posted 23 Dec 2026, 11:14 PM IST · detected 23 Dec 2026, 11:56 PM IST
+- [Research Intern](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern_R5057853-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5057853) - GE Vernova · Bengaluru · **4/10**
+  - 🕒 posted 15 Dec 2026, 05:30 AM IST · detected 15 Dec 2026, 06:53 PM IST
+- [Research Intern - Electrical Systems](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913) - GE Vernova · Bengaluru · **4/10**
+  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 11:32 AM IST
+- [Intern-1 Materials Management Engineer](https://www.linkedin.com/jobs/view/4499763936) - GE Vernova · Sriperumbudur, Tamil Nadu, India · **4/10**
+  - 🕒 posted 11 Dec 2026, 05:17 AM IST · detected 11 Dec 2026, 05:30 AM IST
+
+</details>
+
 <details><summary><b>kaushalsaathi</b> (8)</summary>
 
 - [Software Engineer Intern](https://www.linkedin.com/jobs/view/4500327111) · ×2 listings - kaushalsaathi · India · **6/10**
@@ -281,25 +313,6 @@ _Nothing new._
   - 🕒 posted 10 Dec 2026, 02:43 AM IST · detected 10 Dec 2026, 02:47 AM IST
 - [Graduate Engineer Trainee – Software Development](https://www.linkedin.com/jobs/view/4500464466) - MilegiJob.com · Pune Division, Maharashtra, India · **4/10**
   - 🕒 posted 10 Dec 2026, 02:43 AM IST · detected 10 Dec 2026, 02:47 AM IST
-
-</details>
-
-<details><summary><b>GE Vernova</b> (7)</summary>
-
-- [Intern](https://careers.gevernova.com/intern/job/R5050740?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740) - GE Vernova · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 27 Dec 2026, 05:15 AM IST · detected 27 Dec 2026, 05:48 AM IST
-- [Intern](https://careers.gevernova.com/intern/job/R5061434?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-4500977840) - GE Vernova · Chennai, Tamil Nadu, India · **5/10**
-  - 🕒 posted 14 Dec 2026, 05:17 PM IST · detected 14 Dec 2026, 06:26 PM IST
-- [Aero-Thermal Science Intern](https://careers.gevernova.com/intern-aero-thermal-science/job/R5053778?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-aero-thermal-science-4494954004) - GE Vernova · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 25 Nov 2026, 11:17 PM IST · detected 25 Nov 2026, 11:32 PM IST
-- [Technical Application Engineering Intern](https://careers.gevernova.com/intern-technical-application-engineering/job/R5034253?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-intern-technical-application-engineering-4504910438) - GE Vernova · Pallavaram, Tamil Nadu, India · **4/10**
-  - 🕒 posted 23 Dec 2026, 11:14 PM IST · detected 23 Dec 2026, 11:56 PM IST
-- [Research Intern](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern_R5057853-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5057853) - GE Vernova · Bengaluru · **4/10**
-  - 🕒 posted 15 Dec 2026, 05:30 AM IST · detected 15 Dec 2026, 06:53 PM IST
-- [Research Intern - Electrical Systems](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913) - GE Vernova · Bengaluru · **4/10**
-  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 11:32 AM IST
-- [Intern-1 Materials Management Engineer](https://www.linkedin.com/jobs/view/4499763936) - GE Vernova · Sriperumbudur, Tamil Nadu, India · **4/10**
-  - 🕒 posted 11 Dec 2026, 05:17 AM IST · detected 11 Dec 2026, 05:30 AM IST
 
 </details>
 
@@ -406,6 +419,21 @@ _Nothing new._
   - 🕒 posted 03 Dec 2026, 06:10 PM IST · detected 03 Dec 2026, 06:26 PM IST
 - [Application Developer Intern](https://www.linkedin.com/jobs/view/4497310269) - ThinkNovaa Pvt. Ltd. · India · **4/10**
   - 🕒 posted 03 Dec 2026, 09:36 PM IST · detected 03 Dec 2026, 09:47 PM IST
+
+</details>
+
+<details><summary><b>Emerson</b> (5)</summary>
+
+- [Intern-Modernization & Expansion](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26014904?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-modernization-and-expansion-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014903) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
+  - 🕒 posted 16 Dec 2026, 05:30 AM IST · detected 16 Dec 2026, 06:07 PM IST
+- [Power Greenfield Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26015884?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-power-greenfield-4478762154) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
+  - 🕒 posted 22 Dec 2026, 05:30 AM IST · detected 22 Dec 2026, 11:40 AM IST
+- [Intern-Renewables](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016129?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
+  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 11:11 AM IST
+- [Technology Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26014897?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
+  - 🕒 posted 12 Dec 2026, 05:30 AM IST · detected 12 Dec 2026, 03:28 PM IST
+- [Intern-Technology](https://www.linkedin.com/jobs/view/4501399590) - Emerson · Noida, Uttar Pradesh, India · **4/10**
+  - 🕒 posted 11 Dec 2026, 11:31 PM IST · detected 11 Dec 2026, 11:37 PM IST
 
 </details>
 
@@ -525,19 +553,6 @@ _Nothing new._
 
 </details>
 
-<details><summary><b>Emerson</b> (4)</summary>
-
-- [Intern-Modernization & Expansion](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26014904?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-modernization-and-expansion-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014903) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
-  - 🕒 posted 16 Dec 2026, 05:30 AM IST · detected 16 Dec 2026, 06:07 PM IST
-- [Power Greenfield Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26015884?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-power-greenfield-4478762154) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
-  - 🕒 posted 22 Dec 2026, 05:30 AM IST · detected 22 Dec 2026, 11:40 AM IST
-- [Technology Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26014897?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-technology-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26014898) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
-  - 🕒 posted 12 Dec 2026, 05:30 AM IST · detected 12 Dec 2026, 03:28 PM IST
-- [Intern-Technology](https://www.linkedin.com/jobs/view/4501399590) - Emerson · Noida, Uttar Pradesh, India · **4/10**
-  - 🕒 posted 11 Dec 2026, 11:31 PM IST · detected 11 Dec 2026, 11:37 PM IST
-
-</details>
-
 <details><summary><b>Fox Corporation</b> (4)</summary>
 
 - [AI/ML Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034395?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-ai-ml-engineer-4496706440) - Fox Corporation · Bengaluru, Karnataka, India · **6/10**
@@ -598,55 +613,6 @@ _Nothing new._
   - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
 - [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4498681662) · ×2 listings - Philips · Bengaluru, Karnataka, India · **5/10**
   - 🕒 posted 08 Dec 2026, 05:56 PM IST · detected 08 Dec 2026, 06:54 PM IST
-- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590165) - Philips · Bangalore · **4/10**
-  - 🕒 posted 14 Dec 2026, 05:30 AM IST · detected 14 Dec 2026, 12:35 PM IST
-
-</details>
-
-<details><summary><b>SkillNexGen</b> (4)</summary>
-
-- [Mobile app developer intern](https://www.linkedin.com/jobs/view/4500546840) - SkillNexGen · India · **5/10**
-  - 🕒 posted 12 Dec 2026, 02:10 PM IST · detected 12 Dec 2026, 02:40 PM IST
-- [Software Developer Intern](https://www.linkedin.com/jobs/view/4500672332) - SkillNexGen · India · **5/10**
-  - 🕒 posted 10 Dec 2026, 01:40 PM IST · detected 10 Dec 2026, 01:57 PM IST
-- [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4497711691) - SkillNexGen · India · **4/10**
-  - 🕒 posted 05 Dec 2026, 10:42 AM IST · detected 05 Dec 2026, 11:01 AM IST
-- [Full stack Developer Intern](https://www.linkedin.com/jobs/view/4498014033) - SkillNexGen · India · **4/10**
-  - 🕒 posted 07 Dec 2026, 01:38 AM IST · detected 07 Dec 2026, 01:43 AM IST
-
-</details>
-
-<details><summary><b>Small Fare</b> (4)</summary>
-
-- [PERN Stack Developer Intern](https://www.linkedin.com/jobs/view/4496103666) - Small Fare · India · **4/10**
-  - 🕒 posted 04 Dec 2026, 06:21 PM IST · detected 04 Dec 2026, 06:37 PM IST
-- [Dart Developer Intern](https://www.linkedin.com/jobs/view/4496451766) · ×2 listings - Small Fare · India · **4/10**
-  - 🕒 posted 07 Dec 2026, 05:11 PM IST · detected 07 Dec 2026, 05:12 PM IST
-- [Flutter Developer Intern](https://www.linkedin.com/jobs/view/4499539841) · ×2 listings - Small Fare · India · **4/10**
-  - 🕒 posted 12 Dec 2026, 03:03 PM IST · detected 12 Dec 2026, 03:08 PM IST
-- [MERN Stack Developer Intern](https://www.linkedin.com/jobs/view/4499537943) - Small Fare · India · **4/10**
-  - 🕒 posted 12 Dec 2026, 02:33 PM IST · detected 12 Dec 2026, 02:40 PM IST
-
-</details>
-
-<details><summary><b>TalentConnect</b> (4)</summary>
-
-- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4500804640) - TalentConnect · India · **6/10**
-  - 🕒 posted 10 Dec 2026, 05:28 PM IST · detected 10 Dec 2026, 05:42 PM IST · 🔔 alert sent 10 Dec 2026, 05:42 PM IST
-- [Data Science Intern](https://www.linkedin.com/jobs/view/4500662806) · ×9 listings - TalentConnect · India · **5/10**
-  - 🕒 posted 10 Dec 2026, 01:19 PM IST · detected 10 Dec 2026, 01:25 PM IST
-- [FULLSTACK WEB DEVELOPMENT INTERN](https://www.linkedin.com/jobs/view/4500806431) · ×14 listings - TalentConnect · India · **4/10**
-  - 🕒 posted 10 Dec 2026 · detected 10 Dec 2026, 05:04 PM IST
-- [Cyber Security Analyst Intern](https://www.linkedin.com/jobs/view/4499230452) - TalentConnect · India · **4/10**
-  - 🕒 posted 07 Dec 2026, 01:27 PM IST · detected 07 Dec 2026, 01:27 PM IST
-
-</details>
-
-<details><summary><b>WhiterApps</b> (4)</summary>
-
-- [Flutter Developer Intern (iOS)](https://www.linkedin.com/jobs/view/4499103826) · ×2 listings - WhiterApps · India · **5/10**
-  - 🕒 posted 11 Dec 2026, 09:22 PM IST · detected 11 Dec 2026, 09:25 PM IST
-- [Flutter Developer Intern](https://www.linkedin.com/jobs/view/4497781739) - WhiterApps · India · **4/10**
-  - 🕒 posted 06 Dec 2026, 04:44 PM IST · detected
+- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-t
 
 _(shortened for GitHub; full report in reports/latest.md)_

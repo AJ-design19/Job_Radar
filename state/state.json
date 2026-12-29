@@ -1880,7 +1880,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-29T07:09:36+00:00",
+   "last_seen": "2026-12-29T07:41:18+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -3071,7 +3071,7 @@
    "first_seen": "2026-12-28T05:41:44+00:00",
    "id": "id:https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129",
    "last_checked": "2026-12-29T02:57:00+00:00",
-   "last_seen": "2026-12-29T07:09:36+00:00",
+   "last_seen": "2026-12-29T07:41:18+00:00",
    "location": "NOIDA, UTTAR PRADESH, India",
    "posted": "2026-12-28T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5398,7 +5398,7 @@
    "first_seen": "2026-12-28T14:47:42+00:00",
    "id": "id:https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732",
    "last_checked": "2026-12-29T02:57:00+00:00",
-   "last_seen": "2026-12-29T07:09:36+00:00",
+   "last_seen": "2026-12-29T07:41:18+00:00",
    "location": "Mumbai, Maharashtra, India",
    "posted": "2026-12-28T14:13:48+00:00",
    "posted_kind": "listed",
@@ -26853,7 +26853,7 @@
    }
   },
   "Adobe Codiva (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26893,7 +26893,7 @@
    "pages": {}
   },
   "Apple internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzdXYzhxaGpmQ1dnZHlRUXRDNXF5T3F0cWtnX3M0cGgtMHZjXzFNb2U5YlJvRnNsb0NvUC1XVUw4dUNTcFVickpERTlvR1RPY0NCQ0hjTVMydGR1Q2M4STlKcGV4dDhDSjV5NDVGb3NtcmxrMHFvVlEwRmdhUTg5NTVmdV8?oc=5",
@@ -28026,7 +28026,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-25T04:31:00+00:00",
   "2026-12-25T04:32:40+00:00",
   "2026-12-25T04:34:05+00:00",
   "2026-12-25T04:35:29+00:00",
@@ -28325,7 +28324,8 @@
   "2026-12-29T06:34:47+00:00",
   "2026-12-29T06:36:26+00:00",
   "2026-12-29T06:37:57+00:00",
-  "2026-12-29T07:09:36+00:00"
+  "2026-12-29T07:09:36+00:00",
+  "2026-12-29T07:41:18+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

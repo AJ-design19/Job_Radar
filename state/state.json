@@ -834,8 +834,8 @@
   "zyppelectric|searchengineoptimizationintern": "2026-11-30T14:27:49+00:00"
  },
  "discovery": {
-  "count": 1,
-  "day": "2026-12-29",
+  "count": 0,
+  "day": "2026-12-30",
   "init": true,
   "seen": [
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xRW9ubzFpbll1cGdDcjNJckl5eHlhTzJnZzE5RlZZTkRYQlhXSU9ERGNZbFpiNExRZ0hacFBnZDlydW9wbXMyemJ2dlAzbjV4YzRYYS16RnVrZTFtdFlFZWZrd3Z6czlRNENZM3lVdEhieUhPY1E?oc=5",
@@ -1887,7 +1887,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-29T23:27:11+00:00",
+   "last_seen": "2026-12-29T23:59:27+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -26970,7 +26970,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28038,7 +28038,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-25T18:29:21+00:00",
   "2026-12-25T18:30:45+00:00",
   "2026-12-25T18:40:59+00:00",
   "2026-12-25T20:08:29+00:00",
@@ -28337,7 +28336,8 @@
   "2026-12-29T23:22:53+00:00",
   "2026-12-29T23:24:18+00:00",
   "2026-12-29T23:25:43+00:00",
-  "2026-12-29T23:27:11+00:00"
+  "2026-12-29T23:27:11+00:00",
+  "2026-12-29T23:59:27+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

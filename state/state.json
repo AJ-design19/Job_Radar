@@ -1894,7 +1894,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-30T02:10:27+00:00",
+   "last_seen": "2026-12-30T02:42:21+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2537,7 +2537,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-30T02:10:27+00:00",
+   "last_seen": "2026-12-30T02:42:21+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -4337,7 +4337,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-30T02:10:27+00:00",
+   "last_seen": "2026-12-30T02:42:21+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -5152,7 +5152,7 @@
    "first_seen": "2026-12-30T01:02:06+00:00",
    "id": "id:https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-30T02:10:27+00:00",
+   "last_seen": "2026-12-30T02:42:21+00:00",
    "location": "Bangalore, Karnataka, India",
    "posted": "2026-12-30T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5179,7 +5179,7 @@
    "first_seen": "2026-12-30T01:02:06+00:00",
    "id": "id:https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-30T02:10:27+00:00",
+   "last_seen": "2026-12-30T02:42:21+00:00",
    "location": "Bangalore, Karnataka, India",
    "posted": "2026-12-30T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27418,7 +27418,7 @@
    "pages": {}
   },
   "Infosys HackWithInfy": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28121,7 +28121,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-25T20:13:34+00:00",
   "2026-12-25T20:37:31+00:00",
   "2026-12-25T21:09:20+00:00",
   "2026-12-25T21:41:56+00:00",
@@ -28420,7 +28419,8 @@
   "2026-12-30T01:05:52+00:00",
   "2026-12-30T01:07:17+00:00",
   "2026-12-30T01:39:07+00:00",
-  "2026-12-30T02:10:27+00:00"
+  "2026-12-30T02:10:27+00:00",
+  "2026-12-30T02:42:21+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28470,8 +28470,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 531,
-   "note": "'intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 209; 'SDE' form 1: 94; 'university graduate 2027' form 4: 170; 'applied scientist' form 1: 69"
+   "fetched": 532,
+   "note": "'intern' form 1: 4; 'internship' form 1: 276; 'software development engineer' form 1: 209; 'SDE' form 1: 94; 'university graduate 2027' form 4: 170; 'applied scientist' form 1: 69"
   },
   "gh:airbnb": {
    "capped": false,

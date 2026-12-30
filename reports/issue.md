@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 29 Dec 2026
-**448 companies** hiring interns · 781 open roles · 5 new in 24h · 0 closed in 24h
+# Job Radar daily report - 30 Dec 2026
+**449 companies** hiring interns · 784 open roles · 3 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -37,19 +37,14 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [🔥 Technical Infrastructure Intern](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern?ref=interndoor) · [listing](https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243) - Amazon · Mumbai, Maharashtra, IND · **8/10**
-  - 🕒 posted 28 Dec 2026, 12:00 AM IST · detected 28 Dec 2026, 07:46 PM IST · 🔔 alert sent 28 Dec 2026, 07:46 PM IST
-  - 🤝 [your connections at Amazon](https://www.linkedin.com/search/results/people/?keywords=Amazon&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Amazon&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
-- [Gas Power Intern](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897) - GE Vernova · Bengaluru · **5/10**
-  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 07:46 PM IST
-- [Cybersecurity Intern](https://www.linkedin.com/jobs/view/4505004732/) · [listing](https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732) - Quantiphi · Mumbai, Maharashtra, India · **5/10**
-  - 🕒 posted 28 Dec 2026, 07:43 PM IST · detected 28 Dec 2026, 08:17 PM IST
-- [Product Cost Intern](https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern---Product-Cost-Work_JR6164908-2?ref=interndoor) · [listing](https://interndoor.com/jobs/rolls-royce-intern-product-cost-work-ats-workday-rollsroyce-wd3-intern-graduate-jr6164908) - Rolls-Royce · Pune · **5/10**
-  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 04:36 PM IST
-- [Intern-Renewables](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016129?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
-  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 11:11 AM IST
+- [Machine Learning AI Intern](https://paypal.eightfold.ai/careers/job/274924213809?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809) - PayPal · Bangalore, Karnataka, India · **8/10**
+  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
+- [AI/ML Python Internship](https://internshala.com/internship/detail/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited1798529376/?utm_campaign=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562) - Bizlem Private Limited · Navi Mumbai, Maharashtra, India · **6/10**
+  - 🕒 posted 30 Dec 2026, 05:48 AM IST · detected 30 Dec 2026, 07:09 AM IST · 🔔 alert sent 30 Dec 2026, 07:09 AM IST
+- [Cybersecurity Intern](https://paypal.eightfold.ai/careers/job/274924182109?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109) - PayPal · Bangalore, Karnataka, India · **6/10**
+  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
 
-## 🏢 Companies hiring interns right now (448)
+## 🏢 Companies hiring interns right now (449)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -335,6 +330,25 @@
 
 </details>
 
+<details><summary><b>PayPal</b> (7)</summary>
+
+- [Machine Learning AI Intern](https://paypal.eightfold.ai/careers/job/274924213809?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809) - PayPal · Bangalore, Karnataka, India · **8/10**
+  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
+- [Cybersecurity Intern – Product & AI Security](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) - PayPal · Bangalore, Karnataka, India · **8/10**
+  - 🕒 posted 22 Dec 2026 · detected 22 Dec 2026, 05:38 PM IST · 🔔 alert sent 22 Dec 2026, 05:38 PM IST
+- [Software Engineer Intern](https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-software-engineer-intern-ats-eightfold-paypal-eightfold-ai-274923210258) - PayPal · Bangalore, Karnataka, India · **7/10**
+  - 🕒 posted 04 Dec 2026, 05:30 AM IST · detected 04 Dec 2026, 05:46 PM IST
+- [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) - PayPal · 2 Locations, Bangalore Karnataka India · **7/10**
+  - 🕒 posted 10 Nov 2026 · detected 14 Nov 2026, 08:45 AM IST · 🔔 alert sent 14 Nov 2026, 08:45 AM IST
+- [Software Engineer Intern](https://www.linkedin.com/jobs/view/4498535352) - PayPal · Bengaluru, Karnataka, India · **7/10**
+  - 🕒 posted 04 Dec 2026, 06:11 PM IST · detected 04 Dec 2026, 06:37 PM IST
+- [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) · ×2 listings - PayPal · Chennai, Tamil Nadu, India · **7/10**
+  - 🕒 posted 15 Dec 2026 · detected 17 Dec 2026, 07:59 PM IST
+- [Cybersecurity Intern](https://paypal.eightfold.ai/careers/job/274924182109?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109) - PayPal · Bangalore, Karnataka, India · **6/10**
+  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
+
+</details>
+
 <details><summary><b>ThinkNovaa</b> (7)</summary>
 
 - [Machine Learning Intern](https://www.linkedin.com/jobs/view/4497791343) · ×4 listings - ThinkNovaa · India · **6/10**
@@ -482,21 +496,6 @@
 
 </details>
 
-<details><summary><b>PayPal</b> (5)</summary>
-
-- [Cybersecurity Intern – Product & AI Security](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) - PayPal · Bangalore, Karnataka, India · **8/10**
-  - 🕒 posted 22 Dec 2026 · detected 22 Dec 2026, 05:38 PM IST · 🔔 alert sent 22 Dec 2026, 05:38 PM IST
-- [Software Engineer Intern](https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-software-engineer-intern-ats-eightfold-paypal-eightfold-ai-274923210258) - PayPal · Bangalore, Karnataka, India · **7/10**
-  - 🕒 posted 04 Dec 2026, 05:30 AM IST · detected 04 Dec 2026, 05:46 PM IST
-- [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) - PayPal · 2 Locations, Bangalore Karnataka India · **7/10**
-  - 🕒 posted 10 Nov 2026 · detected 14 Nov 2026, 08:45 AM IST · 🔔 alert sent 14 Nov 2026, 08:45 AM IST
-- [Software Engineer Intern](https://www.linkedin.com/jobs/view/4498535352) - PayPal · Bengaluru, Karnataka, India · **7/10**
-  - 🕒 posted 04 Dec 2026, 06:11 PM IST · detected 04 Dec 2026, 06:37 PM IST
-- [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) · ×2 listings - PayPal · Chennai, Tamil Nadu, India · **7/10**
-  - 🕒 posted 15 Dec 2026 · detected 17 Dec 2026, 07:59 PM IST
-
-</details>
-
 <details><summary><b>Qualcomm</b> (5)</summary>
 
 - [Software Engineering Intern](https://careers.qualcomm.com/careers/job/446719785836?hl=en-US&utm_source=interndoor&domain=qualcomm.com&source=APPLICANT_SOURCE-6-2&ref=interndoor) · [listing](https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453) - Qualcomm · Greater Hyderabad Area · **8/10**
@@ -613,6 +612,6 @@
   - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
 - [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4498681662) · ×2 listings - Philips · Bengaluru, Karnataka, India · **5/10**
   - 🕒 posted 08 Dec 2026, 05:56 PM IST · detected 08 Dec 2026, 06:54 PM IST
-- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-t
+- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590
 
 _(shortened for GitHub; full report in reports/latest.md)_

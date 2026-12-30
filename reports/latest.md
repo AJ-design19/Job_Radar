@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 29 Dec 2026
-**448 companies** hiring interns · 781 open roles · 5 new in 24h · 0 closed in 24h
+# Job Radar daily report - 30 Dec 2026
+**449 companies** hiring interns · 784 open roles · 3 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -37,19 +37,14 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [🔥 Technical Infrastructure Intern](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern?ref=interndoor) · [listing](https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243) - Amazon · Mumbai, Maharashtra, IND · **8/10**
-  - 🕒 posted 28 Dec 2026, 12:00 AM IST · detected 28 Dec 2026, 07:46 PM IST · 🔔 alert sent 28 Dec 2026, 07:46 PM IST
-  - 🤝 [your connections at Amazon](https://www.linkedin.com/search/results/people/?keywords=Amazon&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Amazon&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
-- [Gas Power Intern](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897) - GE Vernova · Bengaluru · **5/10**
-  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 07:46 PM IST
-- [Cybersecurity Intern](https://www.linkedin.com/jobs/view/4505004732/) · [listing](https://interndoor.com/jobs/quantiphi-intern-cybersecurity-4505004732) - Quantiphi · Mumbai, Maharashtra, India · **5/10**
-  - 🕒 posted 28 Dec 2026, 07:43 PM IST · detected 28 Dec 2026, 08:17 PM IST
-- [Product Cost Intern](https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern---Product-Cost-Work_JR6164908-2?ref=interndoor) · [listing](https://interndoor.com/jobs/rolls-royce-intern-product-cost-work-ats-workday-rollsroyce-wd3-intern-graduate-jr6164908) - Rolls-Royce · Pune · **5/10**
-  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 04:36 PM IST
-- [Intern-Renewables](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016129?ref=interndoor) · [listing](https://interndoor.com/jobs/emerson-intern-renewables-ats-oraclecloud-hdjq-fa-us2-oraclecloud-com-26016129) - Emerson · NOIDA, UTTAR PRADESH, India · **4/10**
-  - 🕒 posted 28 Dec 2026, 05:30 AM IST · detected 28 Dec 2026, 11:11 AM IST
+- [Machine Learning AI Intern](https://paypal.eightfold.ai/careers/job/274924213809?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809) - PayPal · Bangalore, Karnataka, India · **8/10**
+  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
+- [AI/ML Python Internship](https://internshala.com/internship/detail/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited1798529376/?utm_campaign=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562) - Bizlem Private Limited · Navi Mumbai, Maharashtra, India · **6/10**
+  - 🕒 posted 30 Dec 2026, 05:48 AM IST · detected 30 Dec 2026, 07:09 AM IST · 🔔 alert sent 30 Dec 2026, 07:09 AM IST
+- [Cybersecurity Intern](https://paypal.eightfold.ai/careers/job/274924182109?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109) - PayPal · Bangalore, Karnataka, India · **6/10**
+  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
 
-## 🏢 Companies hiring interns right now (448)
+## 🏢 Companies hiring interns right now (449)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -335,6 +330,25 @@
 
 </details>
 
+<details><summary><b>PayPal</b> (7)</summary>
+
+- [Machine Learning AI Intern](https://paypal.eightfold.ai/careers/job/274924213809?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809) - PayPal · Bangalore, Karnataka, India · **8/10**
+  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
+- [Cybersecurity Intern – Product & AI Security](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) - PayPal · Bangalore, Karnataka, India · **8/10**
+  - 🕒 posted 22 Dec 2026 · detected 22 Dec 2026, 05:38 PM IST · 🔔 alert sent 22 Dec 2026, 05:38 PM IST
+- [Software Engineer Intern](https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-software-engineer-intern-ats-eightfold-paypal-eightfold-ai-274923210258) - PayPal · Bangalore, Karnataka, India · **7/10**
+  - 🕒 posted 04 Dec 2026, 05:30 AM IST · detected 04 Dec 2026, 05:46 PM IST
+- [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) - PayPal · 2 Locations, Bangalore Karnataka India · **7/10**
+  - 🕒 posted 10 Nov 2026 · detected 14 Nov 2026, 08:45 AM IST · 🔔 alert sent 14 Nov 2026, 08:45 AM IST
+- [Software Engineer Intern](https://www.linkedin.com/jobs/view/4498535352) - PayPal · Bengaluru, Karnataka, India · **7/10**
+  - 🕒 posted 04 Dec 2026, 06:11 PM IST · detected 04 Dec 2026, 06:37 PM IST
+- [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) · ×2 listings - PayPal · Chennai, Tamil Nadu, India · **7/10**
+  - 🕒 posted 15 Dec 2026 · detected 17 Dec 2026, 07:59 PM IST
+- [Cybersecurity Intern](https://paypal.eightfold.ai/careers/job/274924182109?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109) - PayPal · Bangalore, Karnataka, India · **6/10**
+  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
+
+</details>
+
 <details><summary><b>ThinkNovaa</b> (7)</summary>
 
 - [Machine Learning Intern](https://www.linkedin.com/jobs/view/4497791343) · ×4 listings - ThinkNovaa · India · **6/10**
@@ -479,21 +493,6 @@
   - 🕒 posted 15 Dec 2026, 10:06 PM IST · detected 16 Dec 2026, 12:49 AM IST
 - [Incentive compensation Trainee](https://www.linkedin.com/jobs/view/4502696652/) · [listing](https://interndoor.com/jobs/motorola-solutions-oracle-incentive-compensation-trainee-4502696652) - Motorola Solutions · Bengaluru, Karnataka, India · **4/10**
   - 🕒 posted 15 Dec 2026, 10:09 PM IST · detected 16 Dec 2026, 12:49 AM IST
-
-</details>
-
-<details><summary><b>PayPal</b> (5)</summary>
-
-- [Cybersecurity Intern – Product & AI Security](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) - PayPal · Bangalore, Karnataka, India · **8/10**
-  - 🕒 posted 22 Dec 2026 · detected 22 Dec 2026, 05:38 PM IST · 🔔 alert sent 22 Dec 2026, 05:38 PM IST
-- [Software Engineer Intern](https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-software-engineer-intern-ats-eightfold-paypal-eightfold-ai-274923210258) - PayPal · Bangalore, Karnataka, India · **7/10**
-  - 🕒 posted 04 Dec 2026, 05:30 AM IST · detected 04 Dec 2026, 05:46 PM IST
-- [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) - PayPal · 2 Locations, Bangalore Karnataka India · **7/10**
-  - 🕒 posted 10 Nov 2026 · detected 14 Nov 2026, 08:45 AM IST · 🔔 alert sent 14 Nov 2026, 08:45 AM IST
-- [Software Engineer Intern](https://www.linkedin.com/jobs/view/4498535352) - PayPal · Bengaluru, Karnataka, India · **7/10**
-  - 🕒 posted 04 Dec 2026, 06:11 PM IST · detected 04 Dec 2026, 06:37 PM IST
-- [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) · ×2 listings - PayPal · Chennai, Tamil Nadu, India · **7/10**
-  - 🕒 posted 15 Dec 2026 · detected 17 Dec 2026, 07:59 PM IST
 
 </details>
 
@@ -1225,7 +1224,7 @@
 
 <details><summary><b>techolution</b> (2)</summary>
 
-- [Python AI Intern](https://www.linkedin.com/jobs/view/4499810379) · ×3 listings - techolution · Hyderabad, Telangana, India · **6/10**
+- [Python AI Intern](https://www.linkedin.com/jobs/view/4499810379) · ×2 listings - techolution · Hyderabad, Telangana, India · **6/10**
   - 🕒 posted 08 Dec 2026, 11:01 AM IST · detected 08 Dec 2026, 11:04 AM IST
 - [AI Python Full Stack Intern](https://www.linkedin.com/jobs/view/4499704464) - techolution · India · **6/10**
   - 🕒 posted 10 Dec 2026, 08:39 PM IST · detected 10 Dec 2026, 08:50 PM IST · 🔔 alert sent 10 Dec 2026, 08:50 PM IST
@@ -1328,9 +1327,9 @@
   - 🔗 [Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501590198) · Bengaluru, Karnataka, India
   - 🔗 [Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501700523) · Bengaluru, Karnataka, India
 - **Cisco, PayPal, Visa, Mastercard, Intel, HPE** [B] check posting · usually Aug, Sep, Oct, Nov, Dec, Jan - all read directly by the radar _(typical)_ · where: each Workday careers site
+  - 🔗 [Machine Learning AI Intern](https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809) · Bangalore, Karnataka, India
   - 🔗 [Ph D/Research Intern - AI Research Lab](https://careers.hpe.com/us/en/job/1191423) · Bengaluru, Karnātaka, 560048, Bengaluru, Karnātaka, India
   - 🔗 [Ph D/Research Intern - AI Research Lab](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423) · Bengaluru, Karnātaka, India
-  - 🔗 [Cybersecurity Intern – Product & AI Security](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) · Bangalore, Karnataka, India
 - **NVIDIA, Qualcomm, Texas Instruments, Samsung R&D** [B] check posting · usually Aug, Sep, Oct, Nov, Dec - NVIDIA is read directly; Qualcomm comes via InternScan _(typical)_ · where: each careers page
   - 🔗 [Software Engineering Intern](https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453) · Greater Hyderabad Area
   - 🔗 [Interim Engineering Intern_2027_HW](https://www.linkedin.com/jobs/view/4440743863) · Bengaluru, Karnataka, India
@@ -1384,7 +1383,7 @@ _12 more programs open later in the year; see the full list._
 - **Google Summer of Code** - [latest news](https://news.google.com/search?q=%22Google+Summer+of+Code%22+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - alerted 10 Dec 2026, 02:45 AM IST - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Google internships (India)** - [latest news](https://news.google.com/search?q=Google+internship+India+2027+students+apply&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Meta internships (India)** - [latest news](https://news.google.com/search?q=Meta+internship+India+2027+students&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-- **Apple internships (India)** - [latest news](https://news.google.com/search?q=Apple+internship+India+students+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?
+- **Apple internships (India)** - [latest news](https://news.google.com/search?q=Apple+internship+India+students+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Netflix internships** - [latest news](https://news.google.com/search?q=Netflix+internship+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **WiSE@TI Hackathon (women, Texas Instruments)** - [latest news](https://news.google.com/search?q=%22WiSE%40TI%22+hackathon&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **BNY Code Divas (women)** - [latest news](https://news.google.com/search?q=%22Code+Divas%22+BNY&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
@@ -1415,28 +1414,28 @@ _12 more programs open later in the year; see the full list._
 
 <details><summary><b>📡 What the radar read this run</b></summary>
 
-- `amazon`: 530 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 211; 'SDE' form 1: 96; 'university graduate 2027' form 4: 168; 'applied scientist' form 1: 68)
-- `interndoor`: 50 postings read, 162 match you
-- `internscan`: 19 postings read, 11 match you
+- `amazon`: 531 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 209; 'SDE' form 1: 94; 'university graduate 2027' form 4: 170; 'applied scientist' form 1: 69)
+- `interndoor`: 50 postings read, 165 match you
+- `internscan`: 20 postings read, 11 match you
 - `wd:piramalpharma/PIRAMAL_EXTERNAL_CAREERS`: 60 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 0) (list cut off at the page limit)
 - `wd:salesforce/External_Career_Site`: 66 postings read, 1 match you (searches: 'intern india' 60, 'intern bangalore' 6) (list cut off at the page limit)
-- `company boards (Greenhouse / Lever / Ashby)`: 44 read fine, 2 match you
-- `scan timing`: 73 scans in the last 24h, longest gap 1h 27m (the radar loop aims for one every 5 minutes)
-- `alert speed`: 1 alerts in 24h: median 1186 min after posting, slowest 1186 min (target: under 15)
-- `learned boards`: 14 company boards found from InternDoor apply links and now read directly: oaknorth, sophos, inovalon, cloudsek, zyngaearlycareers, paytm, zeta, Uniphore, Piramal Pharma Ltd, Salesforce, F5, Baker Tilly US ...
+- `company boards (Greenhouse / Lever / Ashby)`: 43 read fine, 2 match you
+- `scan timing`: 72 scans in the last 24h, longest gap 1h 44m (the radar loop aims for one every 5 minutes)
+- `alert speed`: 3 alerts in 24h: median 62 min after posting, slowest 81 min (target: under 15)
+- `learned boards`: 10 company boards found from InternDoor apply links and now read directly: oaknorth, sophos, inovalon, cloudsek, zyngaearlycareers, paytm, zeta, Uniphore, Piramal Pharma Ltd, Salesforce
 
 </details>
 
 ## Source problems (check slug / network)
-- `atlassian`: ValueError: no listings (feed address changed?) (x103)
-- `wd:bakertilly/BTCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://bakertilly.wd5.myworkdayjobs.com/wday/cxs/baker (x7)
-- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x77)
-- `wd:ffive/f5jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jo (x11)
-- `wd:gevernova/Vernova_ExternalSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevern (x4)
-- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x92)
-- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x42)
-- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x11)
-- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x38)
-- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x45)
-- `wd:rollsroyce/Intern_Graduate`: HTTPError: 429 Client Error: Too Many Requests for url: https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rolls (x5)
-- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x53)
+- `atlassian`: ValueError: no listings (feed address changed?) (x111)
+- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x10)
+- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x85)
+- `wd:gevernova/Vernova_ExternalSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevern (x12)
+- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x100)
+- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x50)
+- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x19)
+- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x46)
+- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x10)
+- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x53)
+- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x61)
+- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x9)

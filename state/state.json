@@ -842,8 +842,6 @@
   "day": "2026-12-30",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE1zR2lYRGNNQkc4Mm1pX3VsYzNGYmI2ZVRsZ19iTlRLQjByc0hjVmhPWkNUOFFNN1NVOXNxZTE1NjVFbHhXOEZzRE9Pc0k0VnhxMDZvaVY3dHlmWi1uRHBCNlJaUThVWVRIdWMtVXRrWGFyQQ?oc=5",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYmo2MzRjVlJSMzhhd1BlX0xMWW9URmowYUxZY1FCYW5NZVg0UGdOTl9GeUVCSEtGTEJJdGRwVWVZaWhMOEFud0ZVczh4SVVsMENGUTVTYVNveWEyTnd0X295M3FwejZRdm93?oc=5",
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT2xrU0xqWWowM2hZb2lCRVVOaEN5QzFlQnJsTXgyYnJvTVB1SmNTbks2eFdURUFFM3B2VTBKcGpTbnJnZVQ0VGdfSTJSZU9ZdlNwWU9Zc2o3THJaSERyRlp5d1Q0U1BMLU9MTzZkejBOWjBKSXo0REU4endkd1FtTTJ1SVZmZUhSdTg0LTJmY0RMelJ2d1VfTXlzbUstcWlDSDRSOFJxR2VxcExrY2twdlBEZGdudHJRS3fSAcABQVVfeXFMT3ZCMHBodUZ1UmF6amZWSE5Qel9hNjVLMUJHamgxTEd0RHJ0bVFiZk44bFlaeWNSUU9TSlFtT3hqZlY5eFd0OTFfQlFQb1ZBeWVWdm1Eb0lHcmt0ano5T2MwMkFMVG8yUDBOYXVnampyb2ZyTkRVZm9XM3pRQWNZZ3lGNE9pWWhHb2FWWnkxWXlMTmVsd2xCbjhFMm4xXzR5WmF6ZlR5Z2tLMnM2MVprZl9ZYTlqOUpQS3dFWE5xTGNh?oc=5",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc0F6cnRyTE8yMTFwT0pycHNSMlpSdHA4bHhyelhGMzd5cllnU3F4bE1rUGVWUWZnMDJaWHd0YWl4dTdzbUxnYU9MMUhCRHJ5YXpiY20tYk0ya2ZyUlhIRzhxNEtMWXhZWGpoZndNZDVsUFFWTnlMT0F6R1pYV2FhYk5hRWZndlhl?oc=5",
    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYkZLQTVmQ1FVdHlSOHQzdDRvT1NzVEx3R09uX3dBRHBGOExFMDFOSFQ0OHJxb0VhZkhXY2xRR3dER3RndGlHOTdOVXVsal9aZzhHRUp6OG8xWWJNelRwcV9pektpRkZ0d1RoSlotU1pzRGgyc1Q4QVRQcXFDbTF1bGVfUzZHbWVHeTRaTkRjSklYaGN4V1FFZERydTlOUHhzOXVoNThVNGR3M0pubGM4Mkd2Y2xPeU4tU1pjQmJmU3ZlaHZuWWc?oc=5",
@@ -1441,7 +1439,9 @@
    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTHVaSlJIT1MtbVpwTE9PdUJrVW9vOWsyQXFYSEFjLW51TFIwTTROOWVkZFNsS0ZVam5QbFMzM1BlRnhkZjBQRzVpLWI4ZjVqZDZJaG5vbnphaFJjbWRmQjZrMkZUUDV1ei1FOVdXWkxJUkVQLUU2T0ZMNWdiV1VoMFM3QTByaTV6SUJCN3hySW9fQnVXSk9pUktCaGFLdXhWYUxOU25WTEhUZVJqYmhva21hNklDT3dTSzdBeHI5VUJKcUlPSDJxaUZYSHFGWGJxNWxiR0ZxVVg1ODhyMXc?oc=5",
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTdtSGwzdTRfRWd4elpFMVZHMFRqcXF6RV9fZTRRM1NWNXNrcTlENE42NXZXX1JXNDRGVVFWYU1TTnRWV0dPUXJQWDFmUFZOOXBRZy1HYXU0QlBPYm5RUnU5cGMwbmtHNXViNEJUQ25aVThiQkZpaE1VdFcyX2x5TVU5dkkxTEVxeElpYUo3TkpTR2dueFBIRmRLQlBuSE1Qa2xjZ3ZPT2Y?oc=5",
    "https://news.google.com/rss/articles/CBMif0FVX3lxTFAySDV2MVN0bjFEZW5mR2tsQWlUUEExTEF6UDhFS3QtNWpxUzJ5TzFxX1YxeE1UVFNDbGlBWHRibVZVT0FCWGZmOW45ZkRPVHJ6akJRMjY3b21DekhPWGFjTmw2VEdQVlEzQW9qN2ptV1VReFZqbVJEUVViQ1NuRFk?oc=5",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnpLbk5WMS1MVHBHQ1ZsMFR0WVB4UVpyN2RIU1A5aDRvenJndDlrY0lnZEJyZ2doYnYyaTItdFhyalZOeUNqX3FiS2M1aUU1ZXJTRy04TjBlMl9HeXZySUswLU83WF8zZjdGUU8zUFJlY1ZSZlBMcUM3Z1dsNjBVM3NIWHRkSmVWSURlQVR0TmFnQQ?oc=5"
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnpLbk5WMS1MVHBHQ1ZsMFR0WVB4UVpyN2RIU1A5aDRvenJndDlrY0lnZEJyZ2doYnYyaTItdFhyalZOeUNqX3FiS2M1aUU1ZXJTRy04TjBlMl9HeXZySUswLU83WF8zZjdGUU8zUFJlY1ZSZlBMcUM3Z1dsNjBVM3NIWHRkSmVWSURlQVR0TmFnQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMirgJBVV95cUxNYm8xVXlJcHRCUUJnSjliNndla1dUTFNLWE1aYU1CVFNPai14WHBUUFlFYVdWTktabFBPNUczZ0hRd25GYjdiXzFSR2o0RFFHWnpqYnk2cGhUQW8ya2hQR1BmdjB5b3JHOW1fZXNjM2E1V2ZpM2pqUTBtNjVFX2dKM2RvLUNRODNQTlFrTDRzUVlrUE9nNFJYYlpSLXhublpBVUNIcFVhZUlNWGVnWGJyWEpzc01wUS1KcmwtY3J3cmpta1VnWHZ0NkZ4czNNVEJqZzFLU0t1ZVk3eXRmRXMxTDBlX0lvMGktSHFCVXhHb1pwd0NIRU13VFZFSEo3VkJ0SENHNFRTTjlSZFpqd1VBNzh5aHh0V3FIMDcyM2xEa2toSTVMVWRUaFp2U01Qd9IBtAJBVV95cUxPRm1CMk1hTWE2LUpacVB5d0VoS1d1NzN6aHlnVVZha3J0WTczYW8xdWRUMnZzS2V0a3o1ME9zMU50eFZwMVhUeXRrU2JJRmI2elp2TjdUVUpzdGNsQVh4NlYwSEh2d3lZc2sxdlk4cXB3bXR3R2hyQlJPSWZQNUZOMkZVWVJZQ0VvaVhrSGNuTjNWcmx3bHpnOTZlelIzTEdNWG53dm9XMDhrazBQNnZEcEtteFVYZHdCQkxQV0UyajRUYjQzNlpaSWVlT21GYmRoNUVvS3Bobnc2UzBVN3g0Wm81TThFM21zU3IxUHdWRjBhQTBrakNXamVYQnpIZ3ZyeGIwNzU4cko2a3RYSWp3Smp4bERXaEhnVnZlMjR6b3h6M2Y1Tzl3dll1Mjh4dW5aSWx6cQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXV5NjhVa3JIN1lIaUtNOHItbkRiUVJyNEw0VFNuVFhNSFVmLWZNNVVxSC1iU3BYY19tWngwWHROcU13TTdETndMNm9CTjVHdVhZVGVadHdhaFJrcEZjc2p1OGI5SC1YY2xrbjBsXzhJQnBFSDRRdFFjdi12ZVdKR1d1QkxhUHF6TUE?oc=5"
   ],
   "titles": [
    {
@@ -1883,7 +1883,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-30T10:10:51+00:00",
+   "last_seen": "2026-12-30T10:42:54+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2526,7 +2526,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-30T10:10:51+00:00",
+   "last_seen": "2026-12-30T10:42:54+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -3191,32 +3191,6 @@
    "stipend_inr_month": null,
    "title": "Advanced Analytics Intern",
    "url": "https://interndoor.com/jobs/ets-internship-advanced-analytics-4506175123",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/f5-technical-intern-4496317312": {
-   "apply_url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Technical-Intern_RP1039534?source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 1,
-   "company": "F5",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-11-30T06:33:33+00:00",
-   "id": "id:https://interndoor.com/jobs/f5-technical-intern-4496317312",
-   "last_checked": "2026-12-01T02:30:39+00:00",
-   "last_seen": "2026-11-30T10:37:33+00:00",
-   "location": "Bangalore Rural District, Karnataka, India",
-   "posted": "2026-11-30T06:01:22+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Technical Intern",
-   "url": "https://interndoor.com/jobs/f5-technical-intern-4496317312",
    "verifiable": false,
    "watch": ""
   },
@@ -4326,7 +4300,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-30T10:10:51+00:00",
+   "last_seen": "2026-12-30T10:42:54+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4483,7 +4457,7 @@
    "elite": false,
    "first_seen": "2026-12-30T05:49:06+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214",
-   "last_seen": "2026-12-30T10:10:51+00:00",
+   "last_seen": "2026-12-30T10:42:54+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-30T04:46:55+00:00",
    "posted_kind": "listed",
@@ -5166,7 +5140,7 @@
    "first_seen": "2026-12-30T01:02:06+00:00",
    "id": "id:https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-30T10:10:51+00:00",
+   "last_seen": "2026-12-30T10:42:54+00:00",
    "location": "Bangalore, Karnataka, India",
    "posted": "2026-12-30T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5193,7 +5167,7 @@
    "first_seen": "2026-12-30T01:02:06+00:00",
    "id": "id:https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-30T10:10:51+00:00",
+   "last_seen": "2026-12-30T10:42:54+00:00",
    "location": "Bangalore, Karnataka, India",
    "posted": "2026-12-30T00:00:00+00:00",
    "posted_kind": "listed",
@@ -27719,7 +27693,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -28137,7 +28111,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-26T09:02:33+00:00",
   "2026-12-26T09:34:06+00:00",
   "2026-12-26T10:06:19+00:00",
   "2026-12-26T10:08:09+00:00",
@@ -28436,7 +28409,8 @@
   "2026-12-30T09:04:56+00:00",
   "2026-12-30T09:06:26+00:00",
   "2026-12-30T09:39:29+00:00",
-  "2026-12-30T10:10:51+00:00"
+  "2026-12-30T10:10:51+00:00",
+  "2026-12-30T10:42:54+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

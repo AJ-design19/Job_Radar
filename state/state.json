@@ -1885,7 +1885,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T09:17:52+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2528,7 +2528,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T09:17:52+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -3778,7 +3778,7 @@
    "first_seen": "2026-12-30T12:49:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T09:17:52+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T11:52:50+00:00",
    "posted_kind": "listed",
@@ -4196,7 +4196,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T09:17:52+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4355,7 +4355,7 @@
    "first_seen": "2026-12-30T05:49:06+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T09:17:52+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-30T04:46:55+00:00",
    "posted_kind": "listed",
@@ -5012,7 +5012,7 @@
    "first_seen": "2026-12-30T01:02:06+00:00",
    "id": "id:https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T09:17:52+00:00",
    "location": "Bangalore, Karnataka, India",
    "posted": "2026-12-30T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5249,7 +5249,7 @@
    "first_seen": "2026-12-30T18:44:39+00:00",
    "id": "id:https://interndoor.com/jobs/plum-sde-intern-backend-and-ai-engineering-4505385304",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T09:17:52+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T14:27:32+00:00",
    "posted_kind": "listed",
@@ -26993,7 +26993,7 @@
    }
   },
   "Google India Women in STEM Scholarship": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jemRPekVtQUhiSFA2VzhWU3A0eGptcUlKYVQ0QzF5eXlxeENqUGZRa3NWcXdia2dVMVBNUlRqSEhoenlnWVZRQ2xqNVZIbXBPZ3d5c2RPM3J0dUlnUG9MVU5taElxd0RaU3ZSOFpMTEc1SnVQZGZF?oc=5",
@@ -27538,7 +27538,7 @@
    "pages": {}
   },
   "Uber She++ (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27962,7 +27962,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-27T04:32:04+00:00",
   "2026-12-27T05:04:02+00:00",
   "2026-12-27T05:36:55+00:00",
   "2026-12-27T06:02:58+00:00",
@@ -28261,7 +28260,8 @@
   "2026-12-31T08:39:38+00:00",
   "2026-12-31T08:41:03+00:00",
   "2026-12-31T08:42:28+00:00",
-  "2026-12-31T08:46:00+00:00"
+  "2026-12-31T08:46:00+00:00",
+  "2026-12-31T09:17:52+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28312,7 +28312,7 @@
   "amazon": {
    "capped": false,
    "fetched": 534,
-   "note": "'intern' form 1: 4; 'internship' form 1: 279; 'software development engineer' form 1: 210; 'SDE' form 1: 94; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 70"
+   "note": "'intern' form 1: 4; 'internship' form 1: 279; 'software development engineer' form 1: 210; 'SDE' form 1: 93; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 70"
   },
   "gh:airbnb": {
    "capped": false,

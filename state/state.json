@@ -593,6 +593,7 @@
   "philips|aiengineerintern": "2026-12-01T19:16:07+00:00",
   "philips|apprenticesoftwaredeveloper": "2026-12-14T07:05:44+00:00",
   "philips|apprenticesoftwareintern": "2026-12-21T18:56:23+00:00",
+  "philips|softwaredeveloperintern": "2026-12-31T14:45:25+00:00",
   "philips|softwareengineeringintern": "2026-11-25T12:51:59+00:00",
   "philips|softwareintern": "2026-11-26T19:35:19+00:00",
   "planystechnologies|cintern": "2026-12-01T05:42:04+00:00",
@@ -1882,7 +1883,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-31T14:14:01+00:00",
+   "last_seen": "2026-12-31T14:45:25+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2525,7 +2526,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-31T14:14:01+00:00",
+   "last_seen": "2026-12-31T14:45:25+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -3746,7 +3747,7 @@
    "elite": false,
    "first_seen": "2026-12-31T12:26:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557",
-   "last_seen": "2026-12-31T14:14:01+00:00",
+   "last_seen": "2026-12-31T14:45:25+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-31T05:42:46+00:00",
    "posted_kind": "listed",
@@ -3772,7 +3773,7 @@
    "first_seen": "2026-12-30T12:49:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T14:14:01+00:00",
+   "last_seen": "2026-12-31T14:45:25+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T11:52:50+00:00",
    "posted_kind": "listed",
@@ -4190,7 +4191,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-31T14:14:01+00:00",
+   "last_seen": "2026-12-31T14:45:25+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4349,7 +4350,7 @@
    "first_seen": "2026-12-30T05:49:06+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T14:14:01+00:00",
+   "last_seen": "2026-12-31T14:45:25+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-30T04:46:55+00:00",
    "posted_kind": "listed",
@@ -5176,6 +5177,30 @@
    "stipend_inr_month": null,
    "title": "Apprentice Software Intern",
    "url": "https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/philips-intern-software-developer-4506725283": {
+   "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774/?source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Philips",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-31T14:45:25+00:00",
+   "id": "id:https://interndoor.com/jobs/philips-intern-software-developer-4506725283",
+   "last_seen": "2026-12-31T14:45:25+00:00",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted": "2026-12-31T12:25:45+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software developer Intern",
+   "url": "https://interndoor.com/jobs/philips-intern-software-developer-4506725283",
    "verifiable": false,
    "watch": ""
   },
@@ -26717,6 +26742,10 @@
    {
     "name": "Salesforce",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+   },
+   {
+    "name": "Philips",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers"
    }
   ]
  },
@@ -26919,7 +26948,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -27339,7 +27368,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27510,7 +27539,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27528,7 +27557,7 @@
    "pages": {}
   },
   "Walmart CodeHers": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27937,7 +27966,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-27T06:02:58+00:00",
   "2026-12-27T06:04:24+00:00",
   "2026-12-27T06:05:53+00:00",
   "2026-12-27T06:12:29+00:00",
@@ -28236,7 +28264,8 @@
   "2026-12-31T13:43:13+00:00",
   "2026-12-31T13:44:42+00:00",
   "2026-12-31T13:46:07+00:00",
-  "2026-12-31T14:14:01+00:00"
+  "2026-12-31T14:14:01+00:00",
+  "2026-12-31T14:45:25+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

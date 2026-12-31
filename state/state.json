@@ -1895,7 +1895,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-31T18:27:02+00:00",
+   "last_seen": "2026-12-31T18:56:05+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2538,7 +2538,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-31T18:27:02+00:00",
+   "last_seen": "2026-12-31T18:56:05+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -2967,33 +2967,6 @@
    "stipend_inr_month": null,
    "title": "Software Engineer Intern",
    "url": "https://interndoor.com/jobs/edmo-software-engineer-intern-ats-keka-edmo-149434",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/electronic-arts-ea-data-science-intern-4479404245": {
-   "alerted_at": "2026-12-01T12:55:33+00:00",
-   "apply_url": "https://jobs.ea.com/en_US/careers/JobDetail/Data-Science-Intern/215937?source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Electronic Arts (EA)",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-12-01T12:55:33+00:00",
-   "id": "id:https://interndoor.com/jobs/electronic-arts-ea-data-science-intern-4479404245",
-   "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-01T18:27:33+00:00",
-   "location": "Hyderabad, Telangana, India",
-   "posted": "2026-12-01T10:59:09+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 6,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Data Science Intern",
-   "url": "https://interndoor.com/jobs/electronic-arts-ea-data-science-intern-4479404245",
    "verifiable": false,
    "watch": ""
   },
@@ -3759,7 +3732,7 @@
    "elite": false,
    "first_seen": "2026-12-31T12:26:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557",
-   "last_seen": "2026-12-31T18:27:02+00:00",
+   "last_seen": "2026-12-31T18:56:05+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-31T05:42:46+00:00",
    "posted_kind": "listed",
@@ -3785,7 +3758,7 @@
    "first_seen": "2026-12-30T12:49:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T18:27:02+00:00",
+   "last_seen": "2026-12-31T18:56:05+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T11:52:50+00:00",
    "posted_kind": "listed",
@@ -3850,58 +3823,6 @@
    "stipend_inr_month": null,
    "title": "Intern Bachelors Cyber Sec",
    "url": "https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-cyber-sec-4491503820",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635": {
-   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163198/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Honeywell Technologies",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-12-01T12:55:33+00:00",
-   "id": "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635",
-   "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-01T18:27:33+00:00",
-   "location": "Mumbai, Maharashtra, India",
-   "posted": "2026-12-01T10:43:43+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Intern Bachelors Field Svc Eng",
-   "url": "https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635",
-   "verifiable": false,
-   "watch": ""
-  },
-  "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093": {
-   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163197/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "Honeywell Technologies",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-12-01T12:55:33+00:00",
-   "id": "id:https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093",
-   "last_checked": "2026-12-02T02:41:20+00:00",
-   "last_seen": "2026-12-01T18:27:33+00:00",
-   "location": "Hyderabad, Telangana, India",
-   "posted": "2026-12-01T10:43:17+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 4,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Intern Bachelors Field Svc Eng",
-   "url": "https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093",
    "verifiable": false,
    "watch": ""
   },
@@ -4203,7 +4124,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-31T18:27:02+00:00",
+   "last_seen": "2026-12-31T18:56:05+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4362,7 +4283,7 @@
    "first_seen": "2026-12-30T05:49:06+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T18:27:02+00:00",
+   "last_seen": "2026-12-31T18:56:05+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-30T04:46:55+00:00",
    "posted_kind": "listed",
@@ -5201,7 +5122,7 @@
    "elite": false,
    "first_seen": "2026-12-31T14:45:25+00:00",
    "id": "id:https://interndoor.com/jobs/philips-intern-software-developer-4506725283",
-   "last_seen": "2026-12-31T18:27:02+00:00",
+   "last_seen": "2026-12-31T18:56:05+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-31T12:25:45+00:00",
    "posted_kind": "listed",
@@ -26786,6 +26707,7 @@
    "pages": {}
   },
   "Amazon internships and challenges (India)": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0E0Rnp4TmxBZnIxYXpjRWJPTTc1ZjY0N3dKa21RdXVueEpUbjF3U0xjZ0xudmljaFYxTmxudkpSaVpjZmEzX3hpQ3RtSzYxbmIybXZra0ZzcGtkTzN1a2hHSFpMRDFlWDNNSTNkWEQ2a3AtQWpld2RCdFp2bThfMDFJblZIWXVEY1JKRUFvQVlKMGZZcUdBMnJNSVgyOGdaR0pDbVJpU2JnYm4xTFZEWUZqN2c0dDJRbVZlcE01dEJ0bnlFY3JBdTBnYUxQelBmQjBpZW1TUEJvS1RhTFBna01iZXFRSjZpZC1kMk1pVDVBVGNNdWfSAfsBQVVfeXFMUC01dzhPZEpQVGtobm5aODNPMWpNSzMxQlBFRjBHNDZkaWticGQ3V1lDZFpiWTItM3FHYVRsdzZ5RTNIQTJ2bm9OdGJ2Z3FoemU4TUh6MVZ0bDFVR19LRlJGbF9IQXRTNGNEQzhmMVNtT05wSENnTEF2c2o0dmZOUWRqa3d3OWtwNmJYM1hxc3JTQ0xrek1aR2wtcHdCWlJMTlgwUjEzNEIzSktlQ3VkLVdkc1pDTDFHeXRyZkxFV0JuM3doM0ZOcGdNSEtRWVRyTGtlVXByekdyTlVIQVJhNnJRRXhOc2o4TXpxUHM3TVpKZW42cDNuV21XcHM?oc=5"
@@ -26841,7 +26763,7 @@
    "pages": {}
   },
   "Atlassian internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTNud25OUlREVy1udVU1MnNwSU5yTXhpcnJtR0pMMlpDVnZGcjBkWFMta0w0NG1tbXRCbUdzMk1aakJMQVZPM1VYWDVld0IzSkpUSGh1NFIzNWNSYUJGRGdtRnd1R1FCbXl2c1NMMEJfU1VuOGF2NzgyU1N3S1h5S3ZuNDJaN2g0UmlnTmZtZmM?oc=5",
@@ -26856,6 +26778,7 @@
    "pages": {}
   },
   "Flipkart GRiD": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -26870,6 +26793,7 @@
    }
   },
   "Flipkart Girls Wanna Code": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -26933,6 +26857,7 @@
    "pages": {}
   },
   "Goldman Sachs Summer Analyst (India)": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUU3V25OUWs1QlB6VUxLMC1MdC1hZ1JLVW5DaDJMTkxGQzNtel9QMVhmcGpUYkJaUEE0MUkzbmNZLUROeHRoZXhET3J0ZDRsd0NPZ3pqTTQ3LXo2WUE3WHpobkJ4NF9SUlZOYnFJNXdGVWlQNE1zMk1TaS14NVpUc2dsQ2ZKMXRYeXBjbzctRWxYYms1UUJaRVdGay1EYUNqNWVjM181WUFHLTRFSmRsdnJkUU1fM0VfZ2RHWWJOamgxS2dPNm84cWZEUHhaOXY2VGJWZi00V0RMWlVtLU1HcQ?oc=5",
@@ -26964,6 +26889,7 @@
    "pages": {}
   },
   "Google Girl Hackathon": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -27233,7 +27159,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27357,6 +27283,7 @@
    "pages": {}
   },
   "Microsoft internships (India)": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5",
@@ -27456,6 +27383,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -27523,6 +27451,7 @@
    "pages": {}
   },
   "Uber HackTag": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27540,6 +27469,7 @@
    "pages": {}
   },
   "Walmart CodeHers": {
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27947,8 +27877,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-27T09:51:50+00:00",
-  "2026-12-27T09:53:15+00:00",
   "2026-12-27T09:56:34+00:00",
   "2026-12-27T10:28:33+00:00",
   "2026-12-27T11:00:18+00:00",
@@ -28246,7 +28174,9 @@
   "2026-12-31T18:22:00+00:00",
   "2026-12-31T18:24:09+00:00",
   "2026-12-31T18:25:37+00:00",
-  "2026-12-31T18:27:02+00:00"
+  "2026-12-31T18:27:02+00:00",
+  "2026-12-31T18:54:35+00:00",
+  "2026-12-31T18:56:05+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28296,8 +28226,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 529,
-   "note": "'intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 210; 'SDE' form 1: 93; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 69"
+   "fetched": 530,
+   "note": "'intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 210; 'SDE' form 1: 94; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 69"
   },
   "gh:airbnb": {
    "capped": false,

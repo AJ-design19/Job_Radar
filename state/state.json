@@ -337,6 +337,7 @@
   "hewlettpackardenterprise|intern": "2026-11-18T12:17:25+00:00",
   "hewlettpackardenterprise|phdresearchinternairesearchlab": "2026-11-16T15:56:58+00:00",
   "himaapp|aideveloperintern": "2026-12-16T17:29:13+00:00",
+  "hitachidigitalservices|softwaredevelopmentintern": "2026-12-31T12:26:16+00:00",
   "hitachienergy|cybersecurityaiindustrialresilienceresearchintern": "2026-12-10T12:29:40+00:00",
   "hitachienergy|engineeringtrainee": "2026-12-30T12:49:16+00:00",
   "hiyakusystems|aiforwarddeploymenttrainee": "2026-12-11T04:47:38+00:00",
@@ -1788,10 +1789,6 @@
    "count": 21,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
-  "wd:cisco/Cisco_Careers": {
-   "count": 2,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
-  },
   "wd:hpe/Jobsathpe": {
    "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
@@ -1799,6 +1796,10 @@
   "wd:intel/External": {
    "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
+  },
+  "wd:mastercard/Campus": {
+   "count": 2,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
    "count": 2,
@@ -1811,10 +1812,6 @@
   "wd:paypal/jobs": {
    "count": 64,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
-  },
-  "wd:uniphore/Uniphore": {
-   "count": 2,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://uniphore.wd503.myworkdayjobs.com/wday/cxs/uniph"
   },
   "wd:visa/Visa": {
    "count": 7,
@@ -1885,7 +1882,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-31T11:27:20+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1907,7 +1904,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -1953,7 +1950,7 @@
    "elite": false,
    "first_seen": "2026-12-21T10:15:56+00:00",
    "id": "gh:cloudsek:6251277004",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T03:17:41-05:00",
    "posted_kind": "updated",
@@ -2528,7 +2525,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-31T11:27:20+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -3767,6 +3764,30 @@
    "verifiable": false,
    "watch": ""
   },
+  "id:https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557": {
+   "apply_url": "https://www.hitachids.com/job-description/?jid=R0154825&source=interndoor&ref=interndoor",
+   "baseline": false,
+   "company": "Hitachi Digital Services",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-31T12:26:16+00:00",
+   "id": "id:https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557",
+   "last_seen": "2026-12-31T12:26:16+00:00",
+   "location": "Pune Division, Maharashtra, India",
+   "posted": "2026-12-31T05:42:46+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Development Intern",
+   "url": "https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557",
+   "verifiable": false,
+   "watch": ""
+  },
   "id:https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443": {
    "apply_url": "https://www.hitachienergy.com/careers/open-jobs/details/JID3-233937?source=interndoor&ref=interndoor",
    "baseline": false,
@@ -3778,7 +3799,7 @@
    "first_seen": "2026-12-30T12:49:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T11:27:20+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T11:52:50+00:00",
    "posted_kind": "listed",
@@ -4196,7 +4217,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-31T11:27:20+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4355,7 +4376,7 @@
    "first_seen": "2026-12-30T05:49:06+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T11:27:20+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-30T04:46:55+00:00",
    "posted_kind": "listed",
@@ -5012,7 +5033,7 @@
    "first_seen": "2026-12-30T01:02:06+00:00",
    "id": "id:https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-31T11:27:20+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bangalore, Karnataka, India",
    "posted": "2026-12-30T00:00:00+00:00",
    "posted_kind": "listed",
@@ -5249,7 +5270,7 @@
    "first_seen": "2026-12-30T18:44:39+00:00",
    "id": "id:https://interndoor.com/jobs/plum-sde-intern-backend-and-ai-engineering-4505385304",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T11:27:20+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T14:27:32+00:00",
    "posted_kind": "listed",
@@ -6450,7 +6471,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -6491,7 +6512,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -6512,7 +6533,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -6531,7 +6552,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -6552,7 +6573,7 @@
    "elite": false,
    "first_seen": "2026-12-11T12:02:21+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Hyderabad, Telang\u0101na, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -6573,7 +6594,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -6632,7 +6653,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -6743,7 +6764,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -6766,7 +6787,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -6789,7 +6810,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -6834,7 +6855,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-31T08:46:00+00:00",
+   "last_seen": "2026-12-31T12:26:16+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -27444,7 +27465,7 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "last_alert": "2026-12-04T21:50:31+00:00",
    "news_seen": [
@@ -27567,8 +27588,6 @@
   "id:https://interndoor.com/jobs/esec-forte-technologies-soc-trainee-4498098180": "2026-12-07T08:10:33+00:00",
   "id:https://interndoor.com/jobs/f5-security-support-engineer-apprentice-4506642123": "2026-12-27T07:40:50+00:00",
   "id:https://interndoor.com/jobs/f5-security-support-engineer-apprentice-4506646434": "2026-12-27T13:28:00+00:00",
-  "id:https://interndoor.com/jobs/fox-corporation-intern-video-engineer-4496597973": "2026-12-01T11:34:40+00:00",
-  "id:https://interndoor.com/jobs/fox-corporation-intern-video-engineering-4496713290": "2026-12-01T11:34:40+00:00",
   "id:https://interndoor.com/jobs/ge-healthcare-graduate-engineer-trainee-4484971840": "2026-12-08T19:08:35+00:00",
   "id:https://interndoor.com/jobs/harman-india-dsp-embedded-intern-4500744897": "2026-12-15T19:19:08+00:00",
   "id:https://interndoor.com/jobs/honeywell-intern-masters-embedded-eng-ats-oraclecloud-ibqbjb-fa-ocs-oraclecloud-com-163128": "2026-12-23T07:13:58+00:00",
@@ -27941,6 +27960,17 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
+  "2026-12-27T03:56:47+00:00",
+  "2026-12-27T03:58:12+00:00",
+  "2026-12-27T03:59:37+00:00",
+  "2026-12-27T04:32:04+00:00",
+  "2026-12-27T05:04:02+00:00",
+  "2026-12-27T05:36:55+00:00",
+  "2026-12-27T06:02:58+00:00",
+  "2026-12-27T06:04:24+00:00",
+  "2026-12-27T06:05:53+00:00",
+  "2026-12-27T06:12:29+00:00",
+  "2026-12-27T07:40:50+00:00",
   "2026-12-27T07:43:00+00:00",
   "2026-12-27T07:44:25+00:00",
   "2026-12-27T07:45:49+00:00",
@@ -28229,18 +28259,7 @@
   "2026-12-31T07:11:24+00:00",
   "2026-12-31T07:43:16+00:00",
   "2026-12-31T08:15:27+00:00",
-  "2026-12-31T08:39:38+00:00",
-  "2026-12-31T08:41:03+00:00",
-  "2026-12-31T08:42:28+00:00",
-  "2026-12-31T08:46:00+00:00",
-  "2026-12-31T09:17:52+00:00",
-  "2026-12-31T09:49:24+00:00",
-  "2026-12-31T10:20:36+00:00",
-  "2026-12-31T10:47:18+00:00",
-  "2026-12-31T10:48:47+00:00",
-  "2026-12-31T10:50:20+00:00",
-  "2026-12-31T10:55:13+00:00",
-  "2026-12-31T11:27:20+00:00"
+  "2026-12-31T12:26:16+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28260,7 +28279,7 @@
   },
   "ab:oaknorth": {
    "capped": false,
-   "fetched": 33,
+   "fetched": 34,
    "note": ""
   },
   "ab:openai": {
@@ -28290,8 +28309,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 530,
-   "note": "'intern' form 1: 4; 'internship' form 1: 276; 'software development engineer' form 1: 210; 'SDE' form 1: 93; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 69"
+   "fetched": 529,
+   "note": "'intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 210; 'SDE' form 1: 93; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 69"
   },
   "gh:airbnb": {
    "capped": false,
@@ -28315,7 +28334,7 @@
   },
   "gh:cloudflare": {
    "capped": false,
-   "fetched": 534,
+   "fetched": 533,
    "note": ""
   },
   "gh:cloudsek": {
@@ -28355,7 +28374,7 @@
   },
   "gh:elastic": {
    "capped": false,
-   "fetched": 295,
+   "fetched": 294,
    "note": ""
   },
   "gh:figma": {
@@ -28405,7 +28424,7 @@
   },
   "gh:samsara": {
    "capped": false,
-   "fetched": 306,
+   "fetched": 307,
    "note": ""
   },
   "gh:scaleai": {
@@ -28465,7 +28484,7 @@
   },
   "lv:paytm": {
    "capped": false,
-   "fetched": 188,
+   "fetched": 189,
    "note": ""
   },
   "lv:spotify": {
@@ -28478,10 +28497,10 @@
    "fetched": 31,
    "note": ""
   },
-  "wd:mastercard/Campus": {
+  "wd:cisco/Cisco_Careers": {
    "capped": false,
-   "fetched": 0,
-   "note": "searches: 'intern india' 0, 'intern bangalore' 0"
+   "fetched": 13,
+   "note": "searches: 'intern india' 10, 'intern bangalore' 3"
   },
   "wd:piramalpharma/PIRAMAL_EXTERNAL_CAREERS": {
    "capped": true,
@@ -28492,6 +28511,11 @@
    "capped": true,
    "fetched": 66,
    "note": "searches: 'intern india' 60, 'intern bangalore' 6"
+  },
+  "wd:uniphore/Uniphore": {
+   "capped": false,
+   "fetched": 1,
+   "note": "searches: 'intern india' 1, 'intern bangalore' 0"
   }
  },
  "sources_seen": [

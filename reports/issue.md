@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 30 Dec 2026
-**449 companies** hiring interns · 784 open roles · 3 new in 24h · 0 closed in 24h
+# Job Radar daily report - 31 Dec 2026
+**444 companies** hiring interns · 777 open roles · 3 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -37,14 +37,14 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Machine Learning AI Intern](https://paypal.eightfold.ai/careers/job/274924213809?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809) - PayPal · Bangalore, Karnataka, India · **8/10**
-  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
-- [AI/ML Python Internship](https://internshala.com/internship/detail/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited1798529376/?utm_campaign=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562) - Bizlem Private Limited · Navi Mumbai, Maharashtra, India · **6/10**
-  - 🕒 posted 30 Dec 2026, 05:48 AM IST · detected 30 Dec 2026, 07:09 AM IST · 🔔 alert sent 30 Dec 2026, 07:09 AM IST
-- [Cybersecurity Intern](https://paypal.eightfold.ai/careers/job/274924182109?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109) - PayPal · Bangalore, Karnataka, India · **6/10**
-  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
+- [Intern – IT operation](https://careers.labcorp.com/intern-it-operation/job/2638094?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 30 Dec 2026, 10:16 AM IST · detected 30 Dec 2026, 11:19 AM IST · 🔔 alert sent 30 Dec 2026, 11:19 AM IST
+- [Backend & AI Engineering Intern](https://www.linkedin.com/jobs/view/4505385304/) · [listing](https://interndoor.com/jobs/plum-sde-intern-backend-and-ai-engineering-4505385304) - Plum · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 30 Dec 2026, 07:57 PM IST · detected 31 Dec 2026, 12:14 AM IST · 🔔 alert sent 31 Dec 2026, 12:14 AM IST
+- [Engineering Trainee](https://www.hitachienergy.com/careers/open-jobs/details/JID3-233937?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443) - Hitachi Energy · Bengaluru, Karnataka, India · **4/10**
+  - 🕒 posted 30 Dec 2026, 05:22 PM IST · detected 30 Dec 2026, 06:19 PM IST
 
-## 🏢 Companies hiring interns right now (449)
+## 🏢 Companies hiring interns right now (444)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -385,23 +385,6 @@
 
 </details>
 
-<details><summary><b>Honeywell Technologies</b> (6)</summary>
-
-- [Intern Bachelors AI](https://www.linkedin.com/jobs/view/4487740189) - Honeywell Technologies · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 03 Dec 2026, 10:45 PM IST · detected 03 Dec 2026, 10:52 PM IST · 🔔 alert sent 03 Dec 2026, 10:52 PM IST
-- [Intern Bachelors Cyber Sec](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/162488/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-cyber-sec-4491503820) - Honeywell Technologies · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 17 Nov 2026, 03:20 AM IST · detected 17 Nov 2026, 03:32 AM IST
-- [Intern Bachelors Field Svc Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163198/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635) - Honeywell Technologies · Mumbai, Maharashtra, India · **4/10**
-  - 🕒 posted 01 Dec 2026, 04:13 PM IST · detected 01 Dec 2026, 06:25 PM IST
-- [Intern Bachelors Field Svc Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163197/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093) - Honeywell Technologies · Hyderabad, Telangana, India · **4/10**
-  - 🕒 posted 01 Dec 2026, 04:13 PM IST · detected 01 Dec 2026, 06:25 PM IST
-- [Intern Bachelors User Exp Dsgn](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/162363/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-user-exp-dsgn-4496303653) - Honeywell Technologies · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 30 Nov 2026, 09:36 AM IST · detected 30 Nov 2026, 10:03 AM IST
-- [Intern Bachelors Software Eng](https://www.linkedin.com/jobs/view/4499228747) - Honeywell Technologies · Hyderabad, Telangana, India · **4/10**
-  - 🕒 posted 07 Dec 2026, 03:33 PM IST · detected 07 Dec 2026, 03:42 PM IST
-
-</details>
-
 <details><summary><b>IBM</b> (6)</summary>
 
 - [Software Developer Intern](https://www.linkedin.com/jobs/view/4495797480) · ×2 listings - IBM · Bengaluru, Karnataka, India · **5/10**
@@ -451,6 +434,21 @@
 
 </details>
 
+<details><summary><b>Honeywell Technologies</b> (5)</summary>
+
+- [Intern Bachelors AI](https://www.linkedin.com/jobs/view/4487740189) - Honeywell Technologies · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 03 Dec 2026, 10:45 PM IST · detected 03 Dec 2026, 10:52 PM IST · 🔔 alert sent 03 Dec 2026, 10:52 PM IST
+- [Intern Bachelors Cyber Sec](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/162488/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-cyber-sec-4491503820) - Honeywell Technologies · Bengaluru, Karnataka, India · **4/10**
+  - 🕒 posted 17 Nov 2026, 03:20 AM IST · detected 17 Nov 2026, 03:32 AM IST
+- [Intern Bachelors Field Svc Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163198/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635) - Honeywell Technologies · Mumbai, Maharashtra, India · **4/10**
+  - 🕒 posted 01 Dec 2026, 04:13 PM IST · detected 01 Dec 2026, 06:25 PM IST
+- [Intern Bachelors Field Svc Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163197/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093) - Honeywell Technologies · Hyderabad, Telangana, India · **4/10**
+  - 🕒 posted 01 Dec 2026, 04:13 PM IST · detected 01 Dec 2026, 06:25 PM IST
+- [Intern Bachelors Software Eng](https://www.linkedin.com/jobs/view/4499228747) - Honeywell Technologies · Hyderabad, Telangana, India · **4/10**
+  - 🕒 posted 07 Dec 2026, 03:33 PM IST · detected 07 Dec 2026, 03:42 PM IST
+
+</details>
+
 <details><summary><b>Internovo Ventures</b> (5)</summary>
 
 - [AI Growth Ops Intern](https://www.linkedin.com/jobs/view/4496431358) - Internovo Ventures · Mumbai, Maharashtra, India · **6/10**
@@ -478,6 +476,21 @@
   - 🕒 posted 10 Dec 2026, 01:24 PM IST · detected 10 Dec 2026, 01:25 PM IST
 - [Cyber Security Intern](https://www.linkedin.com/jobs/view/4500942264) - JobSPhere · India · **4/10**
   - 🕒 posted 14 Dec 2026, 09:11 AM IST · detected 14 Dec 2026, 09:14 AM IST
+
+</details>
+
+<details><summary><b>Labcorp</b> (5)</summary>
+
+- [Data Analyst Intern](https://careers.labcorp.com/intern-associate-data-analyst/job/2638244?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514) - Labcorp · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
+- [Intern – IT operation](https://careers.labcorp.com/intern-it-operation/job/2638094?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 30 Dec 2026, 10:16 AM IST · detected 30 Dec 2026, 11:19 AM IST · 🔔 alert sent 30 Dec 2026, 11:19 AM IST
+- [RPA Intern](https://careers.labcorp.com/intern-rpa/job/2637199?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-rpa-4498804814) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
+- [Software Development Intern](https://careers.labcorp.com/intern-software-development-associate/job/2638444?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 05 Dec 2026, 10:15 AM IST · detected 05 Dec 2026, 11:01 AM IST · 🔔 alert sent 05 Dec 2026, 11:01 AM IST
+- [Intern - Software Development Associate](https://www.linkedin.com/jobs/view/4497718258) - Labcorp · Mumbai Metropolitan Region · **4/10**
+  - 🕒 posted 05 Dec 2026, 10:00 AM IST · detected 05 Dec 2026, 10:06 AM IST
 
 </details>
 
@@ -552,19 +565,6 @@
 
 </details>
 
-<details><summary><b>Fox Corporation</b> (4)</summary>
-
-- [AI/ML Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034395?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-ai-ml-engineer-4496706440) - Fox Corporation · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 01 Dec 2026, 03:48 PM IST · detected 01 Dec 2026, 05:04 PM IST · 🔔 alert sent 01 Dec 2026, 05:04 PM IST
-- [Backend & Applied AI Engineering Intern](https://www.foxcareers.com/Search/JobDetail/R50034388?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-backend-and-applied-ai-engineering-4496318854) - Fox Corporation · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 30 Nov 2026, 03:58 PM IST · detected 30 Nov 2026, 04:13 PM IST · 🔔 alert sent 30 Nov 2026, 04:13 PM IST
-- [Android Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034390?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-android-engineer-4496317960) - Fox Corporation · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 30 Nov 2026, 03:57 PM IST · detected 30 Nov 2026, 04:57 PM IST
-- [Web Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034391?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-web-engineer-4496319912) - Fox Corporation · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 30 Nov 2026, 03:57 PM IST · detected 30 Nov 2026, 04:13 PM IST
-
-</details>
-
 <details><summary><b>Krunalkumar Shah</b> (4)</summary>
 
 - [Python Developer Intern](https://www.linkedin.com/jobs/view/4496195456) - Krunalkumar Shah · India · **5/10**
@@ -575,19 +575,6 @@
   - 🕒 posted 12 Dec 2026, 02:31 PM IST · detected 12 Dec 2026, 02:40 PM IST
 - [Game Developer Intern](https://www.linkedin.com/jobs/view/4499968017) - Krunalkumar Shah · Gujarat, India · **4/10**
   - 🕒 posted 14 Dec 2026, 02:25 PM IST · detected 14 Dec 2026, 02:34 PM IST
-
-</details>
-
-<details><summary><b>Labcorp</b> (4)</summary>
-
-- [Data Analyst Intern](https://careers.labcorp.com/intern-associate-data-analyst/job/2638244?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514) - Labcorp · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
-- [RPA Intern](https://careers.labcorp.com/intern-rpa/job/2637199?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-rpa-4498804814) - Labcorp · Mumbai Metropolitan Region · **6/10**
-  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
-- [Software Development Intern](https://careers.labcorp.com/intern-software-development-associate/job/2638444?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258) - Labcorp · Mumbai Metropolitan Region · **6/10**
-  - 🕒 posted 05 Dec 2026, 10:15 AM IST · detected 05 Dec 2026, 11:01 AM IST · 🔔 alert sent 05 Dec 2026, 11:01 AM IST
-- [Intern - Software Development Associate](https://www.linkedin.com/jobs/view/4497718258) - Labcorp · Mumbai Metropolitan Region · **4/10**
-  - 🕒 posted 05 Dec 2026, 10:00 AM IST · detected 05 Dec 2026, 10:06 AM IST
 
 </details>
 
@@ -612,6 +599,37 @@
   - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
 - [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-software-intern-4498681662) · ×2 listings - Philips · Bengaluru, Karnataka, India · **5/10**
   - 🕒 posted 08 Dec 2026, 05:56 PM IST · detected 08 Dec 2026, 06:54 PM IST
-- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590
+- [Apprentice Software Developer](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-developer-trainee-ats-workday-philips-wd3-jobs-and-careers-590165) - Philips · Bangalore · **4/10**
+  - 🕒 posted 14 Dec 2026, 05:30 AM IST · detected 14 Dec 2026, 12:35 PM IST
+
+</details>
+
+<details><summary><b>SkillNexGen</b> (4)</summary>
+
+- [Mobile app developer intern](https://www.linkedin.com/jobs/view/4500546840) - SkillNexGen · India · **5/10**
+  - 🕒 posted 12 Dec 2026, 02:10 PM IST · detected 12 Dec 2026, 02:40 PM IST
+- [Software Developer Intern](https://www.linkedin.com/jobs/view/4500672332) - SkillNexGen · India · **5/10**
+  - 🕒 posted 10 Dec 2026, 01:40 PM IST · detected 10 Dec 2026, 01:57 PM IST
+- [Frontend Developer Intern](https://www.linkedin.com/jobs/view/4497711691) - SkillNexGen · India · **4/10**
+  - 🕒 posted 05 Dec 2026, 10:42 AM IST · detected 05 Dec 2026, 11:01 AM IST
+- [Full stack Developer Intern](https://www.linkedin.com/jobs/view/4498014033) - SkillNexGen · India · **4/10**
+  - 🕒 posted 07 Dec 2026, 01:38 AM IST · detected 07 Dec 2026, 01:43 AM IST
+
+</details>
+
+<details><summary><b>Small Fare</b> (4)</summary>
+
+- [PERN Stack Developer Intern](https://www.linkedin.com/jobs/view/4496103666) - Small Fare · India · **4/10**
+  - 🕒 posted 04 Dec 2026, 06:21 PM IST · detected 04 Dec 2026, 06:37 PM IST
+- [Dart Developer Intern](https://www.linkedin.com/jobs/view/4496451766) · ×2 listings - Small Fare · India · **4/10**
+  - 🕒 posted 07 Dec 2026, 05:11 PM IST · detected 07 Dec 2026, 05:12 PM IST
+- [Flutter Developer Intern](https://www.linkedin.com/jobs/view/4499539841) · ×2 listings - Small Fare · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 03:03 PM IST · detected 12 Dec 2026, 03:08 PM IST
+- [MERN Stack Developer Intern](https://www.linkedin.com/jobs/view/4499537943) - Small Fare · India · **4/10**
+  - 🕒 posted 12 Dec 2026, 02:33 PM IST · detected 12 Dec 2026, 02:40 PM IST
+
+</details>
+
+<details><summary><
 
 _(shortened for GitHub; full report in reports/latest.md)_

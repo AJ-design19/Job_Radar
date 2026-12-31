@@ -1,7 +1,7 @@
 @AJ-design19
 
-# Job Radar daily report - 30 Dec 2026
-**449 companies** hiring interns · 784 open roles · 3 new in 24h · 0 closed in 24h
+# Job Radar daily report - 31 Dec 2026
+**444 companies** hiring interns · 777 open roles · 3 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
@@ -37,14 +37,14 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Machine Learning AI Intern](https://paypal.eightfold.ai/careers/job/274924213809?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809) - PayPal · Bangalore, Karnataka, India · **8/10**
-  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
-- [AI/ML Python Internship](https://internshala.com/internship/detail/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited1798529376/?utm_campaign=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562) - Bizlem Private Limited · Navi Mumbai, Maharashtra, India · **6/10**
-  - 🕒 posted 30 Dec 2026, 05:48 AM IST · detected 30 Dec 2026, 07:09 AM IST · 🔔 alert sent 30 Dec 2026, 07:09 AM IST
-- [Cybersecurity Intern](https://paypal.eightfold.ai/careers/job/274924182109?ref=interndoor) · [listing](https://interndoor.com/jobs/paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109) - PayPal · Bangalore, Karnataka, India · **6/10**
-  - 🕒 posted 30 Dec 2026, 05:30 AM IST · detected 30 Dec 2026, 06:32 AM IST · 🔔 alert sent 30 Dec 2026, 06:32 AM IST
+- [Intern – IT operation](https://careers.labcorp.com/intern-it-operation/job/2638094?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 30 Dec 2026, 10:16 AM IST · detected 30 Dec 2026, 11:19 AM IST · 🔔 alert sent 30 Dec 2026, 11:19 AM IST
+- [Backend & AI Engineering Intern](https://www.linkedin.com/jobs/view/4505385304/) · [listing](https://interndoor.com/jobs/plum-sde-intern-backend-and-ai-engineering-4505385304) - Plum · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 30 Dec 2026, 07:57 PM IST · detected 31 Dec 2026, 12:14 AM IST · 🔔 alert sent 31 Dec 2026, 12:14 AM IST
+- [Engineering Trainee](https://www.hitachienergy.com/careers/open-jobs/details/JID3-233937?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443) - Hitachi Energy · Bengaluru, Karnataka, India · **4/10**
+  - 🕒 posted 30 Dec 2026, 05:22 PM IST · detected 30 Dec 2026, 06:19 PM IST
 
-## 🏢 Companies hiring interns right now (449)
+## 🏢 Companies hiring interns right now (444)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -385,23 +385,6 @@
 
 </details>
 
-<details><summary><b>Honeywell Technologies</b> (6)</summary>
-
-- [Intern Bachelors AI](https://www.linkedin.com/jobs/view/4487740189) - Honeywell Technologies · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 03 Dec 2026, 10:45 PM IST · detected 03 Dec 2026, 10:52 PM IST · 🔔 alert sent 03 Dec 2026, 10:52 PM IST
-- [Intern Bachelors Cyber Sec](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/162488/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-cyber-sec-4491503820) - Honeywell Technologies · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 17 Nov 2026, 03:20 AM IST · detected 17 Nov 2026, 03:32 AM IST
-- [Intern Bachelors Field Svc Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163198/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635) - Honeywell Technologies · Mumbai, Maharashtra, India · **4/10**
-  - 🕒 posted 01 Dec 2026, 04:13 PM IST · detected 01 Dec 2026, 06:25 PM IST
-- [Intern Bachelors Field Svc Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163197/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093) - Honeywell Technologies · Hyderabad, Telangana, India · **4/10**
-  - 🕒 posted 01 Dec 2026, 04:13 PM IST · detected 01 Dec 2026, 06:25 PM IST
-- [Intern Bachelors User Exp Dsgn](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/162363/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-user-exp-dsgn-4496303653) - Honeywell Technologies · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 30 Nov 2026, 09:36 AM IST · detected 30 Nov 2026, 10:03 AM IST
-- [Intern Bachelors Software Eng](https://www.linkedin.com/jobs/view/4499228747) - Honeywell Technologies · Hyderabad, Telangana, India · **4/10**
-  - 🕒 posted 07 Dec 2026, 03:33 PM IST · detected 07 Dec 2026, 03:42 PM IST
-
-</details>
-
 <details><summary><b>IBM</b> (6)</summary>
 
 - [Software Developer Intern](https://www.linkedin.com/jobs/view/4495797480) · ×2 listings - IBM · Bengaluru, Karnataka, India · **5/10**
@@ -451,6 +434,21 @@
 
 </details>
 
+<details><summary><b>Honeywell Technologies</b> (5)</summary>
+
+- [Intern Bachelors AI](https://www.linkedin.com/jobs/view/4487740189) - Honeywell Technologies · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 03 Dec 2026, 10:45 PM IST · detected 03 Dec 2026, 10:52 PM IST · 🔔 alert sent 03 Dec 2026, 10:52 PM IST
+- [Intern Bachelors Cyber Sec](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/162488/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-cyber-sec-4491503820) - Honeywell Technologies · Bengaluru, Karnataka, India · **4/10**
+  - 🕒 posted 17 Nov 2026, 03:20 AM IST · detected 17 Nov 2026, 03:32 AM IST
+- [Intern Bachelors Field Svc Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163198/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496701635) - Honeywell Technologies · Mumbai, Maharashtra, India · **4/10**
+  - 🕒 posted 01 Dec 2026, 04:13 PM IST · detected 01 Dec 2026, 06:25 PM IST
+- [Intern Bachelors Field Svc Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163197/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-field-svc-eng-4496717093) - Honeywell Technologies · Hyderabad, Telangana, India · **4/10**
+  - 🕒 posted 01 Dec 2026, 04:13 PM IST · detected 01 Dec 2026, 06:25 PM IST
+- [Intern Bachelors Software Eng](https://www.linkedin.com/jobs/view/4499228747) - Honeywell Technologies · Hyderabad, Telangana, India · **4/10**
+  - 🕒 posted 07 Dec 2026, 03:33 PM IST · detected 07 Dec 2026, 03:42 PM IST
+
+</details>
+
 <details><summary><b>Internovo Ventures</b> (5)</summary>
 
 - [AI Growth Ops Intern](https://www.linkedin.com/jobs/view/4496431358) - Internovo Ventures · Mumbai, Maharashtra, India · **6/10**
@@ -478,6 +476,21 @@
   - 🕒 posted 10 Dec 2026, 01:24 PM IST · detected 10 Dec 2026, 01:25 PM IST
 - [Cyber Security Intern](https://www.linkedin.com/jobs/view/4500942264) - JobSPhere · India · **4/10**
   - 🕒 posted 14 Dec 2026, 09:11 AM IST · detected 14 Dec 2026, 09:14 AM IST
+
+</details>
+
+<details><summary><b>Labcorp</b> (5)</summary>
+
+- [Data Analyst Intern](https://careers.labcorp.com/intern-associate-data-analyst/job/2638244?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514) - Labcorp · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
+- [Intern – IT operation](https://careers.labcorp.com/intern-it-operation/job/2638094?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 30 Dec 2026, 10:16 AM IST · detected 30 Dec 2026, 11:19 AM IST · 🔔 alert sent 30 Dec 2026, 11:19 AM IST
+- [RPA Intern](https://careers.labcorp.com/intern-rpa/job/2637199?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-rpa-4498804814) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
+- [Software Development Intern](https://careers.labcorp.com/intern-software-development-associate/job/2638444?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258) - Labcorp · Mumbai Metropolitan Region · **6/10**
+  - 🕒 posted 05 Dec 2026, 10:15 AM IST · detected 05 Dec 2026, 11:01 AM IST · 🔔 alert sent 05 Dec 2026, 11:01 AM IST
+- [Intern - Software Development Associate](https://www.linkedin.com/jobs/view/4497718258) - Labcorp · Mumbai Metropolitan Region · **4/10**
+  - 🕒 posted 05 Dec 2026, 10:00 AM IST · detected 05 Dec 2026, 10:06 AM IST
 
 </details>
 
@@ -552,19 +565,6 @@
 
 </details>
 
-<details><summary><b>Fox Corporation</b> (4)</summary>
-
-- [AI/ML Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034395?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-ai-ml-engineer-4496706440) - Fox Corporation · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 01 Dec 2026, 03:48 PM IST · detected 01 Dec 2026, 05:04 PM IST · 🔔 alert sent 01 Dec 2026, 05:04 PM IST
-- [Backend & Applied AI Engineering Intern](https://www.foxcareers.com/Search/JobDetail/R50034388?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-backend-and-applied-ai-engineering-4496318854) - Fox Corporation · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 30 Nov 2026, 03:58 PM IST · detected 30 Nov 2026, 04:13 PM IST · 🔔 alert sent 30 Nov 2026, 04:13 PM IST
-- [Android Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034390?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-android-engineer-4496317960) - Fox Corporation · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 30 Nov 2026, 03:57 PM IST · detected 30 Nov 2026, 04:57 PM IST
-- [Web Engineer Intern](https://www.foxcareers.com/Search/JobDetail/R50034391?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/fox-corporation-intern-web-engineer-4496319912) - Fox Corporation · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 30 Nov 2026, 03:57 PM IST · detected 30 Nov 2026, 04:13 PM IST
-
-</details>
-
 <details><summary><b>Krunalkumar Shah</b> (4)</summary>
 
 - [Python Developer Intern](https://www.linkedin.com/jobs/view/4496195456) - Krunalkumar Shah · India · **5/10**
@@ -575,19 +575,6 @@
   - 🕒 posted 12 Dec 2026, 02:31 PM IST · detected 12 Dec 2026, 02:40 PM IST
 - [Game Developer Intern](https://www.linkedin.com/jobs/view/4499968017) - Krunalkumar Shah · Gujarat, India · **4/10**
   - 🕒 posted 14 Dec 2026, 02:25 PM IST · detected 14 Dec 2026, 02:34 PM IST
-
-</details>
-
-<details><summary><b>Labcorp</b> (4)</summary>
-
-- [Data Analyst Intern](https://careers.labcorp.com/intern-associate-data-analyst/job/2638244?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-associate-data-analyst-4498818514) - Labcorp · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
-- [RPA Intern](https://careers.labcorp.com/intern-rpa/job/2637199?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-rpa-4498804814) - Labcorp · Mumbai Metropolitan Region · **6/10**
-  - 🕒 posted 05 Dec 2026, 04:17 AM IST · detected 05 Dec 2026, 04:49 AM IST · 🔔 alert sent 05 Dec 2026, 04:49 AM IST
-- [Software Development Intern](https://careers.labcorp.com/intern-software-development-associate/job/2638444?source=interndoor&utm_source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/labcorp-intern-software-development-associate-4497718258) - Labcorp · Mumbai Metropolitan Region · **6/10**
-  - 🕒 posted 05 Dec 2026, 10:15 AM IST · detected 05 Dec 2026, 11:01 AM IST · 🔔 alert sent 05 Dec 2026, 11:01 AM IST
-- [Intern - Software Development Associate](https://www.linkedin.com/jobs/view/4497718258) - Labcorp · Mumbai Metropolitan Region · **4/10**
-  - 🕒 posted 05 Dec 2026, 10:00 AM IST · detected 05 Dec 2026, 10:06 AM IST
 
 </details>
 
@@ -1024,6 +1011,15 @@
 
 </details>
 
+<details><summary><b>Hitachi Energy</b> (2)</summary>
+
+- [Cybersecurity AI & Industrial Resilience Research Intern](https://www.linkedin.com/jobs/view/4498727721) - Hitachi Energy · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 10 Dec 2026, 05:52 PM IST · detected 10 Dec 2026, 05:59 PM IST · 🔔 alert sent 10 Dec 2026, 05:59 PM IST
+- [Engineering Trainee](https://www.hitachienergy.com/careers/open-jobs/details/JID3-233937?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443) - Hitachi Energy · Bengaluru, Karnataka, India · **4/10**
+  - 🕒 posted 30 Dec 2026, 05:22 PM IST · detected 30 Dec 2026, 06:19 PM IST
+
+</details>
+
 <details><summary><b>Honeywell</b> (2)</summary>
 
 - [AI Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/164588?ref=interndoor) · [listing](https://interndoor.com/jobs/honeywell-technologies-intern-bachelors-ai-4484050988) - Honeywell · Pune, Maharashtra, India · **6/10**
@@ -1394,7 +1390,7 @@ _12 more programs open later in the year; see the full list._
 - **Uber She++ (women)** - [latest news](https://news.google.com/search?q=Uber+%22She%2B%2B%22+OR+UberSTAR+women+engineers&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Microsoft Codess (women)** - [latest news](https://news.google.com/search?q=%22Microsoft+Codess%22+OR+%22Codess%22+women+engineering+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **Grace Hopper Celebration India (AnitaB.org India scholarships)** - [latest news](https://news.google.com/search?q=%22Grace+Hopper+Celebration+India%22+scholarship+OR+%22Advancing+Inclusion%22+AnitaB.org+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-- **Google WE Program (TalentSprint, women engineers)** - [latest news](https://news.google.com/search?q=%22Women+Engineers%22+TalentSprint+Google+program+applications&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://we.talentsprint.com/) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Google WE Program (TalentSprint, women engineers)** - [latest news](https://news.google.com/search?q=%22Women+Engineers%22+TalentSprint+Google+program+applications&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://we.talentsprint.com/) - news check failing: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?
 - **Google India Women in STEM Scholarship** - [latest news](https://news.google.com/search?q=%22Women+in+STEM%22+scholarship+Google+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)** - [latest news](https://news.google.com/search?q=%22Winter+Hacks%22+AWS+Amazon+India+students+fast-track+interview&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://wemakedevs.org/aws/winter) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 - **HackOn with Amazon** - [latest news](https://news.google.com/search?q=%22HackOn+with+Amazon%22+season+7&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
@@ -1414,28 +1410,27 @@ _12 more programs open later in the year; see the full list._
 
 <details><summary><b>📡 What the radar read this run</b></summary>
 
-- `amazon`: 531 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 209; 'SDE' form 1: 94; 'university graduate 2027' form 4: 170; 'applied scientist' form 1: 69)
-- `interndoor`: 50 postings read, 165 match you
+- `amazon`: 530 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 209; 'SDE' form 1: 94; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 69)
+- `interndoor`: 50 postings read, 158 match you
 - `internscan`: 20 postings read, 11 match you
 - `wd:piramalpharma/PIRAMAL_EXTERNAL_CAREERS`: 60 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 0) (list cut off at the page limit)
 - `wd:salesforce/External_Career_Site`: 66 postings read, 1 match you (searches: 'intern india' 60, 'intern bangalore' 6) (list cut off at the page limit)
-- `company boards (Greenhouse / Lever / Ashby)`: 43 read fine, 2 match you
-- `scan timing`: 72 scans in the last 24h, longest gap 1h 44m (the radar loop aims for one every 5 minutes)
-- `alert speed`: 3 alerts in 24h: median 62 min after posting, slowest 81 min (target: under 15)
+- `wd:uniphore/Uniphore`: 1 postings read, 0 match you (searches: 'intern india' 1, 'intern bangalore' 0)
+- `wd:visa/Visa_Talent_Portal`: 2 postings read, 0 match you (searches: 'intern india' 2, 'intern bangalore' 0)
+- `company boards (Greenhouse / Lever / Ashby)`: 44 read fine, 2 match you
+- `scan timing`: 68 scans in the last 24h, longest gap 4h 16m (the radar loop aims for one every 5 minutes)
+- `alert speed`: 2 alerts in 24h: median 257 min after posting, slowest 257 min (target: under 15)
 - `learned boards`: 10 company boards found from InternDoor apply links and now read directly: oaknorth, sophos, inovalon, cloudsek, zyngaearlycareers, paytm, zeta, Uniphore, Piramal Pharma Ltd, Salesforce
 
 </details>
 
 ## Source problems (check slug / network)
-- `atlassian`: ValueError: no listings (feed address changed?) (x111)
-- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x10)
-- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x85)
-- `wd:gevernova/Vernova_ExternalSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevern (x12)
-- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x100)
-- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x50)
-- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x19)
-- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x46)
-- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x10)
-- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x53)
-- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x61)
-- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x9)
+- `atlassian`: ValueError: no listings (feed address changed?) (x119)
+- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x18)
+- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x93)
+- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x108)
+- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x27)
+- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x54)
+- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x18)
+- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x61)
+- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x4)

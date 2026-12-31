@@ -846,8 +846,6 @@
   "day": "2026-12-31",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE9XYTdrSm9Pbm44ejg3X0VySzhWUFhROUdSMHVQSU1hLTlrbmw3TnV1UW1sYl9Sb0F3TXNPQlBjZTVCbnZ3T3h2OFVVc2stQjhCWHVMUW5pMTFnd0NOUWJaRUhsdTc4Z0U2eTliX0xvblJZQQ?oc=5",
-   "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNVVYZGhxR29FUzdhOUx0SFZyOUJkRk9BcFJRSmJFNmJkRzd4SVlOejlOcTFwSHVGYURSaUNWNHhBT09lM2NsZlltZHUxQjlWOXlnVGJPV203ZF9uaU42czRSd0VUUnBvRDJPSVhZLUtwdkw1TklVN0U5ZXV0R09CazhFSlprYUdPVFFqbGhnX2h2Q2lVN1J2bWRReFlMNW1CUEhwNVVsbnZKcktUaTVZNExzUWRqUThpRW1HR0dKZmFPMHdvSnl4RXNnNUxGeTB0ZEFEZ2F4aEo0NldIV2I3SUtYbWtrMTdodlBPbVhNejdCVWNkUHk5QnJ5bHFkOFpaWU1tbXUyRHhPeTI0a3JWWFhsamtYN1VDODJEZWg5Ql9ZaXPSAagCQVVfeXFMUGJDLWpTbHlReHB0c2h3MUdCbGZsaDhTcWNYaFdxZGlFUlhsaDhLTk5vSVAwR0JFWV9sUEpmc1g2My11TDQ5U2tCMTJwTGJDRHVmVGFlWXBwcEF5WHA3ZTVrQ0RaZ3AzemYwbGdoMHVoUVREZVc5eGNvbWM4RW1SUEV3eDM1d0s5ZENxaHpBby02Y1hYNHp2OGpyczlBVnM2Q0VEOHBWakxFMVZONmQyQkpGalZicjV4Vjh1YVg1S0hjcVU3azNBVV9NUEUxM2psUkhjeTBlSXNRS0N0bS1YRWlUZjFUM1VzY1FPbGZ4clFKdkVna1doRGNMM2R2Y1ZEa2tkeDN6RmhTTU84X1RCaWtOczJwMTZWbHFodFBEN0xCM0NmRFJEeTM?oc=5",
    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORjFGLTVYd2tlWjV5VXRNNlJtOFlqbjI0XzYyRkpfeGJ3MEZGWTVHQl9RampVaXp2c0NpUmdUWGtSZmM2cVZlTF9aeWFOVkVzSG9DQ21tVWdPREdRdUd6YUNhejVMVVcwbTN4WWVzclRFY2lWeHl0QV9CTnBtOTh5cTljdWlUcmdaSm1OMjN3b0lra0lSTnkzSFBsZDNhaUQ2RDZfUkN4MVJiQUdZelBCNlFzYnhYMjBqelhFTjVXSG50Y3ZrbHVOajhKWmIxSHhYLUgyaWFfOTlYYXlCS0ZlT0FOS040dTJaUk9MNHNRQ03SAfYBQVVfeXFMTms4ZnNveV9UcmxudUVkNVZfY3BJejRpWExSRU1KVUNyakE0ejlYbm1HYnN5bFM3bURPX05VQ2Y3TkNXM0Q4UERnTGNjZVpwb1lQdFhSOFhvZWFILWhoMmVaeHJKaUtuMk1tODJZSTZLeUV5cmotMDAyckZULVlyM1ZuWkZ2d1Z5MXJrYXN0YWktNGduR2ZlZTJLa2FvSWJzQk5nMVZYOTlJLWFZR2I5S2p0LVktVjRQRVVTYTJVZ2VpWTZaYjl2elpmUklOSGRLZ3NsMWhIUXppYlZpeG9ITGxRTFJ0cWZ4RHdFZHlBZUhhRDNpbnp3?oc=5",
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSko5UGxuc3BwRnVBZmRraWhkY0Q5RThKWWxLZ2pkNi1FT1VHSkNRS3ZVS2hQZzNtanFvRnJUSkJsVTV2MVNOdmotOWVTakVJVmlHbHRtUHZRSy12ejBPcE52NFJHSFN5OTVkbk5SUGlpY2JuY3hDZFN4QTVESnIyWmw1SXkzZ2tmbk5HSmVoNnloRDBDWXFuenlybE5IRWUxMWxFa1lvMzU2RDJFU2hUY2d1VU9yZjA4bUJqUk1sLXpvVUZFbDhr0gHMAUFVX3lxTFAtdW9tT2l6UFlianV0d1l2V1d3d2VaaFNSV2hvRlRPWFh3ZFBQdWNFbXVaR2h5QXhOcGxidnJmQ19JQ2xSREZpZVd5MUo3NnVnM1hDZ1RHWWpGQ2RveDFFeFUxdkJHeExEVS1OT1VqcUgxTDJfMUlOdUlwcGhhdDVBMVVtYVVRSkdkQXZxdEdCTE1TV3R1YmdBSTlCSUVRcGpKQ1E2YTJRczVETXNkLXlzaUw2Zk1DVDhMU3FRSko3RTRrblIzVEFEdHdCUw?oc=5",
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcEg4bks5Rm0tdDJla2pneXhoYk9BdUp4anZlUGc2Y1pyTVNaWGN4WmdRWmFKTnBETUdSYVdXNEFEcmFudUdKV3NJUVRnSFY0SmpxRTVnZzB4OVdZc21ORHlUV2NNbzVZTnBtNjlURU1ScGRYc25KbmNQR0dJUjYtZkFFVzNxeF93VDc2c2JLSnJ6cUJqVzBnX0FialBFQlA3bDBDa3VXX3RnU2U2dVQ2amxwMWxtdGpwS1ZqOEt5a2RCRVXSAcgBQVVfeXFMTzRxVFBNOEFJRUw3RUVBYjBURTBvS1U3bTRNLVZhS1BxdHdXXzlOS1R6R3lOeWloLTVkTjB3VHh2UGNDMU5VWGxITWVZTWJ4Y00tQ0RucEJxWF9nZ2tudDZYVU1YVDFtb0pNWVFKQWhSaGJtR3d6eE9fQ0VBUUJFZ2p0Vml3MWw2bENjVTYzQ0hzSlFSUjFoZElDRU9tVkZpWTlTc2dLMm5sMXZVd2xqaG9ZU25kUTF3dTNReG15cW5oM1NxbFBfVng?oc=5",
@@ -1445,7 +1443,9 @@
    "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzdVVpN2VvRGFuNTdrUXIyQWVvLUZWdk9CYUx5RHJvUzZSUGNTdFNCRmVTZjRVTFJxcm9WVDFvVl9ObXgyOWpQeGRIR0J5d3IwNUxwOEdXWm1xTEt4LXBJR1JvcUN0M3p1Q3dUSWhR?oc=5",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xUDJidElFWEtOQ2tMbDV3LUVJY0pabzhqXzBLZjR1NGp1NVpNaHBTX08zaVhYaXdWZ0lITUpVb2cwalRwRXV4Tll6SmstWElnUUdnRm9BN2tGcXdMV3N5ZHJOemFBRXI4M3Z3MGFycG5PMVQ5R3c?oc=5",
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmlDSTZOb0tHSHZ1YVZpTV9uZlBVblV5VUhwNEN2X2RKeFFWRzVWZkprXzRLUkQxXzVpUEtjQUwxMnM0NWZjM3ZvWXMtU0dHRmRabDV6U25mUU1MMk9YdS1iS2pIcFlXb0JySThEQnhicEZELTdFSEh6SUdaSEtISTB2WUxrdzFXTlRaMU94WWdlZ0RZNUxOS1FuZTFMV25DNWR6SS1hNXQ5VEtoZllpcw?oc=5",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GLTdXSFQ2c2ZYblpGVGFhQUJheUxZMFRVWmtubTU1WUEzWHpnaVVPcGhMSUFkOGQ1bG14UjhheGJhZHYzRWJzcG03OG5FY19EaURESjZNcnYzQ1l5blQzeFRjLTRUZ3g1aS14UA?oc=5"
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GLTdXSFQ2c2ZYblpGVGFhQUJheUxZMFRVWmtubTU1WUEzWHpnaVVPcGhMSUFkOGQ1bG14UjhheGJhZHYzRWJzcG03OG5FY19EaURESjZNcnYzQ1l5blQzeFRjLTRUZ3g1aS14UA?oc=5",
+   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNm5NY0M0WWdkQWp5alphWnh3NkE1TzJsT1pWcnoyZThmLTdGcnlIRGhyRVRVeEMxb0pkSEw5RGVuNUNxUlRiQUx4Z21IUVZVeTh5QzVsQ1I3NXcwTk9SOS1lWl9lSzRIV2pJNTB4RjJsSDBYOWNtRkcwMkdLNThDenp2Y2dudXliMjNyMHhSUnBuTVRqRFBKQlcybFNaZmZBMjRaamM5eV9mdnE3SWJwaDBXX1BRdnhVbGJyTUFYYU9NcHBvQ3plODlCZkwwTGpLUGFEMFNpTEtaYkU?oc=5",
+   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcllsZlBrbTBVZ1hCWXhMV0xwYzg2Q25mWXM0MW1LeUxwMzlkODd4bWFaMS1Va3NXZ2htSHF4SGdsdkdVUU45ckExYlo2YkZEU05EemFSUEtoQl9FQnF6VDdEMWVjc255QnhIc2VmOU1paVNiazhKWHNKS09ZdmdLMVJVb0hteFJIZDVVUjZuQWxqWnNoWEZGbVN0aDF1a2g0TFlFZU0xdkJuSjFGa0FZa0t2VHh2MTZOeWpBTFdUQjdyNUlrMjRkT0tmQzN0a3ZWbDhzQlNDN3ctYlI5MlZxd0IyMExDUkFVajIwZjlzRTlmdFpkRDdnNFllQQ?oc=5"
   ],
   "titles": [
    {
@@ -1883,7 +1883,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-31T16:58:39+00:00",
+   "last_seen": "2026-12-31T17:30:44+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2526,7 +2526,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2026-12-31T16:58:39+00:00",
+   "last_seen": "2026-12-31T17:30:44+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -3747,7 +3747,7 @@
    "elite": false,
    "first_seen": "2026-12-31T12:26:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557",
-   "last_seen": "2026-12-31T16:58:39+00:00",
+   "last_seen": "2026-12-31T17:30:44+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-31T05:42:46+00:00",
    "posted_kind": "listed",
@@ -3773,7 +3773,7 @@
    "first_seen": "2026-12-30T12:49:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T16:58:39+00:00",
+   "last_seen": "2026-12-31T17:30:44+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T11:52:50+00:00",
    "posted_kind": "listed",
@@ -4191,7 +4191,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-31T16:58:39+00:00",
+   "last_seen": "2026-12-31T17:30:44+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4350,7 +4350,7 @@
    "first_seen": "2026-12-30T05:49:06+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2026-12-31T16:58:39+00:00",
+   "last_seen": "2026-12-31T17:30:44+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-30T04:46:55+00:00",
    "posted_kind": "listed",
@@ -5189,7 +5189,7 @@
    "elite": false,
    "first_seen": "2026-12-31T14:45:25+00:00",
    "id": "id:https://interndoor.com/jobs/philips-intern-software-developer-4506725283",
-   "last_seen": "2026-12-31T16:58:39+00:00",
+   "last_seen": "2026-12-31T17:30:44+00:00",
    "location": "Chennai, Tamil Nadu, India",
    "posted": "2026-12-31T12:25:45+00:00",
    "posted_kind": "listed",
@@ -27226,7 +27226,7 @@
    "pages": {}
   },
   "Grace Hopper Celebration India (AnitaB.org India scholarships)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -27944,7 +27944,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2026-12-27T08:14:07+00:00",
   "2026-12-27T08:46:24+00:00",
   "2026-12-27T09:18:34+00:00",
   "2026-12-27T09:50:19+00:00",
@@ -28243,7 +28242,8 @@
   "2026-12-31T15:52:51+00:00",
   "2026-12-31T15:54:20+00:00",
   "2026-12-31T16:26:26+00:00",
-  "2026-12-31T16:58:39+00:00"
+  "2026-12-31T16:58:39+00:00",
+  "2026-12-31T17:30:44+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {

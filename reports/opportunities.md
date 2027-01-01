@@ -1,4 +1,4 @@
-# Internship opportunity tracker - 31 Dec 2026
+# Internship opportunity tracker - 01 Jan 2027
 Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical' = usual pattern, check the official page.
 
 ## Check / apply now
@@ -11,28 +11,11 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 - **JPMorgan Summer Analyst (India)** [A] 2028 graduates · usually Aug, Sep, Oct, Nov, Dec - rolling, India 2027 dates not yet published _(reported)_ · where: JPMorgan careers
 
 ## Open or usually opening in the next ~3 months
-- **Atlassian Software Engineering Intern (India)** [A] check posting · usually Aug, Sep, Oct, Nov, Dec - radar reads Atlassian's board (if the address works) and watches news _(typical)_ · where: Atlassian careers
-- **Uber Software Engineering Intern (India)** [A] check posting · usually Aug, Sep, Oct, Nov, Dec - radar watches news and InternScan/InternDoor _(typical)_ · where: Uber careers
-- **Adobe Summer Intern (India)** [A] check posting · usually Aug, Sep, Oct, Nov, Dec - radar reads Adobe's main Workday site _(typical)_ · where: Adobe careers
-  - 🔗 [SDE Intern](https://interndoor.com/jobs/adobe-apprentice-tech-4498377144) · Greater Kolkata Area
-- **LinkedIn Software Engineering Intern (Bengaluru)** [A] check posting (an earlier posting asked for 2027 graduates) · usually Dec - you heard a live link opens for only 1 to 3 hours in December; I could not confirm that. Easy Apply uses your LinkedIn profile, so update it now. The radar polls every 2 minutes in December _(typical)_ · where: LinkedIn careers; apply with LinkedIn Easy Apply
-- **Meta, Apple, Netflix, OpenAI internships** [A] check posting · usually Aug, Sep, Oct, Nov, Dec - India internships are rare; the radar keeps checking and watches news _(typical)_ · where: each company's careers site
 - **Quant and trading: DE Shaw, Tower Research, Graviton, Arcesium, Optiver** [A] check posting · usually Aug, Sep, Oct, Nov, Dec, Jan - among the highest paid; strong DSA and competitive programming helps _(typical)_ · where: each firm's careers page
-- **[Flipkart summer internship](https://flipkartearlycareers.hirepro.in/)** [A] check posting · usually Sep, Oct, Nov, Dec - often reached through GRiD or campus; radar watches the Early Careers site _(typical)_ · where: Flipkart Early Careers
-- **Salesforce, Intuit, ServiceNow, Oracle, SAP Labs** [B] check posting · usually Aug, Sep, Oct, Nov, Dec - Salesforce is read directly from Workday; the others rely on InternDoor and InternScan _(typical)_ · where: each careers page
-  - 🔗 [Summer 2027 Intern - Software Engineer](https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971) · Hyderabad, Telangana, India
-  - 🔗 [Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501590198) · Bengaluru, Karnataka, India
-  - 🔗 [Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501700523) · Bengaluru, Karnataka, India
 - **Cisco, PayPal, Visa, Mastercard, Intel, HPE** [B] check posting · usually Aug, Sep, Oct, Nov, Dec, Jan - all read directly by the radar _(typical)_ · where: each Workday careers site
   - 🔗 [Machine Learning AI Intern](https://interndoor.com/jobs/paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809) · Bangalore, Karnataka, India
   - 🔗 [Ph D/Research Intern - AI Research Lab](https://careers.hpe.com/us/en/job/1191423) · Bengaluru, Karnātaka, 560048, Bengaluru, Karnātaka, India
   - 🔗 [Ph D/Research Intern - AI Research Lab](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423) · Bengaluru, Karnātaka, India
-- **NVIDIA, Qualcomm, Texas Instruments, Samsung R&D** [B] check posting · usually Aug, Sep, Oct, Nov, Dec - NVIDIA is read directly; Qualcomm comes via InternScan _(typical)_ · where: each careers page
-  - 🔗 [Software Engineering Intern](https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453) · Greater Hyderabad Area
-  - 🔗 [Interim Engineering Intern_2027_HW](https://www.linkedin.com/jobs/view/4440743863) · Bengaluru, Karnataka, India
-  - 🔗 [Interim Engineering Intern_2027_SW](https://www.linkedin.com/jobs/view/4499713453) · Greater Hyderabad Area
-- **Product startups: Razorpay, CRED, Meesho, Swiggy, Zomato, Groww, PhonePe** [B] check posting · usually Sep, Oct, Nov, Dec - CRED and Meesho are read directly _(typical)_ · where: each careers page
-- **AWS Winter Hacks (Bharat Builds Tour)** [Program] university students in India, 18+ (open to 2028) · usually Dec - online, 17 to 20 Dec 2026, teams of 1 to 4, free; top 10 students get a fast-track Amazon interview. One tour signup covers all events _(reported)_ · where: wemakedevs.org/aws/winter
 - **Salesforce Futureforce internships (India)** [Program] 3rd-year B.Tech · usually Dec, Jan - a summary listed the Summer 2027 internship as open in Dec 2026 (Bengaluru/Hyderabad); check the Salesforce careers page _(reported)_ · where: Salesforce careers
 - **Morgan Stanley Code to Give** [Program] check edition · usually Jan, Feb - virtual social-impact hackathon; expected Jan to Feb 2027; can lead to Summer Analyst interviews _(typical)_ · where: Morgan Stanley
 - **Infosys HackWithInfy** [Program] check edition · usually Feb - expected Feb 2027; individual coding contest with pre-placement interviews _(typical)_ · where: HackerRank / Infosys
@@ -43,15 +26,32 @@ Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical
 - **[Google Summer of Code 2027](https://summerofcode.withgoogle.com/)** [Program] any student · usually Mar, Apr - stipend varies by project size; a strong signal on a resume _(typical)_ · where: official page
 
 ## Later in the year
+- **Atlassian Software Engineering Intern (India)** [A] check posting · usually Aug, Sep, Oct, Nov, Dec - radar reads Atlassian's board (if the address works) and watches news _(typical)_ · where: Atlassian careers
+- **Uber Software Engineering Intern (India)** [A] check posting · usually Aug, Sep, Oct, Nov, Dec - radar watches news and InternScan/InternDoor _(typical)_ · where: Uber careers
+- **Adobe Summer Intern (India)** [A] check posting · usually Aug, Sep, Oct, Nov, Dec - radar reads Adobe's main Workday site _(typical)_ · where: Adobe careers
+  - 🔗 [SDE Intern](https://interndoor.com/jobs/adobe-apprentice-tech-4498377144) · Greater Kolkata Area
 - **Amazon SDE Intern (India)** [A] current round: 2027 graduates, NOT your batch · usually Aug, Sep, Oct - 6-month internship; radar reads amazon.jobs and flags a 2028-batch round _(confirmed)_ · where: amazon.jobs
   - 🔗 [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) · Bengaluru, Karnataka, IND
   - 🔗 [Technical Infrastructure Intern](https://interndoor.com/jobs/amazon-technical-infrastructure-program-manager-intern-ats-amazon-ind-10563243) · Mumbai, Maharashtra, IND
+- **LinkedIn Software Engineering Intern (Bengaluru)** [A] check posting (an earlier posting asked for 2027 graduates) · usually Dec - you heard a live link opens for only 1 to 3 hours in December; I could not confirm that. Easy Apply uses your LinkedIn profile, so update it now. The radar polls every 2 minutes in December _(typical)_ · where: LinkedIn careers; apply with LinkedIn Easy Apply
 - **Google Software Engineering Intern, Summer 2027** [A] 2027 and 2028 penultimate · usually May, Jun - applications closed around 28 Jun 2026; you are already in this process, so prepare. Next cycle opens around Jun 2027 _(reported)_ · where: Google careers
   - 🔗 [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.linkedin.com/jobs/view/4498393620) · Bengaluru, Karnataka, India
   - 🔗 [Customer Solutions Engineering Intern](https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620) · Bengaluru, Karnataka, India
+- **Meta, Apple, Netflix, OpenAI internships** [A] check posting · usually Aug, Sep, Oct, Nov, Dec - India internships are rare; the radar keeps checking and watches news _(typical)_ · where: each company's careers site
+- **[Flipkart summer internship](https://flipkartearlycareers.hirepro.in/)** [A] check posting · usually Sep, Oct, Nov, Dec - often reached through GRiD or campus; radar watches the Early Careers site _(typical)_ · where: Flipkart Early Careers
 - **Walmart Global Tech summer intern** [A] check posting · usually Aug, Sep, Oct - InternScan covers Walmart Global Tech _(typical)_ · where: Walmart careers
   - 🔗 [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) · IN KA BANGALORE Home Office Building 10
+- **Salesforce, Intuit, ServiceNow, Oracle, SAP Labs** [B] check posting · usually Aug, Sep, Oct, Nov, Dec - Salesforce is read directly from Workday; the others rely on InternDoor and InternScan _(typical)_ · where: each careers page
+  - 🔗 [Summer 2027 Intern - Software Engineer](https://interndoor.com/jobs/salesforce-summer-2027-intern-software-engineer-4503204971) · Hyderabad, Telangana, India
+  - 🔗 [Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501590198) · Bengaluru, Karnataka, India
+  - 🔗 [Summer 2027 Intern- Technical Support](https://www.linkedin.com/jobs/view/4501700523) · Bengaluru, Karnataka, India
+- **NVIDIA, Qualcomm, Texas Instruments, Samsung R&D** [B] check posting · usually Aug, Sep, Oct, Nov, Dec - NVIDIA is read directly; Qualcomm comes via InternScan _(typical)_ · where: each careers page
+  - 🔗 [Software Engineering Intern](https://interndoor.com/jobs/qualcomm-interim-engineering-intern-2027-sw-4499713453) · Greater Hyderabad Area
+  - 🔗 [Interim Engineering Intern_2027_HW](https://www.linkedin.com/jobs/view/4440743863) · Bengaluru, Karnataka, India
+  - 🔗 [Interim Engineering Intern_2027_SW](https://www.linkedin.com/jobs/view/4499713453) · Greater Hyderabad Area
+- **Product startups: Razorpay, CRED, Meesho, Swiggy, Zomato, Groww, PhonePe** [B] check posting · usually Sep, Oct, Nov, Dec - CRED and Meesho are read directly _(typical)_ · where: each careers page
 - **[Flipkart GRiD](https://flipkartearlycareers.hirepro.in/)** [Program] 8.0 accepted 2027 to 2030 batches · usually Jun, Jul - 8.0 registration ran about 19 Jun to 12 Jul 2026, so the next one is around Jun 2027 _(confirmed)_ · where: Flipkart Early Careers
+- **AWS Winter Hacks (Bharat Builds Tour)** [Program] university students in India, 18+ (open to 2028) · usually Dec - online, 17 to 20 Dec 2026, teams of 1 to 4, free; top 10 students get a fast-track Amazon interview. One tour signup covers all events _(reported)_ · where: wemakedevs.org/aws/winter
 - **HackOn with Amazon** [Program] 2028 batch (per a summary; check CGPA rule) · usually May - season 7 expected around May 2027; leads to SDE internship / full-time PPIs. Team event from the same college _(typical)_ · where: Amazon / Unstop
 - **JPMorgan Code for Good (India)** [Program] check edition · usually Aug - expected Aug 2027; coding test then a 24 to 48 hour team build; main SWE internship funnel _(typical)_ · where: JPMorgan
 - **Adobe University Hackathon** [Program] teams of 2 to 3 from the same college · usually Aug, Sep - expected Aug to Sep 2027; leads to pre-placement internship interviews _(typical)_ · where: Adobe

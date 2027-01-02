@@ -1880,7 +1880,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2027-01-02T02:35:53+00:00",
+   "last_seen": "2027-01-02T03:15:24+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -2470,7 +2470,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2027-01-02T02:35:53+00:00",
+   "last_seen": "2027-01-02T03:15:24+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -3640,7 +3640,7 @@
    "first_seen": "2026-12-31T12:26:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557",
    "last_checked": "2027-01-01T02:30:15+00:00",
-   "last_seen": "2027-01-02T02:35:53+00:00",
+   "last_seen": "2027-01-02T03:15:24+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-31T05:42:46+00:00",
    "posted_kind": "listed",
@@ -3666,7 +3666,7 @@
    "first_seen": "2026-12-30T12:49:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2027-01-02T02:35:53+00:00",
+   "last_seen": "2027-01-02T03:15:24+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T11:52:50+00:00",
    "posted_kind": "listed",
@@ -4032,7 +4032,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2027-01-02T02:35:53+00:00",
+   "last_seen": "2027-01-02T03:15:24+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4191,7 +4191,7 @@
    "first_seen": "2026-12-30T05:49:06+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2027-01-02T02:35:53+00:00",
+   "last_seen": "2027-01-02T03:15:24+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-30T04:46:55+00:00",
    "posted_kind": "listed",
@@ -27177,7 +27177,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkZZU1JQWm5xY01UekpHWkZPN0k4RWpUZmhuUkpRWWs2TGVHaEh3dVR0eWhBY2Jsb3hWOWhrbE1XS3NHVHVGYXNEemRWRkJXZ19FMEZiRHlyTW0taXdjcVhuVV8yNXVuWlV5aG5IdFZpUjAtWFdjOE1qVDZwTjdRY0JtZTRnenFZTjVlRVN4NTg1RXctM0UtNQ?oc=5",
@@ -27689,11 +27689,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2027-01-01T15:18:36+00:00",
-  "2027-01-01T15:20:06+00:00",
-  "2027-01-01T15:21:36+00:00",
-  "2027-01-01T15:23:06+00:00",
-  "2027-01-01T15:24:36+00:00",
   "2027-01-01T15:26:06+00:00",
   "2027-01-01T15:27:36+00:00",
   "2027-01-01T15:29:06+00:00",
@@ -27988,7 +27983,12 @@
   "2027-01-02T02:31:23+00:00",
   "2027-01-02T02:32:53+00:00",
   "2027-01-02T02:34:23+00:00",
-  "2027-01-02T02:35:53+00:00"
+  "2027-01-02T02:35:53+00:00",
+  "2027-01-02T03:09:24+00:00",
+  "2027-01-02T03:10:54+00:00",
+  "2027-01-02T03:12:24+00:00",
+  "2027-01-02T03:13:54+00:00",
+  "2027-01-02T03:15:24+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28038,8 +28038,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 528,
-   "note": "'intern' form 1: 4; 'internship' form 1: 274; 'software development engineer' form 1: 210; 'SDE' form 1: 92; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 68"
+   "fetched": 527,
+   "note": "'intern' form 1: 4; 'internship' form 1: 274; 'software development engineer' form 1: 210; 'SDE' form 1: 92; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 67"
   },
   "gh:airbnb": {
    "capped": false,

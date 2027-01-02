@@ -1796,44 +1796,52 @@
  },
  "failures": {
   "atlassian": {
-   "count": 301,
+   "count": 303,
    "error": "ValueError: no listings (feed address changed?)"
   },
   "wd:adobe/external_experienced": {
-   "count": 1,
+   "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 15,
+   "count": 17,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 181,
+   "count": 183,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 8,
+   "count": 10,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 11,
+   "count": 13,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 11,
+   "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 1,
+   "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 29,
+   "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:uniphore/Uniphore": {
    "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://uniphore.wd503.myworkdayjobs.com/wday/cxs/uniph"
+  },
+  "wd:visa/Visa": {
+   "count": 2,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
+  },
+  "wd:visa/Visa_Talent_Portal": {
+   "count": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
  "fix_interndoor_closed": true,
@@ -1872,7 +1880,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2027-01-02T05:08:05+00:00",
+   "last_seen": "2027-01-02T05:28:19+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1894,7 +1902,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -1940,7 +1948,7 @@
    "elite": false,
    "first_seen": "2026-12-21T10:15:56+00:00",
    "id": "gh:cloudsek:6251277004",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T03:17:41-05:00",
    "posted_kind": "updated",
@@ -2462,7 +2470,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2027-01-02T05:08:05+00:00",
+   "last_seen": "2027-01-02T05:28:19+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -3632,7 +3640,7 @@
    "first_seen": "2026-12-31T12:26:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557",
    "last_checked": "2027-01-01T02:30:15+00:00",
-   "last_seen": "2027-01-02T05:08:05+00:00",
+   "last_seen": "2027-01-02T05:28:19+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-31T05:42:46+00:00",
    "posted_kind": "listed",
@@ -3658,7 +3666,7 @@
    "first_seen": "2026-12-30T12:49:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2027-01-02T05:08:05+00:00",
+   "last_seen": "2027-01-02T05:28:19+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T11:52:50+00:00",
    "posted_kind": "listed",
@@ -4024,7 +4032,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2027-01-02T05:08:05+00:00",
+   "last_seen": "2027-01-02T05:28:19+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4183,7 +4191,7 @@
    "first_seen": "2026-12-30T05:49:06+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2027-01-02T05:08:05+00:00",
+   "last_seen": "2027-01-02T05:28:19+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-30T04:46:55+00:00",
    "posted_kind": "listed",
@@ -5982,32 +5990,6 @@
    "verifiable": false,
    "watch": ""
   },
-  "id:https://interndoor.com/jobs/west-pharmaceutical-services-graduate-intern-d-and-t-sap-technical-4485293385": {
-   "apply_url": "https://www.linkedin.com/jobs/view/4497676756/",
-   "baseline": false,
-   "closed_strikes": 0,
-   "company": "West Pharmaceutical Services",
-   "deadline": "",
-   "desc": "",
-   "elite": false,
-   "first_seen": "2026-12-02T17:05:22+00:00",
-   "id": "id:https://interndoor.com/jobs/west-pharmaceutical-services-graduate-intern-d-and-t-sap-technical-4485293385",
-   "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2026-12-03T05:17:10+00:00",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-12-02T16:42:38+00:00",
-   "posted_kind": "listed",
-   "reason": "",
-   "role_from_desc": true,
-   "score": 5,
-   "src": "interndoor",
-   "status": "open",
-   "stipend_inr_month": null,
-   "title": "Graduate Intern, D&T, SAP Technical",
-   "url": "https://interndoor.com/jobs/west-pharmaceutical-services-graduate-intern-d-and-t-sap-technical-4485293385",
-   "verifiable": false,
-   "watch": ""
-  },
   "id:https://interndoor.com/jobs/xander-continental-llp-ui-ux-intern-4501444269": {
    "apply_url": "https://www.linkedin.com/jobs/view/4501444269/",
    "baseline": false,
@@ -6118,7 +6100,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -6159,7 +6141,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -6180,7 +6162,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -6199,7 +6181,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -6242,7 +6224,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -6301,7 +6283,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -6412,7 +6394,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -6435,7 +6417,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -6458,7 +6440,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -6503,7 +6485,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2027-01-02T05:03:35+00:00",
+   "last_seen": "2027-01-02T05:22:19+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -27611,19 +27593,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2027-01-01T16:10:41+00:00",
-  "2027-01-01T16:12:11+00:00",
-  "2027-01-01T16:13:41+00:00",
-  "2027-01-01T16:15:11+00:00",
-  "2027-01-01T16:16:41+00:00",
-  "2027-01-01T16:18:11+00:00",
-  "2027-01-01T16:19:41+00:00",
-  "2027-01-01T16:21:11+00:00",
-  "2027-01-01T16:22:41+00:00",
-  "2027-01-01T16:24:11+00:00",
-  "2027-01-01T16:25:43+00:00",
-  "2027-01-01T16:27:13+00:00",
-  "2027-01-01T16:28:43+00:00",
   "2027-01-01T16:30:13+00:00",
   "2027-01-01T16:31:43+00:00",
   "2027-01-01T16:33:13+00:00",
@@ -27910,7 +27879,20 @@
   "2027-01-02T05:03:35+00:00",
   "2027-01-02T05:05:05+00:00",
   "2027-01-02T05:06:35+00:00",
-  "2027-01-02T05:08:05+00:00"
+  "2027-01-02T05:08:05+00:00",
+  "2027-01-02T05:09:35+00:00",
+  "2027-01-02T05:11:05+00:00",
+  "2027-01-02T05:12:35+00:00",
+  "2027-01-02T05:14:45+00:00",
+  "2027-01-02T05:16:15+00:00",
+  "2027-01-02T05:17:45+00:00",
+  "2027-01-02T05:19:15+00:00",
+  "2027-01-02T05:20:45+00:00",
+  "2027-01-02T05:22:19+00:00",
+  "2027-01-02T05:23:49+00:00",
+  "2027-01-02T05:25:19+00:00",
+  "2027-01-02T05:26:49+00:00",
+  "2027-01-02T05:28:19+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28157,16 +28139,6 @@
    "capped": true,
    "fetched": 66,
    "note": "searches: 'intern india' 60, 'intern bangalore' 6"
-  },
-  "wd:visa/Visa": {
-   "capped": false,
-   "fetched": 39,
-   "note": "searches: 'intern india' 39, 'intern bangalore' 0"
-  },
-  "wd:visa/Visa_Talent_Portal": {
-   "capped": false,
-   "fetched": 2,
-   "note": "searches: 'intern india' 2, 'intern bangalore' 0"
   }
  },
  "sources_seen": [

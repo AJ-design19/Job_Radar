@@ -842,12 +842,10 @@
   "zyppelectric|searchengineoptimizationintern": "2026-11-30T14:27:49+00:00"
  },
  "discovery": {
-  "count": 0,
+  "count": 1,
   "day": "2027-01-02",
   "init": true,
   "seen": [
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IajdDVXNuQ21DMXpIc0ZZM2kzVWRCdGZPc3dfUjkzMXBYRGF2ZVdqYzZuNWJiY0kzUVFMNFZ6WUQ1dF85VDk5cHVfLTZrRm5hek5BM0VSYXJra0Y1aklZTFFhcTVaZXRQcWFfSHJFbnR5aW5US1hUS1ZR?oc=5",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0QmtNMzhOZVB3aVBLRFhCVGl0d2wzUVJUQmlEVVdLLVdGdUF0VW9OV21hZE9uRVkyel9JUmZ4YVFjUFZ3VjVHYWd2VXNGNTc0bzFnbG9SQzN0R1F1ZF9oUzdsSHhoSDlzMUVR?oc=5",
    "https://news.google.com/rss/articles/CBMiogJBVV95cUxOblgtdzNfc1ptYU1RMGE5dENWVXZfX3Y5Y01BVG9rOWZ4MkxjYmpFOW5EX2lXaGVaUEVaT1ZGa3JFVGliTld6MDBtWFdyY3NDLUVNQ2lucTVYSUlJMWFtbFpLQWZQNjZ3VEEtdDFyN1pScGNPNWxkaXZGa280YnNKM1BZTjVKNThITXlVVmotdmhTU1JSTHROYU1HNWl1dG0xOVVQb2xia05KUFJuZ3ZjWkhIaWtQSFVxRzRtYTdCclF1ZTE3ZWQ1N2l3ODRwSUdHTmMyYWozT3Q2a2owdDVZeUVQbEZzZ2FlY00zNHJ1Rk9KT2pXWkN2Rk5pU1B0WkdXeWZfeE1seWh2SEtSOXpwcTlKNEp0UTdpdk9zVlNacF9EUdIBpwJBVV95cUxQQTQ5bkJlSnF5bnNIeXNMeEhVNGUwYXBMSWpJOEhMSVBRYjY5OXB0X1BEQkRJNGtHY2tzQmhXWEVtbzJWcUZ4MzBIdVc5V0xGaUZzN1JZdXlzZjJlcmMwUmkycENRYnpSZVZtaXBVVFMzdUczekZmalpab2Rfb09VbnAtZ2dUU3NrR3VuUmpxM3JwbnliRTlkR1BVSTVJSFlqUFFCT013cW9NUDktZDNFOEdYUDR3MmYxSXJxbkVhZDdIbF9Zc3NkYXNteERSbkNvMmFCZjZHSnBORWxGR193Y2JpY21LXzVHR1BlY003TUgxejM4X3hTSy1VWkszYlpJLWMwbUFhN3JBV1M1dkptWUNDSm9FOEQ3LTVsWkJZaDFBVjB1bnZB?oc=5",
    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeG1mb2pnb1lfNUJXZUN0UEhPZTdPejNBSksxX2VGWkFlQ0RSVjdSMlZTMmpSYUVTLURMN1VuZnJCcnJEakpiV0RvYzJKQkFxUU5jbEdNbzZxdDF1YXNEOW1QVjF1bDM5LVEzM3RuaXU1cUxuSWx3TlVYLS1oT21Ga3M5c1c1a0NmMlJVcC1lZGxJMFU?oc=5",
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWFETnI2bFFLX1RaYThwNzhBTW1xZDVLc29tOTlmYUc3d0xyUTJVaFBSejBOck9UNkxQN29EMWJsakNPOHl3aW01N241TXZsZERZRUN0M2M3QWZ3Qm96Mk5ETWU3aGhFSDJlanlxWVRmZjgwdDFUSzBfN2dNSE96dFZPUWtJVkdrUXJVYVRnRFFTZHVxaWRNcnZ5Xy02N1lMT2JGVzJHQS1JOXZqbnk3czZvWmJSSksweFE?oc=5",
@@ -1445,7 +1443,9 @@
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kYTFGeFd5ekNjbDZ0NTEwSG52RjBOZG5NLWY3c3dVcjZZc3NYVmJISDZFZWRTcW03WDhDUHdYUzRmZUl5SkpPODBPa0lxcDVfSGtRcG5XeHViVG13aERFTFREYkd0LWpHeTRrSk9uYw?oc=5",
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGhqX1E4Z00yQjk3Y1d0b2JENGRWRmtQUldHVkVLZ0plRFhCLTJMTUN1eDNXYnRVVUNTWjNNZnpRam9aMUR2emYxWG80OGk3TFlmY0N2UHdqbmRLSWxUcTZNa05mdVdzdlJGZloyemMyanBRdVU5NEl2NXdOU2QwTjdycUltNWF0QVBsUWptUzFGcGNBdTFZRVlIV1NMRFAxcGNVRkhKSllmbGxmUHZjM2ItUkYtU2JLY1NOZi0zUl9xSTlEUVM4by1oVXZWZDZWSnlR0gHYAUFVX3lxTE1taVBZOVRUYnF2cjZ0UXYzcmtfaFl3R24tLW5tY29fZzhILWxyOEs3YW9JVml1cGlKNWtteE5ZVlZZc3h0MVJTYWdhdThOM0NzbDhJNjhwOXJQQWR5ajJOYnVuVUZDT0RaTFpGWURqWGNZV0JaRE9MTzRYY0VYdGlkODVRSFhVZy1TUy1sZkM1MmUxamZxa3ZGOExDdDZHczhWQ1U2ZzFNSW9qalB4Vk10T3BwLWlVZThsc2c0RVJKQlczbUdUQzFQUzBVVkhmT3VtWXBtZ0YySw?oc=5",
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjFISU1oQ3dQQkd6amlreEh1cHRIY1VDZTktRmR4cTNmVlBiOFhrcVhzTkNXUUpvUWNCak5HX1RBOFVvMzRmVlFnamVoYjI0aUZ3STRpTll1Yk1uNi1IVV8tZEoxeGFTUzFpOThIa1lYcy1yZFJCa0NaSnc0dDNYeUl0NlpneUhCbkw3SVYwQl8?oc=5",
-   "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbi1Xa2w3eW8xMUQ3RkxETV9iZjREUDZET01pd0hPWDBMN2cwYkotSU96MHA4TTRUa0lTN0hnTEdQWXdTZkpGNlhTUkZtX0puLXJHNURDMUhLMGxwWUo0VEJHTjM4Y3BrUlZFUnczMjVaUDZCSzRfTG5tbzdNSVRpRmlsWkl4TWJXMXJfZ1MyblZQYUJvN241NTRfN25zSEdwWEZCYTMyNWtBNkNTNzBrbGhLWEFESTFaUmxpQjZBdEdfclpwOUFjQ1UyYXB6UklQdzFDRm5OOG91R05HeWQ3VERkT0ZiVWIxUlh1WUp3Ny1pREQ0NnpRbFZITEw3ZWxKNXc5MjRSaVFJWEpvVjhVMDdraU5Yb3BTSjFNUGt3MA?oc=5"
+   "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbi1Xa2w3eW8xMUQ3RkxETV9iZjREUDZET01pd0hPWDBMN2cwYkotSU96MHA4TTRUa0lTN0hnTEdQWXdTZkpGNlhTUkZtX0puLXJHNURDMUhLMGxwWUo0VEJHTjM4Y3BrUlZFUnczMjVaUDZCSzRfTG5tbzdNSVRpRmlsWkl4TWJXMXJfZ1MyblZQYUJvN241NTRfN25zSEdwWEZCYTMyNWtBNkNTNzBrbGhLWEFESTFaUmxpQjZBdEdfclpwOUFjQ1UyYXB6UklQdzFDRm5OOG91R05HeWQ3VERkT0ZiVWIxUlh1WUp3Ny1pREQ0NnpRbFZITEw3ZWxKNXc5MjRSaVFJWEpvVjhVMDdraU5Yb3BTSjFNUGt3MA?oc=5",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGJnMklDVXRMUEdLUTRUbW1kMEdvelZ2OGs3VWFMdFpsY1lyYThnQ0FrVFVnR3k3aWhIUUI0VWRhQVFEMEk0ODNQSnp3dDNrbUd0Y0tnakZnd0xVdkx3TmpaTW1IVk9YdGRCTmNlZFR0UEZJczVTZTdadlZSeF9qbHZ6M0pUNXRvUjNLejBHaDljNGVoNE02aHJFXzdJMFRjY2ZrSHYzX2xFODVucks4am8zbjFodw?oc=5",
+   "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmhHQi1pRXh6akdVUFNDSG9DVDByMVdoN0VkZDRHc2xSclFNZTNFZUkwei1DLXFpcjFmaVdtRFp3VE51dTdFVXExNDhvZHlkUVRjRGE4R3ZFdk40bUJYMU4xVlg3YVp3UEZoSjFhcGh0aWk4aTJ0T2dxd1YwMXp5aURLOWMydV9sUnVnY2JpMjgwVUpFWmhwMDVFdDFYRTJSWUVoSXpQSUlaTkJ5ZzZsdTJ6by1YdGxqNENVdm1pXzY1QkN2bkFZR1N3d2VadU5kdTJtOA?oc=5"
   ],
   "titles": [
    {
@@ -1791,44 +1791,50 @@
      "technology"
     ],
     "t": "paragon policy fellowship spring 2027 fully remote technology and public policy fellowship  applications open"
+   },
+   {
+    "at": "2027-01-02T06:00:05+00:00",
+    "k": [
+     "delhi",
+     "invites",
+     "national",
+     "space"
+    ],
+    "t": "national space hackathon 2027 registration open iit delhi invites ug and pg students"
    }
   ]
  },
  "failures": {
   "atlassian": {
-   "count": 306,
+   "count": 308,
    "error": "ValueError: no listings (feed address changed?)"
   },
   "wd:adobe/external_experienced": {
-   "count": 6,
+   "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
-  "wd:cisco/Cisco_Careers": {
-   "count": 20,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
-  },
   "wd:hpe/Jobsathpe": {
-   "count": 186,
+   "count": 188,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 13,
+   "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 1,
+   "count": 3,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 4,
+   "count": 6,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 6,
+   "count": 8,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 4,
+   "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:uniphore/Uniphore": {
@@ -1836,8 +1842,12 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://uniphore.wd503.myworkdayjobs.com/wday/cxs/uniph"
   },
   "wd:visa/Visa": {
-   "count": 5,
+   "count": 7,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
+  },
+  "wd:visa/Visa_Talent_Portal": {
+   "count": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
  "fix_interndoor_closed": true,
@@ -1876,7 +1886,7 @@
    "elite": true,
    "first_seen": "2026-12-14T09:53:54+00:00",
    "id": "am:10627794",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:11:01+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1898,7 +1908,7 @@
    "elite": false,
    "first_seen": "2026-11-27T11:48:11+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -1944,7 +1954,7 @@
    "elite": false,
    "first_seen": "2026-12-21T10:15:56+00:00",
    "id": "gh:cloudsek:6251277004",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T03:17:41-05:00",
    "posted_kind": "updated",
@@ -2466,7 +2476,7 @@
    "first_seen": "2026-12-30T01:39:07+00:00",
    "id": "id:https://interndoor.com/jobs/bizlem-private-limited-ai-ml-and-python-internship-in-navi-mumbai-4507318562",
    "last_checked": "2026-12-30T02:42:11+00:00",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:11:01+00:00",
    "location": "Navi Mumbai, Maharashtra, India",
    "posted": "2026-12-30T00:18:05+00:00",
    "posted_kind": "listed",
@@ -3636,7 +3646,7 @@
    "first_seen": "2026-12-31T12:26:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557",
    "last_checked": "2027-01-01T02:30:15+00:00",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:11:01+00:00",
    "location": "Pune Division, Maharashtra, India",
    "posted": "2026-12-31T05:42:46+00:00",
    "posted_kind": "listed",
@@ -3662,7 +3672,7 @@
    "first_seen": "2026-12-30T12:49:16+00:00",
    "id": "id:https://interndoor.com/jobs/hitachi-energy-graduate-engineering-trainee-4507366443",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:11:01+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-30T11:52:50+00:00",
    "posted_kind": "listed",
@@ -4028,7 +4038,7 @@
    "first_seen": "2026-12-02T17:54:30+00:00",
    "id": "id:https://interndoor.com/jobs/johnson-controls-it-intern-4493848501",
    "last_checked": "2026-12-03T02:30:11+00:00",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:11:01+00:00",
    "location": "Bengaluru East, Karnataka, India",
    "posted": "2026-12-02T17:31:24+00:00",
    "posted_kind": "listed",
@@ -4187,7 +4197,7 @@
    "first_seen": "2026-12-30T05:49:06+00:00",
    "id": "id:https://interndoor.com/jobs/labcorp-intern-it-operation-4507345214",
    "last_checked": "2026-12-31T02:46:37+00:00",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:11:01+00:00",
    "location": "Mumbai Metropolitan Region",
    "posted": "2026-12-30T04:46:55+00:00",
    "posted_kind": "listed",
@@ -6096,7 +6106,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-10-26",
    "reason": "",
@@ -6137,7 +6147,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -6158,7 +6168,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "reason": "",
@@ -6177,7 +6187,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "reason": "",
@@ -6220,7 +6230,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "reason": "",
@@ -6279,7 +6289,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "reason": "",
@@ -6390,7 +6400,7 @@
    "elite": false,
    "first_seen": "2026-11-14T03:15:11+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -6413,7 +6423,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -6436,7 +6446,7 @@
    "elite": false,
    "first_seen": "2026-12-18T02:20:38+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -6481,7 +6491,7 @@
    "desc": "",
    "first_seen": "2026-11-03T04:41:33+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2027-01-02T05:49:19+00:00",
+   "last_seen": "2027-01-02T06:08:01+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-10-04",
    "reason": "",
@@ -27589,20 +27599,6 @@
   "wd:ffive:f5jobs:/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732": "2026-12-27T15:45:18+00:00"
  },
  "scan_log": [
-  "2027-01-01T17:09:10+00:00",
-  "2027-01-01T17:10:40+00:00",
-  "2027-01-01T17:12:10+00:00",
-  "2027-01-01T17:13:40+00:00",
-  "2027-01-01T17:15:15+00:00",
-  "2027-01-01T17:16:45+00:00",
-  "2027-01-01T17:18:15+00:00",
-  "2027-01-01T17:19:45+00:00",
-  "2027-01-01T17:21:15+00:00",
-  "2027-01-01T17:22:45+00:00",
-  "2027-01-01T17:24:15+00:00",
-  "2027-01-01T17:25:45+00:00",
-  "2027-01-01T17:27:15+00:00",
-  "2027-01-01T17:28:45+00:00",
   "2027-01-01T17:30:15+00:00",
   "2027-01-01T17:31:45+00:00",
   "2027-01-01T17:33:15+00:00",
@@ -27888,7 +27884,21 @@
   "2027-01-02T05:44:49+00:00",
   "2027-01-02T05:46:19+00:00",
   "2027-01-02T05:47:49+00:00",
-  "2027-01-02T05:49:19+00:00"
+  "2027-01-02T05:49:19+00:00",
+  "2027-01-02T05:50:49+00:00",
+  "2027-01-02T05:52:19+00:00",
+  "2027-01-02T05:53:49+00:00",
+  "2027-01-02T05:55:19+00:00",
+  "2027-01-02T05:56:49+00:00",
+  "2027-01-02T05:58:19+00:00",
+  "2027-01-02T06:00:31+00:00",
+  "2027-01-02T06:02:01+00:00",
+  "2027-01-02T06:03:31+00:00",
+  "2027-01-02T06:05:01+00:00",
+  "2027-01-02T06:06:31+00:00",
+  "2027-01-02T06:08:01+00:00",
+  "2027-01-02T06:09:31+00:00",
+  "2027-01-02T06:11:01+00:00"
  ],
  "source_stats": {
   "ab:inovalon": {
@@ -28126,6 +28136,11 @@
    "fetched": 31,
    "note": ""
   },
+  "wd:cisco/Cisco_Careers": {
+   "capped": false,
+   "fetched": 14,
+   "note": "searches: 'intern india' 11, 'intern bangalore' 3"
+  },
   "wd:piramalpharma/PIRAMAL_EXTERNAL_CAREERS": {
    "capped": true,
    "fetched": 60,
@@ -28135,11 +28150,6 @@
    "capped": true,
    "fetched": 66,
    "note": "searches: 'intern india' 60, 'intern bangalore' 6"
-  },
-  "wd:visa/Visa_Talent_Portal": {
-   "capped": false,
-   "fetched": 2,
-   "note": "searches: 'intern india' 2, 'intern bangalore' 0"
   }
  },
  "sources_seen": [

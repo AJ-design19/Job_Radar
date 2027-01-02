@@ -1,15 +1,14 @@
 @AJ-design19
 
-# Job Radar daily report - 01 Jan 2027
-**441 companies** hiring interns · 770 open roles · 2 new in 24h · 3 closed in 24h
+# Job Radar daily report - 02 Jan 2027
+**438 companies** hiring interns · 765 open roles · 0 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
   - [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.linkedin.com/jobs/view/4498393620) · Bengaluru, Karnataka, India · posted 10 Dec 2026, 01:52 PM IST
   - [Customer Solutions Engineering Intern](https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620) · Bengaluru, Karnataka, India · posted 10 Dec 2026, 01:52 PM IST
-- **Microsoft**: 3 open
+- **Microsoft**: 2 open
   - [Applied Sciences Intern](https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519) · Multiple Locations, Multiple Locations, India · posted 23 Nov 2026, 11:53 AM IST
-  - [Research Science Intern](https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637) · Bangalore, Karnataka, India · posted 02 Dec 2026, 03:30 PM IST
   - [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) · India, Multiple Locations, Multiple Locations · posted 26 Oct 2026
 - **Amazon**: 2 open
   - [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) · Bengaluru, Karnataka, IND · posted 14 Dec 2026
@@ -37,12 +36,9 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Software Development Intern](https://www.hitachids.com/job-description/?jid=R0154825&source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557) - Hitachi Digital Services · Pune Division, Maharashtra, India · **5/10**
-  - 🕒 posted 31 Dec 2026, 11:12 AM IST · detected 31 Dec 2026, 05:56 PM IST
-- [Software developer Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-intern-software-developer-4506725283) - Philips · Chennai, Tamil Nadu, India · **5/10**
-  - 🕒 posted 31 Dec 2026, 05:55 PM IST · detected 31 Dec 2026, 08:15 PM IST
+_Nothing new._
 
-## 🏢 Companies hiring interns right now (441)
+## 🏢 Companies hiring interns right now (438)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -492,7 +488,7 @@
 
 <details><summary><b>Philips</b> (5)</summary>
 
-- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) · ×2 listings - Philips · Bengaluru, Karnataka, India · **6/10**
+- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) - Philips · Bengaluru, Karnataka, India · **6/10**
   - 🕒 posted 14 Dec 2026, 11:56 PM IST · detected 15 Dec 2026, 12:14 AM IST
 - [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
   - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
@@ -769,19 +765,6 @@
 
 </details>
 
-<details><summary><b>Microsoft</b> (3)</summary>
-
-- [🔥 Applied Sciences Intern](https://apply.careers.microsoft.com/careers/job/1970393556917519?ref=interndoor) · [listing](https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519) - Microsoft · Multiple Locations, Multiple Locations, India · **7/10**
-  - 🕒 posted 23 Nov 2026, 11:53 AM IST · detected 23 Nov 2026, 12:27 PM IST · 🔔 alert sent 23 Nov 2026, 12:27 PM IST
-  - 🤝 [your connections at Microsoft](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
-- [🔥 Research Science Intern](https://apply.careers.microsoft.com/careers/job/1970393556638637?ref=interndoor) · [listing](https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637) - Microsoft · Bangalore, Karnataka, India · **7/10**
-  - 🕒 posted 02 Dec 2026, 03:30 PM IST · detected 02 Dec 2026, 04:41 PM IST · 🔔 alert sent 02 Dec 2026, 04:41 PM IST
-  - 🤝 [your connections at Microsoft](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
-- [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) - Microsoft · India, Multiple Locations, Multiple Locations · **6/10**
-  - 🕒 posted 26 Oct 2026 · detected 03 Nov 2026, 10:11 AM IST
-
-</details>
-
 <details><summary><b>Onified.ai</b> (3)</summary>
 
 - [AI/ML Intern](https://www.linkedin.com/jobs/view/4499302992) - Onified.ai · Gurugram, Haryana, India · **6/10**
@@ -848,17 +831,6 @@
   - 🕒 posted 13 Dec 2026, 10:15 PM IST · detected 13 Dec 2026, 10:31 PM IST
 - [Android Developer Intern](https://www.linkedin.com/jobs/view/4500923150) - V Cube Marketing · India · **4/10**
   - 🕒 posted 13 Dec 2026, 10:53 PM IST · detected 13 Dec 2026, 11:09 PM IST
-
-</details>
-
-<details><summary><b>Wayfair</b> (3)</summary>
-
-- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4498575490) · ×2 listings - Wayfair · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 04 Dec 2026, 11:29 PM IST · detected 04 Dec 2026, 11:50 PM IST
-- [Software Engineer Intern](https://wayfair.avature.net/en_US/careers?folderId=20829&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/wayfair-software-engineer-intern-4497637358) - Wayfair · Bengaluru, Karnataka, India · **6/10**
-  - 🕒 posted 02 Dec 2026, 05:09 PM IST · detected 02 Dec 2026, 06:41 PM IST · 🔔 alert sent 02 Dec 2026, 06:41 PM IST
-- [Security Engineer Intern](https://wayfair.avature.net/en_US/careers?folderId=21977&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/wayfair-security-engineer-intern-4498366835) · ×2 listings - Wayfair · Bengaluru, Karnataka, India · **4/10**
-  - 🕒 posted 10 Dec 2026, 11:57 AM IST · detected 10 Dec 2026, 02:03 PM IST
 
 </details>
 
@@ -1111,6 +1083,16 @@
 
 </details>
 
+<details><summary><b>Microsoft</b> (2)</summary>
+
+- [🔥 Applied Sciences Intern](https://apply.careers.microsoft.com/careers/job/1970393556917519?ref=interndoor) · [listing](https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519) - Microsoft · Multiple Locations, Multiple Locations, India · **7/10**
+  - 🕒 posted 23 Nov 2026, 11:53 AM IST · detected 23 Nov 2026, 12:27 PM IST · 🔔 alert sent 23 Nov 2026, 12:27 PM IST
+  - 🤝 [your connections at Microsoft](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Microsoft&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
+- [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) - Microsoft · India, Multiple Locations, Multiple Locations · **6/10**
+  - 🕒 posted 26 Oct 2026 · detected 03 Nov 2026, 10:11 AM IST
+
+</details>
+
 <details><summary><b>MYYUNO</b> (2)</summary>
 
 - [AI & Agents Engineer Intern](https://www.linkedin.com/jobs/view/4499336919) - MYYUNO · Bengaluru, Karnataka, India · **6/10**
@@ -1255,6 +1237,15 @@
 
 </details>
 
+<details><summary><b>Wayfair</b> (2)</summary>
+
+- [Machine Learning Intern](https://www.linkedin.com/jobs/view/4498575490) · ×2 listings - Wayfair · Bengaluru, Karnataka, India · **6/10**
+  - 🕒 posted 04 Dec 2026, 11:29 PM IST · detected 04 Dec 2026, 11:50 PM IST
+- [Security Engineer Intern](https://wayfair.avature.net/en_US/careers?folderId=21977&src=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/wayfair-security-engineer-intern-4498366835) · ×2 listings - Wayfair · Bengaluru, Karnataka, India · **4/10**
+  - 🕒 posted 10 Dec 2026, 11:57 AM IST · detected 10 Dec 2026, 02:03 PM IST
+
+</details>
+
 <details><summary><b>WEX</b> (2)</summary>
 
 - [Software Development Trainee](https://www.linkedin.com/jobs/view/4498514932) - WEX · India · **4/10**
@@ -1294,7 +1285,6 @@
 - **Goldman Sachs Summer Analyst 2027 (India)** [A] 2028 graduates · usually Jul, Aug, Sep, Oct, Nov - applications opened 1 Jul for the 2028 batch, rolling review: apply now if you have not _(reported)_ · where: search 'Summer Analyst' + India on higher.gs.com
 - **Microsoft Software Engineering Internship (India)** [A] penultimate-year students · usually Aug, Sep, Oct, Nov, Dec - the regular SWE track targets penultimate-year students, which is you _(reported)_ · where: Microsoft careers, filter India + internship
   - 🔗 [Applied Sciences Intern](https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519) · Multiple Locations, Multiple Locations, India
-  - 🔗 [Research Science Intern](https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637) · Bangalore, Karnataka, India
   - 🔗 [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) · India, Multiple Locations, Multiple Locations
 - **Morgan Stanley Technology Summer Analyst (India)** [A] 2028 graduates · usually Aug, Sep, Oct, Nov - usually Aug to Nov, check the page today _(typical)_ · where: Morgan Stanley careers
 - **JPMorgan Summer Analyst (India)** [A] 2028 graduates · usually Aug, Sep, Oct, Nov, Dec - rolling, India 2027 dates not yet published _(reported)_ · where: JPMorgan careers
@@ -1334,84 +1324,75 @@ _22 more programs open later in the year; see the full list._
 
 <details><summary><b>🎯 Programs being watched (44)</b></summary>
 
-- **Google Girl Hackathon** - [latest news](https://news.google.com/search?q=%22Girl+Hackathon%22+Google+India&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://goo.gle/GirlHackathon)
-- **Flipkart GRiD** - [latest news](https://news.google.com/search?q=%22Flipkart+GRiD%22&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://flipkartearlycareers.hirepro.in/)
-- **Flipkart Girls Wanna Code** - [latest news](https://news.google.com/search?q=%22Girls+Wanna+Code%22+Flipkart&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Uber HackTag** - [latest news](https://news.google.com/search?q=%22Uber+HackTag%22&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Walmart CodeHers** - [latest news](https://news.google.com/search?q=%22CodeHers%22+Walmart&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Salesforce AI Challenge** - [latest news](https://news.google.com/search?q=Salesforce+%28hackathon+OR+challenge%29+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - alerted 05 Dec 2026, 03:20 AM IST
-- **Goldman Sachs Summer Analyst (India)** - [latest news](https://news.google.com/search?q=%22Goldman+Sachs%22+summer+analyst+India+2027&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Microsoft internships (India)** - [latest news](https://news.google.com/search?q=Microsoft+internship+India+2027+applications&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Amazon internships and challenges (India)** - [latest news](https://news.google.com/search?q=Amazon+internship+India+2027+SDE+intern+OR+%22ML+Challenge%22+OR+HackOn&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Atlassian internship (India)** - [latest news](https://news.google.com/search?q=Atlassian+internship+India&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Uber internship (India)** - [latest news](https://news.google.com/search?q=Uber+internship+India+software+engineering+intern&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **JPMorgan Summer Analyst (India)** - [latest news](https://news.google.com/search?q=JPMorgan+summer+analyst+India+2027&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Morgan Stanley technology internship (India)** - [latest news](https://news.google.com/search?q=%22Morgan+Stanley%22+technology+summer+analyst+India+2027&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Walmart Sparkathon** - [latest news](https://news.google.com/search?q=Walmart+Sparkathon&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Microsoft Engage** - [latest news](https://news.google.com/search?q=%22Microsoft+Engage%22+2027&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Google Summer of Code** - [latest news](https://news.google.com/search?q=%22Google+Summer+of+Code%22+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - alerted 10 Dec 2026, 02:45 AM IST
-- **Google internships (India)** - [latest news](https://news.google.com/search?q=Google+internship+India+2027+students+apply&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Meta internships (India)** - [latest news](https://news.google.com/search?q=Meta+internship+India+2027+students&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Apple internships (India)** - [latest news](https://news.google.com/search?q=Apple+internship+India+students+2027&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Netflix internships** - [latest news](https://news.google.com/search?q=Netflix+internship+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **WiSE@TI Hackathon (women, Texas Instruments)** - [latest news](https://news.google.com/search?q=%22WiSE%40TI%22+hackathon&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **BNY Code Divas (women)** - [latest news](https://news.google.com/search?q=%22Code+Divas%22+BNY&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Adobe Codiva (women)** - [latest news](https://news.google.com/search?q=%22Adobe+Codiva%22&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Adobe India Women-in-Technology Scholarship** - [latest news](https://news.google.com/search?q=Adobe+India+%22Women-in-Technology%22+scholarship&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://research.adobe.com/adobe-india-women-in-technology-scholarship/)
-- **Amazon WoW (women)** - [latest news](https://news.google.com/search?q=%22Amazon+WoW%22+women+engineering+students&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Amazon Propel Program** - [latest news](https://news.google.com/search?q=%22Amazon+Propel%22+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Uber She++ (women)** - [latest news](https://news.google.com/search?q=Uber+%22She%2B%2B%22+OR+UberSTAR+women+engineers&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Microsoft Codess (women)** - [latest news](https://news.google.com/search?q=%22Microsoft+Codess%22+OR+%22Codess%22+women+engineering+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Grace Hopper Celebration India (AnitaB.org India scholarships)** - [latest news](https://news.google.com/search?q=%22Grace+Hopper+Celebration+India%22+scholarship+OR+%22Advancing+Inclusion%22+AnitaB.org+India&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Google WE Program (TalentSprint, women engineers)** - [latest news](https://news.google.com/search?q=%22Women+Engineers%22+TalentSprint+Google+program+applications&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://we.talentsprint.com/)
-- **Google India Women in STEM Scholarship** - [latest news](https://news.google.com/search?q=%22Women+in+STEM%22+scholarship+Google+India&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)** - [latest news](https://news.google.com/search?q=%22Winter+Hacks%22+AWS+Amazon+India+students+fast-track+interview&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://wemakedevs.org/aws/winter)
-- **HackOn with Amazon** - [latest news](https://news.google.com/search?q=%22HackOn+with+Amazon%22+season+7&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Salesforce Futureforce internships (India)** - [latest news](https://news.google.com/search?q=Salesforce+Futureforce+internship+India+2027+apply&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Morgan Stanley Code to Give** - [latest news](https://news.google.com/search?q=%22Code+to+Give%22+Morgan+Stanley+India+students&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Infosys HackWithInfy** - [latest news](https://news.google.com/search?q=HackWithInfy+Infosys+2027+registration&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **JPMorgan Code for Good (India)** - [latest news](https://news.google.com/search?q=%22Code+for+Good%22+JPMorgan+India+students+2027&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Adobe University Hackathon** - [latest news](https://news.google.com/search?q=Adobe+University+Hackathon+India+2027+students&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **TCS CodeVita** - [latest news](https://news.google.com/search?q=TCS+CodeVita+2027+registration&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **LinkedIn Wintathon / CoachIn (women)** - [latest news](https://news.google.com/search?q=LinkedIn+Wintathon+OR+CoachIn+India+women+engineering+students&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Goldman Sachs India Hackathon** - [latest news](https://news.google.com/search?q=%22Goldman+Sachs%22+India+Hackathon+2027&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **The Big Code (Google)** - [latest news](https://news.google.com/search?q=%22The+Big+Code%22+Google+hackathon&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **Flipkart Runway** - [latest news](https://news.google.com/search?q=%22Flipkart+Runway%22&hl=en-IN&gl=IN&ceid=IN%3Aen)
-- **LinkedIn internships (India)** - [latest news](https://news.google.com/search?q=LinkedIn+software+engineering+intern+India+2027+applications&hl=en-IN&gl=IN&ceid=IN%3Aen)
+- **Google Girl Hackathon** - [latest news](https://news.google.com/search?q=%22Girl+Hackathon%22+Google+India&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://goo.gle/GirlHackathon) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Flipkart GRiD** - [latest news](https://news.google.com/search?q=%22Flipkart+GRiD%22&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://flipkartearlycareers.hirepro.in/) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Flipkart Girls Wanna Code** - [latest news](https://news.google.com/search?q=%22Girls+Wanna+Code%22+Flipkart&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Uber HackTag** - [latest news](https://news.google.com/search?q=%22Uber+HackTag%22&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Walmart CodeHers** - [latest news](https://news.google.com/search?q=%22CodeHers%22+Walmart&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Salesforce AI Challenge** - [latest news](https://news.google.com/search?q=Salesforce+%28hackathon+OR+challenge%29+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - alerted 05 Dec 2026, 03:20 AM IST - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Goldman Sachs Summer Analyst (India)** - [latest news](https://news.google.com/search?q=%22Goldman+Sachs%22+summer+analyst+India+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Microsoft internships (India)** - [latest news](https://news.google.com/search?q=Microsoft+internship+India+2027+applications&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Amazon internships and challenges (India)** - [latest news](https://news.google.com/search?q=Amazon+internship+India+2027+SDE+intern+OR+%22ML+Challenge%22+OR+HackOn&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Atlassian internship (India)** - [latest news](https://news.google.com/search?q=Atlassian+internship+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Uber internship (India)** - [latest news](https://news.google.com/search?q=Uber+internship+India+software+engineering+intern&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **JPMorgan Summer Analyst (India)** - [latest news](https://news.google.com/search?q=JPMorgan+summer+analyst+India+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Morgan Stanley technology internship (India)** - [latest news](https://news.google.com/search?q=%22Morgan+Stanley%22+technology+summer+analyst+India+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Walmart Sparkathon** - [latest news](https://news.google.com/search?q=Walmart+Sparkathon&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Microsoft Engage** - [latest news](https://news.google.com/search?q=%22Microsoft+Engage%22+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Google Summer of Code** - [latest news](https://news.google.com/search?q=%22Google+Summer+of+Code%22+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - alerted 10 Dec 2026, 02:45 AM IST - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Google internships (India)** - [latest news](https://news.google.com/search?q=Google+internship+India+2027+students+apply&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Meta internships (India)** - [latest news](https://news.google.com/search?q=Meta+internship+India+2027+students&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Apple internships (India)** - [latest news](https://news.google.com/search?q=Apple+internship+India+students+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Netflix internships** - [latest news](https://news.google.com/search?q=Netflix+internship+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **WiSE@TI Hackathon (women, Texas Instruments)** - [latest news](https://news.google.com/search?q=%22WiSE%40TI%22+hackathon&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **BNY Code Divas (women)** - [latest news](https://news.google.com/search?q=%22Code+Divas%22+BNY&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Adobe Codiva (women)** - [latest news](https://news.google.com/search?q=%22Adobe+Codiva%22&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Adobe India Women-in-Technology Scholarship** - [latest news](https://news.google.com/search?q=Adobe+India+%22Women-in-Technology%22+scholarship&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://research.adobe.com/adobe-india-women-in-technology-scholarship/) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Amazon WoW (women)** - [latest news](https://news.google.com/search?q=%22Amazon+WoW%22+women+engineering+students&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Amazon Propel Program** - [latest news](https://news.google.com/search?q=%22Amazon+Propel%22+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Uber She++ (women)** - [latest news](https://news.google.com/search?q=Uber+%22She%2B%2B%22+OR+UberSTAR+women+engineers&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Microsoft Codess (women)** - [latest news](https://news.google.com/search?q=%22Microsoft+Codess%22+OR+%22Codess%22+women+engineering+students+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Grace Hopper Celebration India (AnitaB.org India scholarships)** - [latest news](https://news.google.com/search?q=%22Grace+Hopper+Celebration+India%22+scholarship+OR+%22Advancing+Inclusion%22+AnitaB.org+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Google WE Program (TalentSprint, women engineers)** - [latest news](https://news.google.com/search?q=%22Women+Engineers%22+TalentSprint+Google+program+applications&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://we.talentsprint.com/) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Google India Women in STEM Scholarship** - [latest news](https://news.google.com/search?q=%22Women+in+STEM%22+scholarship+Google+India&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)** - [latest news](https://news.google.com/search?q=%22Winter+Hacks%22+AWS+Amazon+India+students+fast-track+interview&hl=en-IN&gl=IN&ceid=IN%3Aen), [official page](https://wemakedevs.org/aws/winter) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **HackOn with Amazon** - [latest news](https://news.google.com/search?q=%22HackOn+with+Amazon%22+season+7&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Salesforce Futureforce internships (India)** - [latest news](https://news.google.com/search?q=Salesforce+Futureforce+internship+India+2027+apply&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Morgan Stanley Code to Give** - [latest news](https://news.google.com/search?q=%22Code+to+Give%22+Morgan+Stanley+India+students&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Infosys HackWithInfy** - [latest news](https://news.google.com/search?q=HackWithInfy+Infosys+2027+registration&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **JPMorgan Code for Good (India)** - [latest news](https://news.google.com/search?q=%22Code+for+Good%22+JPMorgan+India+students+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Adobe University Hackathon** - [latest news](https://news.google.com/search?q=Adobe+University+Hackathon+India+2027+students&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **TCS CodeVita** - [latest news](https://news.google.com/search?q=TCS+CodeVita+2027+registration&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **LinkedIn Wintathon / CoachIn (women)** - [latest news](https://news.google.com/search?q=LinkedIn+Wintathon+OR+CoachIn+India+women+engineering+students&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Goldman Sachs India Hackathon** - [latest news](https://news.google.com/search?q=%22Goldman+Sachs%22+India+Hackathon+2027&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **The Big Code (Google)** - [latest news](https://news.google.com/search?q=%22The+Big+Code%22+Google+hackathon&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **Flipkart Runway** - [latest news](https://news.google.com/search?q=%22Flipkart+Runway%22&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
+- **LinkedIn internships (India)** - [latest news](https://news.google.com/search?q=LinkedIn+software+engineering+intern+India+2027+applications&hl=en-IN&gl=IN&ceid=IN%3Aen) - news check failing: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
 
 </details>
 
-## Closed since yesterday
-- [Interim Engineering Intern_2027_SW](https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com) - Qualcomm · Hyderabad, Telangāna, India · **7/10**
-  - 🕒 posted 10 Dec 2026 · detected 11 Dec 2026, 05:32 PM IST
-- [Cybersecurity Intern – Product & AI Security](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) - PayPal · Bangalore, Karnataka, India · **8/10**
-  - 🕒 posted 22 Dec 2026 · detected 22 Dec 2026, 05:38 PM IST · 🔔 alert sent 22 Dec 2026, 05:38 PM IST
-- [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) - PayPal · Chennai, Tamil Nadu, India · **7/10**
-  - 🕒 posted 15 Dec 2026 · detected 17 Dec 2026, 07:59 PM IST
-
 <details><summary><b>📡 What the radar read this run</b></summary>
 
-- `amazon`: 530 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 210; 'SDE' form 1: 94; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 69)
-- `interndoor`: 50 postings read, 153 match you
+- `amazon`: 528 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 274; 'software development engineer' form 1: 210; 'SDE' form 1: 92; 'university graduate 2027' form 4: 169; 'applied scientist' form 1: 68)
+- `interndoor`: 50 postings read, 148 match you
 - `internscan`: 19 postings read, 10 match you
 - `wd:piramalpharma/PIRAMAL_EXTERNAL_CAREERS`: 60 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 0) (list cut off at the page limit)
 - `wd:salesforce/External_Career_Site`: 66 postings read, 1 match you (searches: 'intern india' 60, 'intern bangalore' 6) (list cut off at the page limit)
 - `wd:uniphore/Uniphore`: 1 postings read, 0 match you (searches: 'intern india' 1, 'intern bangalore' 0)
 - `company boards (Greenhouse / Lever / Ashby)`: 44 read fine, 2 match you
-- `scan timing`: 266 scans in the last 24h, longest gap 4h 10m (the radar loop aims for one every 5 minutes)
+- `scan timing`: 300 scans in the last 24h, longest gap 0h 32m (the radar loop aims for one every 5 minutes)
 - `learned boards`: 10 company boards found from InternDoor apply links and now read directly: oaknorth, sophos, inovalon, cloudsek, zyngaearlycareers, paytm, zeta, Uniphore, Piramal Pharma Ltd, Salesforce
 
 </details>
 
 ## Source problems (check slug / network)
-- `atlassian`: ValueError: no listings (feed address changed?) (x162)
-- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x10)
-- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x7)
-- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x42)
-- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x7)
-- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x7)
-- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x7)
-- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x61)
-- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x12)
-- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x10)
-- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x5)
+- `atlassian`: ValueError: no listings (feed address changed?) (x295)
+- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x6)
+- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x9)
+- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x175)
+- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x5)
+- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x5)
+- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x94)
+- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x23)
+- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x8)
+- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x4)

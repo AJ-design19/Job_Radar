@@ -1,15 +1,14 @@
 @AJ-design19
 
-# Job Radar daily report - 01 Jan 2027
-**441 companies** hiring interns · 770 open roles · 2 new in 24h · 3 closed in 24h
+# Job Radar daily report - 02 Jan 2027
+**438 companies** hiring interns · 765 open roles · 0 new in 24h · 0 closed in 24h
 
 ## 🏆 Big-tech watchlist (live roles the radar can see)
 - **Google**: 2 open
   - [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.linkedin.com/jobs/view/4498393620) · Bengaluru, Karnataka, India · posted 10 Dec 2026, 01:52 PM IST
   - [Customer Solutions Engineering Intern](https://interndoor.com/jobs/google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620) · Bengaluru, Karnataka, India · posted 10 Dec 2026, 01:52 PM IST
-- **Microsoft**: 3 open
+- **Microsoft**: 2 open
   - [Applied Sciences Intern](https://interndoor.com/jobs/microsoft-applied-sciences-intern-ats-microsoft-india-1970393556917519) · Multiple Locations, Multiple Locations, India · posted 23 Nov 2026, 11:53 AM IST
-  - [Research Science Intern](https://interndoor.com/jobs/microsoft-research-sciences-intern-ats-microsoft-india-1970393556638637) · Bangalore, Karnataka, India · posted 02 Dec 2026, 03:30 PM IST
   - [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) · India, Multiple Locations, Multiple Locations · posted 26 Oct 2026
 - **Amazon**: 2 open
   - [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) · Bengaluru, Karnataka, IND · posted 14 Dec 2026
@@ -37,12 +36,9 @@
 - **Databricks**: nothing open in India right now (radar keeps checking)
 
 ## New in the last 24 hours
-- [Software Development Intern](https://www.hitachids.com/job-description/?jid=R0154825&source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/hitachi-digital-services-intern-b-and-a-70564-4506592557) - Hitachi Digital Services · Pune Division, Maharashtra, India · **5/10**
-  - 🕒 posted 31 Dec 2026, 11:12 AM IST · detected 31 Dec 2026, 05:56 PM IST
-- [Software developer Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-intern-software-developer-4506725283) - Philips · Chennai, Tamil Nadu, India · **5/10**
-  - 🕒 posted 31 Dec 2026, 05:55 PM IST · detected 31 Dec 2026, 08:15 PM IST
+_Nothing new._
 
-## 🏢 Companies hiring interns right now (441)
+## 🏢 Companies hiring interns right now (438)
 
 <details><summary><b>College KakshA</b> (36)</summary>
 
@@ -492,7 +488,7 @@
 
 <details><summary><b>Philips</b> (5)</summary>
 
-- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) · ×2 listings - Philips · Bengaluru, Karnataka, India · **6/10**
+- [AI Engineer Intern](https://www.linkedin.com/jobs/view/4501259630) - Philips · Bengaluru, Karnataka, India · **6/10**
   - 🕒 posted 14 Dec 2026, 11:56 PM IST · detected 15 Dec 2026, 12:14 AM IST
 - [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
   - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:26 AM IST
@@ -641,6 +637,16 @@
 
 - [Technology-Intern, BlackRock](https://careers.blackrock.com/job/-/-/45831/104433269184?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501326713) · ×2 listings - BlackRock · Bengaluru, Karnataka, India · **5/10**
   - 🕒 posted 11 Dec 2026, 03:35 PM IST · detected 11 Dec 2026, 03:49 PM IST
-- [Technology-Intern, BlackRock](https://careers.blackrock.com/job/-/-/45831/104433269184?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501328722
+- [Technology-Intern, BlackRock](https://careers.blackrock.com/job/-/-/45831/104433269184?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501328722) · ×2 listings - BlackRock · Mumbai Metropolitan Region · **5/10**
+  - 🕒 posted 11 Dec 2026, 03:24 PM IST · detected 11 Dec 2026, 03:49 PM IST
+- [Technology-Intern, BlackRock](https://careers.blackrock.com/job/-/-/45831/104433269184?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/blackrock-technology-intern-blackrock-4501331679) · ×2 listings - BlackRock · Gurgaon, Haryana, India · **5/10**
+  - 🕒 posted 11 Dec 2026, 03:23 PM IST · detected 11 Dec 2026, 03:49 PM IST
+
+</details>
+
+<details><summary><b>Carelon Global Solutions India</b> (3)</summary>
+
+- [Technology Intern](https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in/job/IND---HR---Gurugram-Candor-Tech-Space/Intern---Technology--IND-_JR214232?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-4498151226) - Carelon Global Solutions India · Gurugram, Haryana, India · **4/10**
+  -
 
 _(shortened for GitHub; full report in reports/latest.md)_
